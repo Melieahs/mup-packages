@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "masscode",
     "url": "https://formulae.brew.sh/api/cask/masscode.json",
-    "syncedAt": "2026-12-06T16:22:34.000Z"
+    "syncedAt": "2026-12-06T16:34:11.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:22:34.000Z"
+    "convertedAt": "2026-12-06T16:34:11.000Z"
   },
   "description": "Developer workspace for code snippets, notes and HTTP requests",
   "homepage": "https://masscode.io/"

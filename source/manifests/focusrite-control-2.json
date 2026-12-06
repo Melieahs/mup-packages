@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "focusrite-control-2",
     "url": "https://formulae.brew.sh/api/cask/focusrite-control-2.json",
-    "syncedAt": "2026-12-06T16:22:34.000Z"
+    "syncedAt": "2026-12-06T16:34:11.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:22:34.000Z"
+    "convertedAt": "2026-12-06T16:34:11.000Z"
   },
   "description": "Focusrite interface controller for devices of the 4th generation and newer",
   "homepage": "https://focusrite.com/software/focusrite-control-2"

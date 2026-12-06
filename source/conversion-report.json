@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T16:22:34.000Z",
+  "generatedAt": "2026-12-06T16:34:11.000Z",
   "target": {
     "arch": "x86_64",
     "macos": "26"
   },
   "summary": {
     "total": 7883,
-    "ok": 3181,
+    "ok": 3178,
     "skipped": 4618,
-    "failed": 84
+    "failed": 87
   },
   "packages": [
     {
@@ -10484,9 +10484,13 @@
     {
       "token": "eclipse-dsl",
       "id": "eclipse-dsl",
-      "status": "failed",
+      "status": "ok",
+      "version": "4.41",
+      "format": "dmg",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "unsupported": [
+        "artifact:app"
+      ]
     },
     {
       "token": "eclipse-ide",
@@ -10498,10 +10502,9 @@
     {
       "token": "eclipse-installer",
       "id": "eclipse-installer",
-      "status": "ok",
-      "version": "4.41",
-      "format": "dmg",
-      "variant": "tahoe"
+      "status": "failed",
+      "variant": "tahoe",
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
     },
     {
       "token": "eclipse-java",
@@ -10553,13 +10556,9 @@
     {
       "token": "eclipse-rcp",
       "id": "eclipse-rcp",
-      "status": "ok",
-      "version": "4.41",
-      "format": "dmg",
+      "status": "failed",
       "variant": "tahoe",
-      "unsupported": [
-        "artifact:app"
-      ]
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
     },
     {
       "token": "ecodms-client",
@@ -67050,10 +67049,9 @@
     {
       "token": "uu-booster",
       "id": "uu-booster",
-      "status": "ok",
-      "version": "2.9.3",
-      "format": "dmg",
-      "variant": "base"
+      "status": "failed",
+      "variant": "base",
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
     },
     {
       "token": "uuremote",
@@ -70030,10 +70028,9 @@
     {
       "token": "yandex-disk",
       "id": "yandex-disk",
-      "status": "ok",
-      "version": "3.2.53",
-      "format": "dmg",
-      "variant": "base"
+      "status": "failed",
+      "variant": "base",
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
     },
     {
       "token": "yandex-document",

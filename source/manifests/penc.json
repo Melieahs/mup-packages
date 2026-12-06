@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "penc",
     "url": "https://formulae.brew.sh/api/cask/penc.json",
-    "syncedAt": "2026-12-06T16:22:34.000Z"
+    "syncedAt": "2026-12-06T16:34:11.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:22:34.000Z"
+    "convertedAt": "2026-12-06T16:34:11.000Z"
   },
   "description": "Trackpad-oriented window manager",
   "homepage": "https://deniz.co/penc/"

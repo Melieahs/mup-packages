@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "proton-mail-bridge",
     "url": "https://formulae.brew.sh/api/cask/proton-mail-bridge.json",
-    "syncedAt": "2026-12-06T16:22:34.000Z"
+    "syncedAt": "2026-12-06T16:34:11.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:22:34.000Z"
+    "convertedAt": "2026-12-06T16:34:11.000Z"
   },
   "description": "Bridges Proton Mail to email clients supporting IMAP and SMTP protocols",
   "homepage": "https://proton.me/mail/bridge"

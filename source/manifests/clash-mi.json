@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "clash-mi",
     "url": "https://formulae.brew.sh/api/cask/clash-mi.json",
-    "syncedAt": "2026-12-06T16:22:34.000Z"
+    "syncedAt": "2026-12-06T16:34:11.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:22:34.000Z"
+    "convertedAt": "2026-12-06T16:34:11.000Z"
   },
   "description": "Another Mihomo GUI based on Flutter",
   "homepage": "https://github.com/KaringX/clashmi",

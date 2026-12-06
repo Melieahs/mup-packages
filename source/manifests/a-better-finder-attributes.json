@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "a-better-finder-attributes",
     "url": "https://formulae.brew.sh/api/cask/a-better-finder-attributes.json",
-    "syncedAt": "2026-12-06T16:22:34.000Z"
+    "syncedAt": "2026-12-06T16:34:11.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:22:34.000Z"
+    "convertedAt": "2026-12-06T16:34:11.000Z"
   },
   "description": "File and photo tweaking tool",
   "homepage": "https://www.publicspace.net/ABetterFinderAttributes/",

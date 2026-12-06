@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T16:22:34.000Z",
+  "generatedAt": "2026-12-06T16:34:11.000Z",
   "arch": "x86_64",
   "packages": [
     {
@@ -6664,10 +6664,10 @@
       }
     },
     {
-      "id": "eclipse-installer",
-      "name": "Eclipse Installer",
+      "id": "eclipse-dsl",
+      "name": "Eclipse IDE for Java and DSL Developers",
       "version": "4.41",
-      "manifest": "manifests/eclipse-installer.json",
+      "manifest": "manifests/eclipse-dsl.json",
       "download": {
         "format": "dmg"
       }
@@ -6695,15 +6695,6 @@
       "name": "Eclipse SDK",
       "version": "4.41",
       "manifest": "manifests/eclipse-platform.json",
-      "download": {
-        "format": "dmg"
-      }
-    },
-    {
-      "id": "eclipse-rcp",
-      "name": "Eclipse for RCP and RAP Developers",
-      "version": "4.41",
-      "manifest": "manifests/eclipse-rcp.json",
       "download": {
         "format": "dmg"
       }
@@ -26284,15 +26275,6 @@
       }
     },
     {
-      "id": "uu-booster",
-      "name": "UU Booster",
-      "version": "2.9.3",
-      "manifest": "manifests/uu-booster.json",
-      "download": {
-        "format": "dmg"
-      }
-    },
-    {
       "id": "valkey-admin",
       "name": "Valkey Admin",
       "version": "1.4.0",
@@ -28178,15 +28160,6 @@
       "name": "Yandex.Browser",
       "version": "26.11.0.2022",
       "manifest": "manifests/yandex.json",
-      "download": {
-        "format": "dmg"
-      }
-    },
-    {
-      "id": "yandex-disk",
-      "name": "Yandex.Disk",
-      "version": "3.2.53",
-      "manifest": "manifests/yandex-disk.json",
       "download": {
         "format": "dmg"
       }

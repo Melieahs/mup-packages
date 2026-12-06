@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "devpod",
     "url": "https://formulae.brew.sh/api/cask/devpod.json",
-    "syncedAt": "2026-12-06T16:22:34.000Z"
+    "syncedAt": "2026-12-06T16:34:11.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:22:34.000Z"
+    "convertedAt": "2026-12-06T16:34:11.000Z"
   },
   "description": "UI to create reproducible developer environments based on a devcontainer.json",
   "homepage": "https://devpod.sh/"

@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "zoom-m3-edit-and-play",
     "url": "https://formulae.brew.sh/api/cask/zoom-m3-edit-and-play.json",
-    "syncedAt": "2026-12-06T16:22:34.000Z"
+    "syncedAt": "2026-12-06T16:34:11.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:22:34.000Z"
+    "convertedAt": "2026-12-06T16:34:11.000Z"
   },
   "description": "Software for ZOOM M3 MicTrak",
   "homepage": "https://zoomcorp.com/en/us/software-product-page/software-sub-cat/m3-edit-and-play/",

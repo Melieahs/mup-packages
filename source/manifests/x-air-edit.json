@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "x-air-edit",
     "url": "https://formulae.brew.sh/api/cask/x-air-edit.json",
-    "syncedAt": "2026-12-06T16:22:34.000Z"
+    "syncedAt": "2026-12-06T16:34:11.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:22:34.000Z"
+    "convertedAt": "2026-12-06T16:34:11.000Z"
   },
   "description": "Remote control for the Behringer X AIR series mixers",
   "homepage": "https://www.behringer.com/en/products/0605-AAD",
