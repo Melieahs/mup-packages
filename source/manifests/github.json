@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "github",
+  "name": "GitHub Desktop",
+  "version": "3.7.2-c8f8c5f2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://desktop.githubusercontent.com/releases/3.7.2-c8f8c5f2/GitHubDesktop-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "GitHub Desktop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GitHub Desktop.app"
+      },
+      "sha256": "ffb3b5b2077a1ae1d3abb8a2db1a0442986b7f4e7319cccec957a1f4f3d9eb04"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "github",
+    "url": "https://formulae.brew.sh/api/cask/github.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: github@beta"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Desktop client for GitHub repositories",
+  "homepage": "https://desktop.github.com/",
+  "os": {
+    "min": "13"
+  }
+}

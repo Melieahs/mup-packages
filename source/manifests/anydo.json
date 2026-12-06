@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "anydo",
+  "name": "Any.do",
+  "version": "5.0.68",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://electron-app.any.do/Anydo-5.0.68-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Anydo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Anydo.app"
+      },
+      "sha256": "3906b4b436d23105988c22a1ba7936f7ede08be9747256a2e622338c1c846c4a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "anydo",
+    "url": "https://formulae.brew.sh/api/cask/anydo.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Reminder, planner & calendar",
+  "homepage": "https://www.any.do/"
+}

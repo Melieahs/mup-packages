@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "pixelsnap",
+  "name": "PixelSnap",
+  "version": "2.6.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updates.getpixelsnap.com/v2/PixelSnap-2-2.6.5.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PixelSnap 2.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PixelSnap 2.app"
+      },
+      "sha256": "72a75e8be630601bb990a19c9199a1ff8ec893262e7d0714c39f2a2288c26190"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pixelsnap",
+    "url": "https://formulae.brew.sh/api/cask/pixelsnap.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Screen measuring tool",
+  "homepage": "https://pixelsnap.com/",
+  "os": {
+    "min": "12"
+  }
+}

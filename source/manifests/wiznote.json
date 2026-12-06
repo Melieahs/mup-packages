@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "wiznote",
+  "name": "WizNote",
+  "version": "0.1.107",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://get.wiz.cn/x/wiznote-desktop-0.1.107-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "WizNote.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WizNote.app"
+      },
+      "sha256": "aa110858f6fc80deb9e3626765c19de864d148687c32b4b794b2e02aee6c9215"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wiznote",
+    "url": "https://formulae.brew.sh/api/cask/wiznote.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Note-taking application",
+  "homepage": "https://www.wiz.cn/"
+}

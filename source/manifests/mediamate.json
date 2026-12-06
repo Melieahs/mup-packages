@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "mediamate",
+  "name": "MediaMate",
+  "version": "3.8.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/Wouter01/MediaMate-Releases/releases/download/v3.8.4_321/MediaMate_v3.8.4-321.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MediaMate.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MediaMate.app"
+      },
+      "sha256": "461abee47383cffaa14a9a4d5e1ccee409d97306f300dd4dc705c3d76828b74e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mediamate",
+    "url": "https://formulae.brew.sh/api/cask/mediamate.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "UI replacement for volume, brightness and now playing controls",
+  "homepage": "https://wouter01.github.io/MediaMate/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 321"
+}

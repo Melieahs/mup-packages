@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "finbar",
+  "name": "Finbar",
+  "version": "1.22",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://roeybiran.com/apps/finbar/Finbar%201.22.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Finbar.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Finbar.app"
+      },
+      "sha256": "d5cad0638817288b363158d174b3158f6d6e64b94640fc0af08cb2bf2a687cbf"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "finbar",
+    "url": "https://formulae.brew.sh/api/cask/finbar.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Menu bar searching utility",
+  "homepage": "https://roeybiran.com/apps/finbar/",
+  "os": {
+    "min": "14"
+  }
+}

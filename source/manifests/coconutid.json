@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "coconutid",
+  "name": "coconutID",
+  "version": "3.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.coconut-flavour.com/downloads/coconutID_3.4.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "coconutID.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "coconutID.app"
+      },
+      "sha256": "f6a07574bc756f9f35cbc13e65a7220f8e082dc847ff78d5895b7624324a0fdb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "coconutid",
+    "url": "https://formulae.brew.sh/api/cask/coconutid.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Shows a Macs or iPhones manufacturing date",
+  "homepage": "https://www.coconut-flavour.com/coconutid/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "orchard",
+  "name": "Orchard",
+  "version": "2.7.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/andrew-waters/orchard/releases/download/v2.7.1/Orchard-2.7.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Orchard.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Orchard.app"
+      },
+      "sha256": "485efd65cd3740c618e7b1be5784fcad181802778de5285b7fa11751d11f1832"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "orchard",
+    "url": "https://formulae.brew.sh/api/cask/orchard.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Native GUI for Apple Containers",
+  "homepage": "https://github.com/andrew-waters/orchard",
+  "os": {
+    "min": "26"
+  }
+}

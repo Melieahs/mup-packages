@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "logseq",
+  "name": "Logseq",
+  "version": "2.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/logseq/logseq/releases/download/2.0.4/Logseq-darwin-x64-2.0.4.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Logseq.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Logseq.app"
+      },
+      "sha256": "14b31edcf0bb2fdc098c0f7f9a6941a2fc7f4ec99fae9300ba835ecc3f232aec"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "logseq",
+    "url": "https://formulae.brew.sh/api/cask/logseq.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Privacy-first, open-source platform for knowledge sharing and management",
+  "homepage": "https://github.com/logseq/logseq",
+  "os": {
+    "min": "12"
+  }
+}

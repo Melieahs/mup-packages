@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "fedistar",
+  "name": "fedistar",
+  "version": "1.13.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/h3poteto/fedistar/releases/download/v1.13.4/fedistar_1.13.4_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "fedistar.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "fedistar.app"
+      },
+      "sha256": "f0dadba664235e5aa5c85357dc776db8817b143becb2c697d4a99d06e8515266"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fedistar",
+    "url": "https://formulae.brew.sh/api/cask/fedistar.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Multi-column Mastodon, Pleroma, and Friendica client for desktop",
+  "homepage": "https://fedistar.net/",
+  "os": {
+    "min": "14"
+  }
+}

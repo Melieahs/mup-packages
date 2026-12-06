@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "data-science-studio",
+  "name": "Dataiku Data Science Studio",
+  "version": "14.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.downloads.dataiku.com/public/launcher/macos/DataScienceStudio-14.0.3-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "DataScienceStudio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DataScienceStudio.app"
+      },
+      "sha256": "56a687b84efb970d21ae0d6f0c377814e42d8e81b95b6004eac3020678d892b7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "data-science-studio",
+    "url": "https://formulae.brew.sh/api/cask/data-science-studio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Quick experimentation and operationalization for machine learning at scale",
+  "homepage": "https://www.dataiku.com/"
+}

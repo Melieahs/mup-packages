@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "combine-pdfs",
+  "name": "Combine PDFs",
+  "version": "5.6.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.monkeybreadsoftware.de/Software/CombinePDFs/CombinePDFs561.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Combine PDFs.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Combine PDFs.app"
+      },
+      "sha256": "c0840985ce6a8ff8e90dc0d92137af57fb9229b1b53ad8728faf847f464f288f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "combine-pdfs",
+    "url": "https://formulae.brew.sh/api/cask/combine-pdfs.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "PDF file editor",
+  "homepage": "https://www.monkeybreadsoftware.de/Software/CombinePDFs.shtml"
+}

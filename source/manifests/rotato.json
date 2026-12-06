@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "rotato",
+  "name": "Rotato",
+  "version": "163",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.rota.to/Rotato-163.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Rotato.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Rotato.app"
+      },
+      "sha256": "b0da3157dd076bfef61533aa3b4d14d575b22f391b41ca35e0f431d36663dfe7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rotato",
+    "url": "https://formulae.brew.sh/api/cask/rotato.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Mockup generator & animator 3D",
+  "homepage": "https://rotato.app/",
+  "os": {
+    "min": "12"
+  }
+}

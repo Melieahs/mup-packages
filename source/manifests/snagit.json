@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "snagit",
+  "name": "Snagit",
+  "version": "2027.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.techsmith.com/snagitmac/releases/2027.0.1/snagit.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Snagit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Snagit.app"
+      },
+      "sha256": "47eefe352d5e0435eb5cb8e01a00ba273f6beb5dd18617b6452a499b604b98eb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "snagit",
+    "url": "https://formulae.brew.sh/api/cask/snagit.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Screen capture software",
+  "homepage": "https://www.techsmith.com/screen-capture.html",
+  "os": {
+    "min": "15"
+  }
+}

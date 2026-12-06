@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "swiftcord",
+  "name": "Swiftcord",
+  "version": "1.8.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.swiftcord.app/Swiftcord-87.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Swiftcord.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Swiftcord.app"
+      },
+      "sha256": "11d41e907cc29f8014a0c7ae85af1bdd7f9a41d42595b172fa34a849abf8939c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "swiftcord",
+    "url": "https://formulae.brew.sh/api/cask/swiftcord.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Native Discord client",
+  "homepage": "https://swiftcord.app/",
+  "os": {
+    "min": "26"
+  },
+  "notes": "build: 87"
+}

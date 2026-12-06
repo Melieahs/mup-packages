@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "portkiller",
+  "name": "PortKiller",
+  "version": "3.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/productdevbook/port-killer/releases/download/v3.4.0/PortKiller-v3.4.0-macos.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PortKiller.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PortKiller.app"
+      },
+      "sha256": "5265966e7308461b76f8bc35a4b0d28ba6f72150e4715d9a68b8c91b11d8fa60"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "portkiller",
+    "url": "https://formulae.brew.sh/api/cask/portkiller.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Monitor listening ports and kill their processes",
+  "homepage": "https://github.com/productdevbook/port-killer",
+  "os": {
+    "min": "15"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mp3tag",
+  "name": "Mp3tag",
+  "version": "1.15.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://updates.mp3tag.app/Mp3tag-1.15.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mp3tag.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mp3tag.app"
+      },
+      "sha256": "dc22d98112190623482ade341529caa26f5169420f4b6a5ec5311701cdb79ee2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mp3tag",
+    "url": "https://formulae.brew.sh/api/cask/mp3tag.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tool for editing metadata of audio files including MP3, FLAC, OGG, and more",
+  "homepage": "https://mp3tag.app/"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "avtouchbar",
+  "name": "AVTouchBar",
+  "version": "3.0.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.avtouchbar.com/wp-content/uploads/2021/08/AVTouchBar-3.0.7.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AVTouchBar.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AVTouchBar.app"
+      },
+      "sha256": "d04c1a6685e7ce59e10bae4464b6a113aa7bf302f5b515768055aa8326ecb8e1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "avtouchbar",
+    "url": "https://formulae.brew.sh/api/cask/avtouchbar.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Audio Visualiser for the Touch Bar",
+  "homepage": "https://www.avtouchbar.com/",
+  "notes": "build: 2021,08"
+}

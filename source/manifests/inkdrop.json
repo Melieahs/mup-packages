@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "inkdrop",
+  "name": "Inkdrop",
+  "version": "6.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dist.inkdrop.app/releases/inkdrop-6.3.1-x64-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Inkdrop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Inkdrop.app"
+      },
+      "sha256": "e2b46daf548298be716ac4cd951edcbde5ffd556f3cbedc03f01079f1a340042"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "inkdrop",
+    "url": "https://formulae.brew.sh/api/cask/inkdrop.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Markdown editor",
+  "homepage": "https://www.inkdrop.app/",
+  "os": {
+    "min": "13"
+  }
+}

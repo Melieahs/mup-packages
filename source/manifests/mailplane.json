@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "mailplane",
+  "name": "Mailplane",
+  "version": "4.3.16",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://builds.mailplaneapp.com/Mailplane_4_4967.tbz",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mailplane.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mailplane.app"
+      },
+      "sha256": "093d9b8696e53655bc5f9bf3b3a5e439a630be72533dc73044586113977f16fc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mailplane",
+    "url": "https://formulae.brew.sh/api/cask/mailplane.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Gmail client",
+  "homepage": "https://mailplaneapp.com/",
+  "notes": "build: 4967"
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "ace-studio",
+  "name": "ACE Studio",
+  "version": "2.1.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://as-api-ws-cdn-1.tdacestudio.com/web/app/ACE_Studio_2.1.3_2202_x86_64_general.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "ACE Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ACE Studio.app"
+      },
+      "sha256": "cc3618852f2dc0c5ba477b95c1920a90c4a5ba8944271ed3457962fe9985df7a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ace-studio",
+    "url": "https://formulae.brew.sh/api/cask/ace-studio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "AI Singing Voice Generator",
+  "homepage": "https://acestudio.ai/versions",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 2202"
+}

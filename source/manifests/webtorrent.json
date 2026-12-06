@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "webtorrent",
+  "name": "WebTorrent Desktop",
+  "version": "0.24.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/webtorrent/webtorrent-desktop/releases/download/v0.24.0/WebTorrent-v0.24.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WebTorrent.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WebTorrent.app"
+      },
+      "sha256": "9cf28d0f0ef74d793cca5a0fee0d7195a11c055b4a6c118cea295c308a3bfd9d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "webtorrent",
+    "url": "https://formulae.brew.sh/api/cask/webtorrent.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Torrent streaming application",
+  "homepage": "https://webtorrent.io/desktop/"
+}

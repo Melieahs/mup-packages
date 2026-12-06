@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "zoc",
+  "name": "ZOC",
+  "version": "9.05.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.emtec.com/downloads/zoc/zoc9050.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "zoc9.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "zoc9.app"
+      },
+      "sha256": "ddd7ba68944d9f68a50fc9fbd59266c3cb8c645a8db7c0fd14421390a9b169c0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zoc",
+    "url": "https://formulae.brew.sh/api/cask/zoc.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Professional SSH client and terminal emulator",
+  "homepage": "https://www.emtec.com/zoc/"
+}

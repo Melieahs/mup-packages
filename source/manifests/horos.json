@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "horos",
+  "name": "Horos",
+  "version": "4.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://horosproject.org/horos-content/Horos4.0.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Horos.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Horos.app"
+      },
+      "sha256": "b0ea0ac8793ee1e343c815f5e2bfbeba01ea713181c2c66ad69b73fbed69a902"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "horos",
+    "url": "https://formulae.brew.sh/api/cask/horos.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Medical image viewer",
+  "homepage": "https://horosproject.org/"
+}

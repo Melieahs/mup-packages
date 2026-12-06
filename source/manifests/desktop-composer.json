@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "desktop-composer",
+  "name": "Desktop Composer",
+  "version": "1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.apptorium.com/public/products/desktop-composer/releases/DesktopComposer-1.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Desktop Composer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Desktop Composer.app"
+      },
+      "sha256": "37d89553ec8e0ac129d8469a1a86e7614219e770543eb3a3eaaa06dee61192d4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "desktop-composer",
+    "url": "https://formulae.brew.sh/api/cask/desktop-composer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Appearance manager for the system and individual applications",
+  "homepage": "https://www.apptorium.com/desktop-composer",
+  "os": {
+    "min": "26"
+  }
+}

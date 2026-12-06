@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "castr",
+  "name": "castr",
+  "version": "3.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.todesktop.com/210610elr9v3cm6/Castr%203.1.0-x64-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Castr.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Castr.app"
+      },
+      "sha256": "c141e266d366217d02e9da46e3def66402da833a365437ad7372d7154d1cfc06"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "castr",
+    "url": "https://formulae.brew.sh/api/cask/castr.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Desktop application for controlling Castr streaming platform",
+  "homepage": "https://castr.io/",
+  "os": {
+    "min": "12"
+  }
+}

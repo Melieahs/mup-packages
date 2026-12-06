@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "taccy",
+  "name": "Taccy",
+  "version": "1.15",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://eclecticlight.co/wp-content/uploads/2023/06/taccy115.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Taccy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Taccy.app"
+      },
+      "sha256": "d5f1f00ff105007c8a64f277aa230a0caf1ea89a19e742d972f329d067afd7c3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "taccy",
+    "url": "https://formulae.brew.sh/api/cask/taccy.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Troubleshoot signature and privacy problems in applications",
+  "homepage": "https://eclecticlight.co/taccy-signet-precize-alifix-utiutility-alisma/",
+  "notes": "build: 2023.06"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "easyfind",
+  "name": "EasyFind",
+  "version": "6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.devontechnologies.com/download/freeware/easyfind/6.0/EasyFind.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "EasyFind.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "EasyFind.app"
+      },
+      "sha256": "4cc13fc5ff8eec0a217e4058078caf7bb6af3bf332a09a779738613790731a11"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "easyfind",
+    "url": "https://formulae.brew.sh/api/cask/easyfind.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Find files, folders, or contents in any file",
+  "homepage": "https://www.devontechnologies.com/apps/freeware",
+  "os": {
+    "min": "15"
+  }
+}

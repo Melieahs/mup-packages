@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "spatterlight",
+  "name": "Spatterlight",
+  "version": "1.5.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/angstsmurf/spatterlight/releases/download/v1.5.6/Spatterlight.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Spatterlight.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Spatterlight.app"
+      },
+      "sha256": "4e0ea2f6de0ff95e9574508bc0526172bb5f9bfdbf5838f148750a2852a4b22f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "spatterlight",
+    "url": "https://formulae.brew.sh/api/cask/spatterlight.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Play most kinds of interactive fiction game files",
+  "homepage": "https://ccxvii.net/spatterlight/"
+}

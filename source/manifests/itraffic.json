@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "itraffic",
+  "name": "itraffic",
+  "version": "0.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/foamzou/ITraffic-monitor-for-mac/releases/download/v0.2.2/ITraffic-v0.2.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ITraffic.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ITraffic.app"
+      },
+      "sha256": "fc21435a44e3e4e68d4fad70b5ca82740942bd9425f7ea7cde9c312cb4155ae2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "itraffic",
+    "url": "https://formulae.brew.sh/api/cask/itraffic.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Monitor for displaying process traffic on status bar",
+  "homepage": "https://github.com/foamzou/ITraffic-monitor-for-mac"
+}

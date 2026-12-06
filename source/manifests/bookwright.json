@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "bookwright",
+  "name": "BookWright",
+  "version": "3.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://software.blurb.com/bookwright_v2/3.4.0/BookWright.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "BookWright.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BookWright.app"
+      },
+      "sha256": "54cb91fe7d7e09a23d17f12278c8134a823065621d77a561d1fb9e39e799213e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bookwright",
+    "url": "https://formulae.brew.sh/api/cask/bookwright.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Make a book with this tool and the Blurb printing service",
+  "homepage": "https://www.blurb.com/bookwright"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "plexamp",
+  "name": "Plexamp",
+  "version": "4.50.20",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://plexamp.plex.tv/desktop/Plexamp-4.50.20-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Plexamp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Plexamp.app"
+      },
+      "sha256": "fd52a3bbd3892736202494777d97501d1a932f3d400fca1c687281c85e80e161"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "plexamp",
+    "url": "https://formulae.brew.sh/api/cask/plexamp.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Music player focusing on visuals",
+  "homepage": "https://plexamp.com/"
+}

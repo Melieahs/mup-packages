@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "vbrokers",
+  "name": "VBrokers",
+  "version": "2.9.103",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://r.hstong.com/public/app/Mac/HSTONG_Mac_1110127_2.9.103_1792549575.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "HSTong.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "HSTong.app"
+      },
+      "sha256": "32c47d3c8e61d9fb3166f7fbd86e6c7f604c79f38ffcfc10cf5fb42a84f22f5a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vbrokers",
+    "url": "https://formulae.brew.sh/api/cask/vbrokers.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 VBrokers.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Trading platform",
+  "homepage": "https://www.vbkr.com/",
+  "notes": "build: 1110127,1792549575"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "whichspace",
+  "name": "WhichSpace",
+  "version": "1.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/gechr/WhichSpace/releases/download/v1.5.1/WhichSpace.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WhichSpace.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WhichSpace.app"
+      },
+      "sha256": "2f42816eda19ad7fdf62772b2305e5e243c3ceafa31181638e9c4003ff84e508"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "whichspace",
+    "url": "https://formulae.brew.sh/api/cask/whichspace.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Menu bar utility for viewing and switching Spaces",
+  "homepage": "https://github.com/gechr/WhichSpace",
+  "os": {
+    "min": "14"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mkvtools",
+  "name": "MKVtools",
+  "version": "3.7.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.emmgunn.com/downloads/mkvtools3.7.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MKVtools.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MKVtools.app"
+      },
+      "sha256": "c7b4ab1a0031146ad76660b526e3be778eefa2d1ffaf590023c9b1d839e433e1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mkvtools",
+    "url": "https://formulae.brew.sh/api/cask/mkvtools.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "App to create and edit MKV videos",
+  "homepage": "https://www.emmgunn.com/mkvtools-home/"
+}

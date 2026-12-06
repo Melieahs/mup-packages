@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "blave",
+  "name": "Blave",
+  "version": "0.1.69",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Blave-TW/blave-agent/releases/download/desktop-v0.1.69/Blave-0.1.69-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Blave.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Blave.app"
+      },
+      "sha256": "5d2c4e6c551552b7824a6e46a81d9de71cc1cf208b3e9c282123d27270435958"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "blave",
+    "url": "https://formulae.brew.sh/api/cask/blave.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Algorithmic trading and backtesting app using AI agents",
+  "homepage": "https://blave.org/",
+  "os": {
+    "min": "13"
+  }
+}

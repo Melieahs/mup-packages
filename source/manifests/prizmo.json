@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "prizmo",
+  "name": "Prizmo",
+  "version": "4.7.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://creaceed.s3.amazonaws.com/downloads/prizmo4_4.7.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Prizmo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Prizmo.app"
+      },
+      "sha256": "71f085b54ec6dde38a25675a81a9e799661fcd82b27629b28bbf8e88907d6456"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "prizmo",
+    "url": "https://formulae.brew.sh/api/cask/prizmo.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Scanning application with Optical Character Recognition (OCR)",
+  "homepage": "https://creaceed.com/prizmo"
+}

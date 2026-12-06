@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "wrike",
+  "name": "Wrike",
+  "version": "4.6.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.wrike.com/download/WrikeDesktopApp.v4.6.3.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Wrike for Mac.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Wrike for Mac.app"
+      },
+      "sha256": "e2537b95ae6a491e8f91a827bfcb6eed47657f2b4e8148f1fd4c7eb0c22e449b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wrike",
+    "url": "https://formulae.brew.sh/api/cask/wrike.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Project management app",
+  "homepage": "https://www.wrike.com/apps/mobile-and-desktop/desktop-app/",
+  "os": {
+    "min": "13"
+  }
+}

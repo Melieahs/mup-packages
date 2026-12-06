@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "startupfolder",
+  "name": "Startup Folder",
+  "version": "1.2.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://files.lowtechguys.com/releases/StartupFolder-1.2.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "StartupFolder.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "StartupFolder.app"
+      },
+      "sha256": "e76683b8e4332a5c928f4ea69436bd6e0f1b101a7073267faf7bfb7e6575c96f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "startupfolder",
+    "url": "https://formulae.brew.sh/api/cask/startupfolder.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Run anything at startup by simply placing it in a special folder",
+  "homepage": "https://lowtechguys.com/startupfolder",
+  "os": {
+    "min": "14"
+  }
+}

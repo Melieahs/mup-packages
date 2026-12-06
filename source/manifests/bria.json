@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "bria",
+  "name": "Bria",
+  "version": "6.8.8.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://counterpath.s3.amazonaws.com/downloads/Bria_6.8.8.2_131593.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Bria.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Bria.app"
+      },
+      "sha256": "03451c771c81efda2d9926e9bdfdf11b74a5d6b4c78734156b22229924bd2734"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bria",
+    "url": "https://formulae.brew.sh/api/cask/bria.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Softphone application",
+  "homepage": "https://www.counterpath.com/bria-solo/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 131593"
+}

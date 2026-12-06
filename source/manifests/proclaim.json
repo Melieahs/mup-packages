@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "proclaim",
+  "name": "Proclaim",
+  "version": "4.23.0.0138",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.logoscdn.com/Proclaim/Installer/4.23.0.0138/Proclaim.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Proclaim.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Proclaim.app"
+      },
+      "sha256": "6b02cc1657c1d927ad3c388a53f7ca3a31b58353809f8e7a02a1c7c2ca54ecd3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "proclaim",
+    "url": "https://formulae.brew.sh/api/cask/proclaim.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Church presentation software",
+  "homepage": "https://proclaim.logos.com/",
+  "os": {
+    "min": "12"
+  }
+}

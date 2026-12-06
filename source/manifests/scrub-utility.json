@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "scrub-utility",
+  "name": "Scrub",
+  "version": "1.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://eclecticlight.co/wp-content/uploads/2023/06/scrub13.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Scrub.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Scrub.app"
+      },
+      "sha256": "d4537bc05615fcb4ef2a00b042a494b071b9cfaeb4ced7e8884fd3945034655d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "scrub-utility",
+    "url": "https://formulae.brew.sh/api/cask/scrub-utility.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Cleans folders and volumes to guard against potential leaks of sensitive data",
+  "homepage": "https://eclecticlight.co/lockrattler-systhist/",
+  "notes": "build: 2023.06"
+}

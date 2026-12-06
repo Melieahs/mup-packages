@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "toolreleases",
+  "name": "ToolReleases",
+  "version": "1.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/DeveloperMaris/ToolReleases/releases/download/v1.5.0/ToolReleases_v1.5.0.b59.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ToolReleases.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ToolReleases.app"
+      },
+      "sha256": "2097bafa9cfe648c259e5c81f98137e3e38217838deccfe262460773807dd8df"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "toolreleases",
+    "url": "https://formulae.brew.sh/api/cask/toolreleases.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Utility to notify about the latest Apple tool releases (including Beta releases)",
+  "homepage": "https://github.com/DeveloperMaris/ToolReleases",
+  "notes": "build: 59"
+}

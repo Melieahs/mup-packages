@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "pyzo",
+  "name": "Pyzo",
+  "version": "4.22.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/pyzo/pyzo/releases/download/v4.22.0/pyzo-4.22.0-macos_x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "pyzo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "pyzo.app"
+      },
+      "sha256": "39f99176d42c70f87961585f5718483c972e7310a08ca3b525400dbd02ded20f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pyzo",
+    "url": "https://formulae.brew.sh/api/cask/pyzo.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Python IDE focused on interactivity and introspection",
+  "homepage": "https://pyzo.org/"
+}

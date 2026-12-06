@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "scene-maestro",
+  "name": "Scene Maestro",
+  "version": "1.3.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://sceni.ca/download/scene-maestro/scene-maestro-1.3.3.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Scene Maestro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Scene Maestro.app"
+      },
+      "sha256": "0cc5ea56e0b885d5e5b876d00e0f0563052e7c5360db10661f076cc6b499ed3c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "scene-maestro",
+    "url": "https://formulae.brew.sh/api/cask/scene-maestro.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Remote control video playback on Scenica Player-equipped hosts",
+  "homepage": "https://sceni.ca/en/scene-maestro/"
+}

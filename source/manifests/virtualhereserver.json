@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "virtualhereserver",
+  "name": "VirtualHereServer",
+  "version": "4.8.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.virtualhere.com/sites/default/files/usbserver/VirtualHereServerUniversal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VirtualHereServerUniversal.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VirtualHereServerUniversal.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "virtualhereserver",
+    "url": "https://formulae.brew.sh/api/cask/virtualhereserver.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Remotely access your connected USB devices over the network",
+  "homepage": "https://www.virtualhere.com/osx_server_software",
+  "notes": "未校验（上游 no_check）"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "dbeaver-enterprise",
+  "name": "DBeaver Enterprise Edition",
+  "version": "26.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.dbeaver.net/enterprise/26.2.0/dbeaver-ee-26.2.0-macos-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "DBeaverEE.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DBeaverEE.app"
+      },
+      "sha256": "7d9aef0f7140c030c6c74a08150cdf638f08532699b827e30fe67eec9f1d0d45"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dbeaver-enterprise",
+    "url": "https://formulae.brew.sh/api/cask/dbeaver-enterprise.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Universal database tool and SQL client",
+  "homepage": "https://dbeaver.com/dbeaver-enterprise/"
+}

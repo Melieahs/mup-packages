@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "wowup-cf",
+  "name": "WowUp-CF",
+  "version": "2.25.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/WowUp/WowUp.CF/releases/download/v2.25.5/WowUp-CF-2.25.5.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "WowUp-CF.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WowUp-CF.app"
+      },
+      "sha256": "a67ec4d53499e1a276d5f041a863ab73bb2883a8ce2b1550a8f671602ba5b1f9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wowup-cf",
+    "url": "https://formulae.brew.sh/api/cask/wowup-cf.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "World of Warcraft addon manager",
+  "homepage": "https://wowup.io/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "color-studio",
+  "name": "Color Studio",
+  "version": "1.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/bernaferrari/color-studio/releases/download/1.0.4/ColorStudio.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Color Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Color Studio.app"
+      },
+      "sha256": "95cb57fc7fdc8f5d0d3f7016e1b07b536295dc67ee3a7f674a84634e80e4ad63"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "color-studio",
+    "url": "https://formulae.brew.sh/api/cask/color-studio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Coherent colour scheme creator",
+  "homepage": "https://github.com/bernaferrari/color-studio"
+}

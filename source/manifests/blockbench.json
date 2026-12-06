@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "blockbench",
+  "name": "Blockbench",
+  "version": "5.2.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/JannisX11/blockbench/releases/download/v5.2.4/Blockbench_x64_5.2.4.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Blockbench.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Blockbench.app"
+      },
+      "sha256": "e6815879858d71371c6493af73caa90251b05591cf505ec1578019f7e8cfe04c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "blockbench",
+    "url": "https://formulae.brew.sh/api/cask/blockbench.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "3D model editor for boxy models and pixel art textures",
+  "homepage": "https://www.blockbench.net/",
+  "os": {
+    "min": "12"
+  }
+}

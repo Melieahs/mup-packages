@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "iterm2",
+  "name": "iTerm2",
+  "version": "3.7.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://iterm2.com/downloads/stable/iTerm2-3_7_9.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "iTerm.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "iTerm.app"
+      },
+      "sha256": "beb96a1089b061c80e030101947aee13d54ba5e4058ad00b82e79633be29d3d2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "iterm2",
+    "url": "https://formulae.brew.sh/api/cask/iterm2.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: iterm2@beta, iterm2@nightly"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Terminal emulator as alternative to Apple's Terminal app",
+  "homepage": "https://iterm2.com/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "mos",
+  "name": "Mos",
+  "version": "4.4.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/Caldis/Mos/releases/download/4.4.1/Mos.Versions.4.4.1-20261204.4.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mos.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mos.app"
+      },
+      "sha256": "afe26832ecc154bf85d7c44e112f6c2baf3d6a42adcea9fed3e2603b0caf6c35"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mos",
+    "url": "https://formulae.brew.sh/api/cask/mos.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: mos@beta"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Smooths scrolling and set mouse scroll directions independently",
+  "homepage": "https://mos.caldis.me/",
+  "notes": "build: 20261204.4"
+}

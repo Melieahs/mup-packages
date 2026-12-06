@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "pile",
+  "name": "Pile",
+  "version": "0.9.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/UdaraJay/Pile/releases/download/v0.9.9/Pile-0.9.9.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Pile.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pile.app"
+      },
+      "sha256": "44e4415c80278a9a26b8ab38541d34147419d53808f37d32827f1e0a821ed320"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pile",
+    "url": "https://formulae.brew.sh/api/cask/pile.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Digital journaling app",
+  "homepage": "https://udara.io/pile/"
+}

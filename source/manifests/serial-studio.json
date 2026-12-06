@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "serial-studio",
+  "name": "Serial Studio",
+  "version": "4.2.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Serial-Studio/Serial-Studio/releases/download/v4.2.3/Serial-Studio-Pro-4.2.3-macOS.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Serial Studio Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Serial Studio Pro.app"
+      },
+      "sha256": "2fff443260660905c5628546ff9669b51c48608c8e6cda95b827de7d1026e378"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "serial-studio",
+    "url": "https://formulae.brew.sh/api/cask/serial-studio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Data visualisation software for embedded devices and projects",
+  "homepage": "https://serial-studio.github.io/",
+  "os": {
+    "min": "14"
+  }
+}

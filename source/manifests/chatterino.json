@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "chatterino",
+  "name": "Chatterino",
+  "version": "2.5.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://chatterino.fra1.digitaloceanspaces.com/bin/2.5.6/Chatterino.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "chatterino.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "chatterino.app"
+      },
+      "sha256": "38c14d1023f57716e30f09e0c28f931eb80404b21fe7ff7736136b63893653b5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "chatterino",
+    "url": "https://formulae.brew.sh/api/cask/chatterino.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Chat client for https://twitch.tv",
+  "homepage": "https://chatterino.com/",
+  "os": {
+    "min": "12"
+  }
+}

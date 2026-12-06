@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "minmaxcal",
+  "name": "MinMaxCal",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/MikeMcQuaid/MinMaxCal/releases/download/1.0.0/MinMaxCal-1.0.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MinMaxCal.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MinMaxCal.app"
+      },
+      "sha256": "d63465cfccb97a264672a0b5ac6e136e54796ced8370f7f28382854cbf8927dd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "minmaxcal",
+    "url": "https://formulae.brew.sh/api/cask/minmaxcal.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Minimal menu bar calendar, maximal full-screen notifications",
+  "homepage": "https://mikemcquaid.com/minmaxcal/",
+  "os": {
+    "min": "26"
+  }
+}

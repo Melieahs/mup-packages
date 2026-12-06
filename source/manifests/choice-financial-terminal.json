@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "choice-financial-terminal",
+  "name": "Choice Financial Terminal",
+  "version": "9.17.0.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://choice-app.eastmoney.com/choice/OfflinePackage/ChoiceSetup_mac_x86.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Choice金融终端.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Choice金融终端.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "choice-financial-terminal",
+    "url": "https://formulae.brew.sh/api/cask/choice-financial-terminal.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Financial information acquisition platform",
+  "homepage": "https://choice.eastmoney.com/",
+  "notes": "aliases: Choice金融终端; 未校验（上游 no_check）"
+}

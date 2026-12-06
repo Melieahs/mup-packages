@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "jandi-statusbar",
+  "name": "jandi",
+  "version": "1.15",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/techinpark/Jandi/releases/download/v1.15/jandi.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "jandi.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "jandi.app"
+      },
+      "sha256": "b2bf4a52247f171d19412b23e5d8a7f461b3d54c2cf3fc7b13bde5afe5457895"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jandi-statusbar",
+    "url": "https://formulae.brew.sh/api/cask/jandi-statusbar.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "GitHub contributions in your status bar",
+  "homepage": "https://github.com/techinpark/Jandi",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "shotcut",
+  "name": "Shotcut",
+  "version": "26.11.15",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/mltframework/shotcut/releases/download/v26.11.15/shotcut-macos-26.11.15.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Shotcut.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Shotcut.app"
+      },
+      "sha256": "664c6ea4195d58dbf3fd43f3d74ae46d59b6310f9ac628d5e70a8e2786a4f80b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "shotcut",
+    "url": "https://formulae.brew.sh/api/cask/shotcut.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Video editor",
+  "homepage": "https://www.shotcut.org/",
+  "os": {
+    "min": "12"
+  }
+}

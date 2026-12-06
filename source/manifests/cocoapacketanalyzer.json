@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cocoapacketanalyzer",
+  "name": "Cocoa Packet Analyzer",
+  "version": "4.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://appcast.tastycocoabytes.com/cpa/downloads/CPA_430.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CocoaPacketAnalyzer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CocoaPacketAnalyzer.app"
+      },
+      "sha256": "8d6d6865959514bf1ed9f8fc90f14e74a3d3c71e2d21ebe7d410cbcebd44aab5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cocoapacketanalyzer",
+    "url": "https://formulae.brew.sh/api/cask/cocoapacketanalyzer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Network protocol analyzer and packet sniffer",
+  "homepage": "https://www.tastycocoabytes.com/",
+  "os": {
+    "min": "26"
+  }
+}

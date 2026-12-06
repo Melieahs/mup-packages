@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "memory",
+  "name": "Memory Tracker by Timely",
+  "version": "2023.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://memorymacapp.s3.amazonaws.com/Memory.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Memory.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Memory.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "memory",
+    "url": "https://formulae.brew.sh/api/cask/memory.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Time tracking software",
+  "homepage": "https://memory.ai/timely/",
+  "notes": "未校验（上游 no_check）"
+}

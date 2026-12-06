@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "macsymbolicator",
+  "name": "MacSymbolicator",
+  "version": "2.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/inket/MacSymbolicator/releases/download/2.6/MacSymbolicator.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MacSymbolicator.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MacSymbolicator.app"
+      },
+      "sha256": "d92f53c23e69997974df3944aa9ab5feb0d9c320dce3e13b2e7088677cd2b509"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macsymbolicator",
+    "url": "https://formulae.brew.sh/api/cask/macsymbolicator.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Symbolicate Apple related crash reports",
+  "homepage": "https://github.com/inket/MacSymbolicator/"
+}

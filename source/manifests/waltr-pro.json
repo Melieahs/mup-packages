@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "waltr-pro",
+  "name": "WALTR PRO",
+  "version": "4.1.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://ushining.softorino.com/shine_uploads/waltrpromacosintel_4.1.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WALTR PRO.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WALTR PRO.app"
+      },
+      "sha256": "235a068ad90d4ba0f1a0a2263fe0677ebb0dae6c317811cee031117dcd009f45"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "waltr-pro",
+    "url": "https://formulae.brew.sh/api/cask/waltr-pro.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Media conversion and direct transfer tool for Apple devices",
+  "homepage": "https://softorino.com/waltr/"
+}

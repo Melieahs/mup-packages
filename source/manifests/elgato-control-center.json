@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "elgato-control-center",
+  "name": "Elgato Control Center",
+  "version": "1.9.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://edge.elgato.com/egc/macos/eccm/1.9.2/ElgatoControlCenter-1.9.2.21032.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ControlCenter.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ControlCenter.app"
+      },
+      "sha256": "77d332b5c04ced0843b05c2981a6988b25b22d047ed0e8ce52614c5c8479cd23"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "elgato-control-center",
+    "url": "https://formulae.brew.sh/api/cask/elgato-control-center.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Control your Elgato key lights",
+  "homepage": "https://www.elgato.com/ww/en/s/downloads",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 21032"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "kap",
+  "name": "Kap",
+  "version": "3.6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/wulkano/kap/releases/download/v3.6.0/Kap-3.6.0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Kap.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Kap.app"
+      },
+      "sha256": "8086dd10963177b878bdc709081e4efbbc713baeacb64d962bcd081bd0bf780f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kap",
+    "url": "https://formulae.brew.sh/api/cask/kap.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Open-source screen recorder built with web technology",
+  "homepage": "https://getkap.co/"
+}

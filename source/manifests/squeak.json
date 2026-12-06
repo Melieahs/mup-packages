@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "squeak",
+  "name": "Squeak",
+  "version": "6.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://files.squeak.org/6.1/Squeak6.1-23976-64bit/Squeak6.1-23976-64bit-All-in-One.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Squeak6.1-23976-64bit-All-in-One.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Squeak6.1-23976-64bit-All-in-One.app"
+      },
+      "sha256": "375fa6abc1bf2d3b6a20b7c31cef7c5218d797adda42291cd80b0ca6d40d528c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "squeak",
+    "url": "https://formulae.brew.sh/api/cask/squeak.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Smalltalk programming system",
+  "homepage": "https://squeak.org/",
+  "notes": "build: 23976"
+}

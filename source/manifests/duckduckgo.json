@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "duckduckgo",
+  "name": "DuckDuckGo",
+  "version": "1.218.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://staticcdn.duckduckgo.com/macos-desktop-browser/duckduckgo-1.218.0.888.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DuckDuckGo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DuckDuckGo.app"
+      },
+      "sha256": "d84cbac916870f3a62233b7930cdb76d346898cd8f57d8dd83e06f6e8cc8bc83"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "duckduckgo",
+    "url": "https://formulae.brew.sh/api/cask/duckduckgo.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Web browser focusing on privacy",
+  "homepage": "https://duckduckgo.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 888"
+}

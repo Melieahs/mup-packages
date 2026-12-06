@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "label-live",
+  "name": "Label LIVE",
+  "version": "4.14.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.label.live/Label-LIVE-4.14.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Label LIVE.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Label LIVE.app"
+      },
+      "sha256": "5085e35d6801fc7e1174f78d0df808968f857bb799a768747c4acee55dea4635"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "label-live",
+    "url": "https://formulae.brew.sh/api/cask/label-live.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Label design and printer software",
+  "homepage": "https://label.live/",
+  "os": {
+    "min": "12"
+  }
+}

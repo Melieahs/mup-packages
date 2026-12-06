@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "dosbox",
+  "name": "DOSBox",
+  "version": "0.74-3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.sourceforge.net/dosbox/dosbox/0.74-3/DOSBox-0.74-3-3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "dosbox.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "dosbox.app"
+      },
+      "sha256": "83493d149318cb7bfe5d68d98d1cd10b003db2f0519374bf06de285dc0bb2768"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dosbox",
+    "url": "https://formulae.brew.sh/api/cask/dosbox.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Emulator for x86 with DOS",
+  "homepage": "https://www.dosbox.com/",
+  "notes": "build: 3"
+}

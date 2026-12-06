@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "balenaetcher",
+  "name": "Etcher",
+  "version": "2.1.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/balena-io/etcher/releases/download/v2.1.9/balenaEtcher-2.1.9-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "balenaEtcher.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "balenaEtcher.app"
+      },
+      "sha256": "1e896b335987afda8a2b97d92a4113e18a3cf3f52a46b9ce86ec5f4d8aecc884"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "balenaetcher",
+    "url": "https://formulae.brew.sh/api/cask/balenaetcher.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tool to flash OS images to SD cards & USB drives",
+  "homepage": "https://balena.io/etcher",
+  "os": {
+    "min": "13"
+  }
+}

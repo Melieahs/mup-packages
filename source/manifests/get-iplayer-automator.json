@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "get-iplayer-automator",
+  "name": "Get iPlayer Automator",
+  "version": "1.29.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/Ascoware/get-iplayer-automator/releases/download/v1.29.10/Get.iPlayer.Automator.v1.29.10.b202611111741.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Get iPlayer Automator.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Get iPlayer Automator.app"
+      },
+      "sha256": "107221fa8796a882d1771e4222cc9d679284c8708f38fedf650e18d707e4b957"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "get-iplayer-automator",
+    "url": "https://formulae.brew.sh/api/cask/get-iplayer-automator.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Download and watch BBC and ITV shows",
+  "homepage": "https://github.com/Ascoware/get-iplayer-automator",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 202611111741"
+}

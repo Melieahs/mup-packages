@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mobirise",
+  "name": "Mobirise",
+  "version": "6.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.mobirise.com/MobiriseSetup.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Mobirise.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mobirise.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mobirise",
+    "url": "https://formulae.brew.sh/api/cask/mobirise.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "No-code website creator",
+  "homepage": "https://mobirise.com/",
+  "notes": "未校验（上游 no_check）"
+}

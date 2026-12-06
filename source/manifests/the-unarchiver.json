@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "the-unarchiver",
+  "name": "The Unarchiver",
+  "version": "4.3.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dl.devmate.com/com.macpaw.site.theunarchiver/147/1742287964/TheUnarchiver-147.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "The Unarchiver.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "The Unarchiver.app"
+      },
+      "sha256": "d0d8dd2e028519ece5eeb0f018b3392f67e1c85053472ccbbaee64e87f173a28"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "the-unarchiver",
+    "url": "https://formulae.brew.sh/api/cask/the-unarchiver.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Unpacks archive files",
+  "homepage": "https://theunarchiver.com/",
+  "notes": "build: 147,1742287964"
+}

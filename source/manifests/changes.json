@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "changes",
+  "name": "Changes",
+  "version": "2.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/maoyama/Changes/releases/download/v2.5/Changes.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Changes.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Changes.app"
+      },
+      "sha256": "7b1577b8cf34d3eb8cb52154675d32d2876b4b9c5d9d25546b932cb226b04189"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "changes",
+    "url": "https://formulae.brew.sh/api/cask/changes.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Git GUI",
+  "homepage": "https://github.com/maoyama/Changes",
+  "os": {
+    "min": "26"
+  }
+}

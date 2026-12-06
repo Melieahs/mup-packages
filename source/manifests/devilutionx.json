@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "devilutionx",
+  "name": "DevilutionX",
+  "version": "1.5.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/diasurgical/devilutionX/releases/download/1.5.5/devilutionx-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "devilutionX.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "devilutionX.app"
+      },
+      "sha256": "10ecd55caf4239d087bc91bce7538943705399b0b2abcff71c347ddbf01d30c6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "devilutionx",
+    "url": "https://formulae.brew.sh/api/cask/devilutionx.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Diablo build for modern operating systems",
+  "homepage": "https://github.com/diasurgical/devilutionX/"
+}

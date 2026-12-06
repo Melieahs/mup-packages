@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "markdown-preview",
+  "name": "Markdown Preview",
+  "version": "0.0.76",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/pluk-inc/markdown-preview/releases/download/v0.0.76/Markdown-Preview.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Markdown Preview.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Markdown Preview.app"
+      },
+      "sha256": "618d18bb799a9a8982058ab2db3e3bcd176cc96677c446878ec63b328420e267"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "markdown-preview",
+    "url": "https://formulae.brew.sh/api/cask/markdown-preview.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Markdown previewer with bundled Quick Look extension",
+  "homepage": "https://markdownpreview.app/",
+  "os": {
+    "min": "15"
+  }
+}

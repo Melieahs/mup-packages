@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "caldera-amp",
+  "name": "Caldera Amp",
+  "version": "1.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://releases.caldera.homes/music/amp/macos/v1.1.1/CalderaAmp-1.1.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Caldera Amp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Caldera Amp.app"
+      },
+      "sha256": "5b1b2d1760c2ba346e87e6d08ca2d63a93aa8a5a8f9315e5e7349024de9adeb8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "caldera-amp",
+    "url": "https://formulae.brew.sh/api/cask/caldera-amp.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Headless player for Plex music servers",
+  "homepage": "https://caldera.homes/music/amp/",
+  "os": {
+    "min": "13"
+  }
+}

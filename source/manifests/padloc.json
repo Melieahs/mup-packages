@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "padloc",
+  "name": "Padloc",
+  "version": "4.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/padloc/padloc/releases/download/v4.3.0/padloc_4.3.0_macos_electron_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Padloc.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Padloc.app"
+      },
+      "sha256": "fcc1e0dac20d2b95eef4343186ecfff7429754632be4a3a7c953432ffebceb91"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "padloc",
+    "url": "https://formulae.brew.sh/api/cask/padloc.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Modern password manager",
+  "homepage": "https://padloc.app/"
+}

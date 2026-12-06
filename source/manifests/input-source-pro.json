@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "input-source-pro",
+  "name": "Input Source Pro",
+  "version": "2.14.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://inputsource.pro/stable/Input%20Source%20Pro%202.14.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Input Source Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Input Source Pro.app"
+      },
+      "sha256": "cf2c76e3f18d5c2659a31079a8dc614504dca27879fa9df19cd4bb2ccfe319d8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "input-source-pro",
+    "url": "https://formulae.brew.sh/api/cask/input-source-pro.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tool for multi-language users",
+  "homepage": "https://inputsource.pro/",
+  "os": {
+    "min": "12"
+  }
+}

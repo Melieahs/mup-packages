@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "minecraft-education",
+  "name": "Minecraft Education Edition",
+  "version": "1.26.33.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.minecrafteduservices.com/retailbuilds/MacOS/Minecraft_Education_1.26.33.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "minecraft-edu.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "minecraft-edu.app"
+      },
+      "sha256": "80bb151b1db4e46edc503230bc8ece25210fff94b7d73d6774559a054398a91e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "minecraft-education",
+    "url": "https://formulae.brew.sh/api/cask/minecraft-education.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Minecraft Education.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Educational version of Minecraft",
+  "homepage": "https://education.minecraft.net/"
+}

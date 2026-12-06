@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "virtualhere",
+  "name": "VirtualHere",
+  "version": "6.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.virtualhere.com/sites/default/files/usbclient/VirtualHereUniversal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VirtualHereUniversal.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VirtualHereUniversal.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "virtualhere",
+    "url": "https://formulae.brew.sh/api/cask/virtualhere.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Use USB devices remotely over a network",
+  "homepage": "https://www.virtualhere.com/usb_client_software",
+  "notes": "未校验（上游 no_check）"
+}

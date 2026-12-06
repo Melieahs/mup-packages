@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "slideshower",
+  "name": "Slideshower for macOS",
+  "version": "4.17",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://slideshower.com/slideshower_4_17.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Slideshower for macOS.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Slideshower for macOS.app"
+      },
+      "sha256": "fabdf65a6db047a94bf19f4176e0c50b00ecbe3aa117121e99b39bef66d63563"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "slideshower",
+    "url": "https://formulae.brew.sh/api/cask/slideshower.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Slideshow application",
+  "homepage": "https://slideshower.com/",
+  "os": {
+    "min": "12"
+  }
+}

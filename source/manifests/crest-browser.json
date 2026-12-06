@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "crest-browser",
+  "name": "Crest",
+  "version": "0.12.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/crest-browser/Crest/releases/download/v0.12.0/Installer-Crest-0.12.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Crest.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Crest.app"
+      },
+      "sha256": "7d4e4a174f6a04374fcdcbf704082ecd039918c07696f1b257e8f1091bfe405d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "crest-browser",
+    "url": "https://formulae.brew.sh/api/cask/crest-browser.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: crest"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Open-source web browser",
+  "homepage": "https://crestbrowser.com/",
+  "os": {
+    "min": "15"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "trivial",
+  "name": "Trivial",
+  "version": "1.0.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.decisivetactics.com/downloads/trivial/Trivial_1.0.10.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Trivial.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Trivial.app"
+      },
+      "sha256": "21f9b6a83f2eaa7c6f36c717b09723d4f66ae4d359b06a9fbf2c75fc244e1c84"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "trivial",
+    "url": "https://formulae.brew.sh/api/cask/trivial.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Simple file transfer server supporting many protocols",
+  "homepage": "https://www.decisivetactics.com/products/trivial/"
+}

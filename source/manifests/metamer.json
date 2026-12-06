@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "metamer",
+  "name": "Metamer",
+  "version": "1.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://eclecticlight.co/wp-content/uploads/2025/07/metamer16.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Metamer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Metamer.app"
+      },
+      "sha256": "ff4be4887d56764a4257f79be190217dcf5bdf556cca3e627e9757d76fab020e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "metamer",
+    "url": "https://formulae.brew.sh/api/cask/metamer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Accessible metadata editor for 16 Spotlight extended attributes",
+  "homepage": "https://eclecticlight.co/xattred-sandstrip-xattr-tools/",
+  "notes": "build: 2025.07"
+}

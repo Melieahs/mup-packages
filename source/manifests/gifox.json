@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "gifox",
+  "name": "gifox",
+  "version": "2.10.0+0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://d1fqctmfkpkkcg.cloudfront.net/gifox/021000.00.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Gifox.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Gifox.app"
+      },
+      "sha256": "569da6cd7d344a9e7f2f4ddebbcbcd83a3dc41d86330197d34fa7ade19529346"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gifox",
+    "url": "https://formulae.brew.sh/api/cask/gifox.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "GIF recording and sharing",
+  "homepage": "https://gifox.io/",
+  "notes": "build: 021000.00"
+}

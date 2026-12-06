@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "front",
+  "name": "Front",
+  "version": "3.82.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dl.frontapp.com/desktop/builds/3.82.4/Front-3.82.4-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Front.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Front.app"
+      },
+      "sha256": "00423238f789ba20bf07dc4d9064c24fd6349ecf2a6d0a3a815c873db52331b0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "front",
+    "url": "https://formulae.brew.sh/api/cask/front.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Customer communication platform",
+  "homepage": "https://front.com/",
+  "os": {
+    "min": "12"
+  }
+}

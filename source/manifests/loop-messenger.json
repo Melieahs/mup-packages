@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "loop-messenger",
+  "name": "Loop",
+  "version": "6.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://artifacts.wilix.dev/repository/loop-files/loop-6.0.4/loop-desktop-6.0.4-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "LOOP.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LOOP.app"
+      },
+      "sha256": "d34f8de47c0e3bcb5015993b3daf4d11e7383091a787fb2acfd202951070d634"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "loop-messenger",
+    "url": "https://formulae.brew.sh/api/cask/loop-messenger.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Team messenger for business communication",
+  "homepage": "https://loop.ru/",
+  "os": {
+    "min": "12"
+  }
+}

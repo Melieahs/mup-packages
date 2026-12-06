@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "tabby",
+  "name": "Tabby",
+  "version": "1.0.238",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/Eugeny/tabby/releases/download/v1.0.238/tabby-1.0.238-macos-x86_64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Tabby.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tabby.app"
+      },
+      "sha256": "93935cc99fed5ff76a4cceaef15fdd15802aa7f49e9227f9c883df6eeebee9b4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tabby",
+    "url": "https://formulae.brew.sh/api/cask/tabby.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Terminal emulator, SSH and serial client",
+  "homepage": "https://eugeny.github.io/tabby/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "aliases: Terminus"
+}

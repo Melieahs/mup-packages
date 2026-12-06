@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "boop",
+  "name": "Boop",
+  "version": "1.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/IvanMathy/Boop/releases/download/1.4.0/Boop.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Boop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Boop.app"
+      },
+      "sha256": "8c4492baf6d5b1d26d157877f53d063259e615d784e8ab4d046d3ee67fb9b345"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "boop",
+    "url": "https://formulae.brew.sh/api/cask/boop.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Scriptable scratchpad for developers",
+  "homepage": "https://boop.okat.best/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "superhuman",
+  "name": "Superhuman",
+  "version": "1045.0.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://storage.googleapis.com/download.superhuman.com/supertron-update/Superhuman-1045.0.6-latest-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Superhuman.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Superhuman.app"
+      },
+      "sha256": "0fc2021e2619564219a1f3af9a289b2dfea03659b4a75981b74e13eda8025657"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "superhuman",
+    "url": "https://formulae.brew.sh/api/cask/superhuman.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Email client",
+  "homepage": "https://superhuman.com/",
+  "os": {
+    "min": "13"
+  }
+}

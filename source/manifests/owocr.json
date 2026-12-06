@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "owocr",
+  "name": "OwOCR",
+  "version": "1.26.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/AuroraWright/owocr/releases/download/1.26.8/owocr-mac_intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "OwOCR.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OwOCR.app"
+      },
+      "sha256": "8f44cfc5e5de0afded40ff0871dd10cadb778c6802e78461d6b5a0bd8cc4ac0b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "owocr",
+    "url": "https://formulae.brew.sh/api/cask/owocr.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Optical character recognition for Japanese text",
+  "homepage": "https://github.com/AuroraWright/owocr/"
+}

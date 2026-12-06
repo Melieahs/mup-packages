@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "motrix",
+  "name": "Motrix",
+  "version": "2.5.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/agalwood/Motrix/releases/download/v2.5.2/Motrix-2.5.2-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Motrix.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Motrix.app"
+      },
+      "sha256": "0141f5115d6e8e02286bca4fd09bae93b8fe68fe80505a302e8bcc791194b7d3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "motrix",
+    "url": "https://formulae.brew.sh/api/cask/motrix.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: motrix@beta"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Open-source download manager",
+  "homepage": "https://motrix.app/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "hiddenbar",
+  "name": "Hidden Bar",
+  "version": "1.13.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/consolelabs/hidden/releases/download/v1.13.4/Hidden-Bar-v1.13.4-macos.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Hidden Bar.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Hidden Bar.app"
+      },
+      "sha256": "3aeacbeacdcc52b6095da6084d1c7f7c4df2e0c6d09421ff3ebbc0b4717c7d09"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hiddenbar",
+    "url": "https://formulae.brew.sh/api/cask/hiddenbar.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Utility to hide menu bar items",
+  "homepage": "https://github.com/consolelabs/hidden/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "idagio",
+  "name": "IDAGIO",
+  "version": "1.15.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.idagio.com/IDAGIO-1.15.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "IDAGIO.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "IDAGIO.app"
+      },
+      "sha256": "f5b8d8985c3f93765a96c1f85bdab54c84113cc3da22ee9e2b286b31d52115e2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "idagio",
+    "url": "https://formulae.brew.sh/api/cask/idagio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Classical music streaming app",
+  "homepage": "https://www.idagio.com/",
+  "os": {
+    "min": "12"
+  }
+}

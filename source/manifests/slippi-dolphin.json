@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "slippi-dolphin",
+  "name": "Slippi",
+  "version": "3.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/project-slippi/Ishiiruka/releases/download/v3.7.0/FM-Slippi-3.7.0-Mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Slippi Dolphin.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Slippi Dolphin.app"
+      },
+      "sha256": "0b774ef48beea8208fecfa0c2aa1458ce2295663f05cba8615b7e027fa1dace6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "slippi-dolphin",
+    "url": "https://formulae.brew.sh/api/cask/slippi-dolphin.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Fork of the Dolphin GameCube and Wii emulator with netplay support via Slippi",
+  "homepage": "https://slippi.gg/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "microblog",
+  "name": "Micro.blog",
+  "version": "4.3.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://s3.amazonaws.com/micro.blog/mac/Micro.blog_4.3.5.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Micro.blog.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Micro.blog.app"
+      },
+      "sha256": "e85fcc4761be5cb4406ddd5bf7437f256f7d839a8e792d0ad8a81c83747e08b2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "microblog",
+    "url": "https://formulae.brew.sh/api/cask/microblog.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Microblogging and social networking service",
+  "homepage": "https://help.micro.blog/t/micro-blog-for-mac/45",
+  "os": {
+    "min": "14"
+  }
+}

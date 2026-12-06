@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "appexindexer",
+  "name": "AppexIndexer",
+  "version": "108",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://eclecticlight.co/wp-content/uploads/2025/04/appexindexer108.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AppexIndexer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AppexIndexer.app"
+      },
+      "sha256": "9ee82b423ffdf998d75f945599bfb4e21abe6185591dc77e682f853cd975121f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "appexindexer",
+    "url": "https://formulae.brew.sh/api/cask/appexindexer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "List and inspect installed app extensions",
+  "homepage": "https://eclecticlight.co/2025/04/10/discover-appexes-with-appexindexer/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 2025.04"
+}

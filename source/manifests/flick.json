@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "flick",
+  "name": "Flick",
+  "version": "1.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://getflick.dev/Flick-1.3.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Flick.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Flick.app"
+      },
+      "sha256": "af1a8957cabafc7edb4d71d6afd9b29283d729d80dfde703102af03c506e2e0f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "flick",
+    "url": "https://formulae.brew.sh/api/cask/flick.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Radial command wheel triggered by holding a key and flicking the mouse",
+  "homepage": "https://getflick.dev/",
+  "os": {
+    "min": "14"
+  }
+}

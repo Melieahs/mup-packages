@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "zerobranestudio",
+  "name": "ZeroBrane Studio",
+  "version": "2.01",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.zerobrane.com/ZeroBraneStudioEduPack-2.01-macos.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ZeroBraneStudio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ZeroBraneStudio.app"
+      },
+      "sha256": "1a56db6433b6111d24a9853975a5232c07d491a99fee699469c78b342e97440c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zerobranestudio",
+    "url": "https://formulae.brew.sh/api/cask/zerobranestudio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Lua IDE",
+  "homepage": "https://studio.zerobrane.com/"
+}

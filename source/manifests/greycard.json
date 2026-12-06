@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "greycard",
+  "name": "greycard",
+  "version": "0.13.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/jessolmstead/greycard/releases/download/v0.13.1/greycard-0.13.1-x86_64-macos.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "greycard.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "greycard.app"
+      },
+      "sha256": "6cac6a30c214d1f28852a0b49d5d4c7b878daa49d46734cd6cf6513f90f22395"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "greycard",
+    "url": "https://formulae.brew.sh/api/cask/greycard.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Raw photo editor",
+  "homepage": "https://greycard.org/",
+  "os": {
+    "min": "13"
+  }
+}

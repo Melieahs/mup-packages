@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "multidock",
+  "name": "MultiDock",
+  "version": "2.18",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://macplus-software.com/downloads/MultiDock%202.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MultiDock 2.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MultiDock 2.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "multidock",
+    "url": "https://formulae.brew.sh/api/cask/multidock.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Extra panels for apps, files and folders",
+  "homepage": "https://noteifyapp.com/multidock/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "aliases: MultiDock 2; 未校验（上游 no_check）"
+}

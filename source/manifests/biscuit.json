@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "biscuit",
+  "name": "Biscuit",
+  "version": "2.2.12",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/agata/dl.biscuit/releases/download/2.2.12/Biscuit-2.2.12.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Biscuit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Biscuit.app"
+      },
+      "sha256": "b49dacee9a71378b37941eec367969c7cf42f37e44cc45de9a94e3e4c109030c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "biscuit",
+    "url": "https://formulae.brew.sh/api/cask/biscuit.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Browser to organise apps",
+  "homepage": "https://eatbiscuit.com/",
+  "os": {
+    "min": "13"
+  }
+}

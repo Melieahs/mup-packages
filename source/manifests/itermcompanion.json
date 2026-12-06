@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "itermcompanion",
+  "name": "iTerm2 Companion Plugin",
+  "version": "1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://iterm2.com/downloads/companion-plugin/iTermCompanion-1.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "iTermCompanion.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "iTermCompanion.app"
+      },
+      "sha256": "2a6cea5e99a75d53ae673476ea5042ced6e4b2cad3ccbdbf5e54c89065f6e748"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "itermcompanion",
+    "url": "https://formulae.brew.sh/api/cask/itermcompanion.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Pairs iTerm2 with the iTerm2 Companion iPhone app",
+  "homepage": "https://iterm2.com/companion-plugin.html"
+}

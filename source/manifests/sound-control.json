@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sound-control",
+  "name": "Sound Control",
+  "version": "3.4.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://s3.amazonaws.com/staticz.net/downloads/soundcontrol/SoundControl_3.4.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sound Control.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sound Control.app"
+      },
+      "sha256": "7f3e54ea673ad4a483a3406cc2d341ec314c87e567d3f367d9b3b8423273bc4b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sound-control",
+    "url": "https://formulae.brew.sh/api/cask/sound-control.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Per-app audio controls",
+  "homepage": "https://staticz.com/soundcontrol/",
+  "os": {
+    "min": "14"
+  }
+}

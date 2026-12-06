@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "whodb",
+  "name": "WhoDB",
+  "version": "0.142.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/clidey/whodb/releases/download/0.142.0/whodb.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WhoDB Community.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WhoDB Community.app"
+      },
+      "sha256": "8118a840e89427459730646b3463b5e70859f01a2a228b6e3eebe64f8299b9b2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "whodb",
+    "url": "https://formulae.brew.sh/api/cask/whodb.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Database management tool with AI-powered features",
+  "homepage": "https://github.com/clidey/whodb"
+}

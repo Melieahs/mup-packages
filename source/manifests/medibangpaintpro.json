@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "medibangpaintpro",
+  "name": "MediBang Paint Pro",
+  "version": "29.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://medibangpaint.com/static/installer/MediBangPaintPro/MediBangPaintPro-29.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MediBangPaintPro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MediBangPaintPro.app"
+      },
+      "sha256": "c966c62fda937acc85c114e25202a113614d540ff493cde1eb42e7417335f3c8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "medibangpaintpro",
+    "url": "https://formulae.brew.sh/api/cask/medibangpaintpro.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Create digital art and comics",
+  "homepage": "https://medibangpaint.com/en/pc/"
+}

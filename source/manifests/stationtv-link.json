@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "stationtv-link",
+  "name": "StationTV® Link",
+  "version": "1.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.pixela.co.jp/products/tv_capture/stationtv_link/data/stationtvlink_111.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "StationTV Link.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "StationTV Link.app"
+      },
+      "sha256": "0254447381c1c41d797180ab373fb426c5143e8bf226d1c4ee09cfe0d19305d9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "stationtv-link",
+    "url": "https://formulae.brew.sh/api/cask/stationtv-link.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "DVR and Media Server",
+  "homepage": "https://www.pixela.co.jp/products/tv_capture/stationtv_link/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "nrf-connect",
+  "name": "nRF Connect for Desktop",
+  "version": "5.4.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/NordicSemiconductor/pc-nrfconnect-launcher/releases/download/v5.4.1/nrfconnect-5.4.1-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "nRF Connect for Desktop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "nRF Connect for Desktop.app"
+      },
+      "sha256": "2b45bdea3faa97f8255e597d6fac62c28526a11abeef619b1df2c0590cf9fed0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nrf-connect",
+    "url": "https://formulae.brew.sh/api/cask/nrf-connect.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Framework for development on BLE devices",
+  "homepage": "https://www.nordicsemi.com/Products/Development-tools/nRF-Connect-for-Desktop",
+  "os": {
+    "min": "12"
+  }
+}

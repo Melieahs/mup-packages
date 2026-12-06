@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "forecast",
+  "name": "Forecast",
+  "version": "0.9.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://d2uzvmey2c90kn.cloudfront.net/appcast_download/Forecast_0.9.6_139.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Forecast.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Forecast.app"
+      },
+      "sha256": "5323c8afcc5114ebeb3d97c02e7f367e2c7e7a776a4e8b57809ef8c305272501"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "forecast",
+    "url": "https://formulae.brew.sh/api/cask/forecast.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Podcast MP3 encoder with chapters",
+  "homepage": "https://overcast.fm/forecast",
+  "notes": "build: 139"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "chatgpt-classic",
+  "name": "ChatGPT Classic",
+  "version": "1.2026.184",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://persistent.oaistatic.com/classic/public/ChatGPT_Classic.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ChatGPT Classic.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ChatGPT Classic.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "chatgpt-classic",
+    "url": "https://formulae.brew.sh/api/cask/chatgpt-classic.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "OpenAI's previous ChatGPT desktop app",
+  "homepage": "https://chatgpt.com/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 1784145287; 未校验（上游 no_check）"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "medis",
+  "name": "Medis",
+  "version": "2.16.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://api.getmedis.com/medis/medis-2.16.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Medis.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Medis.app"
+      },
+      "sha256": "f9cef8fb4637d9a0f5a101246a20830c081452f49dfc7006b992bb6b4c561943"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "medis",
+    "url": "https://formulae.brew.sh/api/cask/medis.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Modern GUI for Redis",
+  "homepage": "https://getmedis.com/",
+  "os": {
+    "min": "12"
+  }
+}

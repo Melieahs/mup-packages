@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tutti",
+  "name": "Tutti",
+  "version": "0.2.33",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/tutti-os/tutti/releases/download/v0.2.33/Tutti-0.2.33-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Tutti.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tutti.app"
+      },
+      "sha256": "1ff34e00d897a4c609555d56e513b653f1ec6307bab1ac7edfb41512314f9829"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tutti",
+    "url": "https://formulae.brew.sh/api/cask/tutti.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Workspace for connecting and coordinating AI agents",
+  "homepage": "https://tutti.sh/",
+  "os": {
+    "min": "12"
+  }
+}

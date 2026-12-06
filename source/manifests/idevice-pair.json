@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "idevice-pair",
+  "name": "idevice_pair",
+  "version": "1.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/jkcoxson/idevice_pair/releases/download/v1.2.0/idevice_pair--macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "idevice_pair.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "idevice_pair.app"
+      },
+      "sha256": "b3a7039d5ea0b93b0c1ae931ddac15de68639d325bd16cbd654b0423e897a59e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "idevice-pair",
+    "url": "https://formulae.brew.sh/api/cask/idevice-pair.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Generate pair records for iOS devices",
+  "homepage": "https://github.com/jkcoxson/idevice_pair"
+}

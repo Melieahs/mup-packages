@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "duplicati",
+  "name": "Duplicati",
+  "version": "2.4.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updates.duplicati.com/stable/duplicati-2.4.1.2_stable_2026-11-30-osx-x64-gui.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Duplicati.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Duplicati.app"
+      },
+      "sha256": "62e01a3639a2b318d92d892450cc5b27b52a8a1015a03acf4fc29bbfdac93a88"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "duplicati",
+    "url": "https://formulae.brew.sh/api/cask/duplicati.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Store securely encrypted backups in the cloud",
+  "homepage": "https://duplicati.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 2026-11-30"
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "browser-actions",
+  "name": "Browser Actions",
+  "version": "2026.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.actions.work/browser-actions/Browser_Actions_2026.1.1_(5352).dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Browser Actions.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Browser Actions.app"
+      },
+      "sha256": "941da868df6b618b69c42b369eb7bd9d7d3732c6dac687ae9b5ac59bb8c8d48d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "browser-actions",
+    "url": "https://formulae.brew.sh/api/cask/browser-actions.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Shortcuts for your browser",
+  "homepage": "https://actions.work/browser-actions/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "build: 5352"
+}

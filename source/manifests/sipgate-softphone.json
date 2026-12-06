@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sipgate-softphone",
+  "name": "Sipgate Softphone",
+  "version": "1.17.19",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://sipgate-desktop-app-dev.s3.amazonaws.com/sipgate-softphone-1.17.19.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "sipgate softphone.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "sipgate softphone.app"
+      },
+      "sha256": "2f979c72825f127013191af782cdca9caa40381135343b46ff151691f919833e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sipgate-softphone",
+    "url": "https://formulae.brew.sh/api/cask/sipgate-softphone.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Make telephone calls on the computer",
+  "homepage": "https://www.sipgate.de/softphone-download"
+}

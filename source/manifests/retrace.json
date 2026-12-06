@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "retrace",
+  "name": "Retrace",
+  "version": "0.9.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.retrace.to/Retrace-v0.9.5.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Retrace.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Retrace.app"
+      },
+      "sha256": "153e921f23b4b1084b202a297b94d8d8ea432e19eff20c4191324fd2d63c3c47"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "retrace",
+    "url": "https://formulae.brew.sh/api/cask/retrace.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Local-first screen recording and search application",
+  "homepage": "https://retrace.to/",
+  "os": {
+    "min": "13"
+  }
+}

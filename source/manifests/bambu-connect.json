@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "bambu-connect",
+  "name": "Bambu Connect",
+  "version": "2.6.0-beta.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://public-cdn.bblmw.com/upgrade/bambu-connect/updates/versions/2.6.0-beta.0/bambu-connect-v2.6.0-beta.0-darwin-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Bambu Connect.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Bambu Connect.app"
+      },
+      "sha256": "440a417954c668a3fa3962a5cde53baaffb064685d9d2adad72407e4d8c77631"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bambu-connect",
+    "url": "https://formulae.brew.sh/api/cask/bambu-connect.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tool for linking with Bambu Lab 3D printers",
+  "homepage": "https://wiki.bambulab.com/en/software/bambu-connect"
+}

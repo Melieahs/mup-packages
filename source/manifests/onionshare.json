@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "onionshare",
+  "name": "OnionShare",
+  "version": "2.7.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://onionshare.org/dist/2.7.3/OnionShare-2.7.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OnionShare.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OnionShare.app"
+      },
+      "sha256": "6fa4fe394834cea3082f4e13f2972cefef3a3edb5bdf73ca2d473b61890c7f03"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "onionshare",
+    "url": "https://formulae.brew.sh/api/cask/onionshare.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Securely and anonymously share files, host websites, and chat with friends",
+  "homepage": "https://onionshare.org/"
+}

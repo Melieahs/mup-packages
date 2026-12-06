@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "color-oracle",
+  "name": "Color Oracle",
+  "version": "1.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://colororacle.org/ColorOracleMac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Color Oracle.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Color Oracle.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "color-oracle",
+    "url": "https://formulae.brew.sh/api/cask/color-oracle.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Color blindness simulator",
+  "homepage": "https://colororacle.org/",
+  "notes": "未校验（上游 no_check）"
+}

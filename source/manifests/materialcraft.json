@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "materialcraft",
+  "name": "MaterialCraft",
+  "version": "0.4.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/storytold/materialcraft/releases/download/v0.4.1/materialcraft-0.4.1-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MaterialCraft.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MaterialCraft.app"
+      },
+      "sha256": "4ece1977ac21f034b10ac3e751c97349bf2b85e8432464d7714a2e0bd03543ec"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "materialcraft",
+    "url": "https://formulae.brew.sh/api/cask/materialcraft.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Node-based procedural material designer",
+  "homepage": "https://getartcraft.com/apps/materialcraft"
+}

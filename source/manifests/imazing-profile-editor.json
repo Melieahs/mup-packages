@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "imazing-profile-editor",
+  "name": "iMazing Profile Editor",
+  "version": "2.3.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.imazing.com/mac/iMazing-Profile-Editor/2.3.3.414303/iMazing_Profile_Editor_2.3.3.414303.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "iMazing Profile Editor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "iMazing Profile Editor.app"
+      },
+      "sha256": "ef655971523052c2781c8dc497c5c3aee04fd1e669e916e604d6d32c702bd415"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "imazing-profile-editor",
+    "url": "https://formulae.brew.sh/api/cask/imazing-profile-editor.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Apple Device Configuration Profile Editor",
+  "homepage": "https://imazing.com/profile-editor",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 414303"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "readyapi",
+  "name": "ReadyAPI Desktop",
+  "version": "4.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.eviware.com/ready-api/4.4.0/ReadyAPI-x64-4.4.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "ReadyAPI-4.4.0.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ReadyAPI-4.4.0.app"
+      },
+      "sha256": "a15eb2485534f5a75032141550a635c83dc24994247f85975e77e50f67b56715"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "readyapi",
+    "url": "https://formulae.brew.sh/api/cask/readyapi.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Automated API testing platform",
+  "homepage": "https://smartbear.com/product/ready-api/"
+}

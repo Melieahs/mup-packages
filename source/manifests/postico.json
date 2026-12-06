@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "postico",
+  "name": "Postico",
+  "version": "2.3.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.eggerapps.at/postico/postico-9817.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Postico 2.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Postico 2.app"
+      },
+      "sha256": "34ec7730de0796c008e0caf9f366629a3043c5813c79f749e47d22084afb6e0f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "postico",
+    "url": "https://formulae.brew.sh/api/cask/postico.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: postico@1"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "GUI client for PostgreSQL databases",
+  "homepage": "https://eggerapps.at/postico2/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 9817"
+}

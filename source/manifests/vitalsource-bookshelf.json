@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "vitalsource-bookshelf",
+  "name": "VitalSource Bookshelf",
+  "version": "11.4.3.4204",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.vitalbook.com/vsti/bookshelf/11.4.3/mac/bookshelf/VitalSource-Bookshelf_11.4.3.4204.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VitalSource Bookshelf.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VitalSource Bookshelf.app"
+      },
+      "sha256": "5bb4b8d305b620979f4b732ccfa9d0077d03f592a26eccdd48c8f2379fa18fca"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vitalsource-bookshelf",
+    "url": "https://formulae.brew.sh/api/cask/vitalsource-bookshelf.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Access etextbooks",
+  "homepage": "https://www.vitalsource.com/bookshelf-features"
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "onyx",
+  "name": "OnyX",
+  "version": "5.0.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.titanium-software.fr/download/26/OnyX.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "OnyX.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OnyX.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "onyx",
+    "url": "https://formulae.brew.sh/api/cask/onyx.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: onyx@beta"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Verify system files structure, run miscellaneous maintenance and more",
+  "homepage": "https://www.titanium-software.fr/en/onyx.html",
+  "os": {
+    "min": "11"
+  },
+  "notes": "未校验（上游 no_check）; 上游要求精确 macOS 27"
+}

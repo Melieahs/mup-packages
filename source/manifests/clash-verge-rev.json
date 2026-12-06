@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "clash-verge-rev",
+  "name": "Clash Verge Rev",
+  "version": "2.5.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases/download/v2.5.10/Clash.Verge_2.5.10_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Clash Verge.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Clash Verge.app"
+      },
+      "sha256": "b1d6938680f3e411b5961e56591faaa92c95e9676f54ebfdfa98b7eab374023e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "clash-verge-rev",
+    "url": "https://formulae.brew.sh/api/cask/clash-verge-rev.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Continuation of Clash Verge - A Clash Meta GUI based on Tauri",
+  "homepage": "https://clash-verge-rev.github.io/"
+}

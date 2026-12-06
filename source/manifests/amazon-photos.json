@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "amazon-photos",
+  "name": "Amazon Photos",
+  "version": "11.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://d29x207vrinatv.cloudfront.net/mac/AmazonPhotosApp.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Amazon Photos.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Amazon Photos.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "amazon-photos",
+    "url": "https://formulae.brew.sh/api/cask/amazon-photos.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Photo storage and sharing service",
+  "homepage": "https://www.amazon.com/Amazon-Photos/b?node=13234696011",
+  "notes": "build: 36; aliases: Amazon Drive; 未校验（上游 no_check）"
+}

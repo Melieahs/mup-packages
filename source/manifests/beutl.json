@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "beutl",
+  "name": "Beutl",
+  "version": "1.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/b-editor/beutl/releases/download/v1.1.0/Beutl.osx_x64.app.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Beutl.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Beutl.app"
+      },
+      "sha256": "c322e9f14c6e5bf2f65a7145748e10932e0eef30957f53fda973c4df6c473a61"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "beutl",
+    "url": "https://formulae.brew.sh/api/cask/beutl.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "depends:formula",
+      "reason": "mup 不处理 formula 依赖: ffmpeg@6"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Video editor",
+  "homepage": "https://beutl.beditor.net/",
+  "os": {
+    "min": "12"
+  }
+}

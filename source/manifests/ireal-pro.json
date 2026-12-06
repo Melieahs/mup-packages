@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "ireal-pro",
+  "name": "iReal Pro",
+  "version": "2024.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://ireal-pro.s3.amazonaws.com/iRealPro20240707.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "iReal Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "iReal Pro.app"
+      },
+      "sha256": "19dd261ce559a8c8e1efd49dbc63b55248e7dca75f2b8bf2940ecec08c94ab49"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ireal-pro",
+    "url": "https://formulae.brew.sh/api/cask/ireal-pro.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Music book & backing tracks",
+  "homepage": "https://irealpro.com/",
+  "notes": "build: 20240707"
+}

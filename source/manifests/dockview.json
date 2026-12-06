@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "dockview",
+  "name": "DockView",
+  "version": "2.6.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://macplus-software.com/downloads/DockView%202.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DockView 2.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DockView 2.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dockview",
+    "url": "https://formulae.brew.sh/api/cask/dockview.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Utility to preview application windows in the dock",
+  "homepage": "https://noteifyapp.com/dockview/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "aliases: DockView 2; 未校验（上游 no_check）"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "papers",
+  "name": "ReadCube Papers",
+  "version": "4.37.2395",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://update.readcube.com/desktop/updates/Papers_Setup_4.37.2395-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Papers.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Papers.app"
+      },
+      "sha256": "888c302d335095f81e30843f59e081b3b90cd4e1e4b72dbc89f055ae2d548761"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "papers",
+    "url": "https://formulae.brew.sh/api/cask/papers.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Reference management software for researchers",
+  "homepage": "https://www.readcube.com/home"
+}

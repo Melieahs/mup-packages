@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "pingnoo",
+  "name": "pingnoo",
+  "version": "2021.04.30-develop",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/nedrysoft/pingnoo/releases/download/2021.04.30-develop/Pingnoo.2021.04.30-develop.universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Pingnoo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pingnoo.app"
+      },
+      "sha256": "827db036cdc0535bac5b9a1fcf9de4bdaea54ecd5bded702c127303229f10378"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pingnoo",
+    "url": "https://formulae.brew.sh/api/cask/pingnoo.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Open-source cross-platform traceroute/ping analyser",
+  "homepage": "https://www.pingnoo.com/"
+}

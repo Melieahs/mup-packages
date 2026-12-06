@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sysex-librarian",
+  "name": "SysEx Librarian",
+  "version": "1.5.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.snoize.com/SysExLibrarian/SysExLibrarian_1_5_2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SysEx Librarian.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SysEx Librarian.app"
+      },
+      "sha256": "c74596f1c235792931bfe77424976652e366d5c701afcbe4d2ac77d78eb416b5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sysex-librarian",
+    "url": "https://formulae.brew.sh/api/cask/sysex-librarian.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Communicate with MIDI devices using System Exclusive messages",
+  "homepage": "https://www.snoize.com/SysExLibrarian/"
+}

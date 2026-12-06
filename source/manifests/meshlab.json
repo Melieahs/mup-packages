@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "meshlab",
+  "name": "MeshLab",
+  "version": "2025.07",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/cnr-isti-vclab/meshlab/releases/download/MeshLab-2025.07/MeshLab2025.07-macos_x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "MeshLab2025.07.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MeshLab2025.07.app"
+      },
+      "sha256": "49704f0b12cc524efa31c114f3a5557fe65aa076dc1217fa4716461a503609f7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "meshlab",
+    "url": "https://formulae.brew.sh/api/cask/meshlab.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:postflight_steps",
+      "reason": "P0 不执行安装后步骤"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Mesh processing system",
+  "homepage": "https://www.meshlab.net/"
+}

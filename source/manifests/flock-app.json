@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "flock-app",
+  "name": "Flock",
+  "version": "2.2.527",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updates.flock.co/fl_mac_electron/Flock-macOS-2.2.527.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Flock.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Flock.app"
+      },
+      "sha256": "a3dbc3bcffcd54d5c909a9048b9d0738523654e424d4c28b8378c2e46dea6786"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "flock-app",
+    "url": "https://formulae.brew.sh/api/cask/flock-app.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Business messaging and team collaboration app",
+  "homepage": "https://flock.com/",
+  "os": {
+    "min": "12"
+  }
+}

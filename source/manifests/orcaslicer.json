@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "orcaslicer",
+  "name": "Orca Slicer",
+  "version": "2.5.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v2.5.3/OrcaSlicer_Mac_universal_V2.5.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OrcaSlicer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OrcaSlicer.app"
+      },
+      "sha256": "7bc16298bf452f6c497e639c7e87d7f91725c0758ba97828fb48282a129af7bc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "orcaslicer",
+    "url": "https://formulae.brew.sh/api/cask/orcaslicer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: orcaslicer@nightly"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "G-code generator for 3D printers",
+  "homepage": "https://github.com/OrcaSlicer/OrcaSlicer"
+}

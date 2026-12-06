@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "remote-wake-up",
+  "name": "Remote Wake Up",
+  "version": "2.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://witt-software.com/downloads/remotewakeup/Remote%20Wake%20Up.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Remote Wake Up.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Remote Wake Up.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "remote-wake-up",
+    "url": "https://formulae.brew.sh/api/cask/remote-wake-up.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Wake up devices with a click of a button",
+  "homepage": "https://www.witt-software.com/remotewakeup/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "未校验（上游 no_check）"
+}

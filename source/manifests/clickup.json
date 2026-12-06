@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "clickup",
+  "name": "ClickUp",
+  "version": "3.5.452",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.todesktop.com/221003ra4tebclw/ClickUp%203.5.452%20-%20Build%20261201b6psn2xzb-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "ClickUp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ClickUp.app"
+      },
+      "sha256": "cc1323554fb52231712ed342894d6c38ec9394b93c7a97a73bcd7341d0b73bd8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "clickup",
+    "url": "https://formulae.brew.sh/api/cask/clickup.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Productivity platform for tasks, docs, goals, and chat",
+  "homepage": "https://clickup.com/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 261201b6psn2xzb"
+}

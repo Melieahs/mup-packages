@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "pdfsam-basic",
+  "name": "PDFsam Basic",
+  "version": "6.0.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/torakiki/pdfsam/releases/download/v6.0.11/pdfsam-basic-6.0.11-macos-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "PDFsam Basic.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PDFsam Basic.app"
+      },
+      "sha256": "0fc16b250f7b10e3b47263c2b61720c61306ba06d37bb71e90ec8287eb6f0bac"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pdfsam-basic",
+    "url": "https://formulae.brew.sh/api/cask/pdfsam-basic.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Extracts pages, splits, merges, mixes and rotates PDF files",
+  "homepage": "https://pdfsam.org/"
+}

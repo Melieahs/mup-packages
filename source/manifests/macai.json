@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "macai",
+  "name": "macai",
+  "version": "2.4.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://renset.dev/macai/macai%202.4.3%20Universal.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "macai.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "macai.app"
+      },
+      "sha256": "4c558cd7e673a5f9a34a240a4739678c6940d6d6824f6cfe3317edfeb9eb4d22"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macai",
+    "url": "https://formulae.brew.sh/api/cask/macai.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Native chat application for all major LLM APIs",
+  "homepage": "https://github.com/Renset/macai",
+  "os": {
+    "min": "14"
+  }
+}

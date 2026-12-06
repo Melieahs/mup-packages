@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "jan",
+  "name": "Jan",
+  "version": "0.8.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/janhq/jan/releases/download/v0.8.8/jan-mac-universal-0.8.8.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Jan.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Jan.app"
+      },
+      "sha256": "93c33b220907624346131a6d799faee8e6dfc2e042a996bcfaf82659c5bfc7fe"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jan",
+    "url": "https://formulae.brew.sh/api/cask/jan.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Offline AI chat tool",
+  "homepage": "https://jan.ai/"
+}

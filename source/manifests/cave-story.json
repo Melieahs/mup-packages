@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "cave-story",
+  "name": "Cave Story",
+  "version": "0.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.cavestory.org/downloads/cavestory_010_r2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Doukutsu.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Doukutsu.app"
+      },
+      "sha256": "30e32c5123b984d0733a1e1e510a1255d511e69b694c4227119c69161ba1dc55"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cave-story",
+    "url": "https://formulae.brew.sh/api/cask/cave-story.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Cave Story.app，P0 只安装主应用"
+    },
+    {
+      "feature": "language",
+      "reason": "只生成默认语言 en-US"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Action-adventure game reminiscent of classic 8- and 16-bit games",
+  "homepage": "https://www.cavestory.org/",
+  "notes": "build: 2; aliases: Doukutsu, 洞窟物語; language: en-US"
+}

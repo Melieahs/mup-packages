@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "itermai",
+  "name": "iTerm2 AI Plugin",
+  "version": "1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://iterm2.com/downloads/ai-plugin/iTermAI-1.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "iTermAI.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "iTermAI.app"
+      },
+      "sha256": "6e5547505909df1b1e9355e61f97c4ddc575373d8ef24074c320788426f99f42"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "itermai",
+    "url": "https://formulae.brew.sh/api/cask/itermai.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Enable generative AI features in iTerm2",
+  "homepage": "https://iterm2.com/ai-plugin.html"
+}

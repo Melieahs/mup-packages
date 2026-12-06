@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sloth",
+  "name": "Sloth",
+  "version": "3.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://sveinbjorn.org/files/software/sloth/sloth-3.6.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sloth.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sloth.app"
+      },
+      "sha256": "d3997c364c0b5f58e8676d336b78943cfcbc54e6c78cab348bd1580c29332da6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sloth",
+    "url": "https://formulae.brew.sh/api/cask/sloth.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Displays all open files and sockets in use by all running processes",
+  "homepage": "https://sveinbjorn.org/sloth"
+}

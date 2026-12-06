@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "envkey",
+  "name": "EnvKey",
+  "version": "1.5.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/envkey/envkey-app/releases/download/darwin-x64-prod-v1.5.10/EnvKey-1.5.10-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "EnvKey.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "EnvKey.app"
+      },
+      "sha256": "97f672b9473b1f213cb068de147fb2c8b7f01beb2c2d747910dfcde29c0efb7a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "envkey",
+    "url": "https://formulae.brew.sh/api/cask/envkey.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Protects credentials and syncs configurations",
+  "homepage": "https://www.envkey.com/"
+}

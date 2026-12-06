@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "beekeeper-studio",
+  "name": "Beekeeper Studio",
+  "version": "6.3.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.5/Beekeeper-Studio-6.3.5.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Beekeeper Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Beekeeper Studio.app"
+      },
+      "sha256": "07d652ad3be0a0e7afdb4a35901e82eef1068d3f7b4c0bda728eceeab52713f4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "beekeeper-studio",
+    "url": "https://formulae.brew.sh/api/cask/beekeeper-studio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Cross platform SQL editor and database management app",
+  "homepage": "https://www.beekeeperstudio.io/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "playdate-mirror",
+  "name": "Playdate Mirror",
+  "version": "1.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download-cdn.panic.com/mirror/Mirror-1.4.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mirror.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mirror.app"
+      },
+      "sha256": "9a963fc8769e4e81630347467787fff2d9c863f6efffc57c0aa4c8973867167e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "playdate-mirror",
+    "url": "https://formulae.brew.sh/api/cask/playdate-mirror.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Application that streams gameplay audio and video from your Playdate",
+  "homepage": "https://play.date/mirror"
+}

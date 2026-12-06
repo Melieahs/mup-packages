@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "ecamm-live",
+  "name": "Ecamm Live",
+  "version": "4.6.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://downloads.ecamm.com/EcammLive.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Ecamm Live.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ecamm Live.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ecamm-live",
+    "url": "https://formulae.brew.sh/api/cask/ecamm-live.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "rename",
+      "reason": "P0 不支持安装时重命名"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Live streaming & video production studio",
+  "homepage": "https://www.ecamm.com/",
+  "notes": "未校验（上游 no_check）"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "jitsi-meet",
+  "name": "Jitsi Meet",
+  "version": "2026.10.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.10.0/jitsi-meet.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Jitsi Meet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Jitsi Meet.app"
+      },
+      "sha256": "6e45229b85b82ec5461636f5720e1283bda094d1677cb5b753e1c024eba62d4f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jitsi-meet",
+    "url": "https://formulae.brew.sh/api/cask/jitsi-meet.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Secure video conferencing app",
+  "homepage": "https://github.com/jitsi/jitsi-meet-electron/",
+  "os": {
+    "min": "12"
+  }
+}

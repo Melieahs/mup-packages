@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "cloudcompare",
+  "name": "CloudCompare",
+  "version": "2.13.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.simulation.openfields.fr/phocadownload/CloudCompare_2.13.2_Universal.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "CloudCompare.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CloudCompare.app"
+      },
+      "sha256": "47a38e81e06c60fcefbef8ee8f52584cf8c156e685051721a333651a567ada12"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cloudcompare",
+    "url": "https://formulae.brew.sh/api/cask/cloudcompare.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "3D point cloud and mesh processing software",
+  "homepage": "https://www.danielgm.net/cc/"
+}

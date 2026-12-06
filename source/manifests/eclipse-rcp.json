@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "eclipse-rcp",
+  "name": "Eclipse for RCP and RAP Developers",
+  "version": "4.41",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2026-09/R/eclipse-rcp-2026-09-R-macosx-cocoa-x86_64.dmg&r=1",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Eclipse.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Eclipse.app"
+      },
+      "sha256": "0be30fee8d1e3094b94255cf0bb6b96cb45a7308ae61ba530366b88f9ec76e04"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "eclipse-rcp",
+    "url": "https://formulae.brew.sh/api/cask/eclipse-rcp.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Eclipse RCP.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Eclipse IDE for RCP and RAP developers",
+  "homepage": "https://eclipse.org/",
+  "notes": "build: 2026-09"
+}

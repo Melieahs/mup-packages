@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "truhu",
+  "name": "TruHu",
+  "version": "413",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://truhu-mobile-builds.s3.amazonaws.com/TruHu+Desktop+413.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TruHu Mac Desktop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TruHu Mac Desktop.app"
+      },
+      "sha256": "a565de88ce2c58a97006b544c6cc3a2fbc2b74298c6da290df01930ffdece7da"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "truhu",
+    "url": "https://formulae.brew.sh/api/cask/truhu.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Display calibration utility",
+  "homepage": "https://truhu.app/"
+}

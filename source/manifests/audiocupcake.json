@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "audiocupcake",
+  "name": "AudioCupcake",
+  "version": "1.0.19",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://audiocupcake.com/wp-content/uploads/2020/02/AudioCupcake-1.0.19.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AudioCupcake.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AudioCupcake.app"
+      },
+      "sha256": "2b2472daf32dbd9512794a93dc6675159d920eb3950694e1588bc167a04b4dd3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "audiocupcake",
+    "url": "https://formulae.brew.sh/api/cask/audiocupcake.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Master your audiobook narration and podcasts",
+  "homepage": "https://www.audiocupcake.com/"
+}

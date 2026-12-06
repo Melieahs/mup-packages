@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "lunar",
+  "name": "Lunar",
+  "version": "6.11.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://files.lunar.fyi/releases/Lunar-6.11.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Lunar.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Lunar.app"
+      },
+      "sha256": "2fd0961e4d58ad95ee5529f2c6e05d6999cd3fb2d511b77d3cbcbfbdbb74d686"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lunar",
+    "url": "https://formulae.brew.sh/api/cask/lunar.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Adaptive brightness for external displays",
+  "homepage": "https://lunar.fyi/",
+  "os": {
+    "min": "12"
+  }
+}

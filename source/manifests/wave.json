@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "wave",
+  "name": "Wave Terminal",
+  "version": "0.14.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.waveterm.dev/releases-w2/Wave-darwin-x64-0.14.5.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Wave.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Wave.app"
+      },
+      "sha256": "a26413d291b678d38ab3349f6f95501c26242c2c2f3225635970ec6efa1a9f42"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wave",
+    "url": "https://formulae.brew.sh/api/cask/wave.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Terminal emulator",
+  "homepage": "https://www.waveterm.dev/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "aliases: WaveTerm"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "vernier-graphical-analysis",
+  "name": "Vernier Graphical Analysis",
+  "version": "6.3.1-4464",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://software-releases.graphicalanalysis.com/ga/mac/release/Vernier-Graphical-Analysis-6.3.1-4464.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Vernier Graphical Analysis.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Vernier Graphical Analysis.app"
+      },
+      "sha256": "4743422c61d7930250dd07368407eaa72f7d8c42f02a22603200fb0f6dbde497"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vernier-graphical-analysis",
+    "url": "https://formulae.brew.sh/api/cask/vernier-graphical-analysis.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Instrument data analysis tool",
+  "homepage": "https://www.vernier.com/product/graphical-analysis/",
+  "os": {
+    "min": "14"
+  }
+}

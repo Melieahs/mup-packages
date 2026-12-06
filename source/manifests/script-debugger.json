@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "script-debugger",
+  "name": "Script Debugger",
+  "version": "8.0.11-8A90",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://s3.amazonaws.com/latenightsw.com/ScriptDebugger8.0.11-8A90.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Script Debugger.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Script Debugger.app"
+      },
+      "sha256": "660840337546fb65701ebc3a1650ac9e56c8dd55aeb66192c2af5c76e4af4996"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "script-debugger",
+    "url": "https://formulae.brew.sh/api/cask/script-debugger.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Integrated development environment focused entirely on AppleScript",
+  "homepage": "https://latenightsw.com/"
+}

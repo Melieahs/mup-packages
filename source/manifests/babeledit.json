@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "babeledit",
+  "name": "BabelEdit",
+  "version": "5.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.codeandweb.com/download/babeledit/5.7.0/BabelEdit-5.7.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "BabelEdit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BabelEdit.app"
+      },
+      "sha256": "9c548d07b385b53bc6a514a11c74b41a1d4e2ba9a38cc232b613a1d7f7668b8e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "babeledit",
+    "url": "https://formulae.brew.sh/api/cask/babeledit.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Translation editor",
+  "homepage": "https://www.codeandweb.com/babeledit",
+  "os": {
+    "min": "13"
+  }
+}

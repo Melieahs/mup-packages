@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "clickshare",
+  "name": "ClickShare",
+  "version": "4.52.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://assets.cloud.barco.com/clickshare/release/ClickShare-4.52.0-b11_mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ClickShare.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ClickShare.app"
+      },
+      "sha256": "be0db58f1f4ae2b0d982690aaffe40bf20447404fcd54d072f68e67f9df965d3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "clickshare",
+    "url": "https://formulae.brew.sh/api/cask/clickshare.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Client for wireless screen sharing with Barco conferencing systems",
+  "homepage": "https://www.barco.com/en/product/clickshare-app",
+  "notes": "build: 11"
+}

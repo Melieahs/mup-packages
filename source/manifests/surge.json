@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "surge",
+  "name": "Surge",
+  "version": "6.12.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dl.nssurge.com/mac/v6/Surge-6.12.0-12900-4cd13c6603b4e8f631f5c2687239c783.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Surge.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Surge.app"
+      },
+      "sha256": "d53fa540e638644a071c93985ea57285a46fcf38f36b57855f886cba43019e03"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "surge",
+    "url": "https://formulae.brew.sh/api/cask/surge.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: surge@4"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Network toolbox",
+  "homepage": "https://nssurge.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 12900,4cd13c6603b4e8f631f5c2687239c783"
+}

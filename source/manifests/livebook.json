@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "livebook",
+  "name": "Livebook",
+  "version": "0.19.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/livebook-dev/livebook/releases/download/v0.19.11/Livebook-darwin-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Livebook.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Livebook.app"
+      },
+      "sha256": "2640f2db5c33e0fda4ba9e9e796b89acadfdb3f5f0d06c86e1bf7d3b5bb2bc53"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "livebook",
+    "url": "https://formulae.brew.sh/api/cask/livebook.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: livebook@nightly"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Code notebooks for Elixir developers",
+  "homepage": "https://livebook.dev/"
+}

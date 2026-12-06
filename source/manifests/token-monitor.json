@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "token-monitor",
+  "name": "Token Monitor",
+  "version": "0.106.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Javis603/token-monitor/releases/download/v0.106.0/Token-Monitor-0.106.0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Token Monitor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Token Monitor.app"
+      },
+      "sha256": "af63be57abe0da12492e40f71696bdc07c022d1a4e21da8baa935e7301633ec5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "token-monitor",
+    "url": "https://formulae.brew.sh/api/cask/token-monitor.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Monitor token usage, costs, and limits across AI coding tools",
+  "homepage": "https://javis-ai.com/token-monitor/",
+  "os": {
+    "min": "13"
+  }
+}

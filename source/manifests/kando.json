@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "kando",
+  "name": "Kando",
+  "version": "3.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/kando-menu/kando/releases/download/v3.0.1/Kando-3.0.1-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Kando.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Kando.app"
+      },
+      "sha256": "b6fda2860691752e670b088000a5f5e9c6878ea6f6d486089ebbf42dddfba66c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kando",
+    "url": "https://formulae.brew.sh/api/cask/kando.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Pie menu",
+  "homepage": "https://kando.menu/",
+  "os": {
+    "min": "12"
+  }
+}

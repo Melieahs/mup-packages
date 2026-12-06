@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "storyboarder",
+  "name": "Wonder Unit Storyboarder",
+  "version": "3.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/wonderunit/storyboarder/releases/download/v3.0.0/Storyboarder-3.0.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Storyboarder.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Storyboarder.app"
+      },
+      "sha256": "3cb5a0ec67a28c4c0d6a3b030d2031f7e5c4238ba8b3b0e8173435501fa9f632"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "storyboarder",
+    "url": "https://formulae.brew.sh/api/cask/storyboarder.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Visualise a story as fast you can draw stick figures",
+  "homepage": "https://wonderunit.com/storyboarder/"
+}

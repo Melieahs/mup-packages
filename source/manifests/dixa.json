@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "dixa",
+  "name": "Dixa",
+  "version": "4.0.12",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/dixahq/dixa-desktop-app-release/releases/download/v4.0.12/dixa-4.0.12.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Dixa.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dixa.app"
+      },
+      "sha256": "a4e1a30d074e724ba24e9e2674a72bc4050f00161fb7dc23295a2c189ecda5bb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dixa",
+    "url": "https://formulae.brew.sh/api/cask/dixa.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Customer service platform",
+  "homepage": "https://dixa.com/"
+}

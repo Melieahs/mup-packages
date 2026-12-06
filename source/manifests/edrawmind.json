@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "edrawmind",
+  "name": "EdrawMind",
+  "version": "13.0.16",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.wondershare.com/cbs_down/edrawmind_13.0.16_full5378.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "EdrawMind.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "EdrawMind.app"
+      },
+      "sha256": "943a0fe84639788e9dfadf597f5ae67337d15621d8de402edbb6980a63e76087"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "edrawmind",
+    "url": "https://formulae.brew.sh/api/cask/edrawmind.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Mind mapping software",
+  "homepage": "https://www.edrawsoft.com/edrawmind/"
+}

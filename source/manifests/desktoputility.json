@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "desktoputility",
+  "name": "DesktopUtility",
+  "version": "6.1.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://sweetpproductions.com/products/desktoputility/DesktopUtility.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DesktopUtility.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DesktopUtility.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "desktoputility",
+    "url": "https://formulae.brew.sh/api/cask/desktoputility.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Quick access to useful system tasks",
+  "homepage": "https://sweetpproductions.com/",
+  "os": {
+    "min": "26"
+  },
+  "notes": "未校验（上游 no_check）"
+}

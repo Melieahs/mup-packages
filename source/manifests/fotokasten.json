@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "fotokasten",
+  "name": "Fotokasten",
+  "version": "4.49.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.poi.de/fotokasten/pgx-mac/de_DE/fotokasten_22153088_de_DE_4.49.0-251028.1453.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Fotokasten.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Fotokasten.app"
+      },
+      "sha256": "c76b6736fc6a84bb6b71c0e81415031d09095172e82b9df0df81d280bab26ec5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fotokasten",
+    "url": "https://formulae.brew.sh/api/cask/fotokasten.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Create and buy photo products",
+  "homepage": "https://www.fotokasten.de/",
+  "notes": "build: 251028.1453"
+}

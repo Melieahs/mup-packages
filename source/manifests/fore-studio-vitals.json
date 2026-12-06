@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "fore-studio-vitals",
+  "name": "Vitals",
+  "version": "1.15.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://statics.fore.studio/vitals/downloads/Vitals-1.15.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Vitals.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Vitals.app"
+      },
+      "sha256": "adf4c60709572e699da4fa2645fad3a80dfd53e7d92b4ee320c403015ac47be9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fore-studio-vitals",
+    "url": "https://formulae.brew.sh/api/cask/fore-studio-vitals.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:bash_completion",
+      "reason": "P0 不安装 shell 补全"
+    },
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "artifact:fish_completion",
+      "reason": "P0 不安装 shell 补全"
+    },
+    {
+      "feature": "artifact:manpage",
+      "reason": "P0 不安装 man 手册"
+    },
+    {
+      "feature": "artifact:zsh_completion",
+      "reason": "P0 不安装 shell 补全"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: vitals"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "System monitor with per-app metrics and history",
+  "homepage": "https://vitalsmac.com/",
+  "os": {
+    "min": "15"
+  }
+}

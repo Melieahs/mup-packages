@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "fathom",
+  "name": "Fathom",
+  "version": "3.15.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://electron-update.fathom.video/download/file/Fathom-darwin-x64-3.15.1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Fathom.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Fathom.app"
+      },
+      "sha256": "ac16382a33948df202ad5a5d5c2dc25f02e0fcd11e8a1a30a5f3f2b108644bb5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fathom",
+    "url": "https://formulae.brew.sh/api/cask/fathom.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Record and transcribe video conferences",
+  "homepage": "https://fathom.video/",
+  "os": {
+    "min": "12"
+  }
+}

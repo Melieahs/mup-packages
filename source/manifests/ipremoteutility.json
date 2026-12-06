@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ipremoteutility",
+  "name": "Flanders IP Remote Utility",
+  "version": "1.11.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.flandersscientific.com/ip-remote/release/IPRemoteUtility-1.11.2-macOS.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "IPRemoteUtility.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "IPRemoteUtility.app"
+      },
+      "sha256": "e11fa814bcb95863a1a161cc99090aa9c19da221a4fed59adf76d6e1f63055a1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ipremoteutility",
+    "url": "https://formulae.brew.sh/api/cask/ipremoteutility.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Management of Flanders Scientific hardware",
+  "homepage": "https://www.flandersscientific.com/ip-remote/"
+}

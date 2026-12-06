@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "remanager",
+  "name": "reManager",
+  "version": "2.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/rmitchellscott/reManager/releases/download/v2.0.1/reManager-macos-universal.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "reManager.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "reManager.app"
+      },
+      "sha256": "99efc97a71a81198c8d8040b0e2cf9fb302ca8c1e0b7d42ff330b3e5d98fe764"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "remanager",
+    "url": "https://formulae.brew.sh/api/cask/remanager.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Desktop app for managing mods on reMarkable tablets",
+  "homepage": "https://github.com/rmitchellscott/reManager",
+  "os": {
+    "min": "12"
+  }
+}

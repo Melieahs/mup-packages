@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "meta",
+  "name": "Meta",
+  "version": "2.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.nightbirdsevolve.com/meta/updates/bin/Meta%202.7.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Meta.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Meta.app"
+      },
+      "sha256": "e62e63bae026decf7d6dbf68b820bf0f1ecf17989572158af742de807577874e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "meta",
+    "url": "https://formulae.brew.sh/api/cask/meta.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tag editor for digital music",
+  "homepage": "https://www.nightbirdsevolve.com/meta/",
+  "os": {
+    "min": "12"
+  }
+}

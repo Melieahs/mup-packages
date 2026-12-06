@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "losslesscut",
+  "name": "LosslessCut",
+  "version": "3.70.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/mifi/lossless-cut/releases/download/v3.70.2/LosslessCut-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "LosslessCut.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LosslessCut.app"
+      },
+      "sha256": "5504f5b1ed485d694929f64db9c41516cfe866f5dc5f8bb2afaad7d9a99d975c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "losslesscut",
+    "url": "https://formulae.brew.sh/api/cask/losslesscut.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Trims video and audio files losslessly",
+  "homepage": "https://losslesscut.app/",
+  "os": {
+    "min": "12"
+  }
+}

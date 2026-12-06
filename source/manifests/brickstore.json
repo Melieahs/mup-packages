@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "brickstore",
+  "name": "BrickStore",
+  "version": "2026.9.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/rgriebl/brickstore/releases/download/v2026.9.1/macOS-BrickStore-2026.9.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "BrickStore.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BrickStore.app"
+      },
+      "sha256": "f581288a7a20accc28e180377a499d7475e2ed4d9293233d4efe5637935ccb91"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "brickstore",
+    "url": "https://formulae.brew.sh/api/cask/brickstore.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "BrickLink offline management tool",
+  "homepage": "https://www.brickstore.dev/",
+  "os": {
+    "min": "13"
+  }
+}

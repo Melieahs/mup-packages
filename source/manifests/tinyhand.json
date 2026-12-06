@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tinyhand",
+  "name": "TinyHand",
+  "version": "1.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/nilbuild/tinyhand/releases/download/v1.1.0/TinyHand-1.1.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TinyHand.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TinyHand.app"
+      },
+      "sha256": "7ada4aa2ff1b2075c0bb9516374dd22dcf0f54fa86aa977cfa8e6769adbc4702"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tinyhand",
+    "url": "https://formulae.brew.sh/api/cask/tinyhand.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Hand on a stick for pointing at things on the screen",
+  "homepage": "https://tinyhand.app/",
+  "os": {
+    "min": "13"
+  }
+}

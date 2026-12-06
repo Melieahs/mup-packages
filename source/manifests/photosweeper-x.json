@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "photosweeper-x",
+  "name": "PhotoSweeper X",
+  "version": "5.5.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://overmacs.com/downloads/PhotoSweeper_X.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PhotoSweeper X.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PhotoSweeper X.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "photosweeper-x",
+    "url": "https://formulae.brew.sh/api/cask/photosweeper-x.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tool to eliminate similar or duplicate photos",
+  "homepage": "https://overmacs.com/",
+  "notes": "未校验（上游 no_check）"
+}

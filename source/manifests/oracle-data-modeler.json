@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "oracle-data-modeler",
+  "name": "OracleDataModeler",
+  "version": "24.3.1.351.0831",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.oracle.com/otn_software/java/sqldeveloper/datamodeler-24.3.1.351.0831-macos-x64.app.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "OracleDataModeler.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OracleDataModeler.app"
+      },
+      "sha256": "2bbbabefeab870c51bcaf27b47beaf9a40ac236c345fb4ff2a72192fa5c633d1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "oracle-data-modeler",
+    "url": "https://formulae.brew.sh/api/cask/oracle-data-modeler.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Graphical tool for data modeling tasks",
+  "homepage": "https://www.oracle.com/database/sqldeveloper/technologies/sql-data-modeler/",
+  "notes": "oracle-data-modeler requires Java 17+. You can install the latest version with:\n  brew install --cask temurin"
+}

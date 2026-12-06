@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "android-studio-preview-c9247273",
+  "name": "Android Studio Preview (Canary)",
+  "version": "2026.3.1.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://edgedl.me.gvt1.com/android/studio/install/2026.3.1.5/android-studio-stingray1-canary5-mac.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Android Studio Preview Canary.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Android Studio Preview Canary.app"
+      },
+      "sha256": "a5ae12ffb4cf57e95b5faa125e36bfa68eed7f0fb61ab989f0123542d6514076"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "android-studio-preview@canary",
+    "url": "https://formulae.brew.sh/api/cask/android-studio-preview%40canary.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "rename",
+      "reason": "P0 不支持安装时重命名"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tools for building Android applications",
+  "homepage": "https://developer.android.com/studio/preview/",
+  "notes": "build: stingray1-canary5; token: android-studio-preview@canary"
+}

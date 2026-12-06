@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "easydevo",
+  "name": "EasyDevo",
+  "version": "0.3.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/boring-design/EasyDevo-Distro/releases/download/v0.3.4/EasyDevo-Mac-0.3.4-Installer.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "EasyDevo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "EasyDevo.app"
+      },
+      "sha256": "3795f382bcb765a11b83ddb66c3f860471f23518f26a85c08ed08426a7711b79"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "easydevo",
+    "url": "https://formulae.brew.sh/api/cask/easydevo.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Elegant tool built for coding",
+  "homepage": "https://easydevo.boringboring.design/"
+}

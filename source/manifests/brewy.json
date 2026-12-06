@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "brewy",
+  "name": "Brewy",
+  "version": "0.27.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/starhaven-io/Brewy/releases/download/0.27.0/Brewy-0.27.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Brewy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Brewy.app"
+      },
+      "sha256": "b19e34572b295f37352c172981738029759fed73b3f0609b067408639b5da39f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "brewy",
+    "url": "https://formulae.brew.sh/api/cask/brewy.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Simple Homebrew GUI",
+  "homepage": "https://github.com/starhaven-io/Brewy",
+  "os": {
+    "min": "15"
+  }
+}

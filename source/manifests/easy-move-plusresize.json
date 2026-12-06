@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "easy-move-plusresize",
+  "name": "Easy Move+Resize",
+  "version": "1.8.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/dmarcotte/easy-move-resize/releases/download/1.8.1/EasyMoveResize-signed.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Easy Move+Resize.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Easy Move+Resize.app"
+      },
+      "sha256": "34f48f465017d2aed58fb3c681aa0d132d0bf121f744f6864bd9819694e0ff76"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "easy-move+resize",
+    "url": "https://formulae.brew.sh/api/cask/easy-move%2Bresize.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Utility to support moving and resizing using a modifier key and mouse drag",
+  "homepage": "https://github.com/dmarcotte/easy-move-resize",
+  "notes": "token: easy-move+resize"
+}

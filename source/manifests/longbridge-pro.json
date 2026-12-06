@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "longbridge-pro",
+  "name": "Longbridge Pro",
+  "version": "2.41.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.lbkrs.com/longbridge-desktop/prod/longbridge-pro-2.41.1-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Longbridge Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Longbridge Pro.app"
+      },
+      "sha256": "b06fff11a4a5c0dae6dd4b51bac7043205885fd8dcad78c0f0f466315a04e955"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "longbridge-pro",
+    "url": "https://formulae.brew.sh/api/cask/longbridge-pro.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Stock trading platform",
+  "homepage": "https://longbridge.com/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "winbox",
+  "name": "WinBox",
+  "version": "4.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.mikrotik.com/routeros/winbox/4.5/WinBox.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WinBox.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WinBox.app"
+      },
+      "sha256": "5b74abd05e28698355dd63a52b2d11b9deef06b7f29a4c79c6b91ecc8f8904bf"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "winbox",
+    "url": "https://formulae.brew.sh/api/cask/winbox.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Administration tool for MikroTik RouterOS",
+  "homepage": "https://mikrotik.com/",
+  "os": {
+    "min": "12"
+  }
+}

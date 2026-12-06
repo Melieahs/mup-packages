@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "captain",
+  "name": "Captain",
+  "version": "10.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/RickWong/Captain/releases/download/v10.5.0/Captain-10.5.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Captain.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Captain.app"
+      },
+      "sha256": "3828412835c7b690b5478c796f15051b0260876eb223b20e9172b9040c424693"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "captain",
+    "url": "https://formulae.brew.sh/api/cask/captain.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Manage Docker containers from the menu bar",
+  "homepage": "https://getcaptain.co/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "waku",
+  "name": "Waku",
+  "version": "0.1.20",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/egoist/waku/releases/download/v0.1.20/Waku-0.1.20.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Waku.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Waku.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "waku",
+    "url": "https://formulae.brew.sh/api/cask/waku.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Native desktop app for coding agents",
+  "homepage": "https://waku.sh/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "未校验（上游 no_check）"
+}

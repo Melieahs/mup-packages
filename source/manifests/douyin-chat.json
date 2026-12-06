@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "douyin-chat",
+  "name": "Douyin Chat",
+  "version": "1.1.28",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://lf-impc.douyinstatic.com/obj/tos-aweme-im-pc/7094550955558967563/releases/183979140/1.1.28/darwin-x64/DouyinChat.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "抖音聊天.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "抖音聊天.app"
+      },
+      "sha256": "8ef9c4f432699460573135895275c62b4af5ed6374e97e692024c8f3fb7fdeb2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "douyin-chat",
+    "url": "https://formulae.brew.sh/api/cask/douyin-chat.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Chat client for Douyin",
+  "homepage": "https://www.douyin.com/downloadpage/chat",
+  "notes": "build: 183979140; aliases: 抖音聊天"
+}

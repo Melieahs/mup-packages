@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "funter",
+  "name": "Funter",
+  "version": "7.1.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.nektony.com/download/funter/Funter.dmg?build=386",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Funter 7.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Funter 7.app"
+      },
+      "sha256": "b25254e3e596c7d5ca53f58894756a2b4ae2da5bf4247b7edf3b0bc36e9829cb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "funter",
+    "url": "https://formulae.brew.sh/api/cask/funter.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Shows hidden files and folders and switches their visibility in Finder",
+  "homepage": "https://nektony.com/products/funter",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 386"
+}

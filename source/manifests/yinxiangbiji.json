@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "yinxiangbiji",
+  "name": "Evernote",
+  "version": "9.8.8_479020",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.yinxiang.com/mac-smd/public/YinxiangBiji_RELEASE_9.8.8_479020.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "印象笔记.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "印象笔记.app"
+      },
+      "sha256": "bd5ac701588b7cc47e74396f2985a824bf3077bbb594892379897d1eb6e570f8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yinxiangbiji",
+    "url": "https://formulae.brew.sh/api/cask/yinxiangbiji.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Note taking app",
+  "homepage": "https://www.yinxiang.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "aliases: 印象笔记"
+}

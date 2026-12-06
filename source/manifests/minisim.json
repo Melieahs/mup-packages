@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "minisim",
+  "name": "MiniSim",
+  "version": "0.10.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/okwasniewski/MiniSim/releases/download/v0.10.0/MiniSim.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MiniSim.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MiniSim.app"
+      },
+      "sha256": "b6af5775f0afb1b3c12a438fc35c1f4207a87341fbd39e256e6d3fbfa5aca64d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "minisim",
+    "url": "https://formulae.brew.sh/api/cask/minisim.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "App for launching iOS and Android simulators",
+  "homepage": "https://www.minisim.app/",
+  "os": {
+    "min": "12"
+  }
+}

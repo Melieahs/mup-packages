@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "eez-studio",
+  "name": "EEZ Studio",
+  "version": "0.29.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/eez-open/studio/releases/download/v0.29.0/EEZ.Studio-0.29.0-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "EEZ Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "EEZ Studio.app"
+      },
+      "sha256": "a9e660b5c91fbb8a56dccd5a64062890b99e4d602cca886362558acc3e600a7f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "eez-studio",
+    "url": "https://formulae.brew.sh/api/cask/eez-studio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Visual tool for GUI development and T&M automation",
+  "homepage": "https://www.envox.eu/studio/studio-introduction/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "gridcraft",
+  "name": "GridCraft",
+  "version": "0.20.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "GridCraft.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GridCraft.app"
+      },
+      "sha256": "219bb77ca8dcd1a32d05db241c3ffef5dcfa263740c53dbdd44a235e4c59a098"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gridcraft",
+    "url": "https://formulae.brew.sh/api/cask/gridcraft.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Spreadsheet editor",
+  "homepage": "https://github.com/storytold/gridcraft"
+}

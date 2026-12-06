@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tendedero",
+  "name": "Tendedero",
+  "version": "2.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/alejandrobujan/tendedero/releases/download/v2.1.1/Tendedero-2.1.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Tendedero.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tendedero.app"
+      },
+      "sha256": "c0fea8b63eae249f47b453addcc87721e50d9a09e81d47b0cf1205bee0c9410d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tendedero",
+    "url": "https://formulae.brew.sh/api/cask/tendedero.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Screenshot and screen recording manager",
+  "homepage": "https://tendedero.app/",
+  "os": {
+    "min": "14"
+  }
+}

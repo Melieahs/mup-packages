@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "liviable",
+  "name": "Liviable",
+  "version": "1b5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://eclecticlight.co/wp-content/uploads/2024/01/liviable1b5.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Liviable.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Liviable.app"
+      },
+      "sha256": "4a61b692c5d07ca06985edee3bc8e4f1bf82aa385aa3290d3418b01be3b63453"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "liviable",
+    "url": "https://formulae.brew.sh/api/cask/liviable.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Create and run Linux virtual machines on Apple silicon Macs",
+  "homepage": "https://eclecticlight.co/virtualisation-on-apple-silicon/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 2024.01"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "openboard",
+  "name": "OpenBoard",
+  "version": "1.7.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/OpenBoard-org/OpenBoard/releases/download/v1.7.7/OpenBoard-1.7.7.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OpenBoard.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenBoard.app"
+      },
+      "sha256": "23a0c2eb78a21f7edf36649c6cd99890a819a757d4f5f8b0498e13dac0353a88"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "openboard",
+    "url": "https://formulae.brew.sh/api/cask/openboard.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Interactive whiteboard application",
+  "homepage": "https://openboard.ch/index.en.html",
+  "os": {
+    "min": "12"
+  }
+}

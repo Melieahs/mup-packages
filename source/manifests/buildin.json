@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "buildin",
+  "name": "Buildin",
+  "version": "2.1.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn2.buildin.ai/website-oversea/download/Buildin-2.1.5.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Buildin.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Buildin.app"
+      },
+      "sha256": "2cae41c9997df99832c7f25161828add3549cb6d9afdb63c00dcb21f9af517d8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "buildin",
+    "url": "https://formulae.brew.sh/api/cask/buildin.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Collaborative workspace for notes, documents and wikis",
+  "homepage": "https://buildin.ai/"
+}

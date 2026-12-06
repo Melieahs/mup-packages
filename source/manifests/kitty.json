@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "kitty",
+  "name": "kitty",
+  "version": "0.51.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/kovidgoyal/kitty/releases/download/v0.51.1/kitty-0.51.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "kitty.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "kitty.app"
+      },
+      "sha256": "7a1c492103d7e5ff825351bdda1833bdf6f95d33da9e1ae22e52f61cc5ec013e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kitty",
+    "url": "https://formulae.brew.sh/api/cask/kitty.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: kitty@nightly"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "GPU-based terminal emulator",
+  "homepage": "https://github.com/kovidgoyal/kitty",
+  "os": {
+    "min": "12"
+  }
+}

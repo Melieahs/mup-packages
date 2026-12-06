@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cyd",
+  "name": "Cyd",
+  "version": "1.2.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://releases.lockdown.systems/cyd/prod/macos/universal/Cyd%201.2.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Cyd.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Cyd.app"
+      },
+      "sha256": "f820724a2bbb5fea24d4e34f1c66eabb976dda60ab7f1c64ecf99b80e801630f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cyd",
+    "url": "https://formulae.brew.sh/api/cask/cyd.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Archive and delete your data on social media platforms",
+  "homepage": "https://cyd.social/",
+  "os": {
+    "min": "13"
+  }
+}

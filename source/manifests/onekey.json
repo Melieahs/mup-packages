@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "onekey",
+  "name": "OneKey",
+  "version": "6.8.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/OneKeyHQ/app-monorepo/releases/download/v6.8.0/OneKey-Wallet-6.8.0-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "OneKey.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OneKey.app"
+      },
+      "sha256": "4d1239ccc2049d7df52dfe39338e57936afaa2394f8ea64282c6da9af0bf0827"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "onekey",
+    "url": "https://formulae.brew.sh/api/cask/onekey.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Crypto wallet",
+  "homepage": "https://onekey.so/",
+  "os": {
+    "min": "13"
+  }
+}

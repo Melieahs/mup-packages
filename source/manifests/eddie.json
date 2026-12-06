@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "eddie",
+  "name": "Air VPN",
+  "version": "2.27.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://eddie.website/repository/eddie/2.27.3/eddie-ui_2.27.3_macos-10.15_x64_disk.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Eddie.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Eddie.app"
+      },
+      "sha256": "4c1dbf18d1f81280412764d1e8d34c34c5d589ec03406d3dedf988583cbaf45a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "eddie",
+    "url": "https://formulae.brew.sh/api/cask/eddie.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "OpenVPN UI",
+  "homepage": "https://eddie.website/",
+  "notes": "aliases: Eddie"
+}

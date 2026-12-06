@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "kiwi-for-gmail",
+  "name": "Kiwi for Gmail",
+  "version": "5.0.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://downloads.kiwiforgmail.com/kiwi/release/consumer/Kiwi%20for%20Gmail-5.0.2-universal-mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Kiwi for Gmail.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Kiwi for Gmail.app"
+      },
+      "sha256": "4d4ee4bf87a49051eefc076f3a31b1cd17073627ddcc65102240c91915d3a7d8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kiwi-for-gmail",
+    "url": "https://formulae.brew.sh/api/cask/kiwi-for-gmail.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Enhances Gmail like a full-featured desktop office productivity app",
+  "homepage": "https://www.kiwiforgmail.com/",
+  "os": {
+    "min": "12"
+  }
+}

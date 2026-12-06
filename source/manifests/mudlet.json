@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mudlet",
+  "name": "Mudlet",
+  "version": "5.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Mudlet/Mudlet/releases/download/Mudlet-5.1.2/Mudlet-5.1.2-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "mudlet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "mudlet.app"
+      },
+      "sha256": "7fefede5fa06320fe78ab9ec1564f00f27bcc71151de672fbc856f018e10786d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mudlet",
+    "url": "https://formulae.brew.sh/api/cask/mudlet.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Multi-User Dungeon client",
+  "homepage": "https://www.mudlet.org/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ipaverse",
+  "name": "ipaverse",
+  "version": "2.5.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/bahattinkoc/ipaverse/releases/download/v2.5.3/ipaverse.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ipaverse.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ipaverse.app"
+      },
+      "sha256": "4dbea68099f225d2432757fb266fc636c07797123e1d8ce0589536541fa6c8fe"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ipaverse",
+    "url": "https://formulae.brew.sh/api/cask/ipaverse.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "App Store package downloader, IPA re-signer, and security analysis toolkit",
+  "homepage": "https://github.com/bahattinkoc/ipaverse",
+  "os": {
+    "min": "14"
+  }
+}

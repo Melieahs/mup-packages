@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "stats",
+  "name": "Stats",
+  "version": "3.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/exelban/stats/releases/download/v3.1.2/Stats.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Stats.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Stats.app"
+      },
+      "sha256": "9fb5b95bc5dbe28767e88aff3c54e033cb25d5ca14332ac40e24f03a82f2bc44"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "stats",
+    "url": "https://formulae.brew.sh/api/cask/stats.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "System monitor for the menu bar",
+  "homepage": "https://github.com/exelban/stats",
+  "os": {
+    "min": "12"
+  }
+}

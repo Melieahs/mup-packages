@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "script-kit",
+  "name": "Script Kit",
+  "version": "3.45.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/johnlindquist/kitapp/releases/download/v3.45.1/Script-Kit-macOS-3.45.1-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Script Kit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Script Kit.app"
+      },
+      "sha256": "65d652534e69b49cb795c0ccceb97952ab54121cc98e6c1d1c3acdc833e6b84d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "script-kit",
+    "url": "https://formulae.brew.sh/api/cask/script-kit.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Create and run scripts",
+  "homepage": "https://www.scriptkit.com/"
+}

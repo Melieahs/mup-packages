@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "outline-manager",
+  "name": "Outline Manager",
+  "version": "1.23.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://s3.amazonaws.com/outline-releases/manager/macos/1.23.0/1/Outline-Manager.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Outline Manager.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Outline Manager.app"
+      },
+      "sha256": "e31028c4336b4b47824e640c28719fd6ab4b3312dcb0826aedc5d49c5dfa0171"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "outline-manager",
+    "url": "https://formulae.brew.sh/api/cask/outline-manager.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tool to create and manage Outline servers, powered by Shadowsocks",
+  "homepage": "https://getoutline.org/",
+  "notes": "build: 1"
+}

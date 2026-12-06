@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "id": "docker-desktop",
+  "name": "Docker Desktop",
+  "version": "4.101.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://desktop.docker.com/mac/main/amd64/247714/Docker.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Docker.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Docker.app"
+      },
+      "sha256": "cdb49be4fe1522a079395e77d418d2282176c54fd61348ef274a20c0c3fd9915"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "docker-desktop",
+    "url": "https://formulae.brew.sh/api/cask/docker-desktop.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:bash_completion",
+      "reason": "P0 不安装 shell 补全"
+    },
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "artifact:fish_completion",
+      "reason": "P0 不安装 shell 补全"
+    },
+    {
+      "feature": "artifact:postflight_steps",
+      "reason": "P0 不执行安装后步骤"
+    },
+    {
+      "feature": "artifact:zsh_completion",
+      "reason": "P0 不安装 shell 补全"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: rancher"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "App to build and share containerised applications and microservices",
+  "homepage": "https://www.docker.com/products/docker-desktop",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 247714; aliases: Docker Community Edition, Docker CE"
+}

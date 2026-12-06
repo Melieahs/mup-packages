@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "microsoft-edge",
+  "name": "Microsoft Edge",
+  "version": "158.0.4370.61",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/982946aa-7f5f-4124-a957-c84b783c0f64/MicrosoftEdge-158.0.4370.61.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Microsoft Edge.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Microsoft Edge.app"
+      },
+      "sha256": "d58582c8483184845a9742499ac72fc882a639201471ad56962584be569e3651"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "microsoft-edge",
+    "url": "https://formulae.brew.sh/api/cask/microsoft-edge.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Multi-platform web browser",
+  "homepage": "https://www.microsoft.com/en-us/edge?form=",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 982946aa-7f5f-4124-a957-c84b783c0f64; bundle_version: 158.0.4370.45; bundle_short_version: 158.0.4370.45"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "vamiga",
+  "name": "vAmiga",
+  "version": "5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/dirkwhoffmann/vAmiga/releases/download/v5.1/vAmiga.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "vAmiga.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "vAmiga.app"
+      },
+      "sha256": "17a2742323501185db447b26737ce0ede9f9bb6b13c81ed5cb935140a98561ff"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vamiga",
+    "url": "https://formulae.brew.sh/api/cask/vamiga.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Amiga 500, 1000, 2000 emulator",
+  "homepage": "https://dirkwhoffmann.github.io/vAmiga",
+  "os": {
+    "min": "14"
+  }
+}

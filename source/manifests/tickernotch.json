@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tickernotch",
+  "name": "TickerNotch",
+  "version": "1.10.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://bitvibelabs.com/tickernotch/TickerNotch-v1.10.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TickerNotch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TickerNotch.app"
+      },
+      "sha256": "ce860d2b7f53bb40e6ac58d1f75fc71a6d620920f71f132165e93e0b48854c2f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tickernotch",
+    "url": "https://formulae.brew.sh/api/cask/tickernotch.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tickers, news, weather and social counters beside the notch or in the menu bar",
+  "homepage": "https://bitvibelabs.com/tickernotch/",
+  "os": {
+    "min": "14"
+  }
+}

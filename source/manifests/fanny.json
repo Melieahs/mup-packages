@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "fanny",
+  "name": "Fanny",
+  "version": "26.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/DanielStormApps/Fanny/releases/download/26.1.0/Fanny_26-1-0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Fanny.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Fanny.app"
+      },
+      "sha256": "4963bca4fa5e3b780bd0d0601442c391ef68a12d874e3ce3b847717da7607bc7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fanny",
+    "url": "https://formulae.brew.sh/api/cask/fanny.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Monitor fan speeds and CPU and GPU temperatures",
+  "homepage": "https://fannywidget.com/",
+  "os": {
+    "min": "27"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "trainerroad",
+  "name": "TrainerRoad",
+  "version": "2026.29.2.468",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://trainrdtrcmn01un1softw01.blob.core.windows.net/installers/mac/v001/Production/TrainerRoad-2026.29.2.468.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TrainerRoad.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TrainerRoad.app"
+      },
+      "sha256": "49851b970827ce158b7cc7e2f8390e994ae5436cf44036be0eed7c4ef46d5b9a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "trainerroad",
+    "url": "https://formulae.brew.sh/api/cask/trainerroad.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Cycling training system",
+  "homepage": "https://www.trainerroad.com/"
+}

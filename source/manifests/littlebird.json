@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "littlebird",
+  "name": "Littlebird",
+  "version": "0.87.160",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.littlebird.ai/x64/Littlebird-Mac-x64-0.87.160-Installer.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Littlebird.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Littlebird.app"
+      },
+      "sha256": "d74f035c69689b1cc0553660a7ad1ac0d6a7aa6984adc2dd222c20aa69c6358a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "littlebird",
+    "url": "https://formulae.brew.sh/api/cask/littlebird.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "AI assistant that captures meetings and work context",
+  "homepage": "https://littlebird.ai/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "fontlab",
+  "name": "Fontlab",
+  "version": "8.4.2.8950",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://fontlab.s3.amazonaws.com/fontlab-8/8950/FontLab-8-Mac-Install-8950.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "FontLab 8.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FontLab 8.app"
+      },
+      "sha256": "7891000fb57e699ed9067905efeee3b09a0e421b857234b12eafe65d06a46562"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fontlab",
+    "url": "https://formulae.brew.sh/api/cask/fontlab.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Professional font editor",
+  "homepage": "https://www.fontlab.com/font-editor/fontlab/"
+}

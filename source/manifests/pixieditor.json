@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "pixieditor",
+  "name": "PixiEditor",
+  "version": "2.1.2.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/PixiEditor/PixiEditor/releases/download/2.1.2.5/PixiEditor-2.1.2.5-universal-macos.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PixiEditor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PixiEditor.app"
+      },
+      "sha256": "5a2a58f14223a91ab4fd23d52beac7cc3879071f53f143fd68c54dc2e7400e75"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pixieditor",
+    "url": "https://formulae.brew.sh/api/cask/pixieditor.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Open Source Universal 2D Graphics Editor",
+  "homepage": "https://pixieditor.net/"
+}

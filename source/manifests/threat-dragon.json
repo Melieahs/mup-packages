@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "threat-dragon",
+  "name": "Threat Dragon",
+  "version": "2.6.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/OWASP/threat-dragon/releases/download/v2.6.2/Threat-Dragon-ng-2.6.2.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Threat-Dragon-ng.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Threat-Dragon-ng.app"
+      },
+      "sha256": "eaeeebfd3c33683c503e4ec27bebf51598689899af29193994929999006c8178"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "threat-dragon",
+    "url": "https://formulae.brew.sh/api/cask/threat-dragon.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Threat modeling tool",
+  "homepage": "https://owasp.org/projects/threat-dragon"
+}

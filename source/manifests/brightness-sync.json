@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "brightness-sync",
+  "name": "Brightness Sync",
+  "version": "2.3.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/OCJvanDijk/Brightness-Sync/releases/download/v2.3.2/Brightness.Sync.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Brightness Sync.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Brightness Sync.app"
+      },
+      "sha256": "b194bc3d3dbb6f05d855c293497019aa7f90bc8c6f794d0296d50e109470344e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "brightness-sync",
+    "url": "https://formulae.brew.sh/api/cask/brightness-sync.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Utility to synchronise the brightness of LG UltraFine display(s)",
+  "homepage": "https://github.com/OCJvanDijk/Brightness-Sync"
+}

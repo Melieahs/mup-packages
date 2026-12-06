@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "deadbolt",
+  "name": "Deadbolt",
+  "version": "2.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/alichtman/deadbolt/releases/download/v2.1.1/Deadbolt-2.1.1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Deadbolt.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Deadbolt.app"
+      },
+      "sha256": "4b3950a09cb8e46ce31bfc5d54853264217810641684d298d30ecf3a05a8a4fd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "deadbolt",
+    "url": "https://formulae.brew.sh/api/cask/deadbolt.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "File encryption tool",
+  "homepage": "https://github.com/alichtman/deadbolt"
+}

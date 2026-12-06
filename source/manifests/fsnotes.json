@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "fsnotes",
+  "name": "FSNotes",
+  "version": "7.6.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/glushchenko/fsnotes/releases/download/7.6.2/FSNotes_v7.6.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "FSNotes.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FSNotes.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fsnotes",
+    "url": "https://formulae.brew.sh/api/cask/fsnotes.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Notes manager",
+  "homepage": "https://fsnot.es/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

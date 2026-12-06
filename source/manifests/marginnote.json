@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "marginnote",
+  "name": "MarginNote",
+  "version": "5.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dist.marginnote.cn/MarginNote5.0.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MarginNote 5.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MarginNote 5.app"
+      },
+      "sha256": "582ce0ca83d46e9ba814cd0548052ccc0e75110b45fea4a64f196cc425c35222"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "marginnote",
+    "url": "https://formulae.brew.sh/api/cask/marginnote.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "E-reader",
+  "homepage": "https://www.marginnote.com/",
+  "os": {
+    "min": "14"
+  }
+}

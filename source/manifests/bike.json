@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "bike",
+  "name": "Bike",
+  "version": "1.22.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.hogbaysoftware.com/bike/releases/196.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Bike.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Bike.app"
+      },
+      "sha256": "59222704a85850ddd58d16994f87ec5f8d7cb687a20b50014306f8f328b3e609"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bike",
+    "url": "https://formulae.brew.sh/api/cask/bike.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Record and process your ideas",
+  "homepage": "https://www.hogbaysoftware.com/bike/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 196"
+}

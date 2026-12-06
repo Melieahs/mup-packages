@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "vibe-island",
+  "name": "Vibe Island",
+  "version": "1.0.57",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.vibeisland.app/VibeIsland-1.0.57.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Vibe Island.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Vibe Island.app"
+      },
+      "sha256": "6a9d3be3b56b23c47fb3a817b93dc5672995274c04c76533f10bb62e2125dcc7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vibe-island",
+    "url": "https://formulae.brew.sh/api/cask/vibe-island.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Dynamic island AI agent utility",
+  "homepage": "https://vibeisland.app/",
+  "os": {
+    "min": "14"
+  }
+}

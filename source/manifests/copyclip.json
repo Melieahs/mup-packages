@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "copyclip",
+  "name": "CopyClip",
+  "version": "3.994.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://fiplab.com/updates/copyclip2/CopyClip-2-3.994.6.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CopyClip 2.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CopyClip 2.app"
+      },
+      "sha256": "213ca52fe8251d412bd18737da00a4fec9b3502a1eb58759b6053692dcfe466f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "copyclip",
+    "url": "https://formulae.brew.sh/api/cask/copyclip.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Clipboard manager",
+  "homepage": "https://fiplab.com/apps/copyclip-for-mac",
+  "os": {
+    "min": "12"
+  }
+}

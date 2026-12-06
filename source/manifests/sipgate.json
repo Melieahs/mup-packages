@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sipgate",
+  "name": "sipgate",
+  "version": "2.46.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://s3-eu-central-1.amazonaws.com/desktop.download.sipgate.com/sipgate-2.46.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "sipgate.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "sipgate.app"
+      },
+      "sha256": "252f5447260f08d14a17f14e4e8e468d33bc515086fa8b5d828f930f2b03ed99"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sipgate",
+    "url": "https://formulae.brew.sh/api/cask/sipgate.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Softphone for making telephone calls over the internet",
+  "homepage": "https://www.sipgate.de/app",
+  "os": {
+    "min": "13"
+  }
+}

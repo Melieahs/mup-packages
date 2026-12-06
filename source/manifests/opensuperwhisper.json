@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "opensuperwhisper",
+  "name": "OpenSuperWhisper",
+  "version": "0.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/starmel/OpenSuperWhisper/releases/download/0.1.0/OpenSuperWhisper.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OpenSuperWhisper.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenSuperWhisper.app"
+      },
+      "sha256": "af5ca5142c22e5bed3ba7d2642223c0a481e49935f5a5a6cf1bc766c7ecd9d69"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "opensuperwhisper",
+    "url": "https://formulae.brew.sh/api/cask/opensuperwhisper.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Whisper dictation/transcription app",
+  "homepage": "https://github.com/starmel/OpenSuperWhisper",
+  "os": {
+    "min": "14"
+  }
+}

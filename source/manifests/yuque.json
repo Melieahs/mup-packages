@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "yuque",
+  "name": "Yuque",
+  "version": "4.2.1.1333",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://app.nlark.com/yuque-desktop/4.2.1.1333/BJ573111a41a6d47e0a380a8cac832ae49/Yuque-4.2.1.1333.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "语雀.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "语雀.app"
+      },
+      "sha256": "671d849c158cd3e893d52d992b6cc855f3bd25f43caa73e776723c694c23a7b1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yuque",
+    "url": "https://formulae.brew.sh/api/cask/yuque.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Cloud knowledge base",
+  "homepage": "https://www.yuque.com/",
+  "notes": "build: BJ573111a41a6d47e0a380a8cac832ae49; aliases: 语雀"
+}

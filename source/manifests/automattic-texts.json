@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "automattic-texts",
+  "name": "Texts.com",
+  "version": "0.84.17",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://texts-binaries.texts.com/builds/Texts-macOS-x64-v0.84.17-a57e9370cb.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Texts.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Texts.app"
+      },
+      "sha256": "dc16d52a430ad1f5f88900af6891f583c328674b8229c04a83aae1dab60f0c1d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "automattic-texts",
+    "url": "https://formulae.brew.sh/api/cask/automattic-texts.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "DM Manager",
+  "homepage": "https://texts.com/",
+  "notes": "build: a57e9370cb"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "monokle",
+  "name": "Monokle",
+  "version": "2.4.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/kubeshop/monokle/releases/download/v2.4.8/Monokle-mac-2.4.8-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Monokle.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Monokle.app"
+      },
+      "sha256": "43e45f9d67ffec7bcfc4c23ad1adaef6ef81fe4a8d1b95837d18b0ef39b9df84"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "monokle",
+    "url": "https://formulae.brew.sh/api/cask/monokle.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "IDE dedicated to high-quality Kubernetes YAML configurations",
+  "homepage": "https://github.com/kubeshop/monokle"
+}

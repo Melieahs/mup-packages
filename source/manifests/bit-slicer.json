@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "bit-slicer",
+  "name": "Bit Slicer",
+  "version": "1.9.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/zorgiepoo/Bit-Slicer/releases/download/1.9.2/Bit.Slicer.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Bit Slicer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Bit Slicer.app"
+      },
+      "sha256": "7bb4b491a48e9cd7fd171e5a5a4ff31fdb040d220ab698427321bac57aa84fce"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bit-slicer",
+    "url": "https://formulae.brew.sh/api/cask/bit-slicer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Universal game trainer",
+  "homepage": "https://github.com/zorgiepoo/bit-slicer/"
+}

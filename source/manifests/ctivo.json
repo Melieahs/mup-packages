@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ctivo",
+  "name": "cTiVo",
+  "version": "3.6.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/mackworth/cTiVo/releases/download/3.6.5/cTiVo-3.6.5.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "cTiVo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "cTiVo.app"
+      },
+      "sha256": "4c9ff3ace390bd4afc4f988fd2830435d9afa0ae2a052a12771fe61789bd309f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ctivo",
+    "url": "https://formulae.brew.sh/api/cask/ctivo.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Download and convert Tivo shows",
+  "homepage": "https://github.com/mackworth/cTiVo"
+}

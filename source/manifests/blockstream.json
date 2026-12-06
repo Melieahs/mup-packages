@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "blockstream",
+  "name": "Blockstream Green",
+  "version": "3.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Blockstream/green_qt/releases/download/release_3.7.0/Blockstream-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Blockstream.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Blockstream.app"
+      },
+      "sha256": "e863e8a61207e81ab9beb7df6f8822f57775662963062d1a0339419c1b7913cb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "blockstream",
+    "url": "https://formulae.brew.sh/api/cask/blockstream.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Multi-platform Bitcoin and Liquid wallet",
+  "homepage": "https://blockstream.com/green/",
+  "os": {
+    "min": "14"
+  }
+}

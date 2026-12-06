@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "clementine",
+  "name": "Clementine",
+  "version": "1.4.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/clementine-player/Clementine/releases/download/1.4.8/clementine-1.4.8.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Clementine.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Clementine.app"
+      },
+      "sha256": "4bb2d6e60004dd6a28ea6a460927ce78b355702b395a06fe6187f7b6d8e78813"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "clementine",
+    "url": "https://formulae.brew.sh/api/cask/clementine.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Music player and library organiser",
+  "homepage": "https://www.clementine-player.org/",
+  "os": {
+    "min": "15"
+  }
+}

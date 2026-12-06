@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "pimosa",
+  "name": "Pimosa",
+  "version": "2.0.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://pub-e98ac9d8ff7347b29207e39fd6b3cb89.r2.dev/Pimosa.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Pimosa.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pimosa.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pimosa",
+    "url": "https://formulae.brew.sh/api/cask/pimosa.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Photo, video, music and PDF editing tools",
+  "homepage": "https://pimosa.app/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

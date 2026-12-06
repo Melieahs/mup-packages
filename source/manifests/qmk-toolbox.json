@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "qmk-toolbox",
+  "name": "QMK Toolbox",
+  "version": "0.3.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/qmk/qmk_toolbox/releases/download/0.3.4/QMK.Toolbox.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "QMK Toolbox.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "QMK Toolbox.app"
+      },
+      "sha256": "0a051496d914d588a756ee4be2ee8aa03dc9d5d328733012e6f06fea4f425d08"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qmk-toolbox",
+    "url": "https://formulae.brew.sh/api/cask/qmk-toolbox.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Toolbox companion for QMK Firmware",
+  "homepage": "https://qmk.fm/",
+  "os": {
+    "min": "12"
+  }
+}

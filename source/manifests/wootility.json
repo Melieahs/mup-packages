@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "wootility",
+  "name": "Wootility",
+  "version": "5.4.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://wootility-updates.ams3.cdn.digitaloceanspaces.com/wootility-mac/Wootility-5.4.3.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Wootility.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Wootility.app"
+      },
+      "sha256": "cbf2df4386c92b583737e998e660c989ebd20fa064deff5de7a942030cbfd3d8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wootility",
+    "url": "https://formulae.brew.sh/api/cask/wootility.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Configuration software for Wooting keyboards",
+  "homepage": "https://wooting.io/wootility",
+  "os": {
+    "min": "13"
+  }
+}

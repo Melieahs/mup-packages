@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "airparrot",
+  "name": "AirParrot",
+  "version": "3.1.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.airsquirrels.com/AirParrot3/Mac/AirParrot-3.1.10.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AirParrot 3.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AirParrot 3.app"
+      },
+      "sha256": "0422517b786f7666f145762fa2cb16a51f104594eb4b2fae13578b265cde5523"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "airparrot",
+    "url": "https://formulae.brew.sh/api/cask/airparrot.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tool to wirelessly mirror the screen or stream media files",
+  "homepage": "https://www.airsquirrels.com/airparrot/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "airparrot requires a kernel extension to work.\nIf the installation fails, retry after you enable it in:\n  System Settings → Privacy & Security\n\nFor more information, refer to vendor documentation or this Apple Technical Note:\n  https://developer.apple.com/library/content/technotes/tn2459/_index.html"
+}

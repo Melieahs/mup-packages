@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "visualdiffer",
+  "name": "VisualDiffer",
+  "version": "2.2.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/visualdiffer/visualdiffer/releases/download/v2.2.3/VisualDiffer-2.2.3.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VisualDiffer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VisualDiffer.app"
+      },
+      "sha256": "a7fbd0d59b4c46b58e21b2b6a20c44a966dc6ca9fa4118855331cc2664dad86a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "visualdiffer",
+    "url": "https://formulae.brew.sh/api/cask/visualdiffer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Visually compare folders and files",
+  "homepage": "https://visualdiffer.com/",
+  "os": {
+    "min": "13"
+  }
+}

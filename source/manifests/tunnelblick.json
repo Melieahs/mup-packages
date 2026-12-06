@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "tunnelblick",
+  "name": "Tunnelblick",
+  "version": "10.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://tunnelblick.net/iprelease/Tunnelblick_10.0.3_build_6610.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Tunnelblick.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tunnelblick.app"
+      },
+      "sha256": "8bb0f38b44c69a6c0ab4a3959d6091e5d3682af4019e99c4b79233fdc4ea7cdc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tunnelblick",
+    "url": "https://formulae.brew.sh/api/cask/tunnelblick.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:uninstall_preflight_steps",
+      "reason": "P0 不执行卸载前步骤"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: tunnelblick@beta"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Free and open-source OpenVPN client",
+  "homepage": "https://www.tunnelblick.net/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 6610; For security reasons, tunnelblick must be installed to /Applications,\nand will request to be moved at launch."
+}

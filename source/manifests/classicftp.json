@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "classicftp",
+  "name": "ClassicFTP",
+  "version": "5.00",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.nchsoftware.com/classic/classicmaci.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ClassicFTP.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ClassicFTP.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "classicftp",
+    "url": "https://formulae.brew.sh/api/cask/classicftp.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "FTP File Transfer Software",
+  "homepage": "https://www.nchsoftware.com/classic/index.html",
+  "notes": "未校验（上游 no_check）"
+}

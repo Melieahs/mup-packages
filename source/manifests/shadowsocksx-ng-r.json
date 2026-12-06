@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "shadowsocksx-ng-r",
+  "name": "ShadowsocksX-NG-R",
+  "version": "1.4.4-r8-resigning",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/qinyuhang/ShadowsocksX-NG-R/releases/download/1.4.4-r8-resigning/ShadowsocksX-NG-R8.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ShadowsocksX-NG-R8.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ShadowsocksX-NG-R8.app"
+      },
+      "sha256": "9353980f35f78a9d16951f28d036f5647a2f5a5c1a79f6480cc4b2852bc77e57"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "shadowsocksx-ng-r",
+    "url": "https://formulae.brew.sh/api/cask/shadowsocksx-ng-r.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:postflight_steps",
+      "reason": "P0 不执行安装后步骤"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: shadowsocksx"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Next Generation of ShadowsocksX",
+  "homepage": "https://github.com/qinyuhang/ShadowsocksX-NG-R/"
+}

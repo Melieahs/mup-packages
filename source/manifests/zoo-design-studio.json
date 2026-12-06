@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "zoo-design-studio",
+  "name": "Zoo Design Studio",
+  "version": "1.0.18",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dl.zoo.dev/releases/modeling-app/Zoo%20Design%20Studio-1.0.18-x64-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Zoo Design Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Zoo Design Studio.app"
+      },
+      "sha256": "fc971e0194045006bdc1ecfe253351a61f3cf62ccbdf13159f9ff65f78a1cbe0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zoo-design-studio",
+    "url": "https://formulae.brew.sh/api/cask/zoo-design-studio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Professional CAD platform enhanced with ML through Text-to-CAD",
+  "homepage": "https://zoo.dev/design-studio"
+}

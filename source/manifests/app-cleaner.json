@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "app-cleaner",
+  "name": "Nektony App Cleaner & Uninstaller",
+  "version": "10.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.nektony.com/download/app-cleaner-uninstaller/app-cleaner-uninstaller.dmg?build=2442",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "App Cleaner 10.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "App Cleaner 10.app"
+      },
+      "sha256": "aa7184e4b25bc02402da816a7deace2b76aa6c19e1501dee798b3ce2482df4e7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "app-cleaner",
+    "url": "https://formulae.brew.sh/api/cask/app-cleaner.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Uninstaller and cleaning assistant",
+  "homepage": "https://nektony.com/mac-app-cleaner",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 2442"
+}

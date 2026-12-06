@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "excalidrawz",
+  "name": "ExcalidrawZ",
+  "version": "3.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/chocoford/ExcalidrawZ/releases/download/v3.0.1/ExcalidrawZ.3.0.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ExcalidrawZ.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ExcalidrawZ.app"
+      },
+      "sha256": "15d40d27cc0f7e354de3079afb9c07010e43ca2168b22d4f0452d73b0865b075"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "excalidrawz",
+    "url": "https://formulae.brew.sh/api/cask/excalidrawz.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Excalidraw client",
+  "homepage": "https://excalidrawz.chocoford.com/",
+  "os": {
+    "min": "14"
+  }
+}

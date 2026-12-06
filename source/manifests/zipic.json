@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "zipic",
+  "name": "Zipic",
+  "version": "1.10.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://releases.5km.tech/zipic/Zipic%201.10.11.dmg?r=2",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Zipic.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Zipic.app"
+      },
+      "sha256": "6e2df6df73c76eb009ebf2863b8d2782bab0b973896a995ffcea494686e7da20"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zipic",
+    "url": "https://formulae.brew.sh/api/cask/zipic.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Image compression tool",
+  "homepage": "https://zipic.app/",
+  "os": {
+    "min": "13"
+  }
+}

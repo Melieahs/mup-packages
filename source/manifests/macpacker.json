@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "macpacker",
+  "name": "MacPacker",
+  "version": "1.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/sarensw/MacPacker/releases/download/v1.3.1/MacPacker_v1.3.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MacPacker.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MacPacker.app"
+      },
+      "sha256": "fddaec2994ad913394c6f2490d5c02cfd133f9b3af0602d4adc5250904f7efca"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macpacker",
+    "url": "https://formulae.brew.sh/api/cask/macpacker.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Archive manager",
+  "homepage": "https://macpacker.app/",
+  "os": {
+    "min": "14"
+  }
+}

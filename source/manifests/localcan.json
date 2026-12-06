@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "localcan",
+  "name": "LocalCan",
+  "version": "3.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://assets.localcan.com/download/LocalCan-3.4.0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "LocalCan.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LocalCan.app"
+      },
+      "sha256": "128f82df539c56a6ac99e5e049d0acad690bfe1ad64110325909d318b2ac25ac"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "localcan",
+    "url": "https://formulae.brew.sh/api/cask/localcan.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Develop apps with Public URLs and .local domains",
+  "homepage": "https://www.localcan.com/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "archipelago",
+  "name": "Archipelago",
+  "version": "6.0.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/npezza93/archipelago/releases/download/v6.0.8/Archipelago.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Archipelago.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Archipelago.app"
+      },
+      "sha256": "58e394886db7e5a32feeb48d7b78951ee230689bf79279e67f79c881df42bb1f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "archipelago",
+    "url": "https://formulae.brew.sh/api/cask/archipelago.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Terminal emulator built on web technology",
+  "homepage": "https://github.com/npezza93/archipelago",
+  "os": {
+    "min": "15"
+  }
+}

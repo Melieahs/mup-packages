@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "raindropio",
+  "name": "Raindrop.io",
+  "version": "5.8.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/raindropio/desktop/releases/download/v5.8.7/Raindrop-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Raindrop.io.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Raindrop.io.app"
+      },
+      "sha256": "809f6dc8e47b89c2a38c008e51b95263c54759f94fc2148c93f03c2376fa1e2c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "raindropio",
+    "url": "https://formulae.brew.sh/api/cask/raindropio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "All-in-one bookmark manager",
+  "homepage": "https://raindrop.io/",
+  "os": {
+    "min": "12"
+  }
+}

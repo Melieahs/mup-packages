@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "app-tamer",
+  "name": "AppTamer",
+  "version": "2.8.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.stclairsoft.com/download/AppTamer-2.8.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "App Tamer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "App Tamer.app"
+      },
+      "sha256": "1f371c349fd30af106469a3ce21fc09070fc740725a1096bce9533bda10a1424"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "app-tamer",
+    "url": "https://formulae.brew.sh/api/cask/app-tamer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "CPU management application",
+  "homepage": "https://www.stclairsoft.com/AppTamer/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "qr-journal",
+  "name": "QR Journal",
+  "version": "3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.joshjacob.com/mac-development/QRJournal3.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "QR Journal.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "QR Journal.app"
+      },
+      "sha256": "f4b0692cee9eedc2b06688f0210be0126865bcd90f538b0fd695fc8bf647dd3b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qr-journal",
+    "url": "https://formulae.brew.sh/api/cask/qr-journal.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Allows users with an iSight (or compatible) camera to read QR codes",
+  "homepage": "https://www.joshjacob.com/mac-development/qrjournal.php"
+}

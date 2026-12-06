@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "gyroflow",
+  "name": "Gyroflow",
+  "version": "1.7.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/gyroflow/gyroflow/releases/download/v1.7.1/Gyroflow-mac-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Gyroflow.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Gyroflow.app"
+      },
+      "sha256": "2e2f3337c6fdda5db34d0f548c77542930fed8b0e1691723684078b62c46b406"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gyroflow",
+    "url": "https://formulae.brew.sh/api/cask/gyroflow.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Video stabilization using gyroscope data",
+  "homepage": "https://gyroflow.xyz/"
+}

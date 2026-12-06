@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "zoho-workdrive",
+  "name": "Zoho WorkDrive",
+  "version": "2.7.48",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://files-accl.zohopublic.com/public/wdbin/download/46f971e4fc4a32b68ad5d7dade38a7d2",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Zoho WorkDrive.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Zoho WorkDrive.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zoho-workdrive",
+    "url": "https://formulae.brew.sh/api/cask/zoho-workdrive.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Client for the Zoho cloud storage service",
+  "homepage": "https://www.zoho.com/workdrive/desktop-sync.html",
+  "notes": "未校验（上游 no_check）"
+}

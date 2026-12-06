@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "gitfox",
+  "name": "Gitfox",
+  "version": "5.4.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://update.gitfox.app/builds/retail/12624/Gitfox.12624.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Gitfox.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Gitfox.app"
+      },
+      "sha256": "c432e4da688e24913a202ab819fbce23944e9f3ce14a38f4fa575de5dfc31d74"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gitfox",
+    "url": "https://formulae.brew.sh/api/cask/gitfox.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Git client",
+  "homepage": "https://www.gitfox.app/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "build: 12624"
+}

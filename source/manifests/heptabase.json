@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "heptabase",
+  "name": "Hepta",
+  "version": "1.119.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/heptameta/project-meta/releases/download/v1.119.1/Heptabase-1.119.1-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Heptabase.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Heptabase.app"
+      },
+      "sha256": "a1c16737e23d8bd025991b2b3f369f7d6475064648d60b8b24539d0bb34b5316"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "heptabase",
+    "url": "https://formulae.brew.sh/api/cask/heptabase.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Note-taking tool for visual learning",
+  "homepage": "https://heptabase.com/"
+}

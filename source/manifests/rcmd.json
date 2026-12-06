@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "rcmd",
+  "name": "rcmd",
+  "version": "3.8.14",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://files.lowtechguys.com/releases/rcmd-3.8.14.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "rcmd.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "rcmd.app"
+      },
+      "sha256": "99dfb124a97c007c579f52549820a03eab8dc7e5af962ba21952e13eed6f939e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rcmd",
+    "url": "https://formulae.brew.sh/api/cask/rcmd.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "App switcher driven by the Right Command key",
+  "homepage": "https://lowtechguys.com/rcmd/",
+  "os": {
+    "min": "13"
+  }
+}

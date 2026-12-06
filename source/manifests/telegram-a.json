@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "telegram-a",
+  "name": "Telegram A",
+  "version": "10.9.51",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Ajaxy/telegram-tt/releases/download/v10.9.51/Telegram-A-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Telegram A.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Telegram A.app"
+      },
+      "sha256": "92f3d64df020309878d23d65c393ddb64c4cb2bbc5902974fea57348b57a31ee"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "telegram-a",
+    "url": "https://formulae.brew.sh/api/cask/telegram-a.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Web client for Telegram messenger",
+  "homepage": "https://web.telegram.org/a/get"
+}

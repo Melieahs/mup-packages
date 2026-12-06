@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "updatest",
+  "name": "Updatest",
+  "version": "3.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://updatest.app/download/Updatest-3.1.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Updatest.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Updatest.app"
+      },
+      "sha256": "e20d2e890d52eaded74c9b5d7bfede5ba66e3e948bb6e20bdf82239330b9355a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "updatest",
+    "url": "https://formulae.brew.sh/api/cask/updatest.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Utility that shows the latest app updates",
+  "homepage": "https://updatest.app/",
+  "os": {
+    "min": "15"
+  }
+}

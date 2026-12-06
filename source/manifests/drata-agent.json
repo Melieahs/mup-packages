@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "drata-agent",
+  "name": "Drata Agent",
+  "version": "3.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/drata/agent-releases/releases/download/3.9.0/Drata-Agent-mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Drata Agent.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Drata Agent.app"
+      },
+      "sha256": "1a312c713b2b6bdd94638121345db14c339089a686b208e684b2f5a3d3d2edf8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "drata-agent",
+    "url": "https://formulae.brew.sh/api/cask/drata-agent.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Security audit software",
+  "homepage": "https://drata.com/",
+  "os": {
+    "min": "12"
+  }
+}

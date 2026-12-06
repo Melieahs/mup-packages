@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "obscura-vpn",
+  "name": "Obscura VPN",
+  "version": "1.185",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://pkgs.obscura.net/macos/obscura-1.185.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Obscura VPN.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Obscura VPN.app"
+      },
+      "sha256": "7976b5fd4d7536598d1a8931de78b09df11d7ac01348ffd34f559d3846a5fa4b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "obscura-vpn",
+    "url": "https://formulae.brew.sh/api/cask/obscura-vpn.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "VPN client",
+  "homepage": "https://obscura.net/",
+  "os": {
+    "min": "13"
+  }
+}

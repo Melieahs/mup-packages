@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "qdirstat",
+  "name": "QDirStat",
+  "version": "2.0-macos.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/jesusha123/qdirstat-macos/releases/download/2.0-macos.3/QDirStat.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "QDirStat.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "QDirStat.app"
+      },
+      "sha256": "83dc0544d3a4df5a1c9de3084c6eb8cec23bf6151657e42d6c567c9ea1b9673a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qdirstat",
+    "url": "https://formulae.brew.sh/api/cask/qdirstat.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Disk utilisation visualiser",
+  "homepage": "https://github.com/jesusha123/qdirstat-macos/",
+  "os": {
+    "min": "13"
+  }
+}

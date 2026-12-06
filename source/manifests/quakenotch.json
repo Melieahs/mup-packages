@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "quakenotch",
+  "name": "QuakeNotch",
+  "version": "4.1.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/rohanrhu/QuakeNotch/releases/download/v4.1.3/QuakeNotch.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "QuakeNotch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "QuakeNotch.app"
+      },
+      "sha256": "0781ceac0e39e9c0ea1947b62bdf4d63b1600e835b9310ea8d661b9fb7b62151"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "quakenotch",
+    "url": "https://formulae.brew.sh/api/cask/quakenotch.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "MacBook Notch utility",
+  "homepage": "https://quakenotch.com/",
+  "os": {
+    "min": "14"
+  }
+}

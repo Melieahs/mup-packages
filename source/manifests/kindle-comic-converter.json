@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "kindle-comic-converter",
+  "name": "Kindle Comic Converter",
+  "version": "13.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ciromattia/kcc/releases/download/v13.0.4/kcc_macos_i386_13.0.4.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Kindle Comic Converter.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Kindle Comic Converter.app"
+      },
+      "sha256": "96e8866a637ec88414f146e7aafe8770385466a54be6ed6002a03b55a249e7de"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kindle-comic-converter",
+    "url": "https://formulae.brew.sh/api/cask/kindle-comic-converter.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Comic and manga converter for ebook readers",
+  "homepage": "https://github.com/ciromattia/kcc",
+  "notes": "aliases: KCC"
+}

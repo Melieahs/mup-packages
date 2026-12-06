@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "connectmenow",
+  "name": "ConnectMeNow",
+  "version": "4.0.18",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.tweaking4all.com/downloads/network/ConnectMeNow4-v4.0.18-macOS-x86-64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "ConnectMeNow4.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ConnectMeNow4.app"
+      },
+      "sha256": "ed566ca22643d7d4bd2e2f22488a41b99ae3eb3f71e5bf8af97c4b959da901c1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "connectmenow",
+    "url": "https://formulae.brew.sh/api/cask/connectmenow.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Mount network shares quick and easy",
+  "homepage": "https://www.tweaking4all.com/os-tips-and-tricks/macosx-tips-and-tricks/connectmenow-v4/"
+}

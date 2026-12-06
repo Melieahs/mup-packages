@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "swiftformat-for-xcode",
+  "name": "SwiftFormat for Xcode",
+  "version": "0.64.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/nicklockwood/SwiftFormat/releases/download/0.64.7/SwiftFormat.for.Xcode.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SwiftFormat for Xcode.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SwiftFormat for Xcode.app"
+      },
+      "sha256": "448ceafb4f3fffcc180bb93fef7e447b2b559c63141388090caa71350ba95e31"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "swiftformat-for-xcode",
+    "url": "https://formulae.brew.sh/api/cask/swiftformat-for-xcode.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Xcode Extension for reformatting Swift code",
+  "homepage": "https://github.com/nicklockwood/SwiftFormat"
+}

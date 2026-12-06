@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "gnucash",
+  "name": "GnuCash",
+  "version": "5.17-1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Gnucash/gnucash/releases/download/5.17/Gnucash-Intel-5.17-1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Gnucash.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Gnucash.app"
+      },
+      "sha256": "56f13c494bca3cd38f7bc1974158d08ddb12e03e877a1cc1fd11a9bbb4ba8c1b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gnucash",
+    "url": "https://formulae.brew.sh/api/cask/gnucash.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Double-entry accounting program",
+  "homepage": "https://www.gnucash.org/"
+}

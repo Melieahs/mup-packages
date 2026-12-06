@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "orion",
+  "name": "Orion Browser",
+  "version": "1.1.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.kagi.com/updates/15_0/153.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Orion.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Orion.app"
+      },
+      "sha256": "3f72aab840752c6d85b4614e5e538f1393c31e686c275dc253dc7c4c20af8f11"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "orion",
+    "url": "https://formulae.brew.sh/api/cask/orion.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "WebKit based web browser",
+  "homepage": "https://browser.kagi.com/",
+  "notes": "build: 153"
+}

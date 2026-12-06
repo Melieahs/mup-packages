@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ubar",
+  "name": "uBar",
+  "version": "5.0.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://data.brawersoftware.com/downloads/ubar/ubar505.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "uBar.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "uBar.app"
+      },
+      "sha256": "731366b80f9d33ea933f54b1964a4a7a39a6de95d0a6319ac129f003152d9e96"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ubar",
+    "url": "https://formulae.brew.sh/api/cask/ubar.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Dock replacement and taskbar",
+  "homepage": "https://ubarapp.com/",
+  "os": {
+    "min": "26"
+  }
+}

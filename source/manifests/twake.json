@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "twake",
+  "name": "Twake Desktop",
+  "version": "5.6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/cozy-labs/cozy-desktop/releases/download/v5.6.0/Twake-Desktop-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Twake Desktop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Twake Desktop.app"
+      },
+      "sha256": "f918fa2ce08b5e64db2b29189756bb928b4c46ae4c9d65ec439f7e3610fdd842"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "twake",
+    "url": "https://formulae.brew.sh/api/cask/twake.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "File synchronisation for Twake Workplace",
+  "homepage": "https://twake.app/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "blankie",
+  "name": "Blankie",
+  "version": "2.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/codybrom/blankie/releases/download/v2.1.0/Blankie.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Blankie.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Blankie.app"
+      },
+      "sha256": "6b7747e01531196dc229c91508e5eaf60a6babf4178cd91f996ee5a3273b2b49"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "blankie",
+    "url": "https://formulae.brew.sh/api/cask/blankie.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Ambient sound mixer for creating custom soundscapes",
+  "homepage": "https://blankie.rest/",
+  "os": {
+    "min": "26"
+  }
+}

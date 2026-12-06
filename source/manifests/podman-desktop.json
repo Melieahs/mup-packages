@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "podman-desktop",
+  "name": "Podman Desktop",
+  "version": "1.31.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/containers/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Podman Desktop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Podman Desktop.app"
+      },
+      "sha256": "4f5f4bfd55d187de364b6b5691d3069fa3de62e230bf1dc9d618388fef8e9e47"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "podman-desktop",
+    "url": "https://formulae.brew.sh/api/cask/podman-desktop.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Browse, manage, inspect containers and images",
+  "homepage": "https://podman-desktop.io/",
+  "os": {
+    "min": "13"
+  }
+}

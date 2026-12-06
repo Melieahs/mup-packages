@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "tex-live-utility",
+  "name": "TeX Live Utility",
+  "version": "1.58",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/amaxwell/tlutility/releases/download/1.58/TeX.Live.Utility.app-1.58.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TeX Live Utility.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TeX Live Utility.app"
+      },
+      "sha256": "ddc70b940298ffcb919ce6f2c1467c5b17d2f54de62f143535441f93dd5a6e35"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tex-live-utility",
+    "url": "https://formulae.brew.sh/api/cask/tex-live-utility.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Graphical user interface for TeX Live Manager",
+  "homepage": "https://github.com/amaxwell/tlutility"
+}

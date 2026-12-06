@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "quitter",
+  "name": "Quitter",
+  "version": "1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://marco.org/appcasts/Quitter.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Quitter.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Quitter.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "quitter",
+    "url": "https://formulae.brew.sh/api/cask/quitter.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Automatically hides or quits apps after periods of inactivity",
+  "homepage": "https://marco.org/apps#quitter",
+  "notes": "未校验（上游 no_check）"
+}

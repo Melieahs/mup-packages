@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "colamd",
+  "name": "ColaMD",
+  "version": "2.8.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/marswaveai/ColaMD/releases/download/v2.8.3/ColaMD-2.8.3-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "ColaMD.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ColaMD.app"
+      },
+      "sha256": "17fd35a55ba62a9f5277e58414724ba520638a2d918960175419f34b5e35b045"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "colamd",
+    "url": "https://formulae.brew.sh/api/cask/colamd.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Markdown editor",
+  "homepage": "https://colamd.com/",
+  "os": {
+    "min": "13"
+  }
+}

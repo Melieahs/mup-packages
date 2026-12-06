@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "eufymake-studio",
+  "name": "eufyMake Studio",
+  "version": "1.5.26.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/eufymake/eufyMake-PrusaSlicer-Release/releases/download/v1.5.26/eufyMake_Studio_V1.5.26.2_E1.8.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "eufyMake Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "eufyMake Studio.app"
+      },
+      "sha256": "beaa5760814cc7dc09818efebfbbb7c13113b5128a7db33afcd04fbc2c7c9b2d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "eufymake-studio",
+    "url": "https://formulae.brew.sh/api/cask/eufymake-studio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Slicer for eufyMake 3D printers",
+  "homepage": "https://www.eufymake.com/eufymake-studio",
+  "notes": "build: 1.8.0"
+}

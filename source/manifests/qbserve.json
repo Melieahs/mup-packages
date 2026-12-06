@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "qbserve",
+  "name": "Qbserve",
+  "version": "1.91",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://qotoqot.com/qbserve/app/Qbserve-1.91.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Qbserve.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Qbserve.app"
+      },
+      "sha256": "1e9536d366497f5014aba15e2f3b9fc11b6ab52038a64a4854baa586e1f32a78"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qbserve",
+    "url": "https://formulae.brew.sh/api/cask/qbserve.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Automatic time tracker",
+  "homepage": "https://qotoqot.com/qbserve/"
+}

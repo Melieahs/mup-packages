@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "swift-publisher",
+  "name": "Swift Publisher",
+  "version": "5.7.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://belightsoft.s3.amazonaws.com/SwiftPublisher.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Swift Publisher 5.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Swift Publisher 5.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "swift-publisher",
+    "url": "https://formulae.brew.sh/api/cask/swift-publisher.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Page layout and desktop publishing application",
+  "homepage": "https://www.swiftpublisher.com/",
+  "notes": "未校验（上游 no_check）"
+}

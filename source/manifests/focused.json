@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "focused",
+  "name": "Focused",
+  "version": "3.7.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dl.devant.io/v1/ffbdbfd0-ecfc-11e9-9897-1b1ad6ec37c4/1880/Focused.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Focused.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Focused.app"
+      },
+      "sha256": "8a78f2fd01ddf9fc17ae6ac42dcb6eb42a00945a9e96d31473d5c6e1d8a62c5f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "focused",
+    "url": "https://formulae.brew.sh/api/cask/focused.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Markdown writing app",
+  "homepage": "https://www.71squared.com/focused",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 1880"
+}

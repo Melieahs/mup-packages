@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "annotate",
+  "name": "Annotate",
+  "version": "1.8.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/epilande/Annotate/releases/download/v1.8.0/Annotate-1.8.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Annotate.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Annotate.app"
+      },
+      "sha256": "0c04c0f66a3c03cdff386ebc19f8c1009836352cc2ffab9e06b7b93965b054b3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "annotate",
+    "url": "https://formulae.brew.sh/api/cask/annotate.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Keyboard-driven screen annotation tool",
+  "homepage": "https://github.com/epilande/Annotate/",
+  "os": {
+    "min": "14"
+  }
+}

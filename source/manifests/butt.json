@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "butt",
+  "name": "Broadcast Using This Tool",
+  "version": "1.47.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://danielnoethen.de/butt/release/1.47.0/butt-1.47.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "butt.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "butt.app"
+      },
+      "sha256": "09523c292c84a9aa6394173440c64ea70c451c9f9d4bd813e15d870895583f7b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "butt",
+    "url": "https://formulae.brew.sh/api/cask/butt.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Shoutcast and Icecast streaming client",
+  "homepage": "https://danielnoethen.de/butt/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "swift-shift",
+  "name": "Swift Shift",
+  "version": "1.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/pablopunk/SwiftShift/releases/download/1.5.0/SwiftShift.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Swift Shift.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Swift Shift.app"
+      },
+      "sha256": "69fef40288963a3e75788298fe9cd0a42b5fee63b92a2b4412fa57f5d67beaee"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "swift-shift",
+    "url": "https://formulae.brew.sh/api/cask/swift-shift.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Window manager",
+  "homepage": "https://www.swiftshift.app/",
+  "os": {
+    "min": "13"
+  }
+}

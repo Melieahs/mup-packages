@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "texifier",
+  "name": "Texifier",
+  "version": "1.9.33",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.texifier.com/apps/osx/updates/Texifier_1_9_33__855__ddb6e02.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Texifier.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Texifier.app"
+      },
+      "sha256": "4361dacc275a5e4a786899ef3e3e63abf650d5ec2c4746303d6dfd14761b813e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "texifier",
+    "url": "https://formulae.brew.sh/api/cask/texifier.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "LaTeX editor",
+  "homepage": "https://www.texifier.com/mac",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 855,ddb6e02"
+}

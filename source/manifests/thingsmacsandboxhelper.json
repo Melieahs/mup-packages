@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "thingsmacsandboxhelper",
+  "name": "Things Helper",
+  "version": "3.48",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://static.culturedcode.com/things/thingssandboxhelper/3.48/ThingsHelper.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ThingsMacSandboxHelper.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ThingsMacSandboxHelper.app"
+      },
+      "sha256": "5a2c4bab5f050e5413e93b90b94e5a0ef736c391bdb52ae54b7e0bd514a9a15e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "thingsmacsandboxhelper",
+    "url": "https://formulae.brew.sh/api/cask/thingsmacsandboxhelper.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Helper application for Things",
+  "homepage": "https://culturedcode.com/things/help/things-sandboxing-helper-things3/"
+}

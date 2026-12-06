@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "headlamp",
+  "name": "Headlamp",
+  "version": "0.46.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/headlamp-k8s/headlamp/releases/download/v0.46.0/Headlamp-0.46.0-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Headlamp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Headlamp.app"
+      },
+      "sha256": "946c72185732295fefe48e52efdb210a029eaa3fc443813bc8cbbb81b05f87ac"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "headlamp",
+    "url": "https://formulae.brew.sh/api/cask/headlamp.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "UI for Kubernetes",
+  "homepage": "https://headlamp.dev/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "the-archive",
+  "name": "The Archive",
+  "version": "1.9.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dlyfuw95744jo.cloudfront.net/TheArchive-v1.9.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "The Archive.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "The Archive.app"
+      },
+      "sha256": "ff9149e3c68b017829fb95ee9f4cac816184464c4afa7826be0eca0107ae9c45"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "the-archive",
+    "url": "https://formulae.brew.sh/api/cask/the-archive.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Note Taking: Nimble, Calm, Plain.txt",
+  "homepage": "https://zettelkasten.de/the-archive/"
+}

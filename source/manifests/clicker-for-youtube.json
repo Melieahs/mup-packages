@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "clicker-for-youtube",
+  "name": "Clicker for YouTube",
+  "version": "1.22",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.dbklabs.com/clicker-for-youtube/appcast/Clicker%20for%20YouTube%201.22.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Clicker for YouTube.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Clicker for YouTube.app"
+      },
+      "sha256": "5ebdc7c2f4d9e25895512193ae89dedafb86625f30ca341871d053e595957dbf"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "clicker-for-youtube",
+    "url": "https://formulae.brew.sh/api/cask/clicker-for-youtube.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Standalone YouTube app",
+  "homepage": "https://www.dbklabs.com/clicker-for-youtube/"
+}

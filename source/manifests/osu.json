@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "osu",
+  "name": "osu!",
+  "version": "2026.1117.0-lazer",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/ppy/osu/releases/download/2026.1117.0-lazer/osu.app.Intel.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "osu!.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "osu!.app"
+      },
+      "sha256": "32c84a4d696c868d86c43c6b76fda64e646420e388fbf1d403e550a9ff792aad"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "osu",
+    "url": "https://formulae.brew.sh/api/cask/osu.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: osu@tachyon"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Rhythm game",
+  "homepage": "https://github.com/ppy/osu/"
+}

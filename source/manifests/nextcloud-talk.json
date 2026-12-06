@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "nextcloud-talk",
+  "name": "Nextcloud Talk Desktop",
+  "version": "2.3.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/nextcloud-releases/talk-desktop/releases/download/v2.3.5/Nextcloud.Talk-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Nextcloud Talk.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Nextcloud Talk.app"
+      },
+      "sha256": "5fc9cda53ed7d3a94cc1d9efe4ee11505a81c776be1bb4e34062e70781613aa3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nextcloud-talk",
+    "url": "https://formulae.brew.sh/api/cask/nextcloud-talk.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Official Nextcloud Talk Desktop client",
+  "homepage": "https://nextcloud.com/talk/",
+  "os": {
+    "min": "13"
+  }
+}

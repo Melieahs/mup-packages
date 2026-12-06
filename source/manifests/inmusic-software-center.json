@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "inmusic-software-center",
+  "name": "inMusic Software Center",
+  "version": "1.41.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.inmusicbrands.com/SI04/1411/inMusic%20Software%20Center-darwin-universal-1.41.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "inMusic Software Center.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "inMusic Software Center.app"
+      },
+      "sha256": "8a05e14028cd2fdb0a4e4ce669cd17544de42b25b7a662075a73beed0305b2fe"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "inmusic-software-center",
+    "url": "https://formulae.brew.sh/api/cask/inmusic-software-center.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Administration tool for inMusic brand creative software",
+  "homepage": "https://www.airmusictech.com/downloads/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 1411"
+}

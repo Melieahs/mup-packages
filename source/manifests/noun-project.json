@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "noun-project",
+  "name": "Noun Project",
+  "version": "2.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://nounproject.s3.amazonaws.com/mac/NounProject.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Noun Project.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Noun Project.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "noun-project",
+    "url": "https://formulae.brew.sh/api/cask/noun-project.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Icon manager",
+  "homepage": "https://thenounproject.com/",
+  "notes": "未校验（上游 no_check）"
+}

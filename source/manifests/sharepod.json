@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sharepod",
+  "name": "Sharepod",
+  "version": "4.3.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://assets.macroplant.com/download/32/Sharepod-4.3.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sharepod.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sharepod.app"
+      },
+      "sha256": "1e6799be8764fb6f57ff87fef79de86d0391d63d349f68999f02729a72529211"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sharepod",
+    "url": "https://formulae.brew.sh/api/cask/sharepod.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Transfer music from iOS to Macs or PC",
+  "homepage": "https://www.getsharepod.com/"
+}

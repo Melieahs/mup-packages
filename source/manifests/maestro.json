@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "maestro",
+  "name": "Maestro",
+  "version": "1.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/pedramamini/Maestro/releases/download/v1.0.4/Maestro-1.0.4-x64-mac.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Maestro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Maestro.app"
+      },
+      "sha256": "7e05ea695633ec9caa072777d73a4a8e3887008572f7d9869f3424c8fd81705e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "maestro",
+    "url": "https://formulae.brew.sh/api/cask/maestro.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "AI agent command center",
+  "homepage": "https://runmaestro.ai/",
+  "os": {
+    "min": "12"
+  }
+}

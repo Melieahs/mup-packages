@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "chronoid",
+  "name": "Chronoid",
+  "version": "1.0.109",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.chronoid.app/Chronoid-1.0.109.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Chronoid.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Chronoid.app"
+      },
+      "sha256": "688e46d3a396d56d4cedd83c33b8cdb7d9ca42bb822618fb01cb1eab552dd78d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "chronoid",
+    "url": "https://formulae.brew.sh/api/cask/chronoid.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Automatic time tracker and productivity insights app",
+  "homepage": "https://chronoid.app/",
+  "os": {
+    "min": "14"
+  }
+}

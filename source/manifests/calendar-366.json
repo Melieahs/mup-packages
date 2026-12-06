@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "calendar-366",
+  "name": "Calendar 366 II",
+  "version": "2.16.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://nspektor.com/downloads/Calendar366_v2.16.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Calendar 366 II.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Calendar 366 II.app"
+      },
+      "sha256": "864dbbbf02ed52b09791ea33dee5b7eed2cee68044886ada71910eadf46ae945"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "calendar-366",
+    "url": "https://formulae.brew.sh/api/cask/calendar-366.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Menu bar calendar for events and reminders",
+  "homepage": "https://nspektor.com/calendar366/mac"
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "tageditor",
+  "name": "Tag Editor",
+  "version": "2.0.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://amvidia.com/downloads/tag-editor-mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Tag Editor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tag Editor.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tageditor",
+    "url": "https://formulae.brew.sh/api/cask/tageditor.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [
+    {
+      "feature": "rename",
+      "reason": "P0 不支持安装时重命名"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Spreadsheet style tag editor for audio files",
+  "homepage": "https://amvidia.com/tag-editor",
+  "notes": "build: 1375; 未校验（上游 no_check）"
+}

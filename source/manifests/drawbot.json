@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "drawbot",
+  "name": "DrawBot",
+  "version": "3.132",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/typemytype/drawbot/releases/download/3.132/DrawBot.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DrawBot.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DrawBot.app"
+      },
+      "sha256": "e7e39a6b4d2345ed7e81d84914c7681bcc7ee9601a5f4d09e6f3dfce64d1903d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "drawbot",
+    "url": "https://formulae.brew.sh/api/cask/drawbot.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Write Python scripts to generate two-dimensional graphics",
+  "homepage": "https://www.drawbot.com/"
+}

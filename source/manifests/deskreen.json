@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "deskreen",
+  "name": "Deskreen",
+  "version": "3.2.16",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/pavlobu/deskreen/releases/download/v3.2.16/Deskreen-ce-3.2.16-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Deskreen CE.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Deskreen CE.app"
+      },
+      "sha256": "bc36361d6a8251e4bc8a93575de27d321708873ac4f8f6f34e990ddae39e9b43"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "deskreen",
+    "url": "https://formulae.brew.sh/api/cask/deskreen.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Turns any device with a web browser into a secondary screen",
+  "homepage": "https://deskreen.com/"
+}

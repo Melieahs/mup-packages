@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "coq-platform",
+  "name": "Coq Platform",
+  "version": "2023.11.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/rocq-prover/platform/releases/download/2023.11.0/coq-Platform-release-2023.11.0-version.8.18.2023.11-MacOS-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Coq-Platform~8.18~2023.11.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Coq-Platform~8.18~2023.11.app"
+      },
+      "sha256": "cf63fd3031e0593d76431918427591c384591bfabf8fe9dbd385f92c0f0a0065"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "coq-platform",
+    "url": "https://formulae.brew.sh/api/cask/coq-platform.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Formal proof management system",
+  "homepage": "https://rocq-prover.org/",
+  "notes": "build: 8.18.2023.11"
+}

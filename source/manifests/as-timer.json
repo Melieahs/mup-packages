@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "as-timer",
+  "name": "AS Timer",
+  "version": "6.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.alinofsoftware.ch/current/macos/astimer.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AS Timer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AS Timer.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "as-timer",
+    "url": "https://formulae.brew.sh/api/cask/as-timer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Timer app",
+  "homepage": "https://www.alinofsoftware.ch/apps/products-timer/index.html",
+  "notes": "未校验（上游 no_check）"
+}

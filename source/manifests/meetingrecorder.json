@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "meetingrecorder",
+  "name": "MeetingRecorder",
+  "version": "1.6.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://meetingsrecorder.com/downloads/MeetingRecorder-1.6.11.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MeetingRecorder.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MeetingRecorder.app"
+      },
+      "sha256": "ca23fd33975b28e1384de06467d5a0b3150b47ef5d9d6b87948f9de853ef1b88"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "meetingrecorder",
+    "url": "https://formulae.brew.sh/api/cask/meetingrecorder.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Recorder for meetings capturing mic and system audio",
+  "homepage": "https://meetingsrecorder.com/",
+  "os": {
+    "min": "15"
+  }
+}

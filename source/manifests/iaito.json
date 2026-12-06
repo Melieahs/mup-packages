@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "iaito",
+  "name": "iaito",
+  "version": "6.2.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/radareorg/iaito/releases/download/6.2.6/iaito_6.2.6_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "iaito.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "iaito.app"
+      },
+      "sha256": "c5f76ce9ac2427cf9d6249059119e1f0293de6a1ddbb8301b10f6d24e96c327f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "iaito",
+    "url": "https://formulae.brew.sh/api/cask/iaito.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "GUI for radare2",
+  "homepage": "https://www.radare.org/n/iaito.html",
+  "os": {
+    "min": "13"
+  }
+}

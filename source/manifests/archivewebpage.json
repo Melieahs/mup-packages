@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "archivewebpage",
+  "name": "ArchiveWeb.page",
+  "version": "0.17.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/webrecorder/archiveweb.page/releases/download/v0.17.3/ArchiveWeb.page-0.17.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ArchiveWeb.page.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ArchiveWeb.page.app"
+      },
+      "sha256": "e58d8b05dc58db6e2f3b1958b7768c33f5fa3702b91853a37e63534a272871cf"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "archivewebpage",
+    "url": "https://formulae.brew.sh/api/cask/archivewebpage.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Archive webpages manually to WARC or WACZ files as you browse the web",
+  "homepage": "https://archiveweb.page/",
+  "os": {
+    "min": "12"
+  }
+}

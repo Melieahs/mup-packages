@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "capcut",
+  "name": "CapCut",
+  "version": "9.9.0.4841",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_9_9_0_4841_capcutpc_0_creatortool_nosandbox.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CapCut.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CapCut.app"
+      },
+      "sha256": "f83b2a0662f6b959aad2e4b7ac37a345568d7634ea0d9b099cfa2d8d6e4340cc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "capcut",
+    "url": "https://formulae.brew.sh/api/cask/capcut.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Video editing and image design platform",
+  "homepage": "https://www.capcut.com/"
+}

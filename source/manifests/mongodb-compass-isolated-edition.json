@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mongodb-compass-isolated-edition",
+  "name": "MongoDB Compass Isolated",
+  "version": "1.53.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.mongodb.com/compass/mongodb-compass-isolated-1.53.4-darwin-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "MongoDB Compass Isolated Edition.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MongoDB Compass Isolated Edition.app"
+      },
+      "sha256": "259944a780229506a249d4ae49a5adb308dce6cebc78914ce117173fcc8810ed"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mongodb-compass-isolated-edition",
+    "url": "https://formulae.brew.sh/api/cask/mongodb-compass-isolated-edition.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Interactive tool for analyzing MongoDB data",
+  "homepage": "https://www.mongodb.com/products/compass",
+  "os": {
+    "min": "13"
+  }
+}

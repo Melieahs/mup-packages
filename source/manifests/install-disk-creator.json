@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "install-disk-creator",
+  "name": "Install Disk Creator",
+  "version": "2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://macdaddy.io/InstallDiskCreator.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Install Disk Creator.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Install Disk Creator.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "install-disk-creator",
+    "url": "https://formulae.brew.sh/api/cask/install-disk-creator.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Utility to create bootable system install discs",
+  "homepage": "https://macdaddy.io/install-disk-creator/",
+  "notes": "build: 3; 未校验（上游 no_check）"
+}

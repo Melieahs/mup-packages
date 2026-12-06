@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "beid-viewer",
+  "name": "Belgian eID Viewer",
+  "version": "5.1.31",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://eid.belgium.be/sites/default/files/software/eID%20Viewer-5.1.31.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "eID Viewer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "eID Viewer.app"
+      },
+      "sha256": "afa0795da0c1d49b4af0c9de0f38a6f66c4930ab4cc785822ca2eb7fd8773b5b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "beid-viewer",
+    "url": "https://formulae.brew.sh/api/cask/beid-viewer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "depends:cask",
+      "reason": "mup 不处理 cask 依赖: beid-token"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Belgian ID card reader",
+  "homepage": "https://eid.belgium.be/",
+  "os": {
+    "min": "14"
+  }
+}

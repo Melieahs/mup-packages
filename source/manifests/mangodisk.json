@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mangodisk",
+  "name": "MangoDisk",
+  "version": "2.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/harry0703/MangoDisk/releases/download/v2.1.2/MangoDisk-2.1.2-macos.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MangoDisk.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MangoDisk.app"
+      },
+      "sha256": "7e80fcc53e1ac7e9300690c9bf12522442ebca508afb2a3837939a11be688c88"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mangodisk",
+    "url": "https://formulae.brew.sh/api/cask/mangodisk.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Disk cleaner and storage analyser",
+  "homepage": "https://mangodisk.app/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "raiderio",
+  "name": "Raider.io Client",
+  "version": "6.0.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/RaiderIO/raiderio-client-builds/releases/download/v6.0.6/RaiderIO_Client.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "RaiderIO.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RaiderIO.app"
+      },
+      "sha256": "37aa048379524e7bd4ce235a7d89a610b10836cc204471441fb055fdefc25378"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "raiderio",
+    "url": "https://formulae.brew.sh/api/cask/raiderio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "World of Warcraft client to track Mythic+ and Raid Progression",
+  "homepage": "https://raider.io/",
+  "os": {
+    "min": "12"
+  }
+}

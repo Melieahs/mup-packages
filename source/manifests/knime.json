@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "knime",
+  "name": "KNIME Analytics Platform",
+  "version": "5.12.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.knime.org/analytics-platform/macosx/knime_5.12.1.app.macosx.cocoa.x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "KNIME 5.12.1.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "KNIME 5.12.1.app"
+      },
+      "sha256": "4dab02c9806bd8653e05576c83ca7132f8b57a4bba73155b0e67b1e4bb947bda"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "knime",
+    "url": "https://formulae.brew.sh/api/cask/knime.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Software to create and productionise data science",
+  "homepage": "https://www.knime.com/"
+}

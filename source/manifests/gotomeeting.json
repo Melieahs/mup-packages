@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "gotomeeting",
+  "name": "GoToMeeting",
+  "version": "19950",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://builds.cdn.getgo.com/builds/g2m/19950/GoToMeeting.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "GoToMeeting.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GoToMeeting.app"
+      },
+      "sha256": "64c3b31b35f27027a93a092f3a1c36cf23d551b4bccd384fa45bdca4a672c91c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gotomeeting",
+    "url": "https://formulae.brew.sh/api/cask/gotomeeting.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Online meetings, desktop sharing, and video conferencing",
+  "homepage": "https://www.goto.com/meeting"
+}

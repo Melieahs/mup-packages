@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "command-tab-plus",
+  "name": "Command-Tab Plus",
+  "version": "2.9.14",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://macplus-software.com/downloads/Command-Tab%20Plus%202.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Command-Tab Plus 2.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Command-Tab Plus 2.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "command-tab-plus",
+    "url": "https://formulae.brew.sh/api/cask/command-tab-plus.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Keyboard-centric application and window switcher",
+  "homepage": "https://noteifyapp.com/command-tab-plus/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "未校验（上游 no_check）"
+}

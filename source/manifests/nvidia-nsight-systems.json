@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "nvidia-nsight-systems",
+  "name": "NVIDIA Nsight Systems",
+  "version": "2026.6.1.251-39333969",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://developer.nvidia.com/downloads/assets/tools/secure/nsight-systems/2026_6/NsightSystems-macos-public-2026.6.1.251-39333969.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "NVIDIA Nsight Systems.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "NVIDIA Nsight Systems.app"
+      },
+      "sha256": "370040436828278501415b7735134bd336c43627677654e4861a0d6cbe5dd093"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nvidia-nsight-systems",
+    "url": "https://formulae.brew.sh/api/cask/nvidia-nsight-systems.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "System-wide performance analysis tool",
+  "homepage": "https://developer.nvidia.com/nsight-systems"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "raspberry-pi-imager",
+  "name": "Raspberry Pi Imager",
+  "version": "2.0.12",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/raspberrypi/rpi-imager/releases/download/v2.0.12/rpi-imager-v2.0.12.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Raspberry Pi Imager.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Raspberry Pi Imager.app"
+      },
+      "sha256": "15b1a94c712c0032750855653c2bf129dceb401329fbce0a83d7cf05dc58a421"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "raspberry-pi-imager",
+    "url": "https://formulae.brew.sh/api/cask/raspberry-pi-imager.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Imaging utility to install operating systems to a microSD card",
+  "homepage": "https://www.raspberrypi.com/software/",
+  "os": {
+    "min": "13"
+  }
+}

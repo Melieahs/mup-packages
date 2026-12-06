@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "filemaker-pro",
+  "name": "FileMaker Pro",
+  "version": "26.1.1.54",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.claris.com/esd/fmp_26.1.1.54.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "FileMaker Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FileMaker Pro.app"
+      },
+      "sha256": "8254f67bc7bf081294877107ff4aa4c5c7adb6c5d157116f12db185ea03a7fed"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "filemaker-pro",
+    "url": "https://formulae.brew.sh/api/cask/filemaker-pro.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Relational database and rapid application development platform",
+  "homepage": "https://www.claris.com/filemaker/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "Installing filemaker-pro means you have AGREED to the license at:\n  https://www.claris.com/company/legal/docs/eula/filemaker-pro/fmp_eula_en.pdf"
+}

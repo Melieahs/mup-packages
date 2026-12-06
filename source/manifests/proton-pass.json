@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "proton-pass",
+  "name": "Proton Pass",
+  "version": "1.45.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://proton.me/download/pass/macos/ProtonPass_1.45.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Proton Pass.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Proton Pass.app"
+      },
+      "sha256": "c51c3eade4be5f0f5dbd7cf3ba70fadff711a8cb4a617246a278bf91bd8e01ef"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "proton-pass",
+    "url": "https://formulae.brew.sh/api/cask/proton-pass.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Desktop client for Proton Pass",
+  "homepage": "https://proton.me/pass",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "silhouette-studio",
+  "name": "Silhouette Studio",
+  "version": "5.0.556.001_M6R",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://d62nvtdcnsm38.cloudfront.net/files/softwares/ss/SS_V5.0.556.001_M6R.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Silhouette Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Silhouette Studio.app"
+      },
+      "sha256": "9b405833851e3de961beb1b5859d3ef0c5840f48e521b87ce4ba1bbefdfc9cf6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "silhouette-studio",
+    "url": "https://formulae.brew.sh/api/cask/silhouette-studio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Design software for Silhouette cutting machines",
+  "homepage": "https://www.silhouetteamerica.com/silhouette-studio",
+  "os": {
+    "min": "12"
+  }
+}

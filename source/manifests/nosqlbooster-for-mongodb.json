@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "nosqlbooster-for-mongodb",
+  "name": "NoSQLBooster for MongoDB",
+  "version": "11.2.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://s3.nosqlbooster.com/download/releasesv11/nosqlbooster4mongo-11.2.3-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "NoSQLBooster for MongoDB.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "NoSQLBooster for MongoDB.app"
+      },
+      "sha256": "f95f69d1a7bc6ec280ed3b720eed1d2d93effb2a664a492ef28e1682d99a8568"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nosqlbooster-for-mongodb",
+    "url": "https://formulae.brew.sh/api/cask/nosqlbooster-for-mongodb.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "GUI tool and IDE for MongoDB",
+  "homepage": "https://nosqlbooster.com/",
+  "os": {
+    "min": "12"
+  }
+}

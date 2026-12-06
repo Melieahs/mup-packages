@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "marathon-infinity",
+  "name": "Marathon Infinity",
+  "version": "20260930",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20260930/MarathonInfinity-20260930-Mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Classic Marathon Infinity.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Classic Marathon Infinity.app"
+      },
+      "sha256": "5feafec20d974b25f89b515006ba5c6d73e95de1c8f6725b6d4f44b375a8015e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "marathon-infinity",
+    "url": "https://formulae.brew.sh/api/cask/marathon-infinity.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "First-person shooter, third in a trilogy",
+  "homepage": "https://alephone.lhowon.org/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "shield",
+  "name": "Shield",
+  "version": "1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/theevilbit/Shield/releases/download/1.2/Shield.app_1.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Shield.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Shield.app"
+      },
+      "sha256": "fa0162763caaf7e9bd2bbeae5a43ccd8193fdf9885f183590d1612479b267487"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "shield",
+    "url": "https://formulae.brew.sh/api/cask/shield.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "App to protect against process injection",
+  "homepage": "https://theevilbit.github.io/shield/"
+}

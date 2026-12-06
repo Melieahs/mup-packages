@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "wechatwork",
+  "name": "WeChat Work",
+  "version": "5.0.16.91372",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dldir1.qq.com/foxmail/wecom-mac/updatebzl/WeCom_5.0.16.91372_Intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "企业微信.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "企业微信.app"
+      },
+      "sha256": "f7f5f03109b04035c38b8f15a488d472ccae336ff128b133867d28db3a9b7dab"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wechatwork",
+    "url": "https://formulae.brew.sh/api/cask/wechatwork.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Messaging and calling application",
+  "homepage": "https://work.weixin.qq.com/",
+  "notes": "aliases: 企业微信"
+}

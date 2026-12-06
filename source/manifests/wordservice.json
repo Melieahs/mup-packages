@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "wordservice",
+  "name": "WordService",
+  "version": "2.8.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.devontechnologies.com/download/freeware/wordservice/2.8.3/WordService.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WordService.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WordService.app"
+      },
+      "sha256": "35e553ec48d8dbae490142d184cd61396aed9a13e2c226580aba7683b1016d6e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wordservice",
+    "url": "https://formulae.brew.sh/api/cask/wordservice.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tool that provides commands for working with selected text",
+  "homepage": "https://www.devontechnologies.com/apps/freeware"
+}

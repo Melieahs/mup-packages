@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "memoryanalyzer",
+  "name": "Eclipse Memory Analyzer",
+  "version": "1.17.0.20260601",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.eclipse.org/mat/1.17.0/rcp/MemoryAnalyzer-1.17.0.20260601-macosx.cocoa.x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "MemoryAnalyzer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MemoryAnalyzer.app"
+      },
+      "sha256": "aac44fb5584c952a003b6396e29e8eca630b0bddda1fd6f33fd3297411fe3449"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "memoryanalyzer",
+    "url": "https://formulae.brew.sh/api/cask/memoryanalyzer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Java heap analyzer",
+  "homepage": "https://eclipse.dev/mat/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "m3unify",
+  "name": "M3Unify",
+  "version": "3.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dougscripts.com/itunes/scrx/M3Unify_3.0.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "M3Unify.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "M3Unify.app"
+      },
+      "sha256": "e18f39924d50c1369858d78ddc6a11d6d375b32062b3328fe30c1d9eb9ec16e1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "m3unify",
+    "url": "https://formulae.brew.sh/api/cask/m3unify.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "File exporter and M3U playlist creator",
+  "homepage": "https://dougscripts.com/apps/m3unifyapp.php",
+  "os": {
+    "min": "12"
+  }
+}

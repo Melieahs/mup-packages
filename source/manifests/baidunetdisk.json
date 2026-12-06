@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "baidunetdisk",
+  "name": "Baidu NetDisk",
+  "version": "8.10.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://pkg-ant.baidu.com/issue/netdisk/MACguanjia/8.10.5/BaiduNetdisk_mac_8.10.5_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "BaiduNetdisk_mac.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BaiduNetdisk_mac.app"
+      },
+      "sha256": "2fa9b5a3fd016aa4124c0cc6dedc2ca2b38bc97d0ed523ffa3fc253955fedb66"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "baidunetdisk",
+    "url": "https://formulae.brew.sh/api/cask/baidunetdisk.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Cloud storage service",
+  "homepage": "https://pan.baidu.com/",
+  "notes": "aliases: 百度网盘"
+}

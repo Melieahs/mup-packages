@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "gray",
+  "name": "Gray",
+  "version": "0.17.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/zenangst/Gray/releases/download/0.17.0/Gray.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Gray.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Gray.app"
+      },
+      "sha256": "631e13cf28bae804e7e1a77cddaf2277f91d2de0c45c6fd7805a7c0eac627edd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gray",
+    "url": "https://formulae.brew.sh/api/cask/gray.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tool to set light or dark appearance on a per-app basis",
+  "homepage": "https://github.com/zenangst/Gray"
+}

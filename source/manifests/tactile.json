@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tactile",
+  "name": "Tactile",
+  "version": "1.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/Mason363/Tactile/releases/download/v1.2.0/Tactile-1.2.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Tactile.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tactile.app"
+      },
+      "sha256": "da5679363f4f26c364751d62e15a1d39810cc361d6abce602a424d4bc161a77d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tactile",
+    "url": "https://formulae.brew.sh/api/cask/tactile.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "System-wide haptic feedback for Force Touch trackpads",
+  "homepage": "https://tactile.masn.studio/",
+  "os": {
+    "min": "14"
+  }
+}

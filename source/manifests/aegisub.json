@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "aegisub",
+  "name": "Aegisub",
+  "version": "3.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/TypesettingTools/Aegisub/releases/download/v3.5.1/Aegisub-3.5.1-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Aegisub.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Aegisub.app"
+      },
+      "sha256": "54b1e56a7f496b723f4fac6110e692775281864244de4fb918d71cc48463864e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "aegisub",
+    "url": "https://formulae.brew.sh/api/cask/aegisub.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Create and modify subtitles",
+  "homepage": "https://github.com/TypesettingTools/Aegisub/",
+  "os": {
+    "min": "13"
+  }
+}

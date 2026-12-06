@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cadran",
+  "name": "Cadran",
+  "version": "2.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Ilyomix/Cadran-releases/releases/download/v2.0.3/Cadran-2.0.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Cadran.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Cadran.app"
+      },
+      "sha256": "0ad635f195c0cbefd277bb66472a83591b4e80f5000cf3386291faa9d1295257"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cadran",
+    "url": "https://formulae.brew.sh/api/cask/cadran.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Desktop clock rendered behind your icons",
+  "homepage": "https://cadranapp.com/",
+  "os": {
+    "min": "14"
+  }
+}

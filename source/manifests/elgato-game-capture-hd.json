@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "elgato-game-capture-hd",
+  "name": "Elgato Game Capture HD",
+  "version": "2.11.14",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://edge.elgato.com/egc/macos/egcm/2.11.14/final/Game_Capture_HD_2.11.14.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Game Capture HD.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Game Capture HD.app"
+      },
+      "sha256": "e00efce3433cad902400c610f4816fbecce414868a53aec70ef2d8ded9c1ba74"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "elgato-game-capture-hd",
+    "url": "https://formulae.brew.sh/api/cask/elgato-game-capture-hd.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Elgato video capture and streaming app",
+  "homepage": "https://www.elgato.com/ww/en/s/downloads"
+}

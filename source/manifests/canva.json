@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "canva",
+  "name": "Canva",
+  "version": "1.129.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://desktop-release.canva.com/Canva-1.129.0-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Canva.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Canva.app"
+      },
+      "sha256": "2f2aa0b64d8ca7e3ca4851f10d70f147a453704748ddd6b4ad087dc1cd6a529a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "canva",
+    "url": "https://formulae.brew.sh/api/cask/canva.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Design tool",
+  "homepage": "https://www.canva.com/",
+  "os": {
+    "min": "13"
+  }
+}

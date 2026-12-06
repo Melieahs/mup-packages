@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "compositor",
+  "name": "Compositor",
+  "version": "1.28.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://compositorapp.com/updates/Compositor_1.28.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Compositor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Compositor.app"
+      },
+      "sha256": "45257a424636ead2fcb6fad606fbd248723b4670283767ec4431a2648a48cc95"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "compositor",
+    "url": "https://formulae.brew.sh/api/cask/compositor.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: robbietilton-compositor"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "WYSIWYG LaTeX editor",
+  "homepage": "https://compositorapp.com/"
+}

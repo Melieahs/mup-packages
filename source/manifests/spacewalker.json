@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "spacewalker",
+  "name": "SpaceWalker",
+  "version": "1.8.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://static.viture.dev/external-file/macOS/SpaceWalker-Installer_v1.8.9.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SpaceWalker.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SpaceWalker.app"
+      },
+      "sha256": "c1c6a0648d1f0f9776e3c8b8bdc4aa4029b15e7754b2ca82bba67227477b32ea"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "spacewalker",
+    "url": "https://formulae.brew.sh/api/cask/spacewalker.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Use virtual monitors with Viture XR glasses",
+  "homepage": "https://www.viture.com/academy/spacewalker/desktop",
+  "os": {
+    "min": "13"
+  }
+}

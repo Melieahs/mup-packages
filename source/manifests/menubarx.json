@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "menubarx",
+  "name": "MenubarX",
+  "version": "1.7.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://menubarx-1251679148.file.myqcloud.com/download/MenubarX-1.7.6.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MenubarX.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MenubarX.app"
+      },
+      "sha256": "63973867313ab0bfff6861b35d72fe91fc78c84085a2650b42b21d41cabba97e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "menubarx",
+    "url": "https://formulae.brew.sh/api/cask/menubarx.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Menu bar browser",
+  "homepage": "https://menubarx.app/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "gearsystem",
+  "name": "Gearsystem",
+  "version": "3.9.27",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/drhelius/Gearsystem/releases/download/3.9.27/Gearsystem-3.9.27-desktop-macos-intel.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Gearsystem.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Gearsystem.app"
+      },
+      "sha256": "8a17b0333cf5345652c4b29d93c7ede143d880d2c2d5cd46c88e8e4e0d5d3284"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gearsystem",
+    "url": "https://formulae.brew.sh/api/cask/gearsystem.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Sega Master System, Game Gear and SG-1000 emulator",
+  "homepage": "https://github.com/drhelius/Gearsystem"
+}

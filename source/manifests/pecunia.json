@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "pecunia",
+  "name": "Pecunia",
+  "version": "2.2.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://pecuniabanking.de/downloads/2.2.3/Pecunia.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Pecunia.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pecunia.app"
+      },
+      "sha256": "4f3bda657fcc3be192cd4fc384c13fad46f63cca44bf2b78771d9b29e941df93"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pecunia",
+    "url": "https://formulae.brew.sh/api/cask/pecunia.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Online banking app with support for HBCI",
+  "homepage": "https://pecuniabanking.de/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ape",
+  "name": "ApE (A Plasmid Editor)",
+  "version": "3.1.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://jorgensen.biology.utah.edu/wayned/ape/Download/Mac/ApE_OSX_modern_current.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ApE.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ApE.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ape",
+    "url": "https://formulae.brew.sh/api/cask/ape.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Software for DNA sequence analysis and annotation",
+  "homepage": "https://jorgensen.biology.utah.edu/wayned/ape/",
+  "notes": "未校验（上游 no_check）"
+}

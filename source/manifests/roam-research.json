@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "roam-research",
+  "name": "Roam Research",
+  "version": "0.0.43",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://roam-electron-deploy.s3.amazonaws.com/Roam+Research-0.0.43.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Roam Research.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Roam Research.app"
+      },
+      "sha256": "e979a6fb83f5cac659097c8c5200d9857e2766180164f6d68c64671ce1a56270"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "roam-research",
+    "url": "https://formulae.brew.sh/api/cask/roam-research.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Note-taking tool for networked thought",
+  "homepage": "https://roamresearch.com/",
+  "os": {
+    "min": "12"
+  }
+}

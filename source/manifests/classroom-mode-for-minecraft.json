@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "classroom-mode-for-minecraft",
+  "name": "Classroom Mode for Minecraft",
+  "version": "1.83",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.minecrafteduservices.com/retailbuilds/ClassroomMode/mac/Classroom_Mode_1_83.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Classroom Mode for Minecraft.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Classroom Mode for Minecraft.app"
+      },
+      "sha256": "5eaf55eb603229f003c02a4addde4e50eb5665d8c02de098d4586bf5f04e4ef0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "classroom-mode-for-minecraft",
+    "url": "https://formulae.brew.sh/api/cask/classroom-mode-for-minecraft.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Classroom management app for Minecraft Education Edition",
+  "homepage": "https://education.minecraft.net/"
+}

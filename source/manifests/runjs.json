@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "runjs",
+  "name": "RunJS",
+  "version": "4.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/lukehaas/RunJS/releases/download/v4.1.0/RunJS-4.1.0-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "RunJS.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RunJS.app"
+      },
+      "sha256": "e39fc1b495121f5808ddc50b570d933f1493066ecb247bfe94ce81a9ff082a07"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "runjs",
+    "url": "https://formulae.brew.sh/api/cask/runjs.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "JavaScript playground that auto-evaluates as code is typed",
+  "homepage": "https://runjs.app/",
+  "os": {
+    "min": "12"
+  }
+}

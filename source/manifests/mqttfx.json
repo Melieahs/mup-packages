@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mqttfx",
+  "name": "MQTT.fx",
+  "version": "5.14.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.softblade.net/mqttfx-5.14.2-macos-intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "MQTT.fx.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MQTT.fx.app"
+      },
+      "sha256": "f73da09c9e72cd53e05753457197b29c05f1b525ebb1b0c97ce67133c9843028"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mqttfx",
+    "url": "https://formulae.brew.sh/api/cask/mqttfx.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "IoT route testing tool",
+  "homepage": "https://www.softblade.de/"
+}

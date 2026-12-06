@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "greenery",
+  "name": "Greenery",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/GreenfireInc/Releases.Greenery/releases/download/v1.0.0/Greenery.1.0.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Greenery.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Greenery.app"
+      },
+      "sha256": "c95bce16d9597234374504d081b77a332b67c5edb196a3116428f97384d90572"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "greenery",
+    "url": "https://formulae.brew.sh/api/cask/greenery.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Cryptocurrency bookkeeping and accounting wallet",
+  "homepage": "https://www.greenery.finance/"
+}

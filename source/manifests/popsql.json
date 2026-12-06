@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "popsql",
+  "name": "PopSQL",
+  "version": "1.0.135",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://popsql-releases.s3.amazonaws.com/mac/PopSQL-1.0.135.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "PopSQL.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PopSQL.app"
+      },
+      "sha256": "d6ab634d6d6af2f2e3a6715b31498b506fe5610ffd8e294cd28d47f3bf761782"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "popsql",
+    "url": "https://formulae.brew.sh/api/cask/popsql.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Collaborative SQL editor",
+  "homepage": "https://popsql.com/"
+}

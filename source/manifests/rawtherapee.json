@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "rawtherapee",
+  "name": "RawTherapee",
+  "version": "5.13",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://rawtherapee.com/shared/builds/mac/RawTherapee_MacOS_26.0_Universal_5.13.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "RawTherapee.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RawTherapee.app"
+      },
+      "sha256": "795a32a688afa5b127dfd768c25c77649859ababa206352e865f6587c66c45a7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rawtherapee",
+    "url": "https://formulae.brew.sh/api/cask/rawtherapee.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "RAW photo processor",
+  "homepage": "https://rawtherapee.com/",
+  "os": {
+    "min": "26"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "penc",
+  "name": "Penc",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/dgurkaynak/Penc/releases/download/1.0.0/Penc-1.0.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Penc.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Penc.app"
+      },
+      "sha256": "67e53ad3f05031473021676e32b001824d754d757818fd8fd44751462cf3e812"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "penc",
+    "url": "https://formulae.brew.sh/api/cask/penc.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Trackpad-oriented window manager",
+  "homepage": "https://deniz.co/penc/"
+}

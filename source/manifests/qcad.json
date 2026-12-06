@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "qcad",
+  "name": "QCAD",
+  "version": "3.33.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.qcad.org/archives/qcad/qcad-3.33.1-trial-macos-13-26-qt6.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "QCAD.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "QCAD.app"
+      },
+      "sha256": "3c4a68c50083031d33ac6b8ec4a7e364fbb7460f94cca83080c2ade0323fcbe3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qcad",
+    "url": "https://formulae.brew.sh/api/cask/qcad.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Free, open source application for computer aided drafting in 2D",
+  "homepage": "https://www.qcad.org/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 13-26-qt6"
+}

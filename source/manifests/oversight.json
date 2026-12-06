@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "oversight",
+  "name": "OverSight",
+  "version": "2.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/objective-see/OverSight/releases/download/v2.4.0/OverSight_2.4.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OverSight.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OverSight.app"
+      },
+      "sha256": "2352214830d0c6c827b8e010d8dea59351dcba15019683a6e4686119174b99b9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "oversight",
+    "url": "https://formulae.brew.sh/api/cask/oversight.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Monitors computer mic and webcam",
+  "homepage": "https://objective-see.org/products/oversight.html",
+  "os": {
+    "min": "12"
+  }
+}

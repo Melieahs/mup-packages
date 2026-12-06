@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "vsee",
+  "name": "VSee",
+  "version": "4.29.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://d2q5hugz2rti4w.cloudfront.net/mac/53033/vseemac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VSee.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VSee.app"
+      },
+      "sha256": "41012d31cb448c7785cacf976fd7e68f23123ced5400f055dbdf7b8194f701e5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vsee",
+    "url": "https://formulae.brew.sh/api/cask/vsee.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Group video calls, screen sharing and instant messaging",
+  "homepage": "https://vsee.com/",
+  "notes": "build: 53033"
+}

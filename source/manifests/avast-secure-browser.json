@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "avast-secure-browser",
+  "name": "Avast Secure Browser",
+  "version": "139.0.6698.68",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn-update.avast.securebrowser.com/browser/mac/x64/139.0.6698.68/AvastSecureBrowser.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Avast Secure Browser.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Avast Secure Browser.app"
+      },
+      "sha256": "ecc1ec42674bb6aa44f7493984364c57ee2a15ff6c000896733862bc81888d3f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "avast-secure-browser",
+    "url": "https://formulae.brew.sh/api/cask/avast-secure-browser.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Web browser focusing on privacy",
+  "homepage": "https://www.avast.com/secure-browser#mac",
+  "os": {
+    "min": "12"
+  }
+}

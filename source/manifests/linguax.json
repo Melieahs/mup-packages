@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "linguax",
+  "name": "LinguaX",
+  "version": "2025.12",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://st.deepzz.com/linguax/LinguaX2025.12.6029.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "LinguaX.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LinguaX.app"
+      },
+      "sha256": "da9007ce19eb15fb59248ca6327dda9bde21eafeb23438285cc4efef0ae8c138"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "linguax",
+    "url": "https://formulae.brew.sh/api/cask/linguax.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Menu-bar utility for third-party mice with smooth scrolling and mapping",
+  "homepage": "https://linguax.app/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 6029"
+}

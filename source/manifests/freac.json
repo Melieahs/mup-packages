@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "freac",
+  "name": "fre:ac",
+  "version": "1.1.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/enzo1982/freac/releases/download/v1.1.7/freac-1.1.7-macos11.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "freac.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "freac.app"
+      },
+      "sha256": "22e29d73bdaf6dcb851a03bfe344028e38457c85b21e7378ffac8625a8ed4f12"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "freac",
+    "url": "https://formulae.brew.sh/api/cask/freac.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Audio converter and CD ripper",
+  "homepage": "https://www.freac.org/"
+}

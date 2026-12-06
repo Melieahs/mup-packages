@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "rex-app",
+  "name": "Rex",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://blob.superlogical.com/public/rex-app/stable-x86_64/Rex-1.0.0-2275.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Rex.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Rex.app"
+      },
+      "sha256": "af3cbe5069a4a956ef8fd737763fd0913e190f51d84b65ce5a6b8c8c65fbbcd9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rex-app",
+    "url": "https://formulae.brew.sh/api/cask/rex-app.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "artifact:generate_completions_from_executable",
+      "reason": "P0 不运行程序生成补全"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: rex-app@snapshot"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Terminal multiplexer with persistent sessions",
+  "homepage": "https://www.superlogical.com/rex",
+  "os": {
+    "min": "15"
+  },
+  "notes": "build: 2275"
+}

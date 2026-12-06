@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "macusb",
+  "name": "macUSB",
+  "version": "2.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Kruszoneq/macUSB/releases/download/v2.6/macUSB.2.6.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "macUSB.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "macUSB.app"
+      },
+      "sha256": "2e48bc5d316d859aa74429f471501726e7dccb4ffcb4e3ab1e36d6fa7defe254"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macusb",
+    "url": "https://formulae.brew.sh/api/cask/macusb.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 macUSB.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tool to create bootable USB installers",
+  "homepage": "https://www.macusb.app/",
+  "os": {
+    "min": "14"
+  }
+}

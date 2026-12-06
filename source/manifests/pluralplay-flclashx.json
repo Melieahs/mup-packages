@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "pluralplay-flclashx",
+  "name": "FlClashX",
+  "version": "0.5.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/pluralplay/FlClashX/releases/download/v0.5.10/FlClashX-macos-amd64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "FlClashX.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FlClashX.app"
+      },
+      "sha256": "3389e9f23729024f9d94fefa27460c70d4cdd8bcb2284479c4c087f51a6f7bd5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pluralplay-flclashx",
+    "url": "https://formulae.brew.sh/api/cask/pluralplay-flclashx.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Cross-platform proxy client based on ClashMeta",
+  "homepage": "https://github.com/pluralplay/FlClashX",
+  "os": {
+    "min": "12"
+  }
+}

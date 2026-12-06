@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "monocle-app",
+  "name": "Monocle",
+  "version": "3.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://files.heyiam.dk/updates/monocle/Monocle-3-5-1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Monocle.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Monocle.app"
+      },
+      "sha256": "6c80a580d1b2e16fd956212efc71fc7e78adf10071b5cd53d3d29103fbbfb439"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "monocle-app",
+    "url": "https://formulae.brew.sh/api/cask/monocle-app.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Window dimming utility",
+  "homepage": "https://www.heyiam.dk/monocle/",
+  "os": {
+    "min": "14"
+  }
+}

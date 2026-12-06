@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "zui",
+  "name": "Zui",
+  "version": "1.18.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/brimdata/zui/releases/download/v1.18.0/Zui-1.18.0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Zui.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Zui.app"
+      },
+      "sha256": "463e57018e87d201dd240e7199dc68d252eda2ab61ccae575efd7957dd7fc364"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zui",
+    "url": "https://formulae.brew.sh/api/cask/zui.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Graphical user interface for exploring data in Zed lakes",
+  "homepage": "https://zui.brimdata.io/docs"
+}

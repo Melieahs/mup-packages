@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "sonos-s1-controller",
+  "name": "Sonos S1",
+  "version": "57.23-74170",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://update-software.sonos.com/software/DILU1Q33hC/Sonos_57.23-74170.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sonos S1 Controller.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sonos S1 Controller.app"
+      },
+      "sha256": "3f3495441881b7767d1724aeabed595aa053cdf4780b156dbece56943f023377"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sonos-s1-controller",
+    "url": "https://formulae.brew.sh/api/cask/sonos-s1-controller.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Controller for Gen 1 Sonos products",
+  "homepage": "https://www.sonos.com/",
+  "notes": "build: DILU1Q33hC"
+}

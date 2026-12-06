@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "last-window-quits",
+  "name": "Last Window Quits",
+  "version": "1.1.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://lawand.io/wp-content/uploads/2026/10/last-window-quits-1.1.6.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Last Window Quits.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Last Window Quits.app"
+      },
+      "sha256": "56aaf1efcc3b3a9f10c6cf2ca7fdaccf4ae30deabe049b4f2012fc7293d06127"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "last-window-quits",
+    "url": "https://formulae.brew.sh/api/cask/last-window-quits.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Automatically quit apps when their last window is closed",
+  "homepage": "https://lawand.io/last-window-quits/",
+  "notes": "build: 2026,10"
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "mythic",
+  "name": "Mythic",
+  "version": "0.6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dl.getmythic.app/updates/92033dfd-7a35-4629-9ca5-60d66576fb65/Mythic.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mythic.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mythic.app"
+      },
+      "sha256": "bcdb543d56e71e6ae3e102ff5bebbbdecdb1066549228d4c5f1a3c5cfa82c816"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mythic",
+    "url": "https://formulae.brew.sh/api/cask/mythic.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Game launcher with the ability to run Windows games",
+  "homepage": "https://getmythic.app/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 92033dfd-7a35-4629-9ca5-60d66576fb65"
+}

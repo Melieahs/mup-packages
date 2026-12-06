@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "betterandbetter",
+  "name": "Better And Better",
+  "version": "2.8.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.better365.cn/BetterAndBetter/2026/BetterAndBetter_2.8.0_2026102601.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "BetterAndBetter.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BetterAndBetter.app"
+      },
+      "sha256": "8885bdb8c327f4a6f46c76cfc0169c9395930b00dc73e83e74fdc02b14f6c365"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "betterandbetter",
+    "url": "https://formulae.brew.sh/api/cask/betterandbetter.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Keyboard, mouse and touchpad motion gestures",
+  "homepage": "https://www.better365.cn/bab2.html",
+  "notes": "build: 2026102601"
+}

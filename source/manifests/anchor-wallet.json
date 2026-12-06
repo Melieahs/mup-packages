@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "anchor-wallet",
+  "name": "Anchor Wallet",
+  "version": "1.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/greymass/anchor/releases/download/v1.4.0/mac-anchor-wallet-1.4.0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Anchor Wallet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Anchor Wallet.app"
+      },
+      "sha256": "bec00cb5f9a58883b4eabf41d5e44c7baee74940b0cb57d282a472ec52c644bb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "anchor-wallet",
+    "url": "https://formulae.brew.sh/api/cask/anchor-wallet.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "EOSIO Desktop Wallet and Authenticator",
+  "homepage": "https://www.greymass.com/anchor",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "plistedit-pro",
+  "name": "PlistEdit Pro",
+  "version": "1.10.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.fatcatsoftware.com/plisteditpro/downloads/PlistEditPro_1100.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PlistEdit Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PlistEdit Pro.app"
+      },
+      "sha256": "0ad2f7a4066945b5a67db0667e946748cc4f33858f786554779c54f1a6608c4e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "plistedit-pro",
+    "url": "https://formulae.brew.sh/api/cask/plistedit-pro.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Property list and JSON editor",
+  "homepage": "https://www.fatcatsoftware.com/plisteditpro/",
+  "os": {
+    "min": "14"
+  }
+}

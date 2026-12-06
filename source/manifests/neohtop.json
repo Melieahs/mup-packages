@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "neohtop",
+  "name": "NeoHtop",
+  "version": "1.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Abdenasser/neohtop/releases/download/v1.3.0/intel-NeoHtop_1.3.0_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "NeoHtop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "NeoHtop.app"
+      },
+      "sha256": "9fb2f50ec27ae8835f9b56739a13000cd28aaf8ed6d85e01cff6abb585ebe9c6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "neohtop",
+    "url": "https://formulae.brew.sh/api/cask/neohtop.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Htop on steroids",
+  "homepage": "https://abdenasser.github.io/neohtop/"
+}

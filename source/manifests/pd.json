@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "pd",
+  "name": "Pd",
+  "version": "0.57-0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://msp.ucsd.edu/Software/pd-0.57-0.macos.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Pd-0.57-0.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pd-0.57-0.app"
+      },
+      "sha256": "1025273983272911841e657b2e51f83c160e3b83bb476342a2e75ff62ce133a4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pd",
+    "url": "https://formulae.brew.sh/api/cask/pd.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:postflight_steps",
+      "reason": "P0 不执行安装后步骤"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Visual programming language for multimedia",
+  "homepage": "https://msp.ucsd.edu/software.html"
+}

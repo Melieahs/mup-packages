@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "trailer",
+  "name": "Trailer",
+  "version": "1.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/ptsochantaris/trailer/releases/download/v1.9.0/Trailer-1951.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Trailer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Trailer.app"
+      },
+      "sha256": "e6908b74a1228447a1828a6a5422081c67d67c9e09708448471fd4a1c4c0e9c7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "trailer",
+    "url": "https://formulae.brew.sh/api/cask/trailer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Managing Pull Requests and Issues For GitHub & GitHub Enterprise",
+  "homepage": "https://ptsochantaris.github.io/trailer/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "build: 1951"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ethui",
+  "name": "ethui",
+  "version": "1.27.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ethui/ethui/releases/download/v1.27.0/ethui_1.27.0_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ethui.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ethui.app"
+      },
+      "sha256": "7a5eb15dfc66556ee6f2ec0480605db587ef74b6a4f9e9e028df73d296b90623"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ethui",
+    "url": "https://formulae.brew.sh/api/cask/ethui.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Ethereum development toolkit with wallet and anvil support",
+  "homepage": "https://ethui.dev/"
+}

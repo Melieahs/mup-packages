@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "butler",
+  "name": "Butler",
+  "version": "4.4.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://manytricks.com/download/_do_not_hotlink_/butler449.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Butler.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Butler.app"
+      },
+      "sha256": "fe01992fa005bc4162f7b38d9d8521b713a48f4e43fc3ebf7e787f570803fab1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "butler",
+    "url": "https://formulae.brew.sh/api/cask/butler.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Arrange your tasks in a customisable configuration",
+  "homepage": "https://manytricks.com/butler/"
+}

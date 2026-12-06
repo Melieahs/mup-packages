@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "pastenow",
+  "name": "PasteNow",
+  "version": "2.44",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://pastenow.app/api/release_manager/downloads/app.pastenow.PasteNow/926.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PasteNow.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PasteNow.app"
+      },
+      "sha256": "24cfeffde5303828ca3641e9efbe42ed8037b7da7f48133056a4b054d9280cf7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pastenow",
+    "url": "https://formulae.brew.sh/api/cask/pastenow.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Clipboard manager",
+  "homepage": "https://pastenow.app/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 926"
+}

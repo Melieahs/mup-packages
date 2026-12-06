@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "lightburn",
+  "name": "LightBurn",
+  "version": "2.2.02",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://release.lightburnsoftware.com/LightBurn/Release/LightBurn-v2.2.02/LightBurn.V2.2.02.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "LightBurn.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LightBurn.app"
+      },
+      "sha256": "f8b11fbff4cffd0277185a55ee6b660167466f95ccc0c65440d0a6c2d7efc567"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lightburn",
+    "url": "https://formulae.brew.sh/api/cask/lightburn.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Layout, editing, and control software for laser cutters",
+  "homepage": "https://lightburnsoftware.com/",
+  "os": {
+    "min": "13"
+  }
+}

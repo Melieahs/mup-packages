@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "electrum",
+  "name": "Electrum",
+  "version": "4.8.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.electrum.org/4.8.4/electrum-4.8.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Electrum.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Electrum.app"
+      },
+      "sha256": "f0cd2d62961fb7e528fe05b7899ce1836118453ca17cf3c5205e91c936820832"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "electrum",
+    "url": "https://formulae.brew.sh/api/cask/electrum.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Bitcoin thin client",
+  "homepage": "https://electrum.org/"
+}

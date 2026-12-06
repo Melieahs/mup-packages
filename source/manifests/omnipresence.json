@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "omnipresence",
+  "name": "OmniPresence",
+  "version": "1.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.omnigroup.com/software/macOS/14/OmniPresence-1.10.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OmniPresence.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OmniPresence.app"
+      },
+      "sha256": "b2d81dfd14a38a4c41013c072da4099a71c9ce192167f63e837254f2720c2b9d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "omnipresence",
+    "url": "https://formulae.brew.sh/api/cask/omnipresence.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Document syncing application",
+  "homepage": "https://www.omnigroup.com/more",
+  "os": {
+    "min": "14"
+  }
+}

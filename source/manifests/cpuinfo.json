@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "cpuinfo",
+  "name": "cpuinfo",
+  "version": "1.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/yusukeshib/cpuinfo/releases/download/v1.7.0/cpuinfo.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "cpuinfo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "cpuinfo.app"
+      },
+      "sha256": "9ba2008a1b7101bfae32ea33f03c5c9dc7759d5a48881a8cba446b7da7328293"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cpuinfo",
+    "url": "https://formulae.brew.sh/api/cask/cpuinfo.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "CPU meter menu bar app",
+  "homepage": "https://github.com/yusukeshib/cpuinfo"
+}

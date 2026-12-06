@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "tuneinstructor",
+  "name": "Tune•Instructor",
+  "version": "3.7v5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.tune-instructor.de/resources/downloads/TuneInstructor3.7v5.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Tune•Instructor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tune•Instructor.app"
+      },
+      "sha256": "bbd0255f809da259b6c4a9d7f7fc27de2bceb5dc7caca32adc61769d9d98f9de"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tuneinstructor",
+    "url": "https://formulae.brew.sh/api/cask/tuneinstructor.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Menu bar control for Apple Music",
+  "homepage": "https://www.tune-instructor.de/com/start.html"
+}

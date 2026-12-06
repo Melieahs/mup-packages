@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "simpledemviewer",
+  "name": "SimpleDEMViewer",
+  "version": "8.7.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://jizoh.jp/program/SDVr_871.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SimpleDEMViewer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SimpleDEMViewer.app"
+      },
+      "sha256": "81b0ee7217dda4dfbb29566eaaa37a3b5b5f6aa35e2d3ceb3b43a6ebae0543d8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "simpledemviewer",
+    "url": "https://formulae.brew.sh/api/cask/simpledemviewer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "rename",
+      "reason": "P0 不支持安装时重命名"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Digital Elevation Model viewer",
+  "homepage": "https://jizoh.jp/english.html",
+  "os": {
+    "min": "12"
+  }
+}

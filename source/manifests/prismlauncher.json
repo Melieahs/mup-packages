@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "prismlauncher",
+  "name": "Prism Launcher",
+  "version": "11.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/PrismLauncher/PrismLauncher/releases/download/11.1.1/PrismLauncher-macOS-11.1.1.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Prism Launcher.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Prism Launcher.app"
+      },
+      "sha256": "15126a7df57acb4f37fe581dad68cb03c7bb60b70eb82345f8bb3246235600c6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "prismlauncher",
+    "url": "https://formulae.brew.sh/api/cask/prismlauncher.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Minecraft launcher",
+  "homepage": "https://prismlauncher.org/"
+}

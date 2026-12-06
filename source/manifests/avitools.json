@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "avitools",
+  "name": "AVItools",
+  "version": "3.7.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.emmgunn.com/downloads/avitools3.7.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AVItools.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AVItools.app"
+      },
+      "sha256": "2a338b816efe6b861da3131cd263a99aebee7bb3e63459a600c901c1c1cfa0a7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "avitools",
+    "url": "https://formulae.brew.sh/api/cask/avitools.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Graphical interface for a variety of video file processing tools",
+  "homepage": "https://www.emmgunn.com/avitools-home/"
+}

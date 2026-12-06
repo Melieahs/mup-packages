@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "stirling-pdf",
+  "name": "Stirling PDF",
+  "version": "3.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/download/v3.5.0/Stirling-PDF-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Stirling PDF.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Stirling PDF.app"
+      },
+      "sha256": "6bed1eb2c3282e83ed790f1d49d977b7d3a6f79d8df53e80cf1dedebcdf48ae1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "stirling-pdf",
+    "url": "https://formulae.brew.sh/api/cask/stirling-pdf.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "PDF utility",
+  "homepage": "https://stirling.com/"
+}

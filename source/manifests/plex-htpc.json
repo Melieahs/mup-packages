@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "plex-htpc",
+  "name": "Plex HTPC",
+  "version": "1.71.1.346",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://downloads.plex.tv/htpc/1.71.1.346-f62ce923/macos/PlexHTPC-1.71.1.346-f62ce923-universal.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Plex HTPC.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Plex HTPC.app"
+      },
+      "sha256": "98d7fe76c010945f261ae5ad0f83253973aad834d743fe9d6135f7ae6db165da"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "plex-htpc",
+    "url": "https://formulae.brew.sh/api/cask/plex-htpc.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Home Theater PC media player",
+  "homepage": "https://www.plex.tv/",
+  "notes": "build: f62ce923"
+}

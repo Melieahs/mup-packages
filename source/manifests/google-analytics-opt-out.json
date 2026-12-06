@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "google-analytics-opt-out",
+  "name": "Google Analytics Opt Out",
+  "version": "1.0.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.google.com/release2/Analytics-Opt-Out/akrwr324vy2vt735ezemhey3ui_1.0.2/GoogleAnalyticsOptOut.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Google Analytics Opt Out.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Google Analytics Opt Out.app"
+      },
+      "sha256": "3062d1470d6a18efe2afef62e57ab3632a80b29e6b94497f34332f47e960c748"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "google-analytics-opt-out",
+    "url": "https://formulae.brew.sh/api/cask/google-analytics-opt-out.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Prevent website visitor's data from being used by Google Analytics JavaScript",
+  "homepage": "https://tools.google.com/dlpage/gaoptout"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sonic-pi",
+  "name": "Sonic Pi",
+  "version": "5.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://sonic-pi.net/files/releases/v5.0.0/Sonic-Pi-for-Mac-x64-v5.0.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Sonic Pi.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sonic Pi.app"
+      },
+      "sha256": "5a2634924646f85f410c8b7c51aca5b15b4cf3f1705c4771f3174d7762b1d20a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sonic-pi",
+    "url": "https://formulae.brew.sh/api/cask/sonic-pi.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Code-based music creation and performance tool",
+  "homepage": "https://sonic-pi.net/"
+}

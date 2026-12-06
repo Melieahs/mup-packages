@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "devutils",
+  "name": "DevUtils",
+  "version": "1.17.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://devutils.com/archives/DevUtils-1.17.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DevUtils.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DevUtils.app"
+      },
+      "sha256": "2e14de0f2b5f6c3a4611b808d05a3ae1408d3c1c0caa9b1dd7d887c9f33d717e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "devutils",
+    "url": "https://formulae.brew.sh/api/cask/devutils.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "All-in-one toolbox for developers",
+  "homepage": "https://devutils.com/"
+}

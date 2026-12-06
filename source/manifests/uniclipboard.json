@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "uniclipboard",
+  "name": "UniClipboard",
+  "version": "1.6.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/UniClipboard/UniClipboard/releases/download/v1.6.2/UniClipboard_1.6.2_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "UniClipboard.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "UniClipboard.app"
+      },
+      "sha256": "f47afbdb3db4bdfe47127164dd12d2052a792d9b2703f35b69b22a28312f6e79"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "uniclipboard",
+    "url": "https://formulae.brew.sh/api/cask/uniclipboard.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Cross-device clipboard syncing tool",
+  "homepage": "https://www.uniclipboard.app/",
+  "os": {
+    "min": "12"
+  }
+}

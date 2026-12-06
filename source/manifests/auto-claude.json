@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "auto-claude",
+  "name": "Auto Claude",
+  "version": "2.7.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/AndyMik90/Aperant/releases/download/v2.7.6/Auto-Claude-2.7.6-darwin-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Auto-Claude.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Auto-Claude.app"
+      },
+      "sha256": "c35f967d4ca74c6811cba25c25d2fb9866f8f6b99dc6e8e6769c9405c14ebe99"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "auto-claude",
+    "url": "https://formulae.brew.sh/api/cask/auto-claude.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Autonomous multi-session AI coding",
+  "homepage": "https://aperant.com/",
+  "os": {
+    "min": "12"
+  }
+}

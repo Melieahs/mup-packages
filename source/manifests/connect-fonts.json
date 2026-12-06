@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "connect-fonts",
+  "name": "Connect Fonts",
+  "version": "29.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://bin.extensis.com/ConnectFonts-M-29-0-1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Connect Fonts.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Connect Fonts.app"
+      },
+      "sha256": "ee7603cf107adc107768ec7d4bb91106375575385b2a23a3195c0ce18fb5370e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "connect-fonts",
+    "url": "https://formulae.brew.sh/api/cask/connect-fonts.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Font manager",
+  "homepage": "https://www.extensis.com/products/connect",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "nanoleaf",
+  "name": "Nanoleaf Desktop",
+  "version": "3.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://desktop-app-prod-3.s3.us-west-2.amazonaws.com/Nanoleaf%20Desktop-3.0.3.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Nanoleaf Desktop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Nanoleaf Desktop.app"
+      },
+      "sha256": "dea115021ec1bf37205f3f2f65b3c5e3e265c3d416c93e609c993bff03d1a47e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nanoleaf",
+    "url": "https://formulae.brew.sh/api/cask/nanoleaf.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Control your Nanoleaf lights",
+  "homepage": "https://nanoleaf.me/",
+  "os": {
+    "min": "12"
+  }
+}

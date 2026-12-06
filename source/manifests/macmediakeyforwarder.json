@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "macmediakeyforwarder",
+  "name": "Mac Media Key Forwarder",
+  "version": "4.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/quentinlesceller/macmediakeyforwarder/releases/download/v4.7.0/MacMediaKeyForwarder.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MacMediaKeyForwarder.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MacMediaKeyForwarder.app"
+      },
+      "sha256": "97ffc45c49845cd733d025039ca415c0d491e6e5f904ea3a09e586db59dafe12"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macmediakeyforwarder",
+    "url": "https://formulae.brew.sh/api/cask/macmediakeyforwarder.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Media key forwarder for Apple Music and Spotify",
+  "homepage": "https://github.com/quentinlesceller/macmediakeyforwarder/",
+  "os": {
+    "min": "26"
+  }
+}

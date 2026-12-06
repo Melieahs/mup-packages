@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "hush",
+  "name": "Hush",
+  "version": "1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/oblador/hush/releases/download/v1.0/Hush.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Hush.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Hush.app"
+      },
+      "sha256": "ed5050e0806d633a717807f90e28acf4b6c2ebcd789b68d3b1c4d461aba0dfc7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hush",
+    "url": "https://formulae.brew.sh/api/cask/hush.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Block nags to accept cookies and privacy invasive tracking in Safari",
+  "homepage": "https://oblador.github.io/hush/"
+}

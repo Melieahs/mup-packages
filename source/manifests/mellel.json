@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "mellel",
+  "name": "Mellel",
+  "version": "6.8.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://d1riogbqt3a9uw.cloudfront.net/mellel_68101.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mellel 6.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mellel 6.app"
+      },
+      "sha256": "a5e09f2f8ec2157a721584f59bbd74a388181d20070f6d1d8cd0963ca21a53da"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mellel",
+    "url": "https://formulae.brew.sh/api/cask/mellel.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Advanced word processor built for long and complex documents",
+  "homepage": "https://www.mellel.com/",
+  "notes": "build: 68101"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "typewhisper",
+  "name": "TypeWhisper",
+  "version": "1.8.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/TypeWhisper/typewhisper-mac/releases/download/v1.8.3/TypeWhisper-v1.8.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TypeWhisper.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TypeWhisper.app"
+      },
+      "sha256": "f3a56295af0ff489d4be43a8f4bfbd193e592d3eb2bf6dc4cb12bc0cd09cc421"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "typewhisper",
+    "url": "https://formulae.brew.sh/api/cask/typewhisper.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Speech-to-text and AI text processing",
+  "homepage": "https://www.typewhisper.com/",
+  "os": {
+    "min": "14"
+  }
+}

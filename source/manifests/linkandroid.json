@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "linkandroid",
+  "name": "LinkAndroid",
+  "version": "2.6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/modstart-lib/linkandroid/releases/download/v2.6.0/LinkAndroid-2.6.0-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "LinkAndroid.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LinkAndroid.app"
+      },
+      "sha256": "ceb419e8d2b5797a11d3c571f188f5dd4e15ee2bb39bc7c0365555a469ea78e6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "linkandroid",
+    "url": "https://formulae.brew.sh/api/cask/linkandroid.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Open source android assistant",
+  "homepage": "https://linkandroid.com/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "tripmode",
+  "name": "TripMode",
+  "version": "3.2.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://tripmode-updates.ch/app/TripMode-3.2.4-1385.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TripMode.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TripMode.app"
+      },
+      "sha256": "2a5a21ac4c13b5a1a5d43e6aeb2b7588ea9af0116e41829fca19cf9752265410"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tripmode",
+    "url": "https://formulae.brew.sh/api/cask/tripmode.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Control your data usage on slow or expensive networks",
+  "homepage": "https://www.tripmode.ch/",
+  "notes": "build: 1385"
+}

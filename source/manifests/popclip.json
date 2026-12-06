@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "popclip",
+  "name": "PopClip",
+  "version": "2026.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://pilotmoon.com/downloads/PopClip-2026.11.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PopClip.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PopClip.app"
+      },
+      "sha256": "dd8e039dd1048a81048ecaa4eafeae1b4ae08b9546ae4912c93b078da9629eaf"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "popclip",
+    "url": "https://formulae.brew.sh/api/cask/popclip.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Used to access context-specific actions when text is selected",
+  "homepage": "https://www.popclip.app/",
+  "os": {
+    "min": "13"
+  }
+}

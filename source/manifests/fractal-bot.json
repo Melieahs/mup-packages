@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "fractal-bot",
+  "name": "Fractal Bot",
+  "version": "3.01.00",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.fractalaudio.com/downloads/fractal-bot/Fractal-Bot-Mac-v3p01p00.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Fractal-Bot.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Fractal-Bot.app"
+      },
+      "sha256": "de9ec7a5dbf314310531bef7b7fd6d8b59b41cdcf33e7982054ae85ff664a099"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fractal-bot",
+    "url": "https://formulae.brew.sh/api/cask/fractal-bot.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Send and receive data to and from your Fractal Audio Systems products",
+  "homepage": "https://www.fractalaudio.com/fractal-bot/"
+}

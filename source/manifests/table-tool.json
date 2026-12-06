@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "table-tool",
+  "name": "Table Tool",
+  "version": "1.2.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/jakob/TableTool/releases/download/v1.2.1/tabletool-1.2.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Table Tool.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Table Tool.app"
+      },
+      "sha256": "e405f5aff5b74a8bb57f9e7dbc483a47d9c7d3d2ef095728d04e030e84017de1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "table-tool",
+    "url": "https://formulae.brew.sh/api/cask/table-tool.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "CSV file editor",
+  "homepage": "https://github.com/jakob/TableTool"
+}

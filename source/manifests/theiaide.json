@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "theiaide",
+  "name": "TheiaIDE",
+  "version": "1.77.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.eclipse.org/theia/ide/1.77.0/macos/TheiaIDE.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "TheiaIDE.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TheiaIDE.app"
+      },
+      "sha256": "9d583df9e8f093dacc129c633e4ef8eabd322a2cb5228fc8a5c86bad44a3b239"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "theiaide",
+    "url": "https://formulae.brew.sh/api/cask/theiaide.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "IDE framework",
+  "homepage": "https://theia-ide.org/",
+  "os": {
+    "min": "13"
+  }
+}

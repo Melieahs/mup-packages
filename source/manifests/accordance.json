@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "accordance",
+  "name": "Accordance Bible Software",
+  "version": "14.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://d366ra67x2bs56.cloudfront.net/mac/Acc_14.2.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Accordance.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Accordance.app"
+      },
+      "sha256": "3324ab4f7d690c7f1ec993f3ad179329f18105c9dd09c0f4cdf08dab65890d5d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "accordance",
+    "url": "https://formulae.brew.sh/api/cask/accordance.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: accordance@13"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Bible study software",
+  "homepage": "https://www.accordancebible.com/"
+}

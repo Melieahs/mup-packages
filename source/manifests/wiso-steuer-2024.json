@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "wiso-steuer-2024",
+  "name": "WISO Steuer 2024",
+  "version": "31.15.5330-HF1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://update.buhl-data.com/Updates/Steuer/2024/Mac/Files/31.15.5330-HF1/SteuerMac2024-31.15.5330.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SteuerMac 2024.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SteuerMac 2024.app"
+      },
+      "sha256": "60d4d991179650b4e4f9c95182bf2b3235b6da3745170e5e72b1d70eb6acf418"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wiso-steuer-2024",
+    "url": "https://formulae.brew.sh/api/cask/wiso-steuer-2024.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 WISO Steuer 2024.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tax declaration for the fiscal year 2023",
+  "homepage": "https://www.buhl.de/download/wiso-steuer-2024/"
+}

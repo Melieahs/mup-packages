@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "music-miniplayer",
+  "name": "Music MiniPlayer",
+  "version": "1.13",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://marioaguzman.github.io/musicminiplayer/updater/Music%20MiniPlayer.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Music MiniPlayer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Music MiniPlayer.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "music-miniplayer",
+    "url": "https://formulae.brew.sh/api/cask/music-miniplayer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Replica of the iTunes MiniPlayer",
+  "homepage": "https://marioaguzman.github.io/musicminiplayer/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

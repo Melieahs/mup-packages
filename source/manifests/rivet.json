@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "rivet",
+  "name": "Rivet",
+  "version": "1.11.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Ironclad/rivet/releases/download/app-v1.11.3/Rivet.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Rivet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Rivet.app"
+      },
+      "sha256": "1bce3186f73bbf7d19701321259e425a89707aa2d82f2c1c8c218b93ac12eba0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rivet",
+    "url": "https://formulae.brew.sh/api/cask/rivet.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Open-source visual AI programming environment",
+  "homepage": "https://rivet.ironcladapp.com/"
+}

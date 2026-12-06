@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "keyty",
+  "name": "Keyty",
+  "version": "1.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/keytyapp/Keyty/releases/download/v1.9.0/Keyty.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Keyty.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Keyty.app"
+      },
+      "sha256": "43f05fd29e6c80cce9761e7987bb07ef55146cad61eab357cf0552935b936dba"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "keyty",
+    "url": "https://formulae.brew.sh/api/cask/keyty.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Keyboard and mouse input visualizer",
+  "homepage": "https://keyty.app/"
+}

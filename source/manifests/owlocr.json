@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "owlocr",
+  "name": "OwlOCR",
+  "version": "7.25.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://owlocr.com/updates/mac/OwlOCR-7.25.7-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OwlOCR.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OwlOCR.app"
+      },
+      "sha256": "1e39ec4074fe487fedbea24e3c3395877eb9d13d8fae2f1997fdd964b4cabd9e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "owlocr",
+    "url": "https://formulae.brew.sh/api/cask/owlocr.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "On-device OCR for screenshots, images, and PDFs",
+  "homepage": "https://owlocr.com/",
+  "os": {
+    "min": "13"
+  }
+}

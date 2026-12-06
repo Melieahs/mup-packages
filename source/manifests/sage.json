@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "sage",
+  "name": "Sage",
+  "version": "10.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/3-manifolds/Sage_macOS/releases/download/v10.9.1/SageMath-10.9_x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "SageMath-10-9.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SageMath-10-9.app"
+      },
+      "sha256": "d8424f0401df2d5efe94c6fc8d8b8aabd53034fc9a050cb442bda09cc10e12e6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sage",
+    "url": "https://formulae.brew.sh/api/cask/sage.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:pkg",
+      "reason": "P0 不支持 pkg 安装: Recommended_10_9.pkg"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Mathematics software system",
+  "homepage": "https://www.sagemath.org/",
+  "notes": "build: 10.9.1"
+}

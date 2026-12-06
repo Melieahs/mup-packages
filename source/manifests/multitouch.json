@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "multitouch",
+  "name": "Multitouch",
+  "version": "2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://multitouch.app/downloads/multitouch2.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Multitouch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Multitouch.app"
+      },
+      "sha256": "6c735aa65e8139fb4fad6733c3237fdddb37fd081fde04be297f92c5d5a38668"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "multitouch",
+    "url": "https://formulae.brew.sh/api/cask/multitouch.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Add more gestures for Trackpad and Magic Mouse",
+  "homepage": "https://multitouch.app/",
+  "os": {
+    "min": "14"
+  }
+}

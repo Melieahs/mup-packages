@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "namechanger",
+  "name": "NameChanger",
+  "version": "3.4.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.mrrsoftware.com/Downloads/NameChanger/Updates/NameChanger-3_4_4.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "NameChanger.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "NameChanger.app"
+      },
+      "sha256": "47c52b763eb4b2084cda5d616b6e30be57e2d1e75ec175d7091bff90066fa880"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "namechanger",
+    "url": "https://formulae.brew.sh/api/cask/namechanger.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Rename a list of files quickly",
+  "homepage": "https://mrrsoftware.com/namechanger/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "octarine",
+  "name": "Octarine",
+  "version": "0.60.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.octarine.app/0.60.1/intel/octarine_0.60.1_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Octarine.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Octarine.app"
+      },
+      "sha256": "f497a6332096bb507c9719f82c73fc19dada2b5bfeac6c8f6ac0556775daa8ce"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "octarine",
+    "url": "https://formulae.brew.sh/api/cask/octarine.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Markdown-based note-taking app",
+  "homepage": "https://octarine.app/"
+}

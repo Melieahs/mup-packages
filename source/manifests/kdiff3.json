@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "kdiff3",
+  "name": "KDiff3",
+  "version": "1.12.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.kde.org/stable/kdiff3/kdiff3-1.12.6-macos-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "kdiff3.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "kdiff3.app"
+      },
+      "sha256": "f0a0189f55d539cdd695497df18104a2698c2f1f4c1d7632fbd99257f39abea0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kdiff3",
+    "url": "https://formulae.brew.sh/api/cask/kdiff3.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Utility for comparing and merging files and directories",
+  "homepage": "https://invent.kde.org/sdk/kdiff3",
+  "os": {
+    "min": "13"
+  }
+}

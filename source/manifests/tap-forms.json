@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "tap-forms",
+  "name": "Tap Forms 5",
+  "version": "5.3.45",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://paddle.s3.amazonaws.com/fulfillment_downloads/9234/503174/sVRdq8QqvjZ3jBJUQNwZ_Tap%20Forms%20Install%205.3.45.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Tap Forms Mac 5.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tap Forms Mac 5.app"
+      },
+      "sha256": "82a6e945b233e1202373393919e97dca891fc5a0f472ff2ebcc71cefacbaf991"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tap-forms",
+    "url": "https://formulae.brew.sh/api/cask/tap-forms.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Helps to organise important files in one place",
+  "homepage": "https://www.tapforms.com/",
+  "notes": "build: sVRdq8QqvjZ3jBJUQNwZ"
+}

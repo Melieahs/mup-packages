@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "vesta",
+  "name": "VESTA",
+  "version": "3.5.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://jp-minerals.org/vesta/archives/3.5.8/VESTA.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VESTA.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VESTA.app"
+      },
+      "sha256": "2fcbe3dcc3701e8de6e703f5941c8d8c767855354e5929b4022c3522da2c6d2c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vesta",
+    "url": "https://formulae.brew.sh/api/cask/vesta.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Visualisation for electronic and structural analysis",
+  "homepage": "https://jp-minerals.org/vesta/en/"
+}

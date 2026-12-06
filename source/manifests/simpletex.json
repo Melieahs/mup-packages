@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "simpletex",
+  "name": "SimpleTex",
+  "version": "0.2.12",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://update.simpletex.net/publish/electron/darwin/SimpleTex-0.2.12.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "SimpleTex.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SimpleTex.app"
+      },
+      "sha256": "b2b434a5d7a52da837d348f1a7f1b2802d04d6ba5df9c2a3a2314bc40bed3b98"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "simpletex",
+    "url": "https://formulae.brew.sh/api/cask/simpletex.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Formula snipping and recognition app",
+  "homepage": "https://simpletex.net/"
+}

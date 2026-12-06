@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "jclasslib-bytecode-viewer",
+  "name": "jclasslib bytecode viewer",
+  "version": "7.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ingokegel/jclasslib/releases/download/7.1/jclasslib_macos_7_1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "jclasslib bytecode viewer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "jclasslib bytecode viewer.app"
+      },
+      "sha256": "e800e7ecf112d1e13ac46a1419cb27e5321a22250ff0db820db3962226df6927"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jclasslib-bytecode-viewer",
+    "url": "https://formulae.brew.sh/api/cask/jclasslib-bytecode-viewer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Visualise all aspects of compiled Java class files and the contained bytecode",
+  "homepage": "https://github.com/ingokegel/jclasslib"
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "qflipper",
+  "name": "qFlipper",
+  "version": "1.3.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://update.flipperzero.one/builds/qFlipper/1.3.3/qFlipper-1.3.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "qFlipper.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "qFlipper.app"
+      },
+      "sha256": "893dd16e79ccfeb26f4adc1e36a03390a51e8baf51303df824b9fac90d46d434"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qflipper",
+    "url": "https://formulae.brew.sh/api/cask/qflipper.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Companion app for Flipper Zero devices",
+  "homepage": "https://update.flipperzero.one/"
+}

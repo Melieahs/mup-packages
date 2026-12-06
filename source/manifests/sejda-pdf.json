@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sejda-pdf",
+  "name": "Sejda PDF Desktop",
+  "version": "7.10.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.sejda-cdn.com/sejda-desktop_7.10.2.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Sejda PDF Desktop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sejda PDF Desktop.app"
+      },
+      "sha256": "191cb624d15e738cf9e18c500c6f3705a8e783e9c744b064e2aaf89b164b9714"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sejda-pdf",
+    "url": "https://formulae.brew.sh/api/cask/sejda-pdf.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "PDF editor",
+  "homepage": "https://www.sejda.com/en/desktop"
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "yaak",
+  "name": "Yaak",
+  "version": "2026.9.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/mountain-loop/yaak/releases/download/v2026.9.1/Yaak_2026.9.1_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Yaak.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Yaak.app"
+      },
+      "sha256": "82793a5635db3f996a757b52f0f9c49461c6f45c9c36492c07c867ad09ed6ce7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yaak",
+    "url": "https://formulae.brew.sh/api/cask/yaak.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: yaak@beta"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "REST, GraphQL and gRPC client",
+  "homepage": "https://yaak.app/",
+  "os": {
+    "min": "13"
+  }
+}

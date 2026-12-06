@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "windows95",
+  "name": "Windows 95",
+  "version": "5.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/felixrieseberg/windows95/releases/download/v5.0.1/windows95-darwin-x64-5.0.1.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "windows95.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "windows95.app"
+      },
+      "sha256": "537fef7c4c30320ae826dbb735d24f4afbb7fb1c5edd36bdba6a635ff5be476d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "windows95",
+    "url": "https://formulae.brew.sh/api/cask/windows95.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Electron Windows 95",
+  "homepage": "https://github.com/felixrieseberg/windows95",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "speechify-voice-ai",
+  "name": "Speechify AI Assistant",
+  "version": "3.28.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://lfs-cdn.speechify.com/mac/dmgs/3.28.0-649/SpeechifyVoiceAssistant-3.28.0-649.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Speechify Voice AI.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Speechify Voice AI.app"
+      },
+      "sha256": "fe43c393305af39ab14b36609bc19f458e28cd4c39c2f878477f00293b3c012e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "speechify-voice-ai",
+    "url": "https://formulae.brew.sh/api/cask/speechify-voice-ai.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "AI-powered reading and voice assistant",
+  "homepage": "https://www.speechify.com/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 649"
+}

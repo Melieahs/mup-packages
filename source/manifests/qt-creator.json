@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "qt-creator",
+  "name": "Qt Creator",
+  "version": "21.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.qt.io/official_releases/qtcreator/21.0/21.0.0/qt-creator-opensource-mac-universal-21.0.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Qt Creator.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Qt Creator.app"
+      },
+      "sha256": "b049a1d5bb92c7728fad412979be48d14f4142ed57fa71ca2d1444015e598cb7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qt-creator",
+    "url": "https://formulae.brew.sh/api/cask/qt-creator.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: qt-creator@dev"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "IDE for application development",
+  "homepage": "https://www.qt.io/developers/",
+  "os": {
+    "min": "14"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "android-performance-analyzer",
+  "name": "Android Performance Analyzer",
+  "version": "0.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.google.com/android/apa/install/v0.9.0/android-performance-analyzer-mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Android Performance Analyzer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Android Performance Analyzer.app"
+      },
+      "sha256": "5b9c5935277eb6d12992d0c35d20114614025a501c9462f1459e5217567557bc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "android-performance-analyzer",
+    "url": "https://formulae.brew.sh/api/cask/android-performance-analyzer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Toolchain for profiling apps and games",
+  "homepage": "https://developer.android.com/android-performance-analyzer"
+}

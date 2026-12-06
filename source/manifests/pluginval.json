@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "pluginval",
+  "name": "pluginval",
+  "version": "1.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/Tracktion/pluginval/releases/download/v1.0.4/pluginval_macOS.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "pluginval.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "pluginval.app"
+      },
+      "sha256": "3c4c533bda0c5059eea3ddaea752d757ee2025041f0f47e6bcb0e87f6082b29f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pluginval",
+    "url": "https://formulae.brew.sh/api/cask/pluginval.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Cross-platform plugin validator and tester application",
+  "homepage": "https://www.tracktion.com/develop/pluginval"
+}

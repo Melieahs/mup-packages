@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "flrig",
+  "name": "flrig",
+  "version": "2.0.12",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.sourceforge.net/fldigi/fldigi/flrig-2.0.12.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "flrig-2.0.12.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "flrig-2.0.12.app"
+      },
+      "sha256": "0ec96340ffb656058aefadfc54a39bcf0a2712a1768000b9db85175b9a811ff2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "flrig",
+    "url": "https://formulae.brew.sh/api/cask/flrig.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Ham radio rig control",
+  "homepage": "https://www.w1hkj.org/"
+}

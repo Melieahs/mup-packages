@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "spaceman",
+  "name": "Spaceman",
+  "version": "1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://s3.amazonaws.com/dev.jaysce.spaceman/Spaceman%201.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Spaceman.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Spaceman.app"
+      },
+      "sha256": "0d8b6005609fc274da11ca2e0f5b327ce4d998be88dbb670d9b3428de5995ae0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "spaceman",
+    "url": "https://formulae.brew.sh/api/cask/spaceman.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "View Spaces / Virtual Desktops in the menu bar",
+  "homepage": "https://www.jaysce.dev/projects/spaceman"
+}

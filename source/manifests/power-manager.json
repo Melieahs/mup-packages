@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "power-manager",
+  "name": "Power Manager",
+  "version": "5.16.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.dssw.co.uk/powermanager/dsswpowermanager-5162.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Power Manager.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Power Manager.app"
+      },
+      "sha256": "5eafc9d0733da2140555a8310e0896342e6fde70cc73507ae28737b42d0b4fec"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "power-manager",
+    "url": "https://formulae.brew.sh/api/cask/power-manager.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Utility to automate tasks and improve power management",
+  "homepage": "https://dssw.co.uk/powermanager/"
+}

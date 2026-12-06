@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "aliwangwang",
+  "name": "AliWangwang",
+  "version": "10.01.06M",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.alicdn.com/wangwang/AliWangWang_(10.01.06M).dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AliWangwang.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AliWangwang.app"
+      },
+      "sha256": "9957c3b7bdd031868af0187c0cb912f4c926f82221bbe34fb05f6eb1396fa5b0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "aliwangwang",
+    "url": "https://formulae.brew.sh/api/cask/aliwangwang.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Shopping communication tool for Taobao and Tmall users",
+  "homepage": "https://pages.tmall.com/wow/qnww/act/index",
+  "notes": "aliases: 阿里旺旺"
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "ivpn",
+  "name": "IVPN",
+  "version": "3.16.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://repo.ivpn.net/macos/bin/IVPN-3.16.1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "IVPN.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "IVPN.app"
+      },
+      "sha256": "f392087d0835592d5d9e62bdda68e905cc3f99b473f1fcc2b7abb4f286789dd7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ivpn",
+    "url": "https://formulae.brew.sh/api/cask/ivpn.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:uninstall_preflight_steps",
+      "reason": "P0 不执行卸载前步骤"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "VPN client",
+  "homepage": "https://www.ivpn.net/en/apps-macos",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "descript",
+  "name": "Descript",
+  "version": "114.0.4-release.20250509.32955",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://electron.descript.com/Descript-114.0.4-release.20250509.32955.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Descript.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Descript.app"
+      },
+      "sha256": "7984bf53297200c74bbaabbdf5f90d094584022071991aeb434cbcd535ba388f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "descript",
+    "url": "https://formulae.brew.sh/api/cask/descript.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Audio and video editor",
+  "homepage": "https://www.descript.com/"
+}

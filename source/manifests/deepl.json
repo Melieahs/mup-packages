@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "deepl",
+  "name": "DeepL",
+  "version": "26.6.14916780",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.deepl.com/macos/download/26.6/14916780/DeepL.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "DeepL.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DeepL.app"
+      },
+      "sha256": "e5507b544654795fc06d6a73090b3c15421913f6acba0bcbf81f6066bb50917c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "deepl",
+    "url": "https://formulae.brew.sh/api/cask/deepl.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "AI-powered translator",
+  "homepage": "https://www.deepl.com/"
+}

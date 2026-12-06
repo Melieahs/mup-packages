@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "touchosc-bridge",
+  "name": "TouchOSC Bridge",
+  "version": "1.7.3.152",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://hexler.net/pub/touchosc/touchosc-bridge-1.7.3.152-macos.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TouchOSC Bridge.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TouchOSC Bridge.app"
+      },
+      "sha256": "fcc6d30e0c2fff5031c6ca8fa731fff832e0f0bb39e370c961b35d0d291c725a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "touchosc-bridge",
+    "url": "https://formulae.brew.sh/api/cask/touchosc-bridge.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Modular touch control surface bridge for OSC & MIDI",
+  "homepage": "https://hexler.net/touchosc"
+}

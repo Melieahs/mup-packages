@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "kilohearts-installer",
+  "name": "Kilohearts Installer",
+  "version": "2.4.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://kilohearts.com/data/install/_/mac",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Kilohearts Installer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Kilohearts Installer.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kilohearts-installer",
+    "url": "https://formulae.brew.sh/api/cask/kilohearts-installer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Administration tool for Kilohearts products",
+  "homepage": "https://kilohearts.com/download/",
+  "notes": "未校验（上游 no_check）"
+}

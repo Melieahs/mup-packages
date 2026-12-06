@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "pieces",
+  "name": "Pieces",
+  "version": "6.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://builds.pieces.app/stages/production/pieces_for_x/macos/download",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Pieces.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pieces.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pieces",
+    "url": "https://formulae.brew.sh/api/cask/pieces.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "depends:cask",
+      "reason": "mup 不处理 cask 依赖: pieces-os"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Code snippets, screenshots and workflow context",
+  "homepage": "https://pieces.app/",
+  "notes": "未校验（上游 no_check）"
+}

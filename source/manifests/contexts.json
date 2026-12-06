@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "contexts",
+  "name": "Contexts",
+  "version": "3.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://contexts.co/releases/Contexts-3.9.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Contexts.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Contexts.app"
+      },
+      "sha256": "c86a214d5ee7718453d0fb6442b3ef9a7fc02c5c1582b6d28ef0c2e621a6b6aa"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "contexts",
+    "url": "https://formulae.brew.sh/api/cask/contexts.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Allows switching between application windows",
+  "homepage": "https://contexts.co/"
+}

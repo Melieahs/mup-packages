@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "quicken",
+  "name": "Quicken",
+  "version": "9.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.quicken.com/mac/Quicken/001/Release/031A96D9-EFE6-4520-8B6A-7F465DDAA3E4/Quicken-903.62685.100/Quicken-903.62685.100.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Quicken.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Quicken.app"
+      },
+      "sha256": "3602e2e53d38845b085238e07304facea13687694d78294263489803beb05841"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "quicken",
+    "url": "https://formulae.brew.sh/api/cask/quicken.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Personal finance manager",
+  "homepage": "https://www.quicken.com/products/classic-premier-deluxe-mac/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 903.62685.100"
+}

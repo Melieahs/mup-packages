@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tradingview",
+  "name": "TradingView Desktop",
+  "version": "3.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://tvd-packages.tradingview.com/stable/3.5.1/darwin/TradingView.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TradingView.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TradingView.app"
+      },
+      "sha256": "cdad82143590dcdf82efcd9e7f0cb4c994d331cb3bc76c7a96362910d02d3c23"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tradingview",
+    "url": "https://formulae.brew.sh/api/cask/tradingview.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Charting and social-networking for investment traders",
+  "homepage": "https://www.tradingview.com/desktop/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "bwana",
+  "name": "Bwana",
+  "version": "2.8.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.bruji.com/bwana/bwana.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Bwana.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Bwana.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bwana",
+    "url": "https://formulae.brew.sh/api/cask/bwana.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Unix manual page reader for web browsers",
+  "homepage": "https://www.bruji.com/bwana/",
+  "notes": "未校验（上游 no_check）"
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "tiled",
+  "name": "Tiled",
+  "version": "1.12.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/mapeditor/tiled/releases/download/v1.12.2/Tiled-1.12.2_macOS-10.13-12.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Tiled.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tiled.app"
+      },
+      "sha256": "402739413e37ae6fe403a3e07ccabc8f922f86efdedea806c4b198ef96b00d8a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tiled",
+    "url": "https://formulae.brew.sh/api/cask/tiled.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Flexible level editor",
+  "homepage": "https://www.mapeditor.org/"
+}

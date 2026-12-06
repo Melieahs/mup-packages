@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "northern-softworks-cache-cleaner",
+  "name": "Northern Softworks Cache Cleaner",
+  "version": "27.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.northernsoftworks.com/downloads/nscc.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Golden Gate Cache Cleaner.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Golden Gate Cache Cleaner.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "northern-softworks-cache-cleaner",
+    "url": "https://formulae.brew.sh/api/cask/northern-softworks-cache-cleaner.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "General purpose system maintenance tool",
+  "homepage": "https://www.northernsoftworks.com/goldengatecachecleaner.html",
+  "notes": "未校验（上游 no_check）"
+}

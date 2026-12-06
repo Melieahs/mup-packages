@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "cline-app",
+  "name": "Cline",
+  "version": "0.0.51",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/cline/cline/releases/download/desktop-v0.0.51/Cline_0.0.51_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Cline.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Cline.app"
+      },
+      "sha256": "a7b7aee9056b66a5fb5e2308d303bee383d7bf1279bf1629b05d297523397930"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cline-app",
+    "url": "https://formulae.brew.sh/api/cask/cline-app.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:uninstall_postflight_steps",
+      "reason": "P0 不执行卸载后步骤"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "AI coding agent",
+  "homepage": "https://cline.bot/",
+  "notes": "aliases: Cline Desktop"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "gridtracker2",
+  "name": "GridTracker2",
+  "version": "2.261117.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download2.gridtracker.org/GridTracker2-2.261117.7-universal-mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "GridTracker2.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GridTracker2.app"
+      },
+      "sha256": "39646617dab5684baf558042792243008c023c47cd357fc498b930f2e4e31205"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gridtracker2",
+    "url": "https://formulae.brew.sh/api/cask/gridtracker2.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Warehouse of amateur radio information presented in an easy to use interface",
+  "homepage": "https://gridtracker.org/"
+}

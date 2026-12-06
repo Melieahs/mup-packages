@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "focusany",
+  "name": "FocusAny",
+  "version": "2.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/modstart-lib/focusany/releases/download/v2.3.0/FocusAny-2.3.0-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "FocusAny.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FocusAny.app"
+      },
+      "sha256": "c3945e6279adf6155e2e2f39b716dd3c05c91e361070beefea7b35a102231a56"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "focusany",
+    "url": "https://formulae.brew.sh/api/cask/focusany.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Open source desktop toolbox",
+  "homepage": "https://focusany.com/"
+}

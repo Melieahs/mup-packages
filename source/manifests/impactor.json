@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "impactor",
+  "name": "Impactor",
+  "version": "2.7.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/khcrysalis/Impactor/releases/download/v2.7.3/Impactor-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Impactor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Impactor.app"
+      },
+      "sha256": "d87b4051ef12fe3c79a5c21fc117502b7d99d6fef785f9934cd689c60d971557"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "impactor",
+    "url": "https://formulae.brew.sh/api/cask/impactor.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Sideloading application for iOS/tvOS",
+  "homepage": "https://github.com/khcrysalis/Impactor/"
+}

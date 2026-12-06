@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "llamachat",
+  "name": "LlamaChat",
+  "version": "1.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/alexrozanski/LlamaChat/releases/download/1.2.0/LlamaChat.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "LlamaChat.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LlamaChat.app"
+      },
+      "sha256": "dd423584428f4e80a4c2bb093bde132fc25699902c0b496037b3a951abb3348d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "llamachat",
+    "url": "https://formulae.brew.sh/api/cask/llamachat.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Client for LLaMA models",
+  "homepage": "https://llamachat.app/",
+  "os": {
+    "min": "13"
+  }
+}

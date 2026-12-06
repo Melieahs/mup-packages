@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "todoist-app",
+  "name": "Todoist",
+  "version": "9.37.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://electron-dl.todoist.com/mac/Todoist-darwin-9.37.0-x64-latest.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Todoist.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Todoist.app"
+      },
+      "sha256": "1b27f66ce60e457352a8f2ea695960effc02429a661bb9264d12aaebdb037fa8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "todoist-app",
+    "url": "https://formulae.brew.sh/api/cask/todoist-app.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "To-do list",
+  "homepage": "https://todoist.com/home",
+  "os": {
+    "min": "13"
+  }
+}

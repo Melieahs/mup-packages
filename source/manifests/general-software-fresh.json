@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "general-software-fresh",
+  "name": "Fresh",
+  "version": "1.0.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.general.software/fresh/1.0.5/Fresh.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Fresh.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Fresh.app"
+      },
+      "sha256": "10f98ac0fc06f865734d3154a6f5e16fb67236805d214ef5d6cc178506d20d3a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "general-software-fresh",
+    "url": "https://formulae.brew.sh/api/cask/general-software-fresh.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: fresh"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Short-term memory for screenshots, downloads, clipboard, and desktop files",
+  "homepage": "https://general.software/fresh/",
+  "os": {
+    "min": "14"
+  }
+}

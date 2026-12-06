@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "clop",
+  "name": "Clop",
+  "version": "3.8.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://files.lowtechguys.com/releases/Clop-3.8.5.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Clop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Clop.app"
+      },
+      "sha256": "c46d476b59db6ba1bdf5c2db36464974fcd50b9a89877bab0b16732c1cde60a2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "clop",
+    "url": "https://formulae.brew.sh/api/cask/clop.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Image, video and clipboard optimiser",
+  "homepage": "https://lowtechguys.com/clop/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "satyrn",
+  "name": "Satyrn",
+  "version": "0.0.118",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://satyrn-updates.s3.amazonaws.com/satyrn-0.0.118-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "satyrn.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "satyrn.app"
+      },
+      "sha256": "f60ae84e56e1d8ffbd19c5f78ecd38b8da2caebe747dfa7389bae44f7e308118"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "satyrn",
+    "url": "https://formulae.brew.sh/api/cask/satyrn.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Jupyter client",
+  "homepage": "https://satyrn.app/"
+}

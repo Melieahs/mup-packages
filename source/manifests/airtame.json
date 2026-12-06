@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "airtame",
+  "name": "Airtame",
+  "version": "4.16.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads-cdn.airtame.com/app/latest/mac/Airtame-4.16.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Airtame.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Airtame.app"
+      },
+      "sha256": "02dd90b93ea11de5c413d0ce5d4e96766f64695141f3edff714f42bff2bed8a1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "airtame",
+    "url": "https://formulae.brew.sh/api/cask/airtame.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Wireless screen sharing platform",
+  "homepage": "https://airtame.com/"
+}

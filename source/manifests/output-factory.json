@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "output-factory",
+  "name": "Output Factory",
+  "version": "3.3.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://zevrix.com/downloads/OutputFactory.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Output Factory.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Output Factory.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "output-factory",
+    "url": "https://formulae.brew.sh/api/cask/output-factory.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Automate printing and exporting from Adobe InDesign",
+  "homepage": "https://zevrix.com/OutputFactory/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

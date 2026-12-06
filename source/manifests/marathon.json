@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "marathon",
+  "name": "Marathon",
+  "version": "20260930",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20260930/Marathon-20260930-Mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Classic Marathon.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Classic Marathon.app"
+      },
+      "sha256": "2506bf67ed463f937811114b4811d5c89cbce6ec69cad453c06f885b80279650"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "marathon",
+    "url": "https://formulae.brew.sh/api/cask/marathon.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "First-person shooter, first in a trilogy",
+  "homepage": "https://alephone.lhowon.org/"
+}

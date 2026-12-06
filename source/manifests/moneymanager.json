@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "moneymanager",
+  "name": "MoneyManager",
+  "version": "1.9.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.realbyteapps.com/MoneyManager-1.9.2-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MoneyManager.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MoneyManager.app"
+      },
+      "sha256": "3967a5f83379175f43557a795830fb5aba63cc925dcaddc8b91c77cb0e8a5d6b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "moneymanager",
+    "url": "https://formulae.brew.sh/api/cask/moneymanager.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Finance manager",
+  "homepage": "https://realbyteapps.com/"
+}

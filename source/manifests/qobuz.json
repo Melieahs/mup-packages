@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "qobuz",
+  "name": "Qobuz",
+  "version": "8.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://desktop.qobuz.com/releases/darwin/x64/elCapitan_sierra/8.3.0-b028/Qobuz.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Qobuz.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Qobuz.app"
+      },
+      "sha256": "246a4cdb8a2dae69ca5459a530823505907317837c770846ff4a394fc4cd4897"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qobuz",
+    "url": "https://formulae.brew.sh/api/cask/qobuz.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Catalogue of hi-res music for streaming and download",
+  "homepage": "https://www.qobuz.com/applications",
+  "notes": "build: 028"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mtmr",
+  "name": "My TouchBar. My rules",
+  "version": "0.29",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Toxblh/MTMR/releases/download/v0.29/MTMR.0.29.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MTMR.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MTMR.app"
+      },
+      "sha256": "b1256a21412234a33f141bd09711a0b1653306ffe09e78f425caaa14c6aa3bd2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mtmr",
+    "url": "https://formulae.brew.sh/api/cask/mtmr.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "TouchBar customization app",
+  "homepage": "https://mtmr.app/",
+  "os": {
+    "min": "12"
+  }
+}

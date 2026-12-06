@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "boom",
+  "name": "Boom",
+  "version": "1.7.21",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://d13nae1tw8tdnq.cloudfront.net/Boom2mac/webstore/Boom2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Boom 2.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Boom 2.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "boom",
+    "url": "https://formulae.brew.sh/api/cask/boom.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Transforms audio input",
+  "homepage": "https://www.globaldelight.com/boom2/",
+  "notes": "未校验（上游 no_check）; boom requires a kernel extension to work.\nIf the installation fails, retry after you enable it in:\n  System Settings → Privacy & Security\n\nFor more information, refer to vendor documentation or this Apple Technical Note:\n  https://developer.apple.com/library/content/technotes/tn2459/_index.html"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "clicker-for-netflix",
+  "name": "Clicker for Netflix",
+  "version": "2.13.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.dbklabs.com/clicker-for-netflix/appcast/Clicker%20for%20Netflix%202.13.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Clicker for Netflix.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Clicker for Netflix.app"
+      },
+      "sha256": "3e852a75f61d2091fc1f63a167431200022c13e48d9de3a3c8b0f10950956e22"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "clicker-for-netflix",
+    "url": "https://formulae.brew.sh/api/cask/clicker-for-netflix.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Best standalone Netflix player",
+  "homepage": "https://www.dbklabs.com/clicker-for-netflix/"
+}

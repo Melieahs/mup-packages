@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ruswitcher",
+  "name": "RuSwitcher",
+  "version": "3.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/rashn/RuSwitcher/releases/download/v3.5.1/RuSwitcher-3.5.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "RuSwitcher.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RuSwitcher.app"
+      },
+      "sha256": "9803286ef6caa92811441372a1fe74b45e916caa3edb42c8540308146364c350"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ruswitcher",
+    "url": "https://formulae.brew.sh/api/cask/ruswitcher.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Keyboard layout switcher",
+  "homepage": "https://github.com/rashn/RuSwitcher",
+  "os": {
+    "min": "13"
+  }
+}

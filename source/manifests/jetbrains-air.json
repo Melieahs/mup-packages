@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "jetbrains-air",
+  "name": "JetBrains Air",
+  "version": "262.834.70",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.jetbrains.com/air/installers/macos_x64/Air-262.834.70.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Air.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Air.app"
+      },
+      "sha256": "a88b66bc83651afd75079c6d6ce27538be369edc21fa4d7e6a1523ba06bd3c3d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jetbrains-air",
+    "url": "https://formulae.brew.sh/api/cask/jetbrains-air.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Agentic development environment",
+  "homepage": "https://air.dev/"
+}

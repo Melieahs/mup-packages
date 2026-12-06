@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "tauritavern",
+  "name": "TauriTavern",
+  "version": "2.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Darkatse/TauriTavern/releases/download/v2.5.1/TauriTavern-2.5.1-macos-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "TauriTavern.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TauriTavern.app"
+      },
+      "sha256": "089d48d79f7fd3ef2c8e75f999b438411dcda7b43bd139701af7e5f9b6c28cc6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tauritavern",
+    "url": "https://formulae.brew.sh/api/cask/tauritavern.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "SillyTavern-compatible native client",
+  "homepage": "https://tauritavern.github.io/"
+}

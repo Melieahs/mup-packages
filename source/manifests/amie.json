@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "amie",
+  "name": "Amie",
+  "version": "260909.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/amieso/electron-releases/releases/download/v260909.0.0/Amie-260909.0.0-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Amie.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Amie.app"
+      },
+      "sha256": "b28a91edaea4130a1eddddab0ed5440f7f635d71cc5ef3f3454eec316976b2b0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "amie",
+    "url": "https://formulae.brew.sh/api/cask/amie.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Calendar and task manager",
+  "homepage": "https://amie.so/",
+  "os": {
+    "min": "12"
+  }
+}

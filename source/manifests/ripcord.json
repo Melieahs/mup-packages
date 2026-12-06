@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ripcord",
+  "name": "Ripcord",
+  "version": "0.4.29",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cancel.fm/dl/Ripcord_Mac_0.4.29.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Ripcord.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ripcord.app"
+      },
+      "sha256": "bacfb539fac9df2004a926ff57232622e53b668cbdbc6c2201b3ac87b91d2550"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ripcord",
+    "url": "https://formulae.brew.sh/api/cask/ripcord.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Desktop chat client for Slack (and Discord)",
+  "homepage": "https://cancel.fm/ripcord/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "blobby-volley2",
+  "name": "Blobby Volley 2",
+  "version": "1.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.sourceforge.net/blobby/blobby2-macosx-1.1.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "blobby.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "blobby.app"
+      },
+      "sha256": "a2e2a67a3c77a0ace49b4db3b4ee2eaeba8f9c5b02a15b3eec5b033bba36a879"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "blobby-volley2",
+    "url": "https://formulae.brew.sh/api/cask/blobby-volley2.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Head-to-head multiplayer ball game",
+  "homepage": "https://blobbyvolley.de/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "maciasl",
+  "name": "MaciASL",
+  "version": "1.6.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/acidanthera/MaciASL/releases/download/1.6.5/MaciASL-1.6.5-RELEASE.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MaciASL.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MaciASL.app"
+      },
+      "sha256": "67071f4e91167360e4881ed2532cf6cc3cdcc4850b1ccbcaf4e13f270465f878"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "maciasl",
+    "url": "https://formulae.brew.sh/api/cask/maciasl.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "ACPI Machine Language (AML) compiler and IDE",
+  "homepage": "https://github.com/acidanthera/MaciASL"
+}

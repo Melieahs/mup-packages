@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "feather",
+  "name": "Feather",
+  "version": "2.9.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/feather-wallet/feather/releases/download/2.9.1/feather-2.9.1-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Feather.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Feather.app"
+      },
+      "sha256": "9b9bd9f883383539a10b6cb428e7d84947ac66536491ac46a5070af44046af4e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "feather",
+    "url": "https://formulae.brew.sh/api/cask/feather.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Monero desktop wallet",
+  "homepage": "https://featherwallet.org/",
+  "os": {
+    "min": "14"
+  }
+}

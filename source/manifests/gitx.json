@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "gitx",
+  "name": "GitX",
+  "version": "1.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/gitx/gitx/releases/download/1.8/GitX-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "GitX.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GitX.app"
+      },
+      "sha256": "8f1a37eecbe005c6c41d8eb9127b62a5d303ff7ac050abb6d7b8dccaa3d3eade"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gitx",
+    "url": "https://formulae.brew.sh/api/cask/gitx.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Git GUI",
+  "homepage": "https://github.com/gitx/gitx",
+  "os": {
+    "min": "13"
+  }
+}

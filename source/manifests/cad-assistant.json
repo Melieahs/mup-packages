@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "cad-assistant",
+  "name": "CAD Assistant",
+  "version": "1.6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.opencascade.com/sites/default/files/private/occt/applications/cad_assistant_1.6.0_2021-10-06_x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "CAD Assistant.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CAD Assistant.app"
+      },
+      "sha256": "fade5c9d81446f5f6c914eb043f93134f4f29efa39dac816c769009f92385339"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cad-assistant",
+    "url": "https://formulae.brew.sh/api/cask/cad-assistant.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "3D viewer and converter for CAD and mesh files",
+  "homepage": "https://www.opencascade.com/products/cad-assistant/",
+  "notes": "build: 2021-10-06"
+}

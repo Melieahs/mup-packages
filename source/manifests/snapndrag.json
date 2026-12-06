@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "snapndrag",
+  "name": "SnapNDrag",
+  "version": "4.5.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://yellowmug.com/download/SnapNDrag_4.5.6.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SnapNDrag.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SnapNDrag.app"
+      },
+      "sha256": "70c798897eda2b45e13f9b31258c197bed3e43f9364de199e1b5707fb6091f5f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "snapndrag",
+    "url": "https://formulae.brew.sh/api/cask/snapndrag.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Screen capture application",
+  "homepage": "https://www.yellowmug.com/snapndrag/",
+  "os": {
+    "min": "15"
+  }
+}

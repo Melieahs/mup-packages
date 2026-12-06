@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "pdf-over",
+  "name": "PDF-Over",
+  "version": "4.4.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://technology.a-sit.at/wp-content/uploads/2026/08/PDF-Over-4.4.9-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "PDF-Over.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PDF-Over.app"
+      },
+      "sha256": "a375486dab901ca3881c63d323a1b3a5ebfefb1da59cce5bbe6b85e7b2da724a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pdf-over",
+    "url": "https://formulae.brew.sh/api/cask/pdf-over.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Digitally sign PDFs with the Austrian Buergerkarte or ID Austria",
+  "homepage": "https://technology.a-sit.at/pdf-over/",
+  "notes": "build: 2026,08; pdf-over requires Java 8+. You can install the latest version with:\n  brew install --cask temurin"
+}

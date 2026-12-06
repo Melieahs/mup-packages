@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "sim-genie",
+  "name": "Sim Genie",
+  "version": "2026.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://d1b3av25dd6jdq.cloudfront.net/releases/macos/SimGenie.2026.2.347.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sim Genie.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sim Genie.app"
+      },
+      "sha256": "65ae1e1f6900b7e298613b15135ff510eca3a1e0b26d479a196576c07b4360e9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sim-genie",
+    "url": "https://formulae.brew.sh/api/cask/sim-genie.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Easier access to Xcode Simulator functionality",
+  "homepage": "https://simgenie.app/",
+  "notes": "build: 347"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ba-connected",
+  "name": "BrightAuthor:connected",
+  "version": "1.85.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.bsn.cloud/BA%20connected-1.85.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "BA connected.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BA connected.app"
+      },
+      "sha256": "3628c2eab7ee4d36a7e1247e4d2ae5fc8f81e5c671c734dcb0e7912ff3e3a686"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ba-connected",
+    "url": "https://formulae.brew.sh/api/cask/ba-connected.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Configurator and manager for BrightSign devices",
+  "homepage": "https://www.brightsign.biz/resources/software-downloads/"
+}

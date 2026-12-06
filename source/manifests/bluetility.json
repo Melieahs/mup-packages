@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "bluetility",
+  "name": "Bluetility",
+  "version": "1.6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/jnross/Bluetility/releases/download/1.6.0/Bluetility.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Bluetility.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Bluetility.app"
+      },
+      "sha256": "6df16eb0f4912226a411bfcd1d8eb833e02dc7596026127fc6f2576152933584"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bluetility",
+    "url": "https://formulae.brew.sh/api/cask/bluetility.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Bluetooth Low Energy browser",
+  "homepage": "https://github.com/jnross/Bluetility"
+}

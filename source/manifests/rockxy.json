@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "rockxy",
+  "name": "Rockxy",
+  "version": "0.42.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/RockxyApp/Rockxy/releases/download/v0.42.1/Rockxy-0.42.1-64.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Rockxy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Rockxy.app"
+      },
+      "sha256": "4fda8307631189e6645ea8fb5ec581ad9f6313e731cc5b82af4ab6c0a5fa63c7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rockxy",
+    "url": "https://formulae.brew.sh/api/cask/rockxy.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "HTTP proxy",
+  "homepage": "https://rockxy.io/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 64"
+}

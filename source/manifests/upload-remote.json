@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "upload-remote",
+  "name": "Upload Remote",
+  "version": "2.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.ntwind.com/files/UploadRemote_2.0.4-mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Upload Remote.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Upload Remote.app"
+      },
+      "sha256": "b9aa2ec782fab247caaf2a4c61df0b196fdec7c7ed4ecf7de7644eb78ac98f7e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "upload-remote",
+    "url": "https://formulae.brew.sh/api/cask/upload-remote.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Transfer files between devices over a local network",
+  "homepage": "https://www.ntwind.com/remote/upload.html"
+}

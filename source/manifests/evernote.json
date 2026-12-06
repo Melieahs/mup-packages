@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "evernote",
+  "name": "Evernote",
+  "version": "10.105.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://mac.desktop.evernote.com/builds/Evernote-10.105.4-mac-ddl-stage-20240910164757-a2e60a8d876a07eded5d212fa56ba45214114ad0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Evernote.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Evernote.app"
+      },
+      "sha256": "98d1f6d52718a0b05222b7cdce14a3755ece619edf0a1b8557af75afbfe2cd73"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "evernote",
+    "url": "https://formulae.brew.sh/api/cask/evernote.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "App for note taking, organising, task lists, and archiving",
+  "homepage": "https://evernote.com/",
+  "notes": "build: 20240910164757,a2e60a8d876a07eded5d212fa56ba45214114ad0"
+}

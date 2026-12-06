@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "riverside-studio",
+  "name": "Riverside Studio",
+  "version": "1.35.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://assets.riverside.fm/mac-desktop-app/current-release/RiversideStudio.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Riverside.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Riverside.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "riverside-studio",
+    "url": "https://formulae.brew.sh/api/cask/riverside-studio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Podcast and video recorder",
+  "homepage": "https://riverside.fm/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "未校验（上游 no_check）"
+}

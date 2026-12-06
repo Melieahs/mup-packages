@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "writemapper",
+  "name": "WriteMapper",
+  "version": "4.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://writemapper.sfo3.cdn.digitaloceanspaces.com/writemapper-4/mac/WriteMapper-4.7.0-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WriteMapper.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WriteMapper.app"
+      },
+      "sha256": "7c9b5c7fcc925a5524218e6b94b1f852c9d82dfdb91f5bdf972fb70bff8e44de"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "writemapper",
+    "url": "https://formulae.brew.sh/api/cask/writemapper.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Writing tool that helps produce text documents using mind maps",
+  "homepage": "https://writemapper.com/",
+  "os": {
+    "min": "12"
+  }
+}

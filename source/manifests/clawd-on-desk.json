@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "clawd-on-desk",
+  "name": "Clawd on Desk",
+  "version": "1.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/rullerzhou-afk/clawd-on-desk/releases/download/v1.7.0/Clawd-on-Desk-1.7.0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Clawd on Desk.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Clawd on Desk.app"
+      },
+      "sha256": "93d24ed97b9a8444ba84c16bf444f29b951a91db2001c5f83e50a025ac3c038d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "clawd-on-desk",
+    "url": "https://formulae.brew.sh/api/cask/clawd-on-desk.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Desktop pet that reacts to AI coding agents",
+  "homepage": "https://github.com/rullerzhou-afk/clawd-on-desk",
+  "os": {
+    "min": "12"
+  }
+}

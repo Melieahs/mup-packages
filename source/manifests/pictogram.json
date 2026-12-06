@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "pictogram",
+  "name": "Pictogram",
+  "version": "0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://pictogramapp.com/updates/v0.1%20%28Build%2013%29.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Pictogram.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pictogram.app"
+      },
+      "sha256": "fb35a21dcc548f0226453701632ebaa478ab8cb68fccfd0ae995cbb5c80d741b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pictogram",
+    "url": "https://formulae.brew.sh/api/cask/pictogram.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Customise and maintain app icons",
+  "homepage": "https://pictogramapp.com/",
+  "notes": "build: 13"
+}

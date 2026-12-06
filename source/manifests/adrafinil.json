@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "adrafinil",
+  "name": "Adrafinil",
+  "version": "1.15.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/kageroumado/adrafinil/releases/download/v1.15.0/Adrafinil-1.15.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Adrafinil.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Adrafinil.app"
+      },
+      "sha256": "828f1146fcf937bcfc2163ad763ff87a5b4a3a195e2b526046365df2ae893149"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "adrafinil",
+    "url": "https://formulae.brew.sh/api/cask/adrafinil.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Keep your computer awake while AI coding agents are working",
+  "homepage": "https://kagerou.glass/adrafinil/",
+  "os": {
+    "min": "26"
+  }
+}

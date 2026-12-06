@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "physics-101",
+  "name": "Physics 101",
+  "version": "9.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://praetersoftware.com/download/physics101/Physics101.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Physics 101.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Physics 101.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "physics-101",
+    "url": "https://formulae.brew.sh/api/cask/physics-101.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Collection of simulations, tools, and equations across the field of physics",
+  "homepage": "https://www.praetersoftware.com/new/physics101/",
+  "notes": "未校验（上游 no_check）"
+}

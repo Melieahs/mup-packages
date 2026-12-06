@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "codekit",
+  "name": "CodeKit",
+  "version": "3.38",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://codekitapp.com/binaries/codekit-36870.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CodeKit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CodeKit.app"
+      },
+      "sha256": "793644f7aa2e5029727ea702e823fbef8b93fdf96e17885fce8de54350948ad5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "codekit",
+    "url": "https://formulae.brew.sh/api/cask/codekit.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "App for building websites",
+  "homepage": "https://codekitapp.com/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 36870"
+}

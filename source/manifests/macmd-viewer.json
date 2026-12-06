@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "macmd-viewer",
+  "name": "MacMD Viewer",
+  "version": "1.8.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://macmdviewer.com/downloads/v1.8.3/MacMDViewer.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MacMD Viewer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MacMD Viewer.app"
+      },
+      "sha256": "7b01500d5ba3e561bff50714c0be6c9055ff669501d328d4f4abeb7b47907d3c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macmd-viewer",
+    "url": "https://formulae.brew.sh/api/cask/macmd-viewer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Markdown viewer with QuickLook and Mermaid support",
+  "homepage": "https://macmdviewer.com/",
+  "os": {
+    "min": "14"
+  }
+}

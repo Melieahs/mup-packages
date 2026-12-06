@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "subler",
+  "name": "Subler",
+  "version": "1.9.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/SublerApp/Subler/releases/download/1.9.5/Subler-1.9.5.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Subler.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Subler.app"
+      },
+      "sha256": "446cfe23d7b85063176afc7bf5cdd75e3eb267c0b23ae9831c85ed37d08e2f85"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "subler",
+    "url": "https://formulae.brew.sh/api/cask/subler.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Mux and tag mp4 files",
+  "homepage": "https://subler.org/"
+}

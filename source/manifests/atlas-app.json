@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "atlas-app",
+  "name": "Atlas",
+  "version": "0.5.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/pacifio/atlas/releases/download/alpha-0.5.3/Atlas_0.5.3_x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Atlas.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Atlas.app"
+      },
+      "sha256": "e781e0f4be565d9ebd7b7f0a0fa3135f1127273eab7ee741f4611a9dd1921b50"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "atlas-app",
+    "url": "https://formulae.brew.sh/api/cask/atlas-app.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Source control for coding agents",
+  "homepage": "https://github.com/pacifio/atlas"
+}

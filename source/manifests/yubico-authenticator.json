@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "yubico-authenticator",
+  "name": "Yubico Authenticator",
+  "version": "7.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://developers.yubico.com/yubioath-flutter/Releases/yubico-authenticator-7.5.0-macos.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Yubico Authenticator.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Yubico Authenticator.app"
+      },
+      "sha256": "551fdf19e17a7848ad45837b90896327c7fd0449d569e781db8627fc06a1540b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yubico-authenticator",
+    "url": "https://formulae.brew.sh/api/cask/yubico-authenticator.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Full-featured companion app to the YubiKey",
+  "homepage": "https://developers.yubico.com/yubioath-flutter/",
+  "os": {
+    "min": "12"
+  }
+}

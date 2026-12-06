@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "photocraft",
+  "name": "PhotoCraft",
+  "version": "0.24.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/storytold/photocraft/releases/download/v0.24.1/photocraft-0.24.1-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PhotoCraft.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PhotoCraft.app"
+      },
+      "sha256": "42f821625362b33d9c8877e8af6602efc8af1ba912963dbe8dc0b168c262310d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "photocraft",
+    "url": "https://formulae.brew.sh/api/cask/photocraft.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Image editor",
+  "homepage": "https://getartcraft.com/apps/photocraft"
+}

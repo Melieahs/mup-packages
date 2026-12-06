@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "jollysfastvnc",
+  "name": "JollysFastVNC",
+  "version": "1.66",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.jinx.de/JollysFastVNC_files/JollysFastVNC.1.66.(26010802).11.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "JollysFastVNC.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "JollysFastVNC.app"
+      },
+      "sha256": "061ab6792ec0574420752a422c123b9325557bd130f65c0ab4acc42c37f8a74d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jollysfastvnc",
+    "url": "https://formulae.brew.sh/api/cask/jollysfastvnc.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Control computers fast and securely from anywhere",
+  "homepage": "https://www.jinx.de/JollysFastVNC.html",
+  "notes": "build: 26010802"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "monarch",
+  "name": "Monarch",
+  "version": "0.7.14",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://storage.googleapis.com/monarchlauncher/x64/monarch-0.7.14.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Monarch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Monarch.app"
+      },
+      "sha256": "b627239613200f14a88aab803f21786927bdeac4d2fe59152f960f194f70e82e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "monarch",
+    "url": "https://formulae.brew.sh/api/cask/monarch.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Spotlight Search",
+  "homepage": "https://monarchlauncher.com/",
+  "os": {
+    "min": "12"
+  }
+}

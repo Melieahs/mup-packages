@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "airtable",
+  "name": "Airtable",
+  "version": "1.7.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://static.airtable.com/download/macos/Airtable-1.7.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Airtable.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Airtable.app"
+      },
+      "sha256": "5539e9c0dd095ee535a5f5df955854e3ef781ce5c5335aef51108a1fbcfd6271"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "airtable",
+    "url": "https://formulae.brew.sh/api/cask/airtable.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Spreadsheet-database hybrid cloud collaboration",
+  "homepage": "https://airtable.com/",
+  "os": {
+    "min": "12"
+  }
+}

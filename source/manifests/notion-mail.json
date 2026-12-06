@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "notion-mail",
+  "name": "Notion Mail",
+  "version": "0.0.45",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://mail-desktop-release.notion-static.com/Notion%20Mail-0.0.45-universal.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Notion Mail.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Notion Mail.app"
+      },
+      "sha256": "8751bc03b8cc3fd1974602538ba11ed69d3c3871cd5e71467d3f49708c106da1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "notion-mail",
+    "url": "https://formulae.brew.sh/api/cask/notion-mail.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Email client integrated with Notion workspace",
+  "homepage": "https://www.notion.com/product/mail",
+  "os": {
+    "min": "12"
+  }
+}

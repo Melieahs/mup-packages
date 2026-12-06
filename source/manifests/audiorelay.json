@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "audiorelay",
+  "name": "AudioRelay",
+  "version": "0.27.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.audiorelay.net/setups/macos/AudioRelay-0.27.5.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "AudioRelay.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AudioRelay.app"
+      },
+      "sha256": "3156111b07a7a6e7562e1ebf9c83ed69205a301501e2a1a37111cb6361737db5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "audiorelay",
+    "url": "https://formulae.brew.sh/api/cask/audiorelay.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Stream audio between your devices",
+  "homepage": "https://www.audiorelay.net/"
+}

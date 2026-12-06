@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "youtube-to-mp3",
+  "name": "MediaHuman YouTube to MP3 Converter",
+  "version": "3.9.24",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.mediahuman.net/files/YouTubeToMP3.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "YouTube to MP3.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "YouTube to MP3.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "youtube-to-mp3",
+    "url": "https://formulae.brew.sh/api/cask/youtube-to-mp3.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Downloads music from playlists or channels",
+  "homepage": "https://www.mediahuman.net/youtube-to-mp3/",
+  "notes": "未校验（上游 no_check）"
+}

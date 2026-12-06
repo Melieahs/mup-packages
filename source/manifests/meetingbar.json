@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "meetingbar",
+  "name": "MeetingBar",
+  "version": "5.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/leits/MeetingBar/releases/download/v5.0.0/MeetingBar.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MeetingBar.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MeetingBar.app"
+      },
+      "sha256": "26d4759f73f429c2aa93d225704bf85cdde8b1c035c12aadeb63d4dddbdae1e4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "meetingbar",
+    "url": "https://formulae.brew.sh/api/cask/meetingbar.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Meetings in your menu bar",
+  "homepage": "https://github.com/leits/MeetingBar",
+  "os": {
+    "min": "12"
+  }
+}

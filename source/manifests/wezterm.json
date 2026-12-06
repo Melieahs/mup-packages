@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "wezterm",
+  "name": "WezTerm",
+  "version": "20240203-110809",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/wezterm/wezterm/releases/download/20240203-110809-5046fc22/WezTerm-macos-20240203-110809-5046fc22.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WezTerm.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WezTerm.app"
+      },
+      "sha256": "e77388cad55f2e9da95a220a89206a6c58f865874a629b7c3ea3c162f5692224"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wezterm",
+    "url": "https://formulae.brew.sh/api/cask/wezterm.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:bash_completion",
+      "reason": "P0 不安装 shell 补全"
+    },
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "artifact:fish_completion",
+      "reason": "P0 不安装 shell 补全"
+    },
+    {
+      "feature": "artifact:zsh_completion",
+      "reason": "P0 不安装 shell 补全"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: wezterm@nightly"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "GPU-accelerated cross-platform terminal emulator and multiplexer",
+  "homepage": "https://wezterm.org/",
+  "notes": "build: 5046fc22"
+}

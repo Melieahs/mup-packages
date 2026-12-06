@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "mac-mouse-fix",
+  "name": "Mac Mouse Fix",
+  "version": "3.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/noah-nuebling/mac-mouse-fix/releases/download/3.1.0/MacMouseFixApp.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mac Mouse Fix.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mac Mouse Fix.app"
+      },
+      "sha256": "afee98a91e86b287cc28c652fddefeeb02e17573af0e666d1ffa542f1025308f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mac-mouse-fix",
+    "url": "https://formulae.brew.sh/api/cask/mac-mouse-fix.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: mac-mouse-fix@2"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Mouse utility to add gesture functions and smooth scrolling to 3rd party mice",
+  "homepage": "https://macmousefix.com/"
+}

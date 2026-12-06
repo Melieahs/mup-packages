@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "retrospective",
+  "name": "Retrospective",
+  "version": "8.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://resources.centeractive.com/software/8.0.0/retrospective-8_0_0-macos-jre.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Retrospective.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Retrospective.app"
+      },
+      "sha256": "435a7530601e4a6b71e549f2314d7a31d2f4cae4b5ebedfbe98f256ee6421ba9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "retrospective",
+    "url": "https://formulae.brew.sh/api/cask/retrospective.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Log analysis tool",
+  "homepage": "https://retrospective.centeractive.com/"
+}

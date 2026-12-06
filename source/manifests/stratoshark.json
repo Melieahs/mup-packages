@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "stratoshark",
+  "name": "Stratoshark",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.wireshark.org/download/osx/all-versions/Stratoshark%201.0.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Stratoshark.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Stratoshark.app"
+      },
+      "sha256": "e62f6529016e4c8b531b677614616e724d4e4bf8153f2b5f98a92714d7660c3c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "stratoshark",
+    "url": "https://formulae.brew.sh/api/cask/stratoshark.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "artifact:manpage",
+      "reason": "P0 不安装 man 手册"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "System calls and log messages analyzer",
+  "homepage": "https://stratoshark.org/",
+  "os": {
+    "min": "14"
+  }
+}

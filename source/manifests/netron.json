@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "netron",
+  "name": "Netron",
+  "version": "9.3.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/lutzroeder/netron/releases/download/v9.3.9/Netron-9.3.9-mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Netron.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Netron.app"
+      },
+      "sha256": "5404a94af0d0b2c579b1798fd69082e39de7626ebc33f3de20b4d6ec65afb2ad"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "netron",
+    "url": "https://formulae.brew.sh/api/cask/netron.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Visualiser for neural network, deep learning, and machine learning models",
+  "homepage": "https://github.com/lutzroeder/netron",
+  "os": {
+    "min": "13"
+  }
+}

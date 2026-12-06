@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "pgen",
+  "name": "pgen",
+  "version": "1.21.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://pgendb.com/download/v1.21.0/pgen.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "pgen.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "pgen.app"
+      },
+      "sha256": "55ec6df1bd635ae50811b2c41a0b3edee8dfa5ba745f9d079de0b11fc6423b45"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pgen",
+    "url": "https://formulae.brew.sh/api/cask/pgen.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "PostgreSQL client",
+  "homepage": "https://pgendb.com/",
+  "os": {
+    "min": "12"
+  }
+}

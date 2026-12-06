@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "tint",
+  "name": "Tint",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://assets.beyondco.de/tint/Tint-1.0.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Tint.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tint.app"
+      },
+      "sha256": "6e7e265a49eda86c83f74d7b7d629e7c9f6d0d061088d3e58587e14db5846f90"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tint",
+    "url": "https://formulae.brew.sh/api/cask/tint.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tailwind CSS colour picker",
+  "homepage": "https://beyondco.de/software/tint"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "solidtime",
+  "name": "solidtime",
+  "version": "0.3.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/solidtime-io/solidtime-desktop/releases/download/v0.3.2/solidtime-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "solidtime.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "solidtime.app"
+      },
+      "sha256": "491132623c219692148e822273865bb8ff104894ea1f59fa5672d5654df28aac"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "solidtime",
+    "url": "https://formulae.brew.sh/api/cask/solidtime.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Open-source time tracker",
+  "homepage": "https://www.solidtime.io/",
+  "os": {
+    "min": "12"
+  }
+}

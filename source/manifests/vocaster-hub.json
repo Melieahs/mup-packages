@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "vocaster-hub",
+  "name": "Vocaster Hub",
+  "version": "1.6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://releases.focusrite.com/com.focusrite.vocaster-hub/Vocaster%20Hub-1.6.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Vocaster Hub.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Vocaster Hub.app"
+      },
+      "sha256": "108253cabce65bc4cb16650f27af733bbb01981229c5cf22027edf1c93f9945a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vocaster-hub",
+    "url": "https://formulae.brew.sh/api/cask/vocaster-hub.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Interface controller for Focusrite Vocaster One and Two",
+  "homepage": "https://focusrite.com/vocaster"
+}

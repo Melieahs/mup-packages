@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "fluxdown",
+  "name": "FluxDown",
+  "version": "0.6.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.10/FluxDown-0.6.10-macos-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "FluxDown.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FluxDown.app"
+      },
+      "sha256": "cbeba53da9065be651cb326b3ffd9d9827107e151c012efe93db02bc2aabf1b3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fluxdown",
+    "url": "https://formulae.brew.sh/api/cask/fluxdown.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Multi-protocol download manager",
+  "homepage": "https://fluxdown.com/"
+}

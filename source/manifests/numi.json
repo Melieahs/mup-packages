@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "numi",
+  "name": "Numi",
+  "version": "3.35.743",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.numi.app/updates/3.35.743/Numi.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Numi.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Numi.app"
+      },
+      "sha256": "f6fb2d60ae58cfce066ec409c24d69a4fe13dca1faa61ed0e147e0631f74c264"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "numi",
+    "url": "https://formulae.brew.sh/api/cask/numi.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Calculator and converter application",
+  "homepage": "https://numi.app/"
+}

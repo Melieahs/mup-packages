@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "ti-connect-ce",
+  "name": "TI Connect™ CE",
+  "version": "6.0.4.688",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://education.ti.com/download/en/ed-tech/68CEDD34FDC94622B4DBD173E6A0D8C3/4A6786493CA947879440842241901349/TIConnectCE-6.0.4.688.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TI Connect CE.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TI Connect CE.app"
+      },
+      "sha256": "3412d77aace33a6ef7f520a8013797fe1d509c1bdcfd24c149459a165c2cc360"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ti-connect-ce",
+    "url": "https://formulae.brew.sh/api/cask/ti-connect-ce.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Connectivity software for the TI-84 Plus family of graphing calculators",
+  "homepage": "https://education.ti.com/en/products/computer-software/ti-connect-ce-sw",
+  "notes": "build: 4A6786493CA947879440842241901349"
+}

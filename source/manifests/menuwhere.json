@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "menuwhere",
+  "name": "Menuwhere",
+  "version": "2.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://manytricks.com/download/_do_not_hotlink_/menuwhere230.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Menuwhere.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Menuwhere.app"
+      },
+      "sha256": "26018be00b8d097e24c397c2f93996af47353dd1c8e54c7fcf28067fadd0dd3b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "menuwhere",
+    "url": "https://formulae.brew.sh/api/cask/menuwhere.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Access the menu from anywhere",
+  "homepage": "https://manytricks.com/menuwhere/"
+}

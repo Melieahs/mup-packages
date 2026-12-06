@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "webkinz",
+  "name": "Webkinz Classic",
+  "version": "1.7.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.webkinz.com/apps/wxsetup-1.7.9.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Webkinz.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Webkinz.app"
+      },
+      "sha256": "3040892fc1f0fd67208f54cb788177207fe61963ae546117423eecd0c22110e0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "webkinz",
+    "url": "https://formulae.brew.sh/api/cask/webkinz.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Virtual pet MMO",
+  "homepage": "https://webkinz.com/"
+}

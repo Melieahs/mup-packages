@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "folder-preview-pro",
+  "name": "Folder Preview Pro",
+  "version": "3.3.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://anybox.ltd/folder-preview-pro/download/folder-preview-pro-latest.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Folder Preview Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Folder Preview Pro.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "folder-preview-pro",
+    "url": "https://formulae.brew.sh/api/cask/folder-preview-pro.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Quick Look extension for folders",
+  "homepage": "https://anybox.ltd/folder-preview-pro",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

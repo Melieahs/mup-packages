@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "thecommander",
+  "name": "TheCommander",
+  "version": "1.14.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://die-gutbrods.de/thecommander/updates/TheCommander-1.14.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TheCommander.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TheCommander.app"
+      },
+      "sha256": "e4a8adf0abcc6e27e68290cec035c1dcc39f13f6ca62a07f3e41bcd8a68be82b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "thecommander",
+    "url": "https://formulae.brew.sh/api/cask/thecommander.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Dual-panel file manager inspired by Total Commander",
+  "homepage": "https://die-gutbrods.de/thecommander/",
+  "os": {
+    "min": "14"
+  }
+}

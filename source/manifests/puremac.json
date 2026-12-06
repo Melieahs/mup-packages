@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "puremac",
+  "name": "PureMac",
+  "version": "3.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/momenbasel/PureMac/releases/download/v3.4.0/PureMac-3.4.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PureMac.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PureMac.app"
+      },
+      "sha256": "d013cbaedf601c9aeb666b9685f4672410a023a2b2c89e1ed5def9d19b68ecff"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "puremac",
+    "url": "https://formulae.brew.sh/api/cask/puremac.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Open-source application manager and system cleaner",
+  "homepage": "https://github.com/momenbasel/PureMac",
+  "os": {
+    "min": "13"
+  }
+}

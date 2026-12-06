@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "transnomino",
+  "name": "Transnomino",
+  "version": "10.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.transnomino.com/download/Transnomino-10.1.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Transnomino.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Transnomino.app"
+      },
+      "sha256": "a18c27bfbb56b9eb949d4da45c047becd2b082f00e0d84cc3325a66a76e67ca1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "transnomino",
+    "url": "https://formulae.brew.sh/api/cask/transnomino.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Batch rename utility",
+  "homepage": "https://www.transnomino.com/",
+  "os": {
+    "min": "14"
+  }
+}

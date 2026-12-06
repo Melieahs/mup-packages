@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "tine",
+  "name": "Tine",
+  "version": "0.9.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/martinkoutecky/tine/releases/download/v0.9.3/Tine_0.9.3_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Tine.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tine.app"
+      },
+      "sha256": "ac4abfc2f8ffd7e37e87f38ccf9b98cce17989adfa860f62bac6c5be84b09ce7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tine",
+    "url": "https://formulae.brew.sh/api/cask/tine.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Outliner for Markdown and Org notes",
+  "homepage": "https://tine.page/",
+  "os": {
+    "min": "12"
+  }
+}

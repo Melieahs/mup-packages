@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mymonero",
+  "name": "MyMonero",
+  "version": "1.3.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/mymonero/mymonero-app-js/releases/download/v1.3.3/MyMonero-1.3.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MyMonero.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MyMonero.app"
+      },
+      "sha256": "39001378bdd5db86329b4b4bb70cdb876f632c82855ea53502f7824f9e114e05"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mymonero",
+    "url": "https://formulae.brew.sh/api/cask/mymonero.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Wallet for the Monero cryptocurrency",
+  "homepage": "https://mymonero.com/"
+}

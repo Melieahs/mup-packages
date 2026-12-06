@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "netiquette",
+  "name": "Netiquette",
+  "version": "2.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/objective-see/Netiquette/releases/download/v2.3.0/Netiquette_2.3.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Netiquette.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Netiquette.app"
+      },
+      "sha256": "e204ac0c268942b9005f4f17be78b97a7b2d3b19803330d432c196021a0e8d4a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "netiquette",
+    "url": "https://formulae.brew.sh/api/cask/netiquette.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Network monitor",
+  "homepage": "https://objective-see.org/products/netiquette.html"
+}

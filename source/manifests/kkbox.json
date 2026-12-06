@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "kkbox",
+  "name": "KKBOX",
+  "version": "26.12.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl-universal-v2.kfs.io/KKBOX-26.12.1-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "KKBOX.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "KKBOX.app"
+      },
+      "sha256": "f260bc2ff96ed2794be90fab89c927676be81cfdb86c4bad1d048701b19cbe29"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kkbox",
+    "url": "https://formulae.brew.sh/api/cask/kkbox.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Music streaming service",
+  "homepage": "https://play.kkbox.com/",
+  "os": {
+    "min": "13"
+  }
+}

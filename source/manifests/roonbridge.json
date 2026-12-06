@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "roonbridge",
+  "name": "Roon Bridge",
+  "version": "2.71",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.roonlabs.net/updates/production/RoonBridge_207101683.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "RoonBridge.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RoonBridge.app"
+      },
+      "sha256": "fb851d194ff583cca6027b4fde918495d4dc86e20c3158ed2f61577f9e98fac9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "roonbridge",
+    "url": "https://formulae.brew.sh/api/cask/roonbridge.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Music player network extender",
+  "homepage": "https://roon.app/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 207101683"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "hotovo-aider-desk",
+  "name": "AiderDesk",
+  "version": "0.94.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/hotovo/aider-desk/releases/download/v0.94.0/aider-desk-0.94.0-macos-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "aider-desk.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "aider-desk.app"
+      },
+      "sha256": "4b6cda7a7d086cd3a3fd00279348a8314bc7575a2db441f7b6e7c74f9e8261b0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hotovo-aider-desk",
+    "url": "https://formulae.brew.sh/api/cask/hotovo-aider-desk.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Desktop GUI for Aider AI pair programming",
+  "homepage": "https://github.com/hotovo/aider-desk",
+  "os": {
+    "min": "13"
+  }
+}

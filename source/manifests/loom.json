@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "loom",
+  "name": "Loom",
+  "version": "0.390.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://packages.loom.com/desktop-packages/Loom-0.390.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Loom.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Loom.app"
+      },
+      "sha256": "0d196c318c7577971e37aacd2ca973001fc2e10e12b0e473ec0976eff32d5838"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "loom",
+    "url": "https://formulae.brew.sh/api/cask/loom.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Screen and video recording software",
+  "homepage": "https://www.loom.com/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "snapmaker-luban",
+  "name": "Snapmaker Luban",
+  "version": "4.15.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/snapmaker/luban/releases/download/v4.15.0/Snapmaker-Luban-4.15.0-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Snapmaker Luban.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Snapmaker Luban.app"
+      },
+      "sha256": "edbce70cd71b0007ff270a7f14b7d2cd09269eccf9200e83905536910a19c4e6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "snapmaker-luban",
+    "url": "https://formulae.brew.sh/api/cask/snapmaker-luban.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "3D printing software",
+  "homepage": "https://snapmaker.com/snapmaker-luban"
+}

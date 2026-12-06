@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "workspaces",
+  "name": "Workspaces",
+  "version": "2.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.apptorium.com/public/products/workspaces/releases/Workspaces-2.3.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Workspaces.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Workspaces.app"
+      },
+      "sha256": "eff13cfff0c139eeb7c457297c07a16a65253ad56f9c88a592d228fcae8e6336"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "workspaces",
+    "url": "https://formulae.brew.sh/api/cask/workspaces.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Workspace organising app",
+  "homepage": "https://www.apptorium.com/workspaces",
+  "os": {
+    "min": "14"
+  }
+}

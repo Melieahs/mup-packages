@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "confectionery",
+  "name": "Confectionery",
+  "version": "2.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://confectioneryapp.com/download",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Confectionery.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Confectionery.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "confectionery",
+    "url": "https://formulae.brew.sh/api/cask/confectionery.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Website screenshot tool",
+  "homepage": "https://confectioneryapp.com/",
+  "os": {
+    "min": "26"
+  },
+  "notes": "build: 1; 未校验（上游 no_check）"
+}

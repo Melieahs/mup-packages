@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "shimonote",
+  "name": "Shimonote",
+  "version": "3.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://as.smvm.cn/panther/shimo/release/darwin/x64/%e7%9f%b3%e5%a2%a8%e6%96%87%e6%a1%a3_v3.1.1-release.6d78b4a.shimo_darwin-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "石墨文档.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "石墨文档.app"
+      },
+      "sha256": "13686d576d2fffc6438a803949f8f954613ef5723f0d198308b99b8ac4bdf9ac"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "shimonote",
+    "url": "https://formulae.brew.sh/api/cask/shimonote.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Document editor",
+  "homepage": "https://shimo.im/",
+  "notes": "build: 6d78b4a"
+}

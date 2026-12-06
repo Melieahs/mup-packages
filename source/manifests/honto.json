@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "honto",
+  "name": "honto view app",
+  "version": "6.73.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.honto.jp/macapp/honto.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "honto.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "honto.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "honto",
+    "url": "https://formulae.brew.sh/api/cask/honto.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Ebook reader for the honto store",
+  "homepage": "https://honto.jp/ebook/dlinfo.html",
+  "notes": "aliases: hontoビューアアプリ; 未校验（上游 no_check）"
+}

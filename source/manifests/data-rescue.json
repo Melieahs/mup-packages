@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "data-rescue",
+  "name": "Data Rescue 6",
+  "version": "6.0.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.prosofteng.com/dr/Data_Rescue_6.0.9.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Data Rescue.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Data Rescue.app"
+      },
+      "sha256": "8968377be610cd034aab69f6fa6267fb3524dd772d9ceb0cca138b4a668ced17"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "data-rescue",
+    "url": "https://formulae.brew.sh/api/cask/data-rescue.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Data recovery software",
+  "homepage": "https://www.prosofteng.com/mac-data-recovery"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "planet",
+  "name": "Planet",
+  "version": "0.22.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/Planetable/Planet/releases/download/release-0.22.6/Planet.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Planet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Planet.app"
+      },
+      "sha256": "73b7843c332879dd6ec51172888d06f69a694e1173b47267860f4fc224594c91"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "planet",
+    "url": "https://formulae.brew.sh/api/cask/planet.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Decentralised blogs and websites powered by IPFS and Ethereum Name System",
+  "homepage": "https://www.planetable.xyz/",
+  "os": {
+    "min": "12"
+  }
+}

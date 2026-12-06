@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "grids",
+  "name": "Grids",
+  "version": "8.5.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://gridsapp.net/bin/Grids_8.5.8.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Grids.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Grids.app"
+      },
+      "sha256": "61522452b57cfe5cfd023b4c01cdd5d3a8a491535fc9a15ea2940fe974c468c9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "grids",
+    "url": "https://formulae.brew.sh/api/cask/grids.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Instagram desktop application",
+  "homepage": "https://gridsapp.net/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "teamspeak-client",
+  "name": "TeamSpeak Client",
+  "version": "3.6.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://files.teamspeak-services.com/releases/client/3.6.2/TeamSpeak3-Client-macosx-3.6.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TeamSpeak 3 Client.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TeamSpeak 3 Client.app"
+      },
+      "sha256": "8a6873589aeb98fdbd9509f2a1163662770f1426aed0757704203de40d71d4d6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "teamspeak-client",
+    "url": "https://formulae.brew.sh/api/cask/teamspeak-client.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Voice communication client",
+  "homepage": "https://www.teamspeak.com/"
+}

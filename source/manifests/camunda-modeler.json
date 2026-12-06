@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "camunda-modeler",
+  "name": "Camunda Modeler",
+  "version": "5.54.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.camunda.cloud/release/camunda-modeler/5.54.0/camunda-modeler-5.54.0-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Camunda Modeler.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Camunda Modeler.app"
+      },
+      "sha256": "ef0c9cf693fa9554578eb66c6a5d89688d467b31a12aca56e09ba78b5123daff"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "camunda-modeler",
+    "url": "https://formulae.brew.sh/api/cask/camunda-modeler.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Workflow and Decision Automation Platform",
+  "homepage": "https://camunda.com/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "accessmenubarapps",
+  "name": "AccessMenuBarApps",
+  "version": "2.6.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.ortisoft.de/resources/AccessMenuBarApps2.6.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AccessMenuBarApps.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AccessMenuBarApps.app"
+      },
+      "sha256": "fe8a08d721af4b9e5e71bb71f3b876169fecde8219b53c01938861c2781fb16c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "accessmenubarapps",
+    "url": "https://formulae.brew.sh/api/cask/accessmenubarapps.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Instant access for menubar apps",
+  "homepage": "https://www.ortisoft.de/accessmenubarapps/"
+}

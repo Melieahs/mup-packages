@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "kaleidoscope",
+  "name": "Kaleidoscope",
+  "version": "7.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://updates.kaleidoscope.app/v7/prod/Kaleidoscope-7.1.2-11309.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Kaleidoscope.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Kaleidoscope.app"
+      },
+      "sha256": "6e300f182b6d33ecdc382af85deadf54951eb542ed4a35557eac4250a42ed7f4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kaleidoscope",
+    "url": "https://formulae.brew.sh/api/cask/kaleidoscope.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:postflight_steps",
+      "reason": "P0 不执行安装后步骤"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: kaleidoscope@2, kaleidoscope@3"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Spot and merge differences in text and image files or folders",
+  "homepage": "https://kaleidoscope.app/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 11309"
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "banktivity",
+  "name": "Banktivity",
+  "version": "10.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.iggsoft.com/banktivity/Banktivity10.2.2-440.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Banktivity.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Banktivity.app"
+      },
+      "sha256": "037519753669985e36e371ed4802c0fea734b9117d659d22cb3b4bbf03c6a19b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "banktivity",
+    "url": "https://formulae.brew.sh/api/cask/banktivity.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "App to manage bank accounts in one place",
+  "homepage": "https://www.iggsoftware.com/banktivity/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 440"
+}

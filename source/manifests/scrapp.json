@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "scrapp",
+  "name": "Scrapp",
+  "version": "1.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://scrap.blob.core.windows.net/download/1.6/Scrapp.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Scrapp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Scrapp.app"
+      },
+      "sha256": "fdc29a6f404d88b17cc73c2bccb0bde782be1f86d8d165d3f9b4c3b83f6fdf61"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "scrapp",
+    "url": "https://formulae.brew.sh/api/cask/scrapp.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Screenshot tool with cloud storage",
+  "homepage": "https://scrapp.me/"
+}

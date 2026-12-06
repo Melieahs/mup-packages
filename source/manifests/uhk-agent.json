@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "uhk-agent",
+  "name": "Ultimate Hacking Keyboard Agent",
+  "version": "11.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/UltimateHackingKeyboard/agent/releases/download/v11.0.0/UHK.Agent-11.0.0-mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "UHK Agent.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "UHK Agent.app"
+      },
+      "sha256": "6b51b37e7ab5f1650ed6d8cc94d9d4882d9c53840278b78f6272e23dd6d173c9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "uhk-agent",
+    "url": "https://formulae.brew.sh/api/cask/uhk-agent.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Configuration application for the Ultimate Hacking Keyboard",
+  "homepage": "https://github.com/UltimateHackingKeyboard/agent",
+  "os": {
+    "min": "12"
+  },
+  "notes": "aliases: UHK Agent"
+}

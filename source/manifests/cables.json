@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cables",
+  "name": "Cables",
+  "version": "0.12.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/cables-gl/cables_electron/releases/download/v0.12.1/cables-0.12.1-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "cables.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "cables.app"
+      },
+      "sha256": "3a84192cd3f9ec07bec075e4fc72288e7467fabae9a309bdc8ee0cb6096f1ee6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cables",
+    "url": "https://formulae.brew.sh/api/cask/cables.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Visual programming tool",
+  "homepage": "https://github.com/cables-gl/cables_electron",
+  "os": {
+    "min": "12"
+  }
+}

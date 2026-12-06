@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "picsart-ai-playground",
+  "name": "Picsart AI Playground",
+  "version": "2.80.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://picsart.com/ai-playground/desktop/update/AI-Playground-2.80.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AI Playground.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AI Playground.app"
+      },
+      "sha256": "40ba09bd2d6a64ebfff1281f81b8b494340e9ac0d5c4287966b700371833903c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "picsart-ai-playground",
+    "url": "https://formulae.brew.sh/api/cask/picsart-ai-playground.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Workspace for AI image, video and audio creation",
+  "homepage": "https://picsart.com/ai-playground/desktop/",
+  "os": {
+    "min": "12"
+  }
+}

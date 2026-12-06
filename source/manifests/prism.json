@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "prism",
+  "name": "GraphPad Prism",
+  "version": "11.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.graphpad.com/downloads/prism/11/11.2.0/InstallPrism11.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Prism 11.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Prism 11.app"
+      },
+      "sha256": "951be55de9129ac2526f6bacd02ac15b1e336a50685ca314c5e9307a9ac4552c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "prism",
+    "url": "https://formulae.brew.sh/api/cask/prism.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Statistical analysis and graphing software",
+  "homepage": "https://graphpad.com/",
+  "os": {
+    "min": "12"
+  }
+}

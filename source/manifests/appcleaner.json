@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "appcleaner",
+  "name": "FreeMacSoft AppCleaner",
+  "version": "3.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.freemacsoft.net/downloads/AppCleaner_3.7.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AppCleaner.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AppCleaner.app"
+      },
+      "sha256": "3d7fa6146fb57da955dca408587fc658ac14aeb86eda7907763ae66397c9e65e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "appcleaner",
+    "url": "https://formulae.brew.sh/api/cask/appcleaner.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Application uninstaller",
+  "homepage": "https://freemacsoft.net/appcleaner/",
+  "os": {
+    "min": "15"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "smoothcapture",
+  "name": "Smooth Capture",
+  "version": "1.4.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.smoothcapture.app/SmoothCapture-1.4.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SmoothCapture.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SmoothCapture.app"
+      },
+      "sha256": "ffafeb5f117856a65ca902057634d402fbd3d3a6a845e838025e4f9e3f437856"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "smoothcapture",
+    "url": "https://formulae.brew.sh/api/cask/smoothcapture.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Screen recorder and video editor",
+  "homepage": "https://www.smoothcapture.app/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "aliases: SmoothCapture"
+}

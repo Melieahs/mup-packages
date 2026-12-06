@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cpu-info",
+  "name": "CPU Info",
+  "version": "1.12.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/kamgurgul/cpu-info/releases/download/jvm-1.12.0/CPU-Info-macos-x64-1.12.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "CPU-Info.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CPU-Info.app"
+      },
+      "sha256": "4f93a616d56b52b101aa5303b8414cbc57d1fade647a6df5cd4483dfc207210c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cpu-info",
+    "url": "https://formulae.brew.sh/api/cask/cpu-info.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Provides information about device hardware and software",
+  "homepage": "https://github.com/kamgurgul/cpu-info",
+  "os": {
+    "min": "12"
+  }
+}

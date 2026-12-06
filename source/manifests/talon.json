@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "talon",
+  "name": "Talon",
+  "version": "0.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://talonvoice.com/dl/latest/talon-mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Talon.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Talon.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "talon",
+    "url": "https://formulae.brew.sh/api/cask/talon.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Enables you to control your computer with voice, eye tracking, or noises",
+  "homepage": "https://talonvoice.com/",
+  "notes": "未校验（上游 no_check）; Installing talon means you have AGREED to the license at:\n  https://talonvoice.com/EULA.txt"
+}

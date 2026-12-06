@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "lidanglesensor",
+  "name": "LidAngleSensor",
+  "version": "1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/samhenrigold/LidAngleSensor/releases/download/1.1/LidAngleSensor.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "LidAngleSensor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LidAngleSensor.app"
+      },
+      "sha256": "d4b14e7d866589117e5b2cfc7f06e8f8b915dc81948073d9df091177d21e0780"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lidanglesensor",
+    "url": "https://formulae.brew.sh/api/cask/lidanglesensor.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Utility to display the lid angle and play a creaking sound",
+  "homepage": "https://github.com/samhenrigold/LidAngleSensor",
+  "os": {
+    "min": "14"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "productive",
+  "name": "Productive",
+  "version": "1.17.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.productive.io/desktop/electron/Productive-1.17.4.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Productive.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Productive.app"
+      },
+      "sha256": "d2392869312c41632a90ea41e6a3e9fb96d83d0ad49b51bb8c3db8639c07b49c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "productive",
+    "url": "https://formulae.brew.sh/api/cask/productive.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Agency management system",
+  "homepage": "https://productive.io/",
+  "os": {
+    "min": "12"
+  }
+}

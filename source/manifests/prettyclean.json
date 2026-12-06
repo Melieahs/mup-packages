@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "prettyclean",
+  "name": "PrettyClean",
+  "version": "0.1.39",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.jmotor.org/prettyclean/v0.1.39/darwin-x86_64/PrettyClean_0.1.39_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "PrettyClean.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PrettyClean.app"
+      },
+      "sha256": "4b1989ec1e85061a71e9cef1583318ec9ed27efb7a64b12a46d8e5879d77ac21"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "prettyclean",
+    "url": "https://formulae.brew.sh/api/cask/prettyclean.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Easy to use Disk Cleanup Tools",
+  "homepage": "https://www.prettyclean.cc/"
+}

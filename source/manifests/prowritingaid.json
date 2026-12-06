@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "prowritingaid",
+  "name": "ProWritingAid",
+  "version": "2.5.41290",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.prowritingaid.com/prowritingaid-desktop/desktop_2_5_41290/ProWritingAid.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ProWritingAid.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ProWritingAid.app"
+      },
+      "sha256": "4ca07e66fd934a0d45f39469518f870aa5afee8b083fd61468265423b384b924"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "prowritingaid",
+    "url": "https://formulae.brew.sh/api/cask/prowritingaid.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Grammar checker, style editor, and writing mentor",
+  "homepage": "https://prowritingaid.com/"
+}

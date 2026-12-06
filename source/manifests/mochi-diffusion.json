@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mochi-diffusion",
+  "name": "Mochi Diffusion",
+  "version": "7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/MochiDiffusion/MochiDiffusion/releases/download/v7.0/Mochi.Diffusion.7.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mochi Diffusion.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mochi Diffusion.app"
+      },
+      "sha256": "7d3a998442075d463d8e6b72ccbbc811996e5e8c948099b4190be82a54391129"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mochi-diffusion",
+    "url": "https://formulae.brew.sh/api/cask/mochi-diffusion.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Run Stable Diffusion natively",
+  "homepage": "https://github.com/godly-devotion/MochiDiffusion",
+  "os": {
+    "min": "15"
+  }
+}

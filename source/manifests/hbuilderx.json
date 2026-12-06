@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "hbuilderx",
+  "name": "HBuilderX",
+  "version": "5.38.2026113003",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download1.dcloud.net.cn/download/HBuilderX.5.38.2026113003.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "HBuilderX.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "HBuilderX.app"
+      },
+      "sha256": "38d8be532f412a874fc6ea4535af3bc718e8f75dec14de2bf9790215be8ae444"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hbuilderx",
+    "url": "https://formulae.brew.sh/api/cask/hbuilderx.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "HTML editor",
+  "homepage": "https://www.dcloud.io/hbuilderx.html"
+}

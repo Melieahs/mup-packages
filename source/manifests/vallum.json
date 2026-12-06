@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "vallum",
+  "name": "Vallum",
+  "version": "6.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/TheMurusTeam/Vallum/releases/download/v6.0.1/vallum-6.0.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Vallum.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Vallum.app"
+      },
+      "sha256": "56643067bf4be52cfa833a571bfa70a4cca807515b3439e4aaf26a7991b0269d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vallum",
+    "url": "https://formulae.brew.sh/api/cask/vallum.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Application firewall",
+  "homepage": "https://www.vallumfirewall.com/",
+  "os": {
+    "min": "14"
+  }
+}

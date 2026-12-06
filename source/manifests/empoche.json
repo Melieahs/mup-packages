@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "empoche",
+  "name": "Empoche",
+  "version": "0.4.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://empoche-desktop.s3.amazonaws.com/Empoche-0.4.5-mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Empoche.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Empoche.app"
+      },
+      "sha256": "8a4c57928da42a3ed60b1e0648b24614f84ecc582f3b9c9ee04cd5323e58ea4f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "empoche",
+    "url": "https://formulae.brew.sh/api/cask/empoche.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Automatic time-tracking with task and project management",
+  "homepage": "https://empoche.com/"
+}

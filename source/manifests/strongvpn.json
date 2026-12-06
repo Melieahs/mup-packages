@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "strongvpn",
+  "name": "StrongVPN",
+  "version": "2.4.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://static.colomovers.com/mac/StrongVPN_v2.4.6_b177540.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "StrongVPN.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "StrongVPN.app"
+      },
+      "sha256": "0f9081b434208ae65722b4b41ef4abc2e4f8817fdf35d7a0e8e780b3a607a6ea"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "strongvpn",
+    "url": "https://formulae.brew.sh/api/cask/strongvpn.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "VPN app with support for multiple protocols",
+  "homepage": "https://strongvpn.com/vpn-apps/macos/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 177540"
+}

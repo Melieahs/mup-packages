@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "eaglefiler",
+  "name": "EagleFiler",
+  "version": "1.9.22",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://c-command.com/downloads/EagleFiler-1.9.22.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "EagleFiler.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "EagleFiler.app"
+      },
+      "sha256": "de2b9b58b9e29df0bf2af3622bb59b06876aabec4afa6a9e56df6ebc2af0df01"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "eaglefiler",
+    "url": "https://formulae.brew.sh/api/cask/eaglefiler.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Organise files, archive e-mails, save Web pages and notes, search everything",
+  "homepage": "https://c-command.com/eaglefiler/"
+}

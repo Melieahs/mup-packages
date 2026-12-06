@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sqlpro-for-sqlite",
+  "name": "SQLPro for SQLite",
+  "version": "2026.337",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://d3fwkemdw8spx3.cloudfront.net/sqlite/SQLProSQLite.2026.337.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SQLPro for SQLite.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SQLPro for SQLite.app"
+      },
+      "sha256": "fbcbca3e4809fd80fc8f5a0ec27f88ec698cc28cd22b6e075ecf246effc9819a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sqlpro-for-sqlite",
+    "url": "https://formulae.brew.sh/api/cask/sqlpro-for-sqlite.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "SQLite editor",
+  "homepage": "https://www.sqlitepro.com/",
+  "os": {
+    "min": "14"
+  }
+}

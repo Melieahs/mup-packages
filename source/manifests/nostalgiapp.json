@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "nostalgiapp",
+  "name": "NostalgiApp",
+  "version": "1.2.6.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.nostalgi.app/downloads/NostalgiApp-1.2.6.8-b223.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "NostalgiApp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "NostalgiApp.app"
+      },
+      "sha256": "1da9712f668ce57e08ea1b3211a0ef838d6add81aa73898b139bc0061cd4a6e4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nostalgiapp",
+    "url": "https://formulae.brew.sh/api/cask/nostalgiapp.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Launcher for eXoDOS and retro game collections",
+  "homepage": "https://www.nostalgi.app/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 223"
+}

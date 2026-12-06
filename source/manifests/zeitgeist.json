@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "zeitgeist",
+  "name": "Zeitgeist",
+  "version": "2.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/daneden/zeitgeist/releases/download/v2.3/Zeitgeist.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Zeitgeist.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Zeitgeist.app"
+      },
+      "sha256": "437794ff91f9c8810580d1f07965b4100c28ef5fb162195bf8e87b5db7fd8308"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zeitgeist",
+    "url": "https://formulae.brew.sh/api/cask/zeitgeist.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Keep an eye on your Vercel deployments",
+  "homepage": "https://zeitgeist.daneden.me/"
+}

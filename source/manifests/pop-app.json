@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "pop-app",
+  "name": "Pop",
+  "version": "8.0.21",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.pop.com/desktop-app/darwin/8.0.21/Pop.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Pop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pop.app"
+      },
+      "sha256": "821aeb5b2106233623f68eecf0ed4ffe6955edfac18fe281ae8a4d62b6969c6f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pop-app",
+    "url": "https://formulae.brew.sh/api/cask/pop-app.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Remote pair programming",
+  "homepage": "https://pop.com/"
+}

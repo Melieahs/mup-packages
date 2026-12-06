@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "airserver",
+  "name": "AirServer",
+  "version": "7.3.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.airserver.com/mac/AirServer-7.3.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AirServer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AirServer.app"
+      },
+      "sha256": "e8a6ecd95e5ce8fa1ec92e6107c737e7c3c3ef5eaff6f32cadf1ffa7515faeb0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "airserver",
+    "url": "https://formulae.brew.sh/api/cask/airserver.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Screen mirroring receiver",
+  "homepage": "https://www.airserver.com/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "jbrowse",
+  "name": "JBrowse",
+  "version": "4.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/GMOD/jbrowse-components/releases/download/v4.3.0/jbrowse-desktop-v4.3.0-mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "JBrowse 2.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "JBrowse 2.app"
+      },
+      "sha256": "92174e68abf9bc088983c2c32f3d76921a56938436476fc46441b3b694d7b6d2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jbrowse",
+    "url": "https://formulae.brew.sh/api/cask/jbrowse.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Genome browser",
+  "homepage": "https://jbrowse.org/",
+  "os": {
+    "min": "12"
+  }
+}

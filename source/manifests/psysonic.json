@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "psysonic",
+  "name": "Psysonic",
+  "version": "1.56.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Psysonic/psysonic/releases/download/app-v1.56.0/Psysonic_1.56.0_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Psysonic.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Psysonic.app"
+      },
+      "sha256": "65341489c765a7120615de12c8e9fd1abbbb592d9f0bad0c38db16a959d15b9a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "psysonic",
+    "url": "https://formulae.brew.sh/api/cask/psysonic.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Desktop client for Navidrome and other Subsonic-compatible servers",
+  "homepage": "https://www.psysonic.de/"
+}

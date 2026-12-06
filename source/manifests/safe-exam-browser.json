@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "safe-exam-browser",
+  "name": "Safe Exam Browser",
+  "version": "3.7.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/SafeExamBrowser/seb-mac/releases/download/3.7.2/SafeExamBrowser-3.7.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Safe Exam Browser.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Safe Exam Browser.app"
+      },
+      "sha256": "a3e1936174a3e75bbe013f5aaf8a9af9d66c3a6d6ddaced608d0223837f0a8ab"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "safe-exam-browser",
+    "url": "https://formulae.brew.sh/api/cask/safe-exam-browser.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Web browser environment to carry out e-assessments safely",
+  "homepage": "https://safeexambrowser.org/"
+}

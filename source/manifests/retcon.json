@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "retcon",
+  "name": "Retcon",
+  "version": "1.6.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.lemon.garden/retcon/retcon-1.6.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Retcon.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Retcon.app"
+      },
+      "sha256": "d18c9c9eadba7a03e0dda14c7a05fadb634b39379c61eecfc91bf36f0fb922df"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "retcon",
+    "url": "https://formulae.brew.sh/api/cask/retcon.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Drag-and-drop Git history editor",
+  "homepage": "https://retcon.app/",
+  "os": {
+    "min": "14"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "revolver-office",
+  "name": "Revolver Office",
+  "version": "8.13.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.revolver.info/r8/13/0/mac/revolveroffice8130.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Revolver Office.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Revolver Office.app"
+      },
+      "sha256": "507532311d2e0826ff1756a5b1cf64a52130dfc3d429d39ff0fb756e03666b41"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "revolver-office",
+    "url": "https://formulae.brew.sh/api/cask/revolver-office.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Project management tool",
+  "homepage": "https://www.revolver.info/"
+}

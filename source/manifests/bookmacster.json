@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "bookmacster",
+  "name": "BookMacster",
+  "version": "3.3.12",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://sheepsystems.com/bookmacster/BookMacster_3.3.12.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "BookMacster.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BookMacster.app"
+      },
+      "sha256": "d34bd68b1bdab849821d48afe50d3a3d4ad2f63c1c3f539aa8c10285b32902e9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bookmacster",
+    "url": "https://formulae.brew.sh/api/cask/bookmacster.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: bookmacster@beta"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Bookmarks manager",
+  "homepage": "https://sheepsystems.com/products/bookmacster.html",
+  "os": {
+    "min": "12"
+  }
+}

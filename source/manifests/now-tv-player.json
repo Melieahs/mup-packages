@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "now-tv-player",
+  "name": "NOW TV Player",
+  "version": "8.15.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://web.static.nowtv.com/watch/player/nowtv/gb/8.15.0/NOWTVPlayer-Mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "NOW TV Player.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "NOW TV Player.app"
+      },
+      "sha256": "dbc52d496e7f17cc0f8d20aef8c2fe447934217c0dec1e750b8058ce1bbbb1b8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "now-tv-player",
+    "url": "https://formulae.brew.sh/api/cask/now-tv-player.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Video streaming service player",
+  "homepage": "https://www.nowtv.com/"
+}

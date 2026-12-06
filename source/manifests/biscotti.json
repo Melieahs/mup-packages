@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "biscotti",
+  "name": "Biscotti",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/scosman/Biscotti/releases/download/v1.0.0/Biscotti.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Biscotti.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Biscotti.app"
+      },
+      "sha256": "a519a352c612f6461cd5b68d4b296fdd17e0c94277b048c675cd23f6f2466fc7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "biscotti",
+    "url": "https://formulae.brew.sh/api/cask/biscotti.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Private meeting transcription",
+  "homepage": "https://biscottiapp.com/",
+  "os": {
+    "min": "15"
+  }
+}

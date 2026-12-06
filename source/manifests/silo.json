@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "silo",
+  "name": "Silo",
+  "version": "2027.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://nevercenter.com/silo/download/filearchive/Install_Silo_2027_0_0_mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Silo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Silo.app"
+      },
+      "sha256": "5d153876bba79eb1019d121a24ce49c5d31a006b14ef0bade16e0bb67f323d4a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "silo",
+    "url": "https://formulae.brew.sh/api/cask/silo.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "3D polygonal modeller and UV mapper",
+  "homepage": "https://nevercenter.com/silo/"
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "keepassxc",
+  "name": "KeePassXC",
+  "version": "2.8.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/keepassxreboot/keepassxc/releases/download/2.8.0/KeePassXC-2.8.0-1-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "KeePassXC.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "KeePassXC.app"
+      },
+      "sha256": "28492c5535570020179150b2871b3c54abd032cbb8cdee2f1b3fa7c46cdba43e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "keepassxc",
+    "url": "https://formulae.brew.sh/api/cask/keepassxc.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "artifact:manpage",
+      "reason": "P0 不安装 man 手册"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: keepassxc@beta, keepassxc@snapshot"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Password manager app",
+  "homepage": "https://keepassxc.org/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 2.8.0-1"
+}

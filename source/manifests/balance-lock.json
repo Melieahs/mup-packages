@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "balance-lock",
+  "name": "Balance Lock",
+  "version": "1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.tunabellysoftware.com/resources/Balance%20Lock%201.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Balance Lock.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Balance Lock.app"
+      },
+      "sha256": "c943838667974ad96ff8582334c18754f3c35ceba5692f431f5dfd1cd8284765"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "balance-lock",
+    "url": "https://formulae.brew.sh/api/cask/balance-lock.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Prevents audio balance from drifting left or right",
+  "homepage": "https://www.tunabellysoftware.com/balance_lock"
+}

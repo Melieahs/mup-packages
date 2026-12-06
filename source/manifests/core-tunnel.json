@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "core-tunnel",
+  "name": "Core Tunnel",
+  "version": "5.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://codinn.com/update/tunnel/Core%20Tunnel-5.2.2%20(5011).zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Core Tunnel.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Core Tunnel.app"
+      },
+      "sha256": "9dc0f8e01ac24ded846b6ed23c6d35d4ea12f2d0cf2f9dbb83d0f81470c900a7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "core-tunnel",
+    "url": "https://formulae.brew.sh/api/cask/core-tunnel.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "SSH tunnel manager",
+  "homepage": "https://codinn.com/tunnel/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "build: 5011"
+}

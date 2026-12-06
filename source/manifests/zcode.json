@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "zcode",
+  "name": "ZCode",
+  "version": "4.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn-zcode.z.ai/zcode/electron/releases/4.1.2/macos-x64/ZCode-4.1.2-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "ZCode.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ZCode.app"
+      },
+      "sha256": "2b6d8ace937dec203cb718eb6b98156c6cf65977a41ecf51b3f4486ff85a2b5b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zcode",
+    "url": "https://formulae.brew.sh/api/cask/zcode.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "AI-assisted development environment",
+  "homepage": "https://zcode.z.ai/en/",
+  "os": {
+    "min": "13"
+  }
+}

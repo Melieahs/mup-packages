@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "runescape",
+  "name": "RuneScape",
+  "version": "1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://content.runescape.com/downloads/osx/RuneScape.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "RuneScape.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RuneScape.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "runescape",
+    "url": "https://formulae.brew.sh/api/cask/runescape.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Massively multiplayer online fantasy role-playing game",
+  "homepage": "https://www.runescape.com/",
+  "notes": "未校验（上游 no_check）"
+}

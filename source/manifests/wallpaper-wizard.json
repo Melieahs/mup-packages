@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "wallpaper-wizard",
+  "name": "Wallpaper Wizard",
+  "version": "2.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.devmate.com/com.macpaw.WallWiz-site/WallpaperWizard-2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Wallpaper Wizard.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Wallpaper Wizard.app"
+      },
+      "sha256": "8237a147a685cf4831a637b3fbf113ccb14f1150801450b2f1cc96f2f5b7942c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wallpaper-wizard",
+    "url": "https://formulae.brew.sh/api/cask/wallpaper-wizard.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Adjustable wallpaper application",
+  "homepage": "https://wallwiz.com/"
+}

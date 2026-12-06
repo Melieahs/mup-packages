@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "openscreen",
+  "name": "OpenScreen",
+  "version": "2.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/getopenscreen/openscreen/releases/download/v2.4.0/Openscreen-Mac-x64-2.4.0.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Openscreen.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Openscreen.app"
+      },
+      "sha256": "0c59124b5a2ec1808ab2ae628a0e5ad867f732362b3151fc1883f3351da4c592"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "openscreen",
+    "url": "https://formulae.brew.sh/api/cask/openscreen.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Screen recorder and demo video editor",
+  "homepage": "https://getopenscreen.com/",
+  "os": {
+    "min": "13"
+  }
+}

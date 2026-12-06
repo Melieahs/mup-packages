@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "jazzup",
+  "name": "JazzUp",
+  "version": "1.0b3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.irradiatedsoftware.com/downloads/JazzUp_1.0b3.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "JazzUp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "JazzUp.app"
+      },
+      "sha256": "23139ee856d79b6e78ad3badee82f20b1972f29ffb930a4dd7884d401311a3f8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jazzup",
+    "url": "https://formulae.brew.sh/api/cask/jazzup.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Plays sound effects as you type",
+  "homepage": "https://www.irradiatedsoftware.com/labs/",
+  "notes": "build: 3"
+}

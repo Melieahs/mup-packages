@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "porting-kit",
+  "name": "Porting Kit",
+  "version": "6.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/vitor251093/porting-kit-releases/releases/download/v6.7.0/Porting.Kit-6.7.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Porting Kit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Porting Kit.app"
+      },
+      "sha256": "2f19f92a26d464815e10c41e2a4bda5a506ad612415bf0f0c824e5fcec36b0ab"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "porting-kit",
+    "url": "https://formulae.brew.sh/api/cask/porting-kit.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Install games and apps compiled for Microsoft Windows",
+  "homepage": "https://portingkit.com/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "luxury-yacht",
+  "name": "Luxury Yacht",
+  "version": "2.12.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/luxury-yacht/app/releases/download/v2.12.1/luxury-yacht-v2.12.1-macos-amd64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Luxury Yacht.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Luxury Yacht.app"
+      },
+      "sha256": "39ecc47f0f792da5e606a15a3f8b3f938212ac86b60da24960f907bf80d3dea7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "luxury-yacht",
+    "url": "https://formulae.brew.sh/api/cask/luxury-yacht.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Desktop app for managing Kubernetes clusters",
+  "homepage": "https://luxury-yacht.app/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "wealthfolio",
+  "name": "Wealthfolio",
+  "version": "3.13.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/afadil/wealthfolio/releases/download/v3.13.1/Wealthfolio_3.13.1_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Wealthfolio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Wealthfolio.app"
+      },
+      "sha256": "0b0f31ccb64b61606da083ccf2940de3910d7ad43540930d8e63f49c8c4b71e8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wealthfolio",
+    "url": "https://formulae.brew.sh/api/cask/wealthfolio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Investment portfolio tracker",
+  "homepage": "https://wealthfolio.app/",
+  "os": {
+    "min": "12"
+  }
+}

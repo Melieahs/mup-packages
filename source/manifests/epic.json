@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "epic",
+  "name": "Epic Privacy Browser",
+  "version": "150.0.7871.24",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.epicbrowser.com/v150/Epic_150.0.7871.24_intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Epic.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Epic.app"
+      },
+      "sha256": "95ab3a521943061f24426fff7dbfd49a9c911d18e79642038bcbf0b3fb864421"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "epic",
+    "url": "https://formulae.brew.sh/api/cask/epic.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Private, secure web browser",
+  "homepage": "https://epicbrowser.com/",
+  "os": {
+    "min": "12"
+  }
+}

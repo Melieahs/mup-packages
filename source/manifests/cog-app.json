@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "cog-app",
+  "name": "Cog",
+  "version": "4039",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cogcdn.cog.losno.co/Cog-cce8a52b6.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Cog.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Cog.app"
+      },
+      "sha256": "ed41fb7eada3bf2dde4089e23a6a281b8fea936968eee0b55792ece1b09fcf74"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cog-app",
+    "url": "https://formulae.brew.sh/api/cask/cog-app.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Audio player",
+  "homepage": "https://cog.losno.co/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: cce8a52b6"
+}

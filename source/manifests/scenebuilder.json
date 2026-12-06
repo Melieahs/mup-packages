@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "scenebuilder",
+  "name": "Scene Builder",
+  "version": "26.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download2.gluonhq.com/scenebuilder/26.0.0/install/mac/SceneBuilder-26.0.0-amd64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "SceneBuilder.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SceneBuilder.app"
+      },
+      "sha256": "69a4d8a994d8ab57bc060c2e66e0e40d9f56043ac55577f7face0fdc64158af8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "scenebuilder",
+    "url": "https://formulae.brew.sh/api/cask/scenebuilder.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Drag & drop GUI designer for JavaFX",
+  "homepage": "https://gluonhq.com/products/scene-builder/"
+}

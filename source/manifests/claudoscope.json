@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "claudoscope",
+  "name": "Claudoscope",
+  "version": "1.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/cordwainersmith/Claudoscope/releases/download/v1.5.0/Claudoscope.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Claudoscope.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Claudoscope.app"
+      },
+      "sha256": "05085c2bb9ba0657e723883480a6884723e87ecce4f84c7d896906b5bbf2281c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "claudoscope",
+    "url": "https://formulae.brew.sh/api/cask/claudoscope.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Menu bar dashboard for Claude Code sessions",
+  "homepage": "https://claudoscope.com/",
+  "os": {
+    "min": "14"
+  }
+}

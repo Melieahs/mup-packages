@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "vivid-app",
+  "name": "Vivid",
+  "version": "2.19.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://lumen-digital.com/apps/vivid/releases/Vivid2.19.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Vivid.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Vivid.app"
+      },
+      "sha256": "3837b010a9ef854879b0358d3c93d5dd8a84abcc3d6623126da48013e6f3978d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vivid-app",
+    "url": "https://formulae.brew.sh/api/cask/vivid-app.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Adaptive brightness for displays",
+  "homepage": "https://www.getvivid.app/",
+  "os": {
+    "min": "12"
+  }
+}

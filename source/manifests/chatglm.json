@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "chatglm",
+  "name": "ChatGLM",
+  "version": "2.0.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://sfile.chatglm.cn/apk/xinyu/windows/chatglm_2.0.9_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "智谱清言.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "智谱清言.app"
+      },
+      "sha256": "9cd4ab2bf1b3e541c8fc303679f46137cddc1888812f64d037a136d48af373d3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "chatglm",
+    "url": "https://formulae.brew.sh/api/cask/chatglm.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Desktop client for the ChatGLM AI chatbot",
+  "homepage": "https://chatglm.cn/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "aliases: 智谱清言"
+}

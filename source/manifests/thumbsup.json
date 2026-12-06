@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "thumbsup",
+  "name": "ThumbsUp",
+  "version": "4.5.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.devontechnologies.com/download/freeware/thumbsup/4.5.3/ThumbsUp.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ThumbsUp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ThumbsUp.app"
+      },
+      "sha256": "05e1bbefd09e098eeb7faec29ea7556f76cf17b49be719af93e443d993beeb8c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "thumbsup",
+    "url": "https://formulae.brew.sh/api/cask/thumbsup.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Batch image thumbnail generation utility",
+  "homepage": "https://www.devontechnologies.com/apps/freeware"
+}

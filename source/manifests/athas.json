@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "athas",
+  "name": "Athas",
+  "version": "0.20.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/athasdev/athas/releases/download/v0.20.0/Athas_0.20.0_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Athas.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Athas.app"
+      },
+      "sha256": "d8196dae57faeaa8b1f8227756a91352aee8b46563a56807b8bbedb12f5678ff"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "athas",
+    "url": "https://formulae.brew.sh/api/cask/athas.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Lightweight code editor",
+  "homepage": "https://athas.dev/"
+}

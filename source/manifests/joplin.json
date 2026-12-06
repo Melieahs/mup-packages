@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "joplin",
+  "name": "Joplin",
+  "version": "3.7.24",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/laurent22/joplin/releases/download/v3.7.24/Joplin-3.7.24.DMG",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Joplin.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Joplin.app"
+      },
+      "sha256": "62a567c1101d0dc9db64625987265026f36217ae163e851bfe7b687dca314d02"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "joplin",
+    "url": "https://formulae.brew.sh/api/cask/joplin.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Note taking and to-do application with synchronisation capabilities",
+  "homepage": "https://joplinapp.org/",
+  "os": {
+    "min": "12"
+  }
+}

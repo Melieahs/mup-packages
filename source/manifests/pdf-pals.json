@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "pdf-pals",
+  "name": "PDF Pals",
+  "version": "1.12.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.pdfpals.com/releases/PDFPals-1.12.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PDF Pals.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PDF Pals.app"
+      },
+      "sha256": "60ac37efd5754b98793b6dd44de1c491c5b80d0b0ac6b6715c4a73f15ee9634f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pdf-pals",
+    "url": "https://formulae.brew.sh/api/cask/pdf-pals.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "AI Chat with PDFs",
+  "homepage": "https://pdfpals.com/",
+  "os": {
+    "min": "13"
+  }
+}

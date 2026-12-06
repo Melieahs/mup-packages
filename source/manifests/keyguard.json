@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "keyguard",
+  "name": "Keyguard",
+  "version": "3.12.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/AChep/keyguard-app/releases/download/r20261204/Keyguard-3.12.0-intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Keyguard.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Keyguard.app"
+      },
+      "sha256": "49d404ff30f0ed32615d193aebfda9237ea0c3009c3a7ce46f3f724bb63c91a7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "keyguard",
+    "url": "https://formulae.brew.sh/api/cask/keyguard.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Client for the Bitwarden platform",
+  "homepage": "https://github.com/AChep/keyguard-app",
+  "notes": "build: 20261204"
+}

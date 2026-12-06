@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "clion",
+  "name": "CLion",
+  "version": "2026.3.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.jetbrains.com/cpp/CLion-2026.3.0.3.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "CLion.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CLion.app"
+      },
+      "sha256": "36386bb335f71c85ff7cd264bd587cf5bf136e82852657948645d0d0f0bdb737"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "clion",
+    "url": "https://formulae.brew.sh/api/cask/clion.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "C and C++ IDE",
+  "homepage": "https://www.jetbrains.com/clion/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 263.7307.368"
+}

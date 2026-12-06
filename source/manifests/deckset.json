@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "deckset",
+  "name": "Deckset",
+  "version": "2.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.decksetapp.com/Deckset%2B2.1.1%2B(2836).dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Deckset.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Deckset.app"
+      },
+      "sha256": "6a2657bc2ba1dd7843c8c93701cfce436a6795283597121c76a006da588af7ff"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "deckset",
+    "url": "https://formulae.brew.sh/api/cask/deckset.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Presentations from Markdown",
+  "homepage": "https://www.decksetapp.com/",
+  "notes": "build: 2836"
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "wondershare-edrawmax",
+  "name": "EdrawMax",
+  "version": "14.5.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.edrawsoft.com/cbs_down/edraw-max_full5380.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Wondershare EdrawMax.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Wondershare EdrawMax.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wondershare-edrawmax",
+    "url": "https://formulae.brew.sh/api/cask/wondershare-edrawmax.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [
+    {
+      "feature": "language",
+      "reason": "只生成默认语言 en-US"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Diagram software",
+  "homepage": "https://www.edrawsoft.com/",
+  "notes": "language: en-US; 未校验（上游 no_check）"
+}

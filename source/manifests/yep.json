@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "yep",
+  "name": "Yep",
+  "version": "4.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.ironicsoftware.com/downloads/Yep.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Yep.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Yep.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yep",
+    "url": "https://formulae.brew.sh/api/cask/yep.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Document manager",
+  "homepage": "https://www.ironicsoftware.com/yep/",
+  "notes": "未校验（上游 no_check）"
+}

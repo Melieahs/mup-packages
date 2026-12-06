@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "calendr",
+  "name": "Calendr",
+  "version": "1.26.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/pakerwreah/Calendr/releases/download/v1.26.2/Calendr.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Calendr.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Calendr.app"
+      },
+      "sha256": "c535ab6823f911e999f7e41ff149bfc1511229a88b58a58e49c654e76edee357"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "calendr",
+    "url": "https://formulae.brew.sh/api/cask/calendr.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Menu bar calendar",
+  "homepage": "https://github.com/pakerwreah/Calendr",
+  "os": {
+    "min": "15"
+  }
+}

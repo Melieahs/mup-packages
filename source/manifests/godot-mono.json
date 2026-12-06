@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "godot-mono",
+  "name": "Godot Engine",
+  "version": "4.7.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/godotengine/godot/releases/download/4.7.2-stable/Godot_v4.7.2-stable_mono_macos.universal.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Godot_mono.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Godot_mono.app"
+      },
+      "sha256": "8af3977b60d2c59802f7c8ff1914b3ca02a5e294f7381fc1104ee777e33cbbd8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "godot-mono",
+    "url": "https://formulae.brew.sh/api/cask/godot-mono.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    },
+    {
+      "feature": "depends:cask",
+      "reason": "mup 不处理 cask 依赖: dotnet-sdk"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "C# scripting capable version of Godot game engine",
+  "homepage": "https://godotengine.org/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "remoteviewer",
+  "name": "Remote Viewer",
+  "version": "0.5.7-1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://people.freedesktop.org/~teuf/spice-gtk-osx/dmg/0.5.7/RemoteViewer-0.5.7-1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "RemoteViewer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RemoteViewer.app"
+      },
+      "sha256": "96ec9eb33422ac8a717238a7f99fded7c50503198d7302028a09f4e536b02849"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "remoteviewer",
+    "url": "https://formulae.brew.sh/api/cask/remoteviewer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Connect to virtual machines using SPICE",
+  "homepage": "https://www.spice-space.org/osx-client.html"
+}

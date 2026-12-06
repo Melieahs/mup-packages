@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "drivedx",
+  "name": "DriveDX",
+  "version": "1.12.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://binaryfruit.com/download/drivedx/mac/1/bin/DriveDx.1.12.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DriveDx.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DriveDx.app"
+      },
+      "sha256": "2011868774efd3a96405058985bb3fb8df2d6f06aead3f06d5dfde8fb80c745a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "drivedx",
+    "url": "https://formulae.brew.sh/api/cask/drivedx.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Drive health diagnostic & monitoring tool",
+  "homepage": "https://binaryfruit.com/drivedx"
+}

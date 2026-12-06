@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "wifispoof",
+  "name": "WiFiSpoof",
+  "version": "4.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://sweetpproductions.com/products/wifispoof4/WiFiSpoof.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WiFiSpoof.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WiFiSpoof.app"
+      },
+      "sha256": "0fd95e9ce7ca9707185b84c698117099acc8e1382cb9975cc16fe34133f86ee5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wifispoof",
+    "url": "https://formulae.brew.sh/api/cask/wifispoof.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Change your computer's MAC address",
+  "homepage": "https://wifispoof.com/",
+  "os": {
+    "min": "14"
+  }
+}

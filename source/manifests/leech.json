@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "leech",
+  "name": "Leech",
+  "version": "3.2.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://manytricks.com/download/_do_not_hotlink_/leech321.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Leech.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Leech.app"
+      },
+      "sha256": "91616cf08e302e2c5226f15dede92e2f308aac57a575ef9fbe719ed49a883e99"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "leech",
+    "url": "https://formulae.brew.sh/api/cask/leech.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Lightweight download manager",
+  "homepage": "https://manytricks.com/leech/"
+}

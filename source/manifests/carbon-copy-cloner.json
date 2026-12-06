@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "carbon-copy-cloner",
+  "name": "Carbon Copy Cloner",
+  "version": "7.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://files.bombich.com/ccc-7.2.2.8450.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Carbon Copy Cloner.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Carbon Copy Cloner.app"
+      },
+      "sha256": "dfa40196a78198628aa78377f4e203e4b31526c9304564172be5aefc16a18c23"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "carbon-copy-cloner",
+    "url": "https://formulae.brew.sh/api/cask/carbon-copy-cloner.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: carbon-copy-cloner@6"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Hard disk backup and cloning utility",
+  "homepage": "https://bombich.com/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 8450"
+}

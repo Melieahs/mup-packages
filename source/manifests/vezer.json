@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "vezer",
+  "name": "Vezér",
+  "version": "1.9.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dl.imimot.com/Vezer1.9.9_795.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Vezér.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Vezér.app"
+      },
+      "sha256": "5d87ef2281885c5a5fb7c2aa6fcc4343fd14caa94aba4d4be095f7bbf116984d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vezer",
+    "url": "https://formulae.brew.sh/api/cask/vezer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Control and synchronisation of MIDI, OSC or DMX",
+  "homepage": "https://imimot.com/vezer/",
+  "notes": "build: 795"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "widgettoggler",
+  "name": "WidgetToggler",
+  "version": "1.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/sieren/WidgetToggler/releases/download/1.2.0/WidgetToggler_1.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WidgetToggler.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WidgetToggler.app"
+      },
+      "sha256": "4a37bd84eb391c86e80a05b3b875dae6286418f2223970dbeff03abe310b5af9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "widgettoggler",
+    "url": "https://formulae.brew.sh/api/cask/widgettoggler.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tool to toggle the visibility of homescreen widgets",
+  "homepage": "https://github.com/sieren/WidgetToggler",
+  "os": {
+    "min": "14"
+  }
+}

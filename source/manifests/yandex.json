@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "yandex",
+  "name": "Yandex.Browser",
+  "version": "26.11.0.2022",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.cdn.yandex.net/browser/update/26_11_0_2022_121956_m_s_r/yandex.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Yandex.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Yandex.app"
+      },
+      "sha256": "55730453bd78e738997d4b6467a1f59c275860ce3de1fa51d698cd911c9e9cb8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yandex",
+    "url": "https://formulae.brew.sh/api/cask/yandex.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Web browser",
+  "homepage": "https://browser.yandex.ru/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 121956"
+}

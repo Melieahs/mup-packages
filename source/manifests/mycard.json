@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mycard",
+  "name": "MyCard",
+  "version": "3.0.87",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn02.moecube.com:444/downloads/MyCard-3.0.87.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MyCard.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MyCard.app"
+      },
+      "sha256": "ed302498dd66e3f0d42e428991ed1f93f953f3a7b295c568eab116a0d83a2634"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mycard",
+    "url": "https://formulae.brew.sh/api/cask/mycard.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Yu-Gi-Oh! Complete Card Simulator",
+  "homepage": "https://mycard.moe/"
+}

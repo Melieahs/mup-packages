@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "default-folder-x",
+  "name": "Default Folder X",
+  "version": "6.3.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.stclairsoft.com/download/DefaultFolderX-6.3.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Default Folder X.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Default Folder X.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "default-folder-x",
+    "url": "https://formulae.brew.sh/api/cask/default-folder-x.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Utility to enhance the Open and Save dialogs in applications",
+  "homepage": "https://www.stclairsoft.com/DefaultFolderX/",
+  "notes": "未校验（上游 no_check）"
+}

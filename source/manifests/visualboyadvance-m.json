@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "visualboyadvance-m",
+  "name": "Visual Boy Advance - M",
+  "version": "2.2.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/visualboyadvance-m/visualboyadvance-m/releases/download/v2.2.3/visualboyadvance-m-Mac-x86_64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "visualboyadvance-m.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "visualboyadvance-m.app"
+      },
+      "sha256": "e8e39a82c1d6555bd21dd48955d09ccbf4ffd42c793bf67a702cafffbf18fd1f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "visualboyadvance-m",
+    "url": "https://formulae.brew.sh/api/cask/visualboyadvance-m.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Game Boy Advance emulator",
+  "homepage": "https://visualboyadvance-m.org/"
+}

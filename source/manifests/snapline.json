@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "snapline",
+  "name": "Snapline",
+  "version": "4.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://snap-line.app/updates/Snapline-4.4.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Snapline.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Snapline.app"
+      },
+      "sha256": "2302899e3fea7c9485daef182ef3a467e3a6cd29c1f7d290a753e5269f69e89e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "snapline",
+    "url": "https://formulae.brew.sh/api/cask/snapline.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Screenshot, screen recording and GIF tool",
+  "homepage": "https://snap-line.app/",
+  "os": {
+    "min": "14"
+  }
+}

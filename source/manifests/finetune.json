@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "finetune",
+  "name": "FineTune",
+  "version": "1.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ronitsingh10/FineTune/releases/download/v1.9.0/FineTune.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "FineTune.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FineTune.app"
+      },
+      "sha256": "2b8af93c0f1be1870d490ffe3e8a5ef2e17bc83bf48cfc5b4b83791861cdf22e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "finetune",
+    "url": "https://formulae.brew.sh/api/cask/finetune.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Per-application volume mixer, equalizer, and audio router",
+  "homepage": "https://github.com/ronitsingh10/FineTune",
+  "os": {
+    "min": "15"
+  }
+}

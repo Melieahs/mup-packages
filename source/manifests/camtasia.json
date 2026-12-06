@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "camtasia",
+  "name": "Camtasia",
+  "version": "2027.0.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.techsmith.com/camtasiamac/releases/2027.0.2/Camtasia.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Camtasia.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Camtasia.app"
+      },
+      "sha256": "df975f86cdcf1b041ea3152df2738bb6aae91d90401a8a3297aa46cd8bdbe356"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "camtasia",
+    "url": "https://formulae.brew.sh/api/cask/camtasia.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Screen recorder and video editor",
+  "homepage": "https://www.techsmith.com/video-editor.html",
+  "os": {
+    "min": "15"
+  }
+}

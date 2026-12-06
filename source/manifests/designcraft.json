@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "designcraft",
+  "name": "DesignCraft",
+  "version": "0.22.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DesignCraft.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DesignCraft.app"
+      },
+      "sha256": "46ad9c9826ec5915d4682d22b5add6dab96e34b4b1ae77bdaec2284412dd3443"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "designcraft",
+    "url": "https://formulae.brew.sh/api/cask/designcraft.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Page layout and publishing tool",
+  "homepage": "https://getartcraft.com/apps/designcraft"
+}

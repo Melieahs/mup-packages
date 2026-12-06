@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "nimbalyst",
+  "name": "Nimbalyst",
+  "version": "0.84.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Nimbalyst/nimbalyst/releases/download/v0.84.5/Nimbalyst-macOS-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Nimbalyst.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Nimbalyst.app"
+      },
+      "sha256": "2755cdfd9d74f14f05e3c77d2ce4a7b83a71e5dbf9a66367d1ca547e9fa8f74e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nimbalyst",
+    "url": "https://formulae.brew.sh/api/cask/nimbalyst.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Visual workspace for building with Codex and Claude Code",
+  "homepage": "https://nimbalyst.com/",
+  "os": {
+    "min": "13"
+  }
+}

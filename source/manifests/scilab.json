@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "scilab",
+  "name": "Scilab",
+  "version": "2027.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.scilab.org/download/2027.0.0/scilab-2027.0.0-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "scilab-2027.0.0.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "scilab-2027.0.0.app"
+      },
+      "sha256": "489d58cf4c40aae760283b8286b8ab065f51258bff360e12cd06830756da82a5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "scilab",
+    "url": "https://formulae.brew.sh/api/cask/scilab.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Software for numerical computation",
+  "homepage": "https://www.scilab.org/",
+  "notes": "scilab requires Java 8. You can install it with:\n  brew install --cask temurin@8"
+}

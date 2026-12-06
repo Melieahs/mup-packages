@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mozregression-gui",
+  "name": "mozregression-gui",
+  "version": "7.8.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/mozilla/mozregression/releases/download/7.8.0/mozregression-gui.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "mozregression GUI.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "mozregression GUI.app"
+      },
+      "sha256": "511f59b95437d50905499330dab5fb133523c0b62d070f3b73f3c855655fc54b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mozregression-gui",
+    "url": "https://formulae.brew.sh/api/cask/mozregression-gui.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Interactive regression range finder for Firefox and other Mozilla products",
+  "homepage": "https://mozilla.github.io/mozregression/"
+}

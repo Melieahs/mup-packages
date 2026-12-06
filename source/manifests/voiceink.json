@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "voiceink",
+  "name": "VoiceInk",
+  "version": "2.27",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Beingpax/VoiceInk/releases/download/v2.27/VoiceInk.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VoiceInk.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VoiceInk.app"
+      },
+      "sha256": "a832f6c3a1655f2e51df112efa45e24fa158601d5abe8689fe48fc6904c771c6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "voiceink",
+    "url": "https://formulae.brew.sh/api/cask/voiceink.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Voice to text app",
+  "homepage": "https://tryvoiceink.com/",
+  "os": {
+    "min": "15"
+  }
+}

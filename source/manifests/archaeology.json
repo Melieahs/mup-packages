@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "archaeology",
+  "name": "Archaeology",
+  "version": "1.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.mothersruin.com/software/downloads/Archaeology.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Archaeology.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Archaeology.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "archaeology",
+    "url": "https://formulae.brew.sh/api/cask/archaeology.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tool for digging into binary files",
+  "homepage": "https://www.mothersruin.com/software/Archaeology/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 357; 未校验（上游 no_check）"
+}

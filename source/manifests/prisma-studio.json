@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "prisma-studio",
+  "name": "Prisma Studio",
+  "version": "0.458.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/prisma/studio/releases/download/v0.458.0/Prisma-Studio.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Prisma Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Prisma Studio.app"
+      },
+      "sha256": "00dd82a9f8ab8f193f4d60b635edaac9f75b341f53c1ca0957efd898db1ba952"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "prisma-studio",
+    "url": "https://formulae.brew.sh/api/cask/prisma-studio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Visual database editor for Prisma projects",
+  "homepage": "https://www.prisma.io/studio"
+}

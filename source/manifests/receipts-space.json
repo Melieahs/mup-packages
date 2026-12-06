@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "receipts-space",
+  "name": "Receipts Space",
+  "version": "3.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://receipts-space.com/download/macos/Receipts%20Space-3.6-36002.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Receipts Space.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Receipts Space.app"
+      },
+      "sha256": "081c73be637248b488b276e5b3c5940b1460380243c53cda6d35b94bc946ff39"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "receipts-space",
+    "url": "https://formulae.brew.sh/api/cask/receipts-space.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Organise receipts, invoices and other documents",
+  "homepage": "https://receipts-space.com/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 36002"
+}

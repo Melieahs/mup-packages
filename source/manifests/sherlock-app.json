@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sherlock-app",
+  "name": "Sherlock",
+  "version": "2.12.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://sherlock-macos-releases.s3.amazonaws.com/Sherlock+2.12.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sherlock.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sherlock.app"
+      },
+      "sha256": "97ca67d876eb3524c1bfdb74248a686097957f598c233d1458d19588a732348d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sherlock-app",
+    "url": "https://formulae.brew.sh/api/cask/sherlock-app.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "iOS simulator visual debugger",
+  "homepage": "https://sherlock.inspiredcode.io/",
+  "os": {
+    "min": "12"
+  }
+}

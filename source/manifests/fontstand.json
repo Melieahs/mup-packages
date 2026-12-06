@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "fontstand",
+  "name": "Fontstand",
+  "version": "3.0.12",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://api.fontstand.com/assets/Uploads/Website/App/Fontstand-v17.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Fontstand.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Fontstand.app"
+      },
+      "sha256": "0bca73cb9fc87a95e1fa43a5cc780b79f3be1abaee9ac858af27992bb9ef94d0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fontstand",
+    "url": "https://formulae.brew.sh/api/cask/fontstand.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Font discovery and rental platform",
+  "homepage": "https://fontstand.com/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 17"
+}

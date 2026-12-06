@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "appbox",
+  "name": "AppBox",
+  "version": "4.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/getappbox/AppBox-iOSAppsWirelessInstallation/releases/download/4.1.0/AppBox.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AppBox.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AppBox.app"
+      },
+      "sha256": "eac5efb75115cb9340b1cbe9933519a0a4e69565f2f72df39f9b98caaa4e8cec"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "appbox",
+    "url": "https://formulae.brew.sh/api/cask/appbox.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "iOS app distribution tool",
+  "homepage": "https://getappbox.com/",
+  "os": {
+    "min": "15"
+  }
+}

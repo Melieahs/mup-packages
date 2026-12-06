@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "qqlive",
+  "name": "QQLive",
+  "version": "2.194.0.55976",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dldir1.qq.com/qqtv/mac/TencentVideo2.194.0.55976.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "QQLive.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "QQLive.app"
+      },
+      "sha256": "1cf6ad66162a0915d96b9a5e671909ce9c0d1605b67f7d37ab14fb80305639c0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qqlive",
+    "url": "https://formulae.brew.sh/api/cask/qqlive.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tencent video streaming and sharing platform",
+  "homepage": "https://v.qq.com/download.html#mac",
+  "notes": "aliases: TencentVideo, 腾讯视频"
+}

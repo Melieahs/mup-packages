@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "beardie",
+  "name": "Beardie",
+  "version": "3.0.24.84.Release",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/Stillness-2/beardie/releases/download/v3.0.24.84.Release/Beardie.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Beardie.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Beardie.app"
+      },
+      "sha256": "d4361bc06beab9e868b746695506656603febe02c32539ffc15a5a7b642425dd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "beardie",
+    "url": "https://formulae.brew.sh/api/cask/beardie.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Control various media players with your keyboard",
+  "homepage": "https://github.com/Stillness-2/beardie"
+}

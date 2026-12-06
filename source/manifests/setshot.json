@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "setshot",
+  "name": "SetShot",
+  "version": "1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/adamengst/setshot-app/releases/download/v1.1/SetShot-1.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SetShot.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SetShot.app"
+      },
+      "sha256": "711ff5121b444cd74136f7c03b1e77652f9e0ec8c70d37a7abf59cde016cfb6d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "setshot",
+    "url": "https://formulae.brew.sh/api/cask/setshot.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Snapshot and diff system settings changes",
+  "homepage": "https://tidbits.com/setshot/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "letos",
+  "name": "Letos",
+  "version": "4.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/pawelsalawa/letos/releases/download/4.0.4/letos-4.0.4-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Letos.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Letos.app"
+      },
+      "sha256": "f62a9592b9f5ed07eec0c581162738708b91754e9d3b96c3d319513ec32b7b5b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "letos",
+    "url": "https://formulae.brew.sh/api/cask/letos.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Create, edit, browse SQLite databases",
+  "homepage": "https://letos.org/",
+  "os": {
+    "min": "13"
+  }
+}

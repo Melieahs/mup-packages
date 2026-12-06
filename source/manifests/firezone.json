@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "firezone",
+  "name": "Firezone",
+  "version": "1.5.25",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/firezone/firezone/releases/download/apple-client-1.5.25/firezone-macos-client-1.5.25.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Firezone.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Firezone.app"
+      },
+      "sha256": "51541ad71caf005da81db48145449556ed231aa6097be8bdd8496eb6074b1328"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "firezone",
+    "url": "https://formulae.brew.sh/api/cask/firezone.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Zero-trust access platform built on WireGuard",
+  "homepage": "https://www.firezone.dev/",
+  "os": {
+    "min": "13"
+  }
+}

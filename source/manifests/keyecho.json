@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "keyecho",
+  "name": "KeyEcho",
+  "version": "1.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ZacharyL2/KeyEcho/releases/download/v1.2.0/KeyEcho_1.2.0_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "KeyEcho.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "KeyEcho.app"
+      },
+      "sha256": "7a3169508c5fefef76c38fd9b3b1d927e628f8e56484089d63f7ae7add71bba4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "keyecho",
+    "url": "https://formulae.brew.sh/api/cask/keyecho.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Mechanical keyboard sounds for every keystroke",
+  "homepage": "https://keyecho.app/"
+}

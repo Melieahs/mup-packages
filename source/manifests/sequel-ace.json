@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "sequel-ace",
+  "name": "Sequel Ace",
+  "version": "6.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/Sequel-Ace/Sequel-Ace/releases/download/production/6.1.0-20117/Sequel-Ace-6.1.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sequel Ace.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sequel Ace.app"
+      },
+      "sha256": "8337d0d45e631bb1850ba33eef596916e5dc99aeb58c623313e4b657482bc2fd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sequel-ace",
+    "url": "https://formulae.brew.sh/api/cask/sequel-ace.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "MySQL/MariaDB database management",
+  "homepage": "https://github.com/Sequel-Ace/Sequel-Ace",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 20117"
+}

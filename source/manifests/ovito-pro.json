@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "ovito-pro",
+  "name": "OVITO Pro",
+  "version": "3.12.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.ovito.org/download/master/ovito-pro-3.12.0-macos-intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Ovito.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ovito.app"
+      },
+      "sha256": "09c3a773fac3426b376065234c24d5ea0c7b9b58d77456212e6e14ceb9ca7888"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ovito-pro",
+    "url": "https://formulae.brew.sh/api/cask/ovito-pro.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: ovito"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Scientific data visualization and analysis software",
+  "homepage": "https://www.ovito.org/"
+}

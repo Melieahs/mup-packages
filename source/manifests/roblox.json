@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "roblox",
+  "name": "Roblox",
+  "version": "0.749.0.7491426",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://setup.rbxcdn.com/mac/version-b1d67a8b6a484cff-RobloxPlayer.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "RobloxPlayer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RobloxPlayer.app"
+      },
+      "sha256": "f184028330b8f6c3069f1845a7bb7beace251c92119fdce32a48b400421c4444"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "roblox",
+    "url": "https://formulae.brew.sh/api/cask/roblox.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Roblox.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Online multiplayer game platform",
+  "homepage": "https://www.roblox.com/",
+  "notes": "build: b1d67a8b6a484cff"
+}

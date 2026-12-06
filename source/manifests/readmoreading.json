@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "readmoreading",
+  "name": "Readmo Reading",
+  "version": "1.13.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/eCrowdMedia/remake/releases/download/v1.13.6/Readmoo.-1.13.6-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Readmoo看書.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Readmoo看書.app"
+      },
+      "sha256": "8eabc1165db89ad0cbde6aad08285e7557c156606177cbef216057d8d5c186cd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "readmoreading",
+    "url": "https://formulae.brew.sh/api/cask/readmoreading.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Traditional Chinese eBook service",
+  "homepage": "https://readmoo.com/",
+  "os": {
+    "min": "13"
+  }
+}

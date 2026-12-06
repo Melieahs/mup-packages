@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "packetproxy",
+  "name": "PacketProxy",
+  "version": "2.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/DeNA/PacketProxy/releases/download/2.3.0/PacketProxy-2.3.0-Installer-Mac-Signed.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PacketProxy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PacketProxy.app"
+      },
+      "sha256": "b7d913af29ccd2032b19cea65b724a67d47fe03028eb7cfded529cf5dac500d0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "packetproxy",
+    "url": "https://formulae.brew.sh/api/cask/packetproxy.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Local proxy written in Java",
+  "homepage": "https://github.com/DeNA/PacketProxy"
+}

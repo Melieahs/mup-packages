@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "parsehub",
+  "name": "ParseHub",
+  "version": "2.4.43",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://parsehub.com/static/client/ParseHub-2.4.43-mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ParseHub.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ParseHub.app"
+      },
+      "sha256": "0e300808d6523b0fdeb62afadd5eefd0767b4a7bddae47955ff00f8128881f83"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "parsehub",
+    "url": "https://formulae.brew.sh/api/cask/parsehub.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Web scraping tool",
+  "homepage": "https://www.parsehub.com/"
+}

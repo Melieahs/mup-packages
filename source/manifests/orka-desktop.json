@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "orka-desktop",
+  "name": "Orka Desktop",
+  "version": "3.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/macstadium/orka-desktop/releases/download/3.1.0/OrkaDesktop-3.1.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Orka Desktop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Orka Desktop.app"
+      },
+      "sha256": "9c3389511bc9fae3572a79c08f6a8dfaeb21f4b5ed79f7a0b428554659d44c51"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "orka-desktop",
+    "url": "https://formulae.brew.sh/api/cask/orka-desktop.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Run macOS virtual machines locally and build images for use with Orka",
+  "homepage": "https://github.com/macstadium/orka-desktop",
+  "os": {
+    "min": "13"
+  }
+}

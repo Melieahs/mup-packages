@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "usage-app",
+  "name": "Usage",
+  "version": "1.4.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://mediaatelier.com/Usage/Usage_1.4.6.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Usage.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Usage.app"
+      },
+      "sha256": "1a782b03b08b544eb1277c18576ce14e9388510f53f6e3bda4a6793bd2780c66"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "usage-app",
+    "url": "https://formulae.brew.sh/api/cask/usage-app.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tracks application usage",
+  "homepage": "https://www.mediaatelier.com/Usage/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "flic",
+  "name": "Flic",
+  "version": "2.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://misc-scl-cdn.s3.amazonaws.com/Flic.2.1.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Flic.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Flic.app"
+      },
+      "sha256": "8fceaa6d5eedf4a3013519c9e372e3c640419abc28a2dafc00f0219094933309"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "flic",
+    "url": "https://formulae.brew.sh/api/cask/flic.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Driver for the Flic Bluetooth button",
+  "homepage": "https://flic.io/applications/mac-app"
+}

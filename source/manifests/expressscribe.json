@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "expressscribe",
+  "name": "Express Scribe Transcription Software",
+  "version": "15.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.nch.com.au/scribe/scribemaci.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ExpressScribe.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ExpressScribe.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "expressscribe",
+    "url": "https://formulae.brew.sh/api/cask/expressscribe.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Foot pedal controlled digital transcription audio player",
+  "homepage": "https://www.nch.com.au/scribe/index.html",
+  "notes": "未校验（上游 no_check）"
+}

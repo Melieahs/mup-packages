@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "trex",
+  "name": "TRex",
+  "version": "2.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/amebalabs/TRex/releases/download/v2.0.0/TRex-2.0.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TRex.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TRex.app"
+      },
+      "sha256": "4e8defc680daa6e09cb2daba576aa243683c775b93a9510ce5f12544d222de4d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "trex",
+    "url": "https://formulae.brew.sh/api/cask/trex.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Easy to use text extraction tool",
+  "homepage": "https://github.com/amebalabs/TRex/",
+  "os": {
+    "min": "14"
+  }
+}

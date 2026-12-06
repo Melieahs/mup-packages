@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "viscosity",
+  "name": "Viscosity",
+  "version": "1.13.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://swupdate.sparklabs.com/download/mac/release/viscosity/Viscosity%201.13.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Viscosity.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Viscosity.app"
+      },
+      "sha256": "04babd968d35c9ebd1066fe7786454443ccf734a72777b8f91cafc0efb4866ef"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "viscosity",
+    "url": "https://formulae.brew.sh/api/cask/viscosity.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "OpenVPN client with AppleScript support",
+  "homepage": "https://www.sparklabs.com/viscosity/",
+  "os": {
+    "min": "14"
+  }
+}

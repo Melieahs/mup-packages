@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "kekaexternalhelper",
+  "name": "Keka External Helper",
+  "version": "1.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/aonez/Keka/releases/download/v1.4.4/KekaExternalHelper-v1.2.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "KekaExternalHelper.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "KekaExternalHelper.app"
+      },
+      "sha256": "6857bb22694b6f6c01a13c40953b0a04b1704acf90da414a7476be63961d9827"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kekaexternalhelper",
+    "url": "https://formulae.brew.sh/api/cask/kekaexternalhelper.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Helper application for the Keka file archiver",
+  "homepage": "https://github.com/aonez/Keka/wiki/Default-application",
+  "notes": "build: 1.4.4; aliases: KekaDefaultApp"
+}

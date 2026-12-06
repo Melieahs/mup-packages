@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "robofont",
+  "name": "RoboFont",
+  "version": "4.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://static.typemytype.com/robofont/versionHistory/RoboFont_4.6_2602231550.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "RoboFont.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RoboFont.app"
+      },
+      "sha256": "d4f84518091be37aa9e4d7695a4154200bf28a9ca98825eb8ad49cf19e1a44a1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "robofont",
+    "url": "https://formulae.brew.sh/api/cask/robofont.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Font editor",
+  "homepage": "https://robofont.com/",
+  "notes": "build: 2602231550"
+}

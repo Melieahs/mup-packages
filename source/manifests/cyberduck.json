@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "cyberduck",
+  "name": "Cyberduck",
+  "version": "9.6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://update.cyberduck.io/Cyberduck-9.6.0.46406.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Cyberduck.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Cyberduck.app"
+      },
+      "sha256": "a9195fb3dc904265dbb1b238d707e3ac4ac8a1ed356b188464e8773aad3a8ca8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cyberduck",
+    "url": "https://formulae.brew.sh/api/cask/cyberduck.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Server and cloud storage browser",
+  "homepage": "https://cyberduck.io/",
+  "notes": "build: 46406"
+}

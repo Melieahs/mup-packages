@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "showmeyourhotkeys",
+  "name": "ShowMeYourHotKeys",
+  "version": "1.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://showmeyourhotkeys.moxadventu.com/update/ShowMeYourHotKeys-prod-stable-1.9-(22).zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ShowMeYourHotKeys.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ShowMeYourHotKeys.app"
+      },
+      "sha256": "a046039265122a043938a90bfe26c46792f2db95bd3a2e53d9213d367fe5d7d9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "showmeyourhotkeys",
+    "url": "https://formulae.brew.sh/api/cask/showmeyourhotkeys.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Show applications menu items hotkeys",
+  "homepage": "https://showmeyourhotkeys.moxadventu.com/",
+  "notes": "build: 22"
+}

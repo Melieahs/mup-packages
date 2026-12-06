@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "claude-devtools",
+  "name": "Claude DevTools",
+  "version": "0.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/matt1398/claude-devtools/releases/download/v0.5.0/claude-devtools-0.5.0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "claude-devtools.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "claude-devtools.app"
+      },
+      "sha256": "886f7159620f14f3451bfbdb0fc2e473bfc2d0dcf415d597f5a715f6856dd7f1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "claude-devtools",
+    "url": "https://formulae.brew.sh/api/cask/claude-devtools.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Visualise and analyse Claude Code session executions",
+  "homepage": "https://github.com/matt1398/claude-devtools",
+  "os": {
+    "min": "12"
+  }
+}

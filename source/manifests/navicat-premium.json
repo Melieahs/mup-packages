@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "navicat-premium",
+  "name": "Navicat Premium",
+  "version": "17.3.13",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dn.navicat.com/download/navicat17_premium_en.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Navicat Premium.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Navicat Premium.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "navicat-premium",
+    "url": "https://formulae.brew.sh/api/cask/navicat-premium.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: navicat-premium@15"
+    },
+    {
+      "feature": "language",
+      "reason": "只生成默认语言 en"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Database administration and development tool",
+  "homepage": "https://www.navicat.com/products/navicat-premium",
+  "notes": "language: en; 未校验（上游 no_check）"
+}

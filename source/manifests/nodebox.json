@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "nodebox",
+  "name": "NodeBox",
+  "version": "3.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/nodebox/nodebox/releases/download/v3.2.0/NodeBox-3.2.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "NodeBox.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "NodeBox.app"
+      },
+      "sha256": "28f6e6b0e8c37e0f49227de5efb45262678e5cbd9512f28efc7d1528773a4710"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nodebox",
+    "url": "https://formulae.brew.sh/api/cask/nodebox.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Node-based data application for visualisation and generative design",
+  "homepage": "https://www.nodebox.net/node/",
+  "os": {
+    "min": "12"
+  }
+}

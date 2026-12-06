@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "scummvm-app",
+  "name": "ScummVM",
+  "version": "2026.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.scummvm.org/frs/scummvm/2026.4.0/scummvm-2026.4.0-macosx.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ScummVM.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ScummVM.app"
+      },
+      "sha256": "5614527fa57ffce14773c69923b96eeb7b1b135bcd96bfe74640ca341cad4598"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "scummvm-app",
+    "url": "https://formulae.brew.sh/api/cask/scummvm-app.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Run classic graphical adventure and role-playing games",
+  "homepage": "https://www.scummvm.org/"
+}

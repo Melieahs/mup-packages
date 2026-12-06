@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "roboform",
+  "name": "RoboForm",
+  "version": "10.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://services.roboform.com/dist/roboform-mac-vsub.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "RoboForm.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RoboForm.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "roboform",
+    "url": "https://formulae.brew.sh/api/cask/roboform.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Password manager and form filler application",
+  "homepage": "https://www.roboform.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

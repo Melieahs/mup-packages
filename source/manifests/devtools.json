@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "devtools",
+  "name": "DevTools",
+  "version": "2.11.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/me-shaon/devtools/releases/download/v2.11.1/DevToolsApp-macos-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "DevToolsApp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DevToolsApp.app"
+      },
+      "sha256": "b31bbe7c950ccce78d03a775e15ae2e327741471f35b876214e6c1c5775ded7b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "devtools",
+    "url": "https://formulae.brew.sh/api/cask/devtools.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Collection of developer utilities",
+  "homepage": "https://github.com/me-shaon/devtools"
+}

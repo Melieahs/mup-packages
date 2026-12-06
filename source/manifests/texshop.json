@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "texshop",
+  "name": "TeXShop",
+  "version": "5.57",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://pages.uoregon.edu/koch/texshop/texshop-64/texshop557.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TeXShop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TeXShop.app"
+      },
+      "sha256": "08aa26a5dfacfa67bacedbc73d57fe07b64dcfe49e9fab34a3be1dc5372d20d4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "texshop",
+    "url": "https://formulae.brew.sh/api/cask/texshop.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "LaTeX and TeX editor and previewer",
+  "homepage": "https://pages.uoregon.edu/koch/texshop/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "yesplaymusic",
+  "name": "YesPlayMusic",
+  "version": "3.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-macos-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "YesPlayMusic.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "YesPlayMusic.app"
+      },
+      "sha256": "8d3ede76a04ca936bedf90de4b9d097eac27a4848a974d1a16c2623cd8b1a82a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yesplaymusic",
+    "url": "https://formulae.brew.sh/api/cask/yesplaymusic.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Music player for local files and plugin-provided sources",
+  "homepage": "https://github.com/qier222/YesPlayMusic",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "phosphene",
+  "name": "Phosphene",
+  "version": "1.12.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/kageroumado/phosphene/releases/download/v1.12.0/Phosphene-1.12.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Phosphene.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Phosphene.app"
+      },
+      "sha256": "978b4569e13529661ecca8f9411f99aaa3ee5fa65abc5986027f9a4a0f83fabf"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "phosphene",
+    "url": "https://formulae.brew.sh/api/cask/phosphene.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Custom video wallpapers for the desktop and lock screen",
+  "homepage": "https://kagerou.glass/phosphene/",
+  "os": {
+    "min": "26"
+  }
+}

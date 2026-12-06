@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "jami",
+  "name": "Jami",
+  "version": "2.43",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.jami.net/mac_osx/jami2026111021.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Jami.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Jami.app"
+      },
+      "sha256": "b942d7318c1638a445a96b0d22753d1dd4aeab8c5b6fdf1092c8efce1a0dbcce"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jami",
+    "url": "https://formulae.brew.sh/api/cask/jami.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Decentralised instant messenger and softphone",
+  "homepage": "https://jami.net/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 2026111021; aliases: Savoir-faire Linux Ring"
+}

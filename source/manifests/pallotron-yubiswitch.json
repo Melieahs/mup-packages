@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "pallotron-yubiswitch",
+  "name": "Yubiswitch",
+  "version": "0.19",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/pallotron/yubiswitch/releases/download/v0.19/yubiswitch_0.19.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "yubiswitch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "yubiswitch.app"
+      },
+      "sha256": "974d7481b388fe79b03f1eea2c39f45a2f74051b774a489a00e2fe00c9df1b31"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pallotron-yubiswitch",
+    "url": "https://formulae.brew.sh/api/cask/pallotron-yubiswitch.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Status bar application to enable/disable Yubikey Nano",
+  "homepage": "https://github.com/pallotron/yubiswitch",
+  "os": {
+    "min": "12"
+  }
+}

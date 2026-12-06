@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "copilot-for-xcode",
+  "name": "Copilot for Xcode",
+  "version": "0.38.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/intitni/CopilotForXcode/releases/download/0.38.0/Copilot.for.Xcode.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Copilot for Xcode.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Copilot for Xcode.app"
+      },
+      "sha256": "e9c90f708427b98b7a3a9dac77f6d7b0188f7ec4d6a3dc122cf2b6555ad671ba"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "copilot-for-xcode",
+    "url": "https://formulae.brew.sh/api/cask/copilot-for-xcode.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Xcode extension for GitHub Copilot",
+  "homepage": "https://github.com/intitni/CopilotForXcode",
+  "os": {
+    "min": "13"
+  }
+}

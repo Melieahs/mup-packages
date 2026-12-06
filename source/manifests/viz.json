@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "viz",
+  "name": "Viz",
+  "version": "2.3.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/alienator88/Viz/releases/download/2.3.3/Viz.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Viz.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Viz.app"
+      },
+      "sha256": "a08aeebb2e9ff76da5f36bfe1a3385811e58443f260f7d62b82e4d56dda0343f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "viz",
+    "url": "https://formulae.brew.sh/api/cask/viz.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Utility for extracting text from images, videos, QR codes and barcodes",
+  "homepage": "https://itsalin.com/appInfo/?id=viz",
+  "os": {
+    "min": "13"
+  }
+}

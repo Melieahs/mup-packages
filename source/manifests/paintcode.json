@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "paintcode",
+  "name": "PaintCode",
+  "version": "3.6.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.pixelcut.com/paintcode3/paintcode_3.6.3.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PaintCode.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PaintCode.app"
+      },
+      "sha256": "ae402878abb9f42f12906d18a87ae826cf1eda59067eed902c2cce6f3851d6b3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "paintcode",
+    "url": "https://formulae.brew.sh/api/cask/paintcode.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Turn vector drawings into program code",
+  "homepage": "https://www.paintcodeapp.com/",
+  "os": {
+    "min": "12"
+  }
+}

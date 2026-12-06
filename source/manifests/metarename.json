@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "metarename",
+  "name": "MetaRename",
+  "version": "1.0.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://neededapps.com/appcasts/metarename/versions/1.0.10",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MetaRename.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MetaRename.app"
+      },
+      "sha256": "8622ba6fbd7ed1cdda6dbdae782816b0557b7a92b2ed112c923f7a6dccf8303b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "metarename",
+    "url": "https://formulae.brew.sh/api/cask/metarename.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Bulk file renamer with meta tag support",
+  "homepage": "https://neededapps.com/metarename/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "db-pro",
+  "name": "DB Pro",
+  "version": "2.11.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://releases.dbpro.app/macos-x64/DB%20Pro-2.11.0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "DB Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DB Pro.app"
+      },
+      "sha256": "e3ce833e94713f1796c5907aa4c35fb90115a9c267fee6e0193b8e0f4148c43f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "db-pro",
+    "url": "https://formulae.brew.sh/api/cask/db-pro.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Query, explore, and manage your databases with built-in AI",
+  "homepage": "https://www.dbpro.app/",
+  "os": {
+    "min": "12"
+  }
+}

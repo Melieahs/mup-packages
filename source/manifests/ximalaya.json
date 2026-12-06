@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "ximalaya",
+  "name": "ximalaya",
+  "version": "4.0.15",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://nativedl.pcdn.xmcdn.com/storages/6158-audiofreehighqps/ED/F5/GKwRIJIOgq4tACAAAATZS9cm.dmg?ct=application/octet-stream&filename=Ximalaya_4.0.15_x64_c_99",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "喜马拉雅.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "喜马拉雅.app"
+      },
+      "sha256": "bab0a19a09e72a8f8acd4957eb28d13e9c162f32f78f5bd348ef01c2581a79e5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ximalaya",
+    "url": "https://formulae.brew.sh/api/cask/ximalaya.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Platform for podcasting and audio-sharing",
+  "homepage": "https://www.ximalaya.com/",
+  "notes": "build: GKwRIJIOgq4tACAAAATZS9cm,6158,ED,F5; aliases: 喜马拉雅"
+}

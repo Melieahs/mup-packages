@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "dashcam-viewer",
+  "name": "Dashcam Viewer",
+  "version": "4.0.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://filedn.com/l2s8TAtm4VASBX72ds0zYD8/dcv/Dashcam_Viewer_v4.0.9.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Dashcam Viewer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dashcam Viewer.app"
+      },
+      "sha256": "aabd7710674a1f0d887757121d44c49b25beaa65b68cf2b04c31290694ec240e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dashcam-viewer",
+    "url": "https://formulae.brew.sh/api/cask/dashcam-viewer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "View videos, GPS data, and G-force data recorded by dashcams and action cams",
+  "homepage": "https://dashcamviewer.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "aliases: Dashcam Viewer by Earthshine Software"
+}

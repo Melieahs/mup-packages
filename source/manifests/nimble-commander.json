@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "nimble-commander",
+  "name": "Nimble Commander",
+  "version": "1.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://magnumbytes.com/downloads/releases/nimble-commander-1.9.0(4329).dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Nimble Commander.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Nimble Commander.app"
+      },
+      "sha256": "7b3ea7628a8c14834e5bedd0eece9ecc4bed35666b14ed3751eec59f04e4a578"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nimble-commander",
+    "url": "https://formulae.brew.sh/api/cask/nimble-commander.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Dual-pane file manager",
+  "homepage": "https://magnumbytes.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 4329"
+}

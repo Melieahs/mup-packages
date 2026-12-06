@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "lumide",
+  "name": "Lumide",
+  "version": "0.27.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/SoFluffyOS/lumide/releases/download/0.27.0/Lumide-Intel-0.27.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Lumide.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Lumide.app"
+      },
+      "sha256": "d1cd8f678f98f19f932a0d17877b649962c11c33a5d45cc9c371631562a05fe4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lumide",
+    "url": "https://formulae.brew.sh/api/cask/lumide.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Agent-native code editor",
+  "homepage": "https://lumide.dev/",
+  "os": {
+    "min": "12"
+  }
+}

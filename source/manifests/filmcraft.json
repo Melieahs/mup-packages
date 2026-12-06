@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "filmcraft",
+  "name": "FilmCraft",
+  "version": "0.21.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.0/filmcraft-0.21.0-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "FilmCraft.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FilmCraft.app"
+      },
+      "sha256": "9dd295d4796fda61bdf1ee44486ee8ab937f78d972087902e06211009e7de48e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "filmcraft",
+    "url": "https://formulae.brew.sh/api/cask/filmcraft.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Video editor",
+  "homepage": "https://getartcraft.com/apps/filmcraft"
+}

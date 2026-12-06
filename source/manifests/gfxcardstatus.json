@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "gfxcardstatus",
+  "name": "gfxCardStatus",
+  "version": "2.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/codykrieger/gfxCardStatus/releases/download/v2.5/gfxCardStatus-2.5.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "gfxCardStatus.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "gfxCardStatus.app"
+      },
+      "sha256": "70d94cbf5d691c9530e974b5512a106e0bf532ab345fd911199928b8b11a3688"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gfxcardstatus",
+    "url": "https://formulae.brew.sh/api/cask/gfxcardstatus.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Menu bar app to monitor graphics card usage",
+  "homepage": "https://gfx.io/"
+}

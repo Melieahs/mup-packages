@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "beersmith",
+  "name": "BeerSmith",
+  "version": "4.0.22",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://beersmith4.s3.amazonaws.com/BeerSmith_4.0.22.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "BeerSmith4.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BeerSmith4.app"
+      },
+      "sha256": "97fe0d9eee2e8be6d677f340af8de36067b075f7981aaa85194df4050bea903f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "beersmith",
+    "url": "https://formulae.brew.sh/api/cask/beersmith.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Beer brewing software",
+  "homepage": "https://beersmith.com/"
+}

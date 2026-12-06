@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "audiobook-builder",
+  "name": "Audiobook Builder",
+  "version": "2.2.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.splasm.com/downloads/audiobookbuilder/Audiobook%20Builder%202.2.9.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Audiobook Builder.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Audiobook Builder.app"
+      },
+      "sha256": "31b4f51cbbd1ac329243207dc431eff2d455033c55cd79374af5321697f012b4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "audiobook-builder",
+    "url": "https://formulae.brew.sh/api/cask/audiobook-builder.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Turn audio CDs and files into audiobooks",
+  "homepage": "https://www.splasm.com/audiobookbuilder/"
+}

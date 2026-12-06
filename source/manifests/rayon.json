@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "rayon",
+  "name": "Rayon",
+  "version": "2.17.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://rayon-electron.s3.eu-west-3.amazonaws.com/rayon-electron/rayon-electron/rayon-electron-2.17.0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Rayon.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Rayon.app"
+      },
+      "sha256": "c30c659247cfd9825dd8dcb617d27e39008ad45d061dc8569fafea4632f3df2a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rayon",
+    "url": "https://formulae.brew.sh/api/cask/rayon.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "AI-powered drawing for interior designers and architects",
+  "homepage": "https://www.rayon.design/download",
+  "os": {
+    "min": "12"
+  }
+}

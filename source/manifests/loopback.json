@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "loopback",
+  "name": "Loopback",
+  "version": "2.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.rogueamoeba.com/loopback/download/Loopback.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Loopback.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Loopback.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "loopback",
+    "url": "https://formulae.brew.sh/api/cask/loopback.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Cable-free audio router",
+  "homepage": "https://rogueamoeba.com/loopback/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "未校验（上游 no_check）; Loopback 2.5.1 requires macOS 14.5 or higher.\nOlder versions of macOS will download a compatible version after opening the app.\nSee https://www.rogueamoeba.com/support/knowledgebase/?showCategory=Loopback for more details."
+}

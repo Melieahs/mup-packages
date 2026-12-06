@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "unclutter",
+  "name": "Unclutter",
+  "version": "2.3.0d",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://unclutterapp.com/files/Unclutter.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Unclutter.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Unclutter.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "unclutter",
+    "url": "https://formulae.brew.sh/api/cask/unclutter.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Desktop storage area for notes, files and pasteboard clips",
+  "homepage": "https://unclutterapp.com/",
+  "notes": "未校验（上游 no_check）"
+}

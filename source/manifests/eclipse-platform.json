@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "eclipse-platform",
+  "name": "Eclipse SDK",
+  "version": "4.41",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.eclipse.org/downloads/download.php?file=/eclipse/downloads/drops4/R-4.41-202608281142/eclipse-SDK-4.41-macosx-cocoa-x86_64.dmg&mirror_id=1",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Eclipse.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Eclipse.app"
+      },
+      "sha256": "702a6b2a16a84ac9f065a133623e1f626152007d2e6ffd8c11577d3960b2ce39"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "eclipse-platform",
+    "url": "https://formulae.brew.sh/api/cask/eclipse-platform.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Eclipse Platform.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "SDK for the Eclipse IDE",
+  "homepage": "https://eclipse.org/",
+  "notes": "build: 202608281142"
+}

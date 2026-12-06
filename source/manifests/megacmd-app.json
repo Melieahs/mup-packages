@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "megacmd-app",
+  "name": "MEGAcmd",
+  "version": "2.8.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://mega.nz/MEGAcmdSetup.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MEGAcmd.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MEGAcmd.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "megacmd-app",
+    "url": "https://formulae.brew.sh/api/cask/megacmd-app.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Command-line access to MEGA services",
+  "homepage": "https://mega.nz/cmd",
+  "notes": "未校验（上游 no_check）; megacmd-app only works if called from /Applications, so you may need to install\nit with:\n\n  brew install --cask --appdir=/Applications megacmd-app"
+}

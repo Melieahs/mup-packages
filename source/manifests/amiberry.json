@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "amiberry",
+  "name": "Amiberry",
+  "version": "8.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/BlitterStudio/amiberry/releases/download/v8.5.0/Amiberry-8.5.0-macOS-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Amiberry.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Amiberry.app"
+      },
+      "sha256": "002bb71af68a86a23c2779258248af71683c6a56caf74cf716e40081b5df9e7a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "amiberry",
+    "url": "https://formulae.brew.sh/api/cask/amiberry.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Amiga emulator",
+  "homepage": "https://amiberry.com/",
+  "os": {
+    "min": "15"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "presentify",
+  "name": "Presentify",
+  "version": "8.2.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://rampatra.github.io/presentify-updates/Presentify-8.2.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Presentify.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Presentify.app"
+      },
+      "sha256": "d7760c75aebfc7ec4207423ce18581febf6e42f15d30f9c4b6b3bf891b6db742"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "presentify",
+    "url": "https://formulae.brew.sh/api/cask/presentify.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Annotate screens, highlight cursors, and spotlight or zoom key areas",
+  "homepage": "https://presentifyapp.com/",
+  "os": {
+    "min": "13"
+  }
+}

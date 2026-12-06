@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "netviews",
+  "name": "NetViews",
+  "version": "2.14",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.netviews.app/installers/NetViews-2.14.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "NetViews.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "NetViews.app"
+      },
+      "sha256": "073996fda22ec9b09991fd672510f3019c7675104af227f646b0ece4d5518c71"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "netviews",
+    "url": "https://formulae.brew.sh/api/cask/netviews.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Network and Wi-Fi diagnostic tool",
+  "homepage": "https://www.netviews.app/",
+  "os": {
+    "min": "14"
+  }
+}

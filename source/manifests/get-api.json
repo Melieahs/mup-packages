@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "get-api",
+  "name": "GetAPI",
+  "version": "3.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://files.getapi.io/macos/3.1.0/Get%20API.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Get API.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Get API.app"
+      },
+      "sha256": "03c0a9e85bac8620c7950204430d03d5f45ccef7557b03a420ca44e54069bcba"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "get-api",
+    "url": "https://formulae.brew.sh/api/cask/get-api.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "HTTP Client",
+  "homepage": "https://getapi.io/",
+  "os": {
+    "min": "12"
+  }
+}

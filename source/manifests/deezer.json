@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "deezer",
+  "name": "Deezer",
+  "version": "8.0.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.deezer.com/desktop/download/artifact-darwin-x64-8.0.10",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Deezer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Deezer.app"
+      },
+      "sha256": "ce9e1196eaa30d904ae71e327a3b107a5a222cf27d3728bdd994317e89d49fdf"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "deezer",
+    "url": "https://formulae.brew.sh/api/cask/deezer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Music player",
+  "homepage": "https://www.deezer.com/download",
+  "os": {
+    "min": "12"
+  }
+}

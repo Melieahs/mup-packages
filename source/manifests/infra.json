@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "infra",
+  "name": "infra",
+  "version": "0.47.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.infra.app/darwin/Infra-darwin-universal-0.47.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Infra.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Infra.app"
+      },
+      "sha256": "41f2d71fe84935c4ec3eb13e73c91e9c5b33c38c599bf70a72756091356d13d1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "infra",
+    "url": "https://formulae.brew.sh/api/cask/infra.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Kubernetes desktop client",
+  "homepage": "https://infra.app/"
+}

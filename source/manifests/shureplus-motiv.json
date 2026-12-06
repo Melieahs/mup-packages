@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "shureplus-motiv",
+  "name": "ShurePlus MOTIV",
+  "version": "1.5.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://content-files.shure.com/Software/shure_plus_motiv_desktop/1-5-4/MOTIV-Desktop-macOS-1.5.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ShurePlus MOTIV.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ShurePlus MOTIV.app"
+      },
+      "sha256": "df52cd040a1485046f65228768e3cc3b2c25a0a40520f34c37c8a1c2a5028843"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "shureplus-motiv",
+    "url": "https://formulae.brew.sh/api/cask/shureplus-motiv.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Additional features and controls for Shure MV7 and MV88+ microphones",
+  "homepage": "https://www.shure.com/en-US/products/software/shure_plus_motiv_desktop"
+}

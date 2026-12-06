@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "master-pdf-editor",
+  "name": "Master PDF Editor",
+  "version": "5.9.99",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://code-industry.net/public/MasterPDFEditor.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Master PDF Editor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Master PDF Editor.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "master-pdf-editor",
+    "url": "https://formulae.brew.sh/api/cask/master-pdf-editor.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "PDF editor",
+  "homepage": "https://code-industry.net/masterpdfeditor/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

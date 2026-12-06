@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "screaming-frog-log-file-analyser",
+  "name": "Screaming Frog Log File Analyser",
+  "version": "7.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.screamingfrog.co.uk/products/log-file-analyser/ScreamingFrogLogFileAnalyser-7.3-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Screaming Frog Log File Analyser.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Screaming Frog Log File Analyser.app"
+      },
+      "sha256": "dd9fa85e6c34c818149fa95880c120eae60e61bf6e21aa7d16c389fdf8f8d030"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "screaming-frog-log-file-analyser",
+    "url": "https://formulae.brew.sh/api/cask/screaming-frog-log-file-analyser.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "SEO log audit tool",
+  "homepage": "https://www.screamingfrog.co.uk/log-file-analyser/"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "spitfire-audio",
+  "name": "Spitfire Audio",
+  "version": "3.4.17",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://d1t3zg51rvnesz.cloudfront.net/p/files/lm/1770184800/mac/SpitfireAudio.Mac-3.4.17.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Spitfire Audio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Spitfire Audio.app"
+      },
+      "sha256": "f478d88e4b58eac983e2b481122305b7d91525a047616999d2889f974237ed3a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "spitfire-audio",
+    "url": "https://formulae.brew.sh/api/cask/spitfire-audio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Download manager for Spitfire audio libraries",
+  "homepage": "https://www.spitfireaudio.com/info/library-manager/",
+  "notes": "build: 1770184800"
+}

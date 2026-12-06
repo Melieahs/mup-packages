@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "wavebox",
+  "name": "Wavebox",
+  "version": "158.3.43.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.wavebox.app/stable/mac/Wavebox_158.3.43.2.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Wavebox.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Wavebox.app"
+      },
+      "sha256": "f753df381235b7f8501189a5e3433338a5266e620ea33a0b46f5b9e7676dc1a5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wavebox",
+    "url": "https://formulae.brew.sh/api/cask/wavebox.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Web browser",
+  "homepage": "https://wavebox.io/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "foxglove",
+  "name": "Foxglove",
+  "version": "3.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://get.foxglove.dev/desktop/latest/foxglove-3.7.0-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Foxglove.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Foxglove.app"
+      },
+      "sha256": "e63017c60b97a94646362aea8fcc48c231808cdccf309fda91ad9f89be5975e1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "foxglove",
+    "url": "https://formulae.brew.sh/api/cask/foxglove.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Visualisation and debugging tool for robotics",
+  "homepage": "https://foxglove.dev/",
+  "os": {
+    "min": "13"
+  }
+}

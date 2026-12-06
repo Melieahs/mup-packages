@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "forklift",
+  "name": "ForkLift",
+  "version": "4.7.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.binarynights.com/ForkLift/ForkLift4.7.8.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ForkLift.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ForkLift.app"
+      },
+      "sha256": "0d494caf9209e59a4a40f4108a3a10b4cfaad5d038ad465cc001b230e9f0fe12"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "forklift",
+    "url": "https://formulae.brew.sh/api/cask/forklift.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Finder replacement and FTP, SFTP, WebDAV and Amazon s3 client",
+  "homepage": "https://binarynights.com/",
+  "os": {
+    "min": "14"
+  }
+}

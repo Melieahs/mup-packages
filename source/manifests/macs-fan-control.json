@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "macs-fan-control",
+  "name": "Macs Fan Control",
+  "version": "1.5.23",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/crystalidea/macs-fan-control/releases/download/v1.5.23/macsfancontrol.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Macs Fan Control.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Macs Fan Control.app"
+      },
+      "sha256": "b8ae0349408cfb1036861467dcfa2897b2357d7b69ae7558b725101ac0b87f8c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macs-fan-control",
+    "url": "https://formulae.brew.sh/api/cask/macs-fan-control.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Controls and monitors all fans on Apple computers",
+  "homepage": "https://crystalidea.com/macs-fan-control"
+}

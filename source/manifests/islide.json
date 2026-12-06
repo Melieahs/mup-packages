@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "islide",
+  "name": "iSlide",
+  "version": "1.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://static.islide.cc/site/product/package/dmg/iSlide-1.2.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "iSlide.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "iSlide.app"
+      },
+      "sha256": "c91552583cb784c1a0e7d6e2db132c54e0b7065be54a93aad828470844c99e19"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "islide",
+    "url": "https://formulae.brew.sh/api/cask/islide.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "PPT-based plug-in tool",
+  "homepage": "https://www.islide.cc/"
+}

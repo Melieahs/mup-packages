@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "josm",
+  "name": "JOSM",
+  "version": "19678",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/JOSM/josm/releases/download/19678-tested/JOSM-macOS-java25-19678-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "JOSM_25_x86_64.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "JOSM_25_x86_64.app"
+      },
+      "sha256": "86d6c08910f0e2eb2b692521afe0acb87e2213a48d4ee878f31e9852f79d37d9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "josm",
+    "url": "https://formulae.brew.sh/api/cask/josm.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 JOSM.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Extensible editor for OpenStreetMap",
+  "homepage": "https://josm.openstreetmap.de/"
+}

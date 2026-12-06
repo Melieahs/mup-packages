@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "standard-notes",
+  "name": "Standard Notes",
+  "version": "3.203.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/standardnotes/app/releases/download/%40standardnotes%2Fdesktop%403.203.0/standard-notes-3.203.0-mac-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Standard Notes.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Standard Notes.app"
+      },
+      "sha256": "75f184e78530e55b18854a312a4746dd71d11fc3128aece47c4ce332db47f150"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "standard-notes",
+    "url": "https://formulae.brew.sh/api/cask/standard-notes.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Free, open-source, and completely encrypted notes app",
+  "homepage": "https://standardnotes.com/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "codeexpander",
+  "name": "CodeExpander",
+  "version": "7.1.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.floweb.cn/CodeExpander_latest_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CodeExpander.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CodeExpander.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "codeexpander",
+    "url": "https://formulae.brew.sh/api/cask/codeexpander.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Text expansion, screenshot & annotation, and clipboard management tool",
+  "homepage": "https://codeexpander.com/",
+  "notes": "未校验（上游 no_check）"
+}

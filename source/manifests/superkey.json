@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "superkey",
+  "name": "Superkey",
+  "version": "1.69",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://superkey.app/downloads/Superkey1.69.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Superkey.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Superkey.app"
+      },
+      "sha256": "33c94a8c43b9eeedea8fddfca44b67eb0f5f6ce7893ab5d2a18f9a2ce8d322c1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "superkey",
+    "url": "https://formulae.brew.sh/api/cask/superkey.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Search and click text anywhere on screen",
+  "homepage": "https://superkey.app/",
+  "os": {
+    "min": "14"
+  }
+}

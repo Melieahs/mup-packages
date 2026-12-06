@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "shadow",
+  "name": "Shadow",
+  "version": "9.9.10489",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://update.shadow.tech/launcher/prod/mac/x64/ShadowPC-9.9.10489.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Shadow PC.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Shadow PC.app"
+      },
+      "sha256": "61f1eefa022fb1f88d7c7b6a76efb058294fe39bc91bbef5ceb36d2df48e588a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "shadow",
+    "url": "https://formulae.brew.sh/api/cask/shadow.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Online virtualised computer",
+  "homepage": "https://shadow.tech/"
+}

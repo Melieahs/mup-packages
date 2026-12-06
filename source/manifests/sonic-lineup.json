@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "sonic-lineup",
+  "name": "Sonic Lineup",
+  "version": "1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://code.soundsoftware.ac.uk/attachments/download/2768/Sonic%20Lineup-1.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sonic Lineup.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sonic Lineup.app"
+      },
+      "sha256": "ebf5e90dbfd6cc5c3fcdd0004830d5cb7ff8b6f05ad9c7c4cac810d7a7b48c4c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sonic-lineup",
+    "url": "https://formulae.brew.sh/api/cask/sonic-lineup.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Rapid visualisation of multiple audio files for comparison",
+  "homepage": "https://sonicvisualiser.org/sonic-lineup/",
+  "notes": "build: 2768"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "greenfoot",
+  "name": "Greenfoot",
+  "version": "3.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.greenfoot.org/download/files/Greenfoot-mac-x64-390.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Greenfoot.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Greenfoot.app"
+      },
+      "sha256": "18d4c1815c664f49b8760d7b38f15f8e7cfe22cae7fd78f46028f55acaf61281"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "greenfoot",
+    "url": "https://formulae.brew.sh/api/cask/greenfoot.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Teach object orientation with Java",
+  "homepage": "https://www.greenfoot.org/home"
+}

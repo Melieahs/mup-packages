@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "focusrite-control-2",
+  "name": "Focusrite Control 2",
+  "version": "1.1232.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://releases.focusrite.com/com.focusrite.focusrite-control/release/Focusrite-Control-2-1.1232.0.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Focusrite Control 2.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Focusrite Control 2.app"
+      },
+      "sha256": "ee1db295eb8d1ba9efb0601e09e4900909f7e64f8cdd6c61359491f5a8c90a21"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "focusrite-control-2",
+    "url": "https://formulae.brew.sh/api/cask/focusrite-control-2.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Focusrite interface controller for devices of the 4th generation and newer",
+  "homepage": "https://focusrite.com/software/focusrite-control-2"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ableton-live-standard",
+  "name": "Ableton Live Standard",
+  "version": "12.4.16",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn-downloads.ableton.com/channels/12.4.16/ableton_live_standard_12.4.16_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Ableton Live 12 Standard.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ableton Live 12 Standard.app"
+      },
+      "sha256": "4bf204cd4c1989e7ac987cc58534caf7d70f1f237367d7089ee015adfd8335c0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ableton-live-standard",
+    "url": "https://formulae.brew.sh/api/cask/ableton-live-standard.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Sound and music editor",
+  "homepage": "https://www.ableton.com/en/live/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "autopkgr",
+  "name": "AutoPkgr",
+  "version": "2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/lindegroup/autopkgr/releases/download/v2.0/AutoPkgr-2.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AutoPkgr.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AutoPkgr.app"
+      },
+      "sha256": "05955ffd7cc7e6e18b099aae1c3e2a373350543366e604bd540958148ce729e7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "autopkgr",
+    "url": "https://formulae.brew.sh/api/cask/autopkgr.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Install and configure AutoPkg",
+  "homepage": "https://www.lindegroup.com/autopkgr"
+}

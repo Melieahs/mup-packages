@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "mountain-duck",
+  "name": "Mountain Duck",
+  "version": "5.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dist.mountainduck.io/Mountain%20Duck-5.4.0.30093.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mountain Duck.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mountain Duck.app"
+      },
+      "sha256": "a17badf342dc42616a7cb2f9843913fb9c5762401cbbee46876ab1bdd683e0cc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mountain-duck",
+    "url": "https://formulae.brew.sh/api/cask/mountain-duck.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Mounts servers and cloud storages as a disk on the desktop",
+  "homepage": "https://mountainduck.io/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 30093"
+}

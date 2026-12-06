@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "windowkeys",
+  "name": "WindowKeys",
+  "version": "3.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.apptorium.com/public/products/windowkeys/releases/WindowKeys-3.0.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WindowKeys.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WindowKeys.app"
+      },
+      "sha256": "38600e9ffc6488ec08a703bfeaa0f760efb4a26d6d1152e87e5f4f01355af8eb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "windowkeys",
+    "url": "https://formulae.brew.sh/api/cask/windowkeys.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Window-tiling keyboard shortcuts",
+  "homepage": "https://www.apptorium.com/windowkeys",
+  "os": {
+    "min": "15"
+  }
+}

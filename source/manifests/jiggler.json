@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "jiggler",
+  "name": "Jiggler",
+  "version": "1.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.sticksoftware.com/Jiggler.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Jiggler.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Jiggler.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jiggler",
+    "url": "https://formulae.brew.sh/api/cask/jiggler.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Keep your computer awake",
+  "homepage": "https://www.sticksoftware.com/software/Jiggler.html",
+  "notes": "未校验（上游 no_check）"
+}

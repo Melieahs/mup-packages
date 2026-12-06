@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "winzip",
+  "name": "WinZip",
+  "version": "12.0.7282",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.winzip.com/winzipmacedition12.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WinZip.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WinZip.app"
+      },
+      "sha256": "ac69719cdadcefcb75729831983d884f44e9e57e5cc608672b3d4a1c87963c0e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "winzip",
+    "url": "https://formulae.brew.sh/api/cask/winzip.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "File archiving tool",
+  "homepage": "https://www.winzip.com/mac/en/winzip.html"
+}

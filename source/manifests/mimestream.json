@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mimestream",
+  "name": "Mimestream",
+  "version": "1.10.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.mimestream.com/Mimestream_1.10.8.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mimestream.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mimestream.app"
+      },
+      "sha256": "174c86d2117c92c5bba7a22c8ce017093b192c32cfc2a0528e2bab9baa0d9f3f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mimestream",
+    "url": "https://formulae.brew.sh/api/cask/mimestream.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Native app email client for Gmail",
+  "homepage": "https://mimestream.com/",
+  "os": {
+    "min": "12"
+  }
+}

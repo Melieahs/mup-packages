@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "raw-photo-processor",
+  "name": "Raw Photo Processor",
+  "version": "1956Beta",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.raw-photo-processor.com/RPP/RPP64_1956Beta.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Raw Photo Processor 64.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Raw Photo Processor 64.app"
+      },
+      "sha256": "ec57f099fbbbb89a3d0aaec6a5492e12e32c8b4677096a27bd1316a025df12ec"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "raw-photo-processor",
+    "url": "https://formulae.brew.sh/api/cask/raw-photo-processor.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Process raw photos",
+  "homepage": "https://www.raw-photo-processor.com/RPP/Overview.html"
+}

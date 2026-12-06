@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "aionui",
+  "name": "AionUi",
+  "version": "2.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://static.aionui.com/releases/2.2.2/AionUi-2.2.2-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "AionUi.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AionUi.app"
+      },
+      "sha256": "d25b1acb6d3bf987257a5336e9f57a673f077215eb9e5109aca481b20070239d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "aionui",
+    "url": "https://formulae.brew.sh/api/cask/aionui.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Unified GUI for command-line AI agents",
+  "homepage": "https://www.aionui.com/"
+}

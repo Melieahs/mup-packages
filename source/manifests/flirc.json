@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "flirc",
+  "name": "Flirc",
+  "version": "3.27.19",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://flirc.com/software/flirc-usb/GUI/release/mac/Flirc-3.27.19.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Flirc.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Flirc.app"
+      },
+      "sha256": "da00f51a8b64f1e7fbb75bc229e715428efe5059d06607fe5571a4e1bc011454"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "flirc",
+    "url": "https://formulae.brew.sh/api/cask/flirc.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "IR USB receiver configurator",
+  "homepage": "https://flirc.tv/"
+}

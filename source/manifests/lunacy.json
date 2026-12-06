@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "lunacy",
+  "name": "Lunacy",
+  "version": "15.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://lcdn.icons8.com/setup/Lunacy_15.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Lunacy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Lunacy.app"
+      },
+      "sha256": "a7e886fb5096521646b1c2f8ba4cee733fa58c17d866e6260eca78d90b58aab8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lunacy",
+    "url": "https://formulae.brew.sh/api/cask/lunacy.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Graphic design software",
+  "homepage": "https://icons8.com/lunacy",
+  "os": {
+    "min": "12"
+  }
+}

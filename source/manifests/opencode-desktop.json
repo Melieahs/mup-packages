@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "opencode-desktop",
+  "name": "OpenCode",
+  "version": "2.4.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://opencode.ai/files/bin/2.4.5/opencode-desktop-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "OpenCode.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenCode.app"
+      },
+      "sha256": "b7e160eb543405dbafec3dbeff8ce2edfb8546cd13786ab37472710b23d55a8f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "opencode-desktop",
+    "url": "https://formulae.brew.sh/api/cask/opencode-desktop.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "AI coding agent desktop client",
+  "homepage": "https://opencode.ai/",
+  "os": {
+    "min": "13"
+  }
+}

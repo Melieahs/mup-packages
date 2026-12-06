@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "toontown-rewritten",
+  "name": "Toontown Rewritten",
+  "version": "1.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.toontownrewritten.com/launcher/mac/updates/1.5.1/ttr_launcher_1.5.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Toontown Launcher.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Toontown Launcher.app"
+      },
+      "sha256": "c88cd534c903ffc0a5e8696de4f18455e1193b18afa607db54689283c951b4df"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "toontown-rewritten",
+    "url": "https://formulae.brew.sh/api/cask/toontown-rewritten.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Toontown Rewritten.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Fan-made revival of Disney's Toontown Online",
+  "homepage": "https://www.toontownrewritten.com/",
+  "notes": "aliases: Toontown Launcher"
+}

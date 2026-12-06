@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "phpstorm",
+  "name": "JetBrains PhpStorm",
+  "version": "2026.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.jetbrains.com/webide/PhpStorm-2026.3.1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "PhpStorm.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PhpStorm.app"
+      },
+      "sha256": "e038f9fd4c9943d746d9e5d4c11be6ceef6c0b724c91ecf91ae54eabd9aeb92c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "phpstorm",
+    "url": "https://formulae.brew.sh/api/cask/phpstorm.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "PHP IDE by JetBrains",
+  "homepage": "https://www.jetbrains.com/phpstorm/",
+  "notes": "build: 263.8311.189"
+}

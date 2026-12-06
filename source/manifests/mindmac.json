@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mindmac",
+  "name": "MindMac",
+  "version": "1.9.28",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/MindMacApp/MindMac/releases/download/1.9.28/MindMac_1.9.28.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MindMac.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MindMac.app"
+      },
+      "sha256": "cc5f87c6b53d9f332c681ab6bc02befc2e3ed86a984b222581f75877e65665c0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mindmac",
+    "url": "https://formulae.brew.sh/api/cask/mindmac.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "ChatGPT client",
+  "homepage": "https://mindmac.app/",
+  "os": {
+    "min": "13"
+  }
+}

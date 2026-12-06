@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "marvel",
+  "name": "Marvel",
+  "version": "11.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://storage.googleapis.com/sketch-plugin/11.5/Marvel.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Marvel.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Marvel.app"
+      },
+      "sha256": "fd6a3bb8a24ce9f4a44f6b3129ccdf37c532ba95e00ae6537f6d9a6699654911"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "marvel",
+    "url": "https://formulae.brew.sh/api/cask/marvel.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Prototyping, testing and handoff tools",
+  "homepage": "https://marvelapp.com/"
+}

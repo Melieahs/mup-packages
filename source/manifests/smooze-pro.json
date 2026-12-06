@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "smooze-pro",
+  "name": "Smooze Pro",
+  "version": "2.3.55",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://smooze.co/pro/updates/SmoozePro.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Smooze Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Smooze Pro.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "smooze-pro",
+    "url": "https://formulae.brew.sh/api/cask/smooze-pro.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Animates scrolling and adds functionality to scroll-wheel mice",
+  "homepage": "https://smooze.co/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "未校验（上游 no_check）"
+}

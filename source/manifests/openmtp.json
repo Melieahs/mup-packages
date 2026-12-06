@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "openmtp",
+  "name": "OpenMTP",
+  "version": "3.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/ganeshrvel/openmtp/releases/download/v3.3.0/openmtp-3.3.0-mac-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "OpenMTP.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenMTP.app"
+      },
+      "sha256": "5740f93ff40ffc2c052c7f98b98150d88f1f3848a0d55a87a474e0843b80b407"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "openmtp",
+    "url": "https://formulae.brew.sh/api/cask/openmtp.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Android file transfer",
+  "homepage": "https://openmtp.ganeshrvel.com/"
+}

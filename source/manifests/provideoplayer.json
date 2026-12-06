@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "provideoplayer",
+  "name": "ProVideoPlayer",
+  "version": "3.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://renewedvision.com/downloads/ProVideoPlayer_3.9_50921506.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ProVideoPlayer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ProVideoPlayer.app"
+      },
+      "sha256": "ce29eea5aa768b0f351703d6b63145e0d0a720b7b3e1813f7805f689cf5ab6d3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "provideoplayer",
+    "url": "https://formulae.brew.sh/api/cask/provideoplayer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Presentation software",
+  "homepage": "https://renewedvision.com/provideoplayer/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 50921506"
+}

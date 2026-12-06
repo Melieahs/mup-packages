@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "soduto",
+  "name": "Soduto",
+  "version": "1.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://soduto.com/downloads/Soduto_v1.0.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Soduto.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Soduto.app"
+      },
+      "sha256": "ccd412fce497bb9b7822fc702c65792b5354711b6dfc1e028fb12cd7f202931f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "soduto",
+    "url": "https://formulae.brew.sh/api/cask/soduto.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Communicate and share information between devices",
+  "homepage": "https://soduto.com/"
+}

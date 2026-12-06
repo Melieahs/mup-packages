@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sakura",
+  "name": "SakuraLauncher",
+  "version": "3.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://nya.globalslb.net/natfrp/client/launcher-macos/3.2.0/SakuraLauncher_macOS_x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "SakuraLauncher.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SakuraLauncher.app"
+      },
+      "sha256": "9083d65ccc3be16bbe667edcd3d67120404e395a39202cf680483d685e0a248d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sakura",
+    "url": "https://formulae.brew.sh/api/cask/sakura.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Launcher of SakuraFrp",
+  "homepage": "https://www.natfrp.com/tunnel/download",
+  "os": {
+    "min": "13"
+  }
+}

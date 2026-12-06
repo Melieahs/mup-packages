@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ledger-wallet",
+  "name": "Ledger Wallet",
+  "version": "4.30.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.live.ledger.com/ledger-live-desktop-4.30.0-mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Ledger Wallet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ledger Wallet.app"
+      },
+      "sha256": "ca44e3c150664aafa62e57965fa22d9d399f6b44e8d70c9530428e3702c329e7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ledger-wallet",
+    "url": "https://formulae.brew.sh/api/cask/ledger-wallet.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Wallet desktop application to maintain multiple cryptocurrencies",
+  "homepage": "https://shop.ledger.com/pages/ledger-wallet",
+  "os": {
+    "min": "13"
+  }
+}

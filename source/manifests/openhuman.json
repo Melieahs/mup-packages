@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "openhuman",
+  "name": "OpenHuman",
+  "version": "0.64.15",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/tinyhumansai/openhuman/releases/download/v0.64.15/OpenHuman_0.64.15_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "OpenHuman.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenHuman.app"
+      },
+      "sha256": "5454dc58e610f73a8cc62f2c5e3c91a63cf2bd648fa2f473e6671ea29822e2d0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "openhuman",
+    "url": "https://formulae.brew.sh/api/cask/openhuman.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Personal AI assistant with local memory and integrations",
+  "homepage": "https://tinyhumans.ai/openhuman",
+  "os": {
+    "min": "12"
+  }
+}

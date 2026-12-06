@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "handbrake-app",
+  "name": "HandBrake",
+  "version": "1.11.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://handbrake.fr/rotation.php?file=HandBrake-1.11.2.dmg&update=true",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "HandBrake.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "HandBrake.app"
+      },
+      "sha256": "4afe27aaa77a7bbb0dcda1a335d96a5f53649f2649fb84de6982ffecc35de9d7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "handbrake-app",
+    "url": "https://formulae.brew.sh/api/cask/handbrake-app.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Open-source video transcoder",
+  "homepage": "https://handbrake.fr/"
+}

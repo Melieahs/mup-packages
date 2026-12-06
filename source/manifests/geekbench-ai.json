@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "geekbench-ai",
+  "name": "Geekbench AI",
+  "version": "1.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.geekbench.com/GeekbenchAI-1.7.0-Mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Geekbench AI.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Geekbench AI.app"
+      },
+      "sha256": "04248377f5a6a9a268f8b84b9834f30b756943a352976e1414c6be1df932dc19"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "geekbench-ai",
+    "url": "https://formulae.brew.sh/api/cask/geekbench-ai.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Cross-platform AI benchmark to evaluate AI workload performance",
+  "homepage": "https://www.geekbench.com/ai/",
+  "os": {
+    "min": "13"
+  }
+}

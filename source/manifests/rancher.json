@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "rancher",
+  "name": "Rancher Desktop",
+  "version": "1.25.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/rancher-sandbox/rancher-desktop/releases/download/v1.25.0/Rancher.Desktop-1.25.0.x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Rancher Desktop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Rancher Desktop.app"
+      },
+      "sha256": "859c6384ac33e8c1ddc0f37eb8e0ed26cdd977d6ac0a58b9235e7a2a4c33080b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rancher",
+    "url": "https://formulae.brew.sh/api/cask/rancher.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: docker-desktop"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Kubernetes and container management on the desktop",
+  "homepage": "https://rancherdesktop.io/",
+  "os": {
+    "min": "13"
+  }
+}

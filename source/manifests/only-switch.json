@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "only-switch",
+  "name": "OnlySwitch",
+  "version": "3.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/jacklandrin/OnlySwitch/releases/download/release_3.7.0/OnlySwitch.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Only Switch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Only Switch.app"
+      },
+      "sha256": "0ee1f43eb297461a72dd1a1d839471f0ea3fb9ef6423a3befd908fc3fe8bdcda"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "only-switch",
+    "url": "https://formulae.brew.sh/api/cask/only-switch.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "System and utility switches",
+  "homepage": "https://github.com/jacklandrin/OnlySwitch",
+  "os": {
+    "min": "14"
+  }
+}

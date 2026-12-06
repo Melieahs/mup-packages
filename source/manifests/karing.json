@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "karing",
+  "name": "Karing",
+  "version": "1.2.26.2934",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/KaringX/karing/releases/download/v1.2.26.2934/karing_1.2.26.2934_macos_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Karing.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Karing.app"
+      },
+      "sha256": "eade8421f83695ce440709fb07a477995fa64ff0608e6180d6e4cca1bf7bc79e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "karing",
+    "url": "https://formulae.brew.sh/api/cask/karing.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Proxy utility",
+  "homepage": "https://karing.app/",
+  "os": {
+    "min": "12"
+  }
+}

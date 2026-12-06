@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "rize",
+  "name": "Rize",
+  "version": "3.0.183",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/rize-io/lua/releases/download/v3.0.183/Rize-3.0.183-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Rize.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Rize.app"
+      },
+      "sha256": "78bcf52a1cb41c521e070242bbb17f7fd3ed7d8dea875a1be920970509880181"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rize",
+    "url": "https://formulae.brew.sh/api/cask/rize.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "AI time tracker",
+  "homepage": "https://rize.io/",
+  "os": {
+    "min": "12"
+  }
+}

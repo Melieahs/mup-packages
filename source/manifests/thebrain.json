@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "thebrain",
+  "name": "TheBrain",
+  "version": "15.0.658",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updater.thebrain.com/files/TheBrain-15.0.658-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "TheBrain 15.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TheBrain 15.app"
+      },
+      "sha256": "823e034cccda0ac5f311a06f1b00928147917fe6442c85e9a9fc5c5f463736b9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "thebrain",
+    "url": "https://formulae.brew.sh/api/cask/thebrain.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Mind mapping and personal knowledge base software",
+  "homepage": "https://www.thebrain.com/"
+}

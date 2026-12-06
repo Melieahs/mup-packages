@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "menumeters",
+  "name": "MenuMeters for El Capitan (and later)",
+  "version": "2.1.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/yujitach/MenuMeters/releases/download/2.1.7/MenuMeters_2.1.7.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MenuMeters.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MenuMeters.app"
+      },
+      "sha256": "77aba126fbc1020c6c6e61ce7213ae823281ce927ac0140cf5ca91f819b85d06"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "menumeters",
+    "url": "https://formulae.brew.sh/api/cask/menumeters.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Set of CPU, memory, disk, and network monitoring tools",
+  "homepage": "https://member.ipmu.jp/yuji.tachikawa/MenuMetersElCapitan/",
+  "os": {
+    "min": "12"
+  }
+}

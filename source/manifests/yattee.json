@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "yattee",
+  "name": "Yattee",
+  "version": "1.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/yattee/yattee/releases/download/v1.5.1/Yattee-1.5.1-macOS.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Yattee.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Yattee.app"
+      },
+      "sha256": "46def4264ad5f8d5dfdf38ff0f503e38e1a62e2c510059960b0c292ec3dc1e62"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yattee",
+    "url": "https://formulae.brew.sh/api/cask/yattee.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Alternative and privacy-friendly YouTube frontend",
+  "homepage": "https://github.com/yattee/yattee"
+}

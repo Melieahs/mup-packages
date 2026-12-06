@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "reminders-menubar",
+  "name": "Reminders MenuBar",
+  "version": "2.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/DamascenoRafael/reminders-menubar/releases/download/v2.2.0/reminders-menubar.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Reminders MenuBar.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Reminders MenuBar.app"
+      },
+      "sha256": "2187c4bac005359fcca53f599ce45bb6ef20b62196ada4cf5fdf62aee203c907"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "reminders-menubar",
+    "url": "https://formulae.brew.sh/api/cask/reminders-menubar.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Simple menu bar app to view and interact with reminders",
+  "homepage": "https://github.com/DamascenoRafael/reminders-menubar",
+  "os": {
+    "min": "12"
+  }
+}

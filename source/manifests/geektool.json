@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "geektool",
+  "name": "GeekTool",
+  "version": "3.4-11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://s3.tynsoe.org/geektool/GeekTool.app-v3.4-11-g0097512.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "GeekTool.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GeekTool.app"
+      },
+      "sha256": "724fa310891f7fdaa0207dce4abddca9a7044153709d49e0b4faccb0e958cf6a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "geektool",
+    "url": "https://formulae.brew.sh/api/cask/geektool.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Desktop customization tool",
+  "homepage": "https://www.tynsoe.org/geektool/",
+  "notes": "build: 0097512"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "free-podcast-transcription",
+  "name": "Free Podcast Transcription",
+  "version": "0.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://freepodcasttranscription.com/desktop-builds/darwin/x86_64/Free%20Podcast%20Transcription.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Free Podcast Transcription.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Free Podcast Transcription.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "free-podcast-transcription",
+    "url": "https://formulae.brew.sh/api/cask/free-podcast-transcription.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Transcribe Your Podcast",
+  "homepage": "https://freepodcasttranscription.com/",
+  "notes": "build: 20230417.153610; 未校验（上游 no_check）"
+}

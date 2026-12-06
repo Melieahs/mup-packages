@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "airdash",
+  "name": "AirDash",
+  "version": "2.0.158",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/simonbengtsson/airdash/releases/download/v2.0.158/airdash.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AirDash158.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AirDash158.app"
+      },
+      "sha256": "990a683d6200fe595da3963bbcb0ec806d7f4d755a1ec73bd1ae21e50a5079fd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "airdash",
+    "url": "https://formulae.brew.sh/api/cask/airdash.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Transfer photos and files to any device",
+  "homepage": "https://airdash-project.web.app/"
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "pastebot",
+  "name": "Pastebot",
+  "version": "3.2.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://tapbots.net/pastebot3/Pastebot.32100.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Pastebot.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pastebot.app"
+      },
+      "sha256": "4dd3cc839503199f7cdbf77264ec997e467791d22a5ddf751172e5cb8f29343c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pastebot",
+    "url": "https://formulae.brew.sh/api/cask/pastebot.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: pastebot@2"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Workflow application to improve productivity",
+  "homepage": "https://tapbots.com/pastebot/",
+  "os": {
+    "min": "26"
+  },
+  "notes": "build: 32100"
+}

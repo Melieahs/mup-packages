@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "gram",
+  "name": "Gram",
+  "version": "3.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://codeberg.org/GramEditor/gram/releases/download/3.7.0/Gram-x86_64-3.7.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Gram.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Gram.app"
+      },
+      "sha256": "a8377bb75a2187cc4fed180d2028ee1ab7d62b9b2f12927edecde2def8e2c645"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gram",
+    "url": "https://formulae.brew.sh/api/cask/gram.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Code editor focused on stability, without AI, subscriptions, or telemetry",
+  "homepage": "https://gram-editor.com/"
+}

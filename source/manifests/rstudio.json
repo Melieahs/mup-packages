@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "rstudio",
+  "name": "RStudio",
+  "version": "2026.11.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download1.rstudio.org/electron/macos/RStudio-2026.11.0-203.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "RStudio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RStudio.app"
+      },
+      "sha256": "8af768450f9f38586bf48958d348b41ffc4f3d42c9d225cb6d4f2b8e8b986135"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rstudio",
+    "url": "https://formulae.brew.sh/api/cask/rstudio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: rstudio@daily"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Data science software focusing on R and Python",
+  "homepage": "https://posit.co/products/open-source/rstudio/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 203; rstudio depends on R. The R Project provides official binaries:\n\n  brew install --cask r-app\n\nAlternatively, the Homebrew-compiled version of R omits the GUI app:\n\n  brew install r"
+}

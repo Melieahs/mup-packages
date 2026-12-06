@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "zspace",
+  "name": "zspace",
+  "version": "2.47.2026112701",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://update.zenithspace.net/app/APP_ZSPACE_DESKTOP_MAC/V2.47.2026112701/zspace/1796204830/zspace_mac_x64_2.47.2026112701_112716.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "极空间.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "极空间.app"
+      },
+      "sha256": "e56443d61635ff7e91546047cc71ecaf6c0166466c5d79929abd35f6c58ff128"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zspace",
+    "url": "https://formulae.brew.sh/api/cask/zspace.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "NAS Client",
+  "homepage": "https://www.zspace.cn/",
+  "notes": "build: 1796204830,112716; aliases: 极空间"
+}

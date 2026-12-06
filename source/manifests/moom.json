@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "moom",
+  "name": "Moom",
+  "version": "4.6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://manytricks.com/download/_do_not_hotlink_/moom460.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Moom.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Moom.app"
+      },
+      "sha256": "45217254124fce56c48c84687c9abf78507e84e2df4a860ad3801433357b87e9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "moom",
+    "url": "https://formulae.brew.sh/api/cask/moom.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Utility to move and zoom windows—on one display",
+  "homepage": "https://manytricks.com/moom/"
+}

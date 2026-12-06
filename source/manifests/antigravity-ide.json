@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "antigravity-ide",
+  "name": "Google Antigravity IDE",
+  "version": "2.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://edgedl.me.gvt1.com/edgedl/release2/j0qc3/antigravity/stable/2.9.0-4671306730438656/darwin-x64/Antigravity%20IDE.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Antigravity IDE.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Antigravity IDE.app"
+      },
+      "sha256": "3a8db7e2c1f1c951604d14c965d6eb8194dccd3a3f0a116ab03df64f90356de5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "antigravity-ide",
+    "url": "https://formulae.brew.sh/api/cask/antigravity-ide.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "AI Coding Agent IDE",
+  "homepage": "https://antigravity.google/product/antigravity-ide",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 4671306730438656"
+}

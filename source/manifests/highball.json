@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "highball",
+  "name": "Highball",
+  "version": "0.10.29",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/gauthierpiarrette/highball/releases/download/v0.10.29/Highball.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Highball.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Highball.app"
+      },
+      "sha256": "54697279fa7c10402effeb97a6e87130ba35d79e4549b925578e31462db7d872"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "highball",
+    "url": "https://formulae.brew.sh/api/cask/highball.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Tool to run Windows games",
+  "homepage": "https://github.com/gauthierpiarrette/highball",
+  "os": {
+    "min": "14"
+  }
+}

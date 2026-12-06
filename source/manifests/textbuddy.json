@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "textbuddy",
+  "name": "TextBuddy",
+  "version": "1.4.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://get.retina.studio/textbuddy/textbuddy_28.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TextBuddy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TextBuddy.app"
+      },
+      "sha256": "d86d9102d1c2b815ef4f5d762886ef45f68026cec7960f94202b866d5ffdbd2a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "textbuddy",
+    "url": "https://formulae.brew.sh/api/cask/textbuddy.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Convert, filter, sort, and transform text",
+  "homepage": "https://retina.studio/textbuddy/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 28"
+}

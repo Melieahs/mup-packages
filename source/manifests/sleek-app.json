@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sleek-app",
+  "name": "sleek",
+  "version": "2.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ransome1/sleek/releases/download/v2.3.0/sleek-2.3.0-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "sleek.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "sleek.app"
+      },
+      "sha256": "73f8e7304d5b76384fccc24c76deab5ba972fbfdca934a968429b3d7ea7b123f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sleek-app",
+    "url": "https://formulae.brew.sh/api/cask/sleek-app.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Todo manager based on the todo.txt syntax",
+  "homepage": "https://github.com/ransome1/sleek",
+  "os": {
+    "min": "13"
+  }
+}

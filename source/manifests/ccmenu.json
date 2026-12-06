@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ccmenu",
+  "name": "CCMenu",
+  "version": "15.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/erikdoe/ccmenu/releases/download/v15.0/CCMenu.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CCMenu.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CCMenu.app"
+      },
+      "sha256": "4ee3c5f65828c30c5cbe147064396d387a175042601076adf12b6c1a99792c1d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ccmenu",
+    "url": "https://formulae.brew.sh/api/cask/ccmenu.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Application to monitor continuous integration servers",
+  "homepage": "https://ccmenu.org/"
+}

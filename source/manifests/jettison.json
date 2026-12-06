@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "jettison",
+  "name": "Jettison",
+  "version": "1.9.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://stclairsoft.com/download/Jettison-1.9.7.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Jettison.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Jettison.app"
+      },
+      "sha256": "5786bb0a0eed2b979bf1186c084d5bdcaa1416ebfe1e55d68b7544cc16411e7a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jettison",
+    "url": "https://formulae.brew.sh/api/cask/jettison.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Automatically ejects external drives",
+  "homepage": "https://stclairsoft.com/Jettison/",
+  "notes": "aliases: St. Clair Software Jettison"
+}

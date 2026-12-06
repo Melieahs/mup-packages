@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "streamlabs",
+  "name": "Streamlabs Desktop",
+  "version": "1.21.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://slobs-cdn.streamlabs.com/Streamlabs+Desktop-1.21.6.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Streamlabs Desktop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Streamlabs Desktop.app"
+      },
+      "sha256": "79ccb708da01a409a50effbde17a2066d37e4c96b3f0940137851732fa83c1a2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "streamlabs",
+    "url": "https://formulae.brew.sh/api/cask/streamlabs.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "All-in-one live streaming software",
+  "homepage": "https://streamlabs.com/"
+}

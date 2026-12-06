@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "notes-better",
+  "name": "Notes",
+  "version": "2.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/nuttyartist/notes/releases/download/v2.3.1/Notes.2.3.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Notes Better.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Notes Better.app"
+      },
+      "sha256": "c89fde7f77137c3d19170191c775b3ce097021d3d74741429d166b7f9686e272"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "notes-better",
+    "url": "https://formulae.brew.sh/api/cask/notes-better.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Simple note-taking app for markdown and kanban",
+  "homepage": "https://get-notes.com/"
+}

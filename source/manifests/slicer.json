@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "slicer",
+  "name": "3D Slicer",
+  "version": "5.12.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://slicer-packages.kitware.com/api/v1/item/6aa2063bce9de556d30132d8/download",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Slicer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Slicer.app"
+      },
+      "sha256": "a15ea10dc67db53c477fc7cb80b2c64a2cfb2516a9a67056a6432c5272c223e4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "slicer",
+    "url": "https://formulae.brew.sh/api/cask/slicer.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: slicer@preview"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Medical image processing and visualization system",
+  "homepage": "https://www.slicer.org/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 6aa2063bce9de556d30132d8"
+}

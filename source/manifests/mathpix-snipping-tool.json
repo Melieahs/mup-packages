@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mathpix-snipping-tool",
+  "name": "Mathpix Snipping Tool",
+  "version": "3.4.22.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://mathpix.com/dmg/SnippingTool-v3.4.22.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mathpix Snipping Tool.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mathpix Snipping Tool.app"
+      },
+      "sha256": "b943b676c778c90c118dc8cf38d454464fb435631ad0c3d74f93efa1e88130f5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mathpix-snipping-tool",
+    "url": "https://formulae.brew.sh/api/cask/mathpix-snipping-tool.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Scanner app for math and science",
+  "homepage": "https://mathpix.com/"
+}

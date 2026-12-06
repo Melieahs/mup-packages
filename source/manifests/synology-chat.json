@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "synology-chat",
+  "name": "Synology Chat",
+  "version": "1.2.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://global.download.synology.com/download/Utility/ChatClient/1.2.5-0240/Mac/Installer/Synology%20Chat%20Client-1.2.5-0240.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Synology Chat.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Synology Chat.app"
+      },
+      "sha256": "2287071016187245cc140f466233a218a0d6e4727bc2c7bc6b1525bb3572392e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "synology-chat",
+    "url": "https://formulae.brew.sh/api/cask/synology-chat.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Messaging service that runs on Synology NAS",
+  "homepage": "https://www.synology.com/en-us/dsm/feature/chat",
+  "notes": "build: 0240"
+}

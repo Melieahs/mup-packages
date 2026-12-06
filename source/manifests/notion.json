@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "notion",
+  "name": "Notion",
+  "version": "7.46.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://desktop-release.notion-static.com/Notion-7.46.1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Notion.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Notion.app"
+      },
+      "sha256": "46650254a9c57b356c689960512a1f2ae61a0fd3d0ee806a53a6e284692a9b18"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "notion",
+    "url": "https://formulae.brew.sh/api/cask/notion.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "App to write, plan, collaborate, and get organised",
+  "homepage": "https://www.notion.com/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "cd-to",
+  "name": "cd to",
+  "version": "3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/jbtule/cdto/releases/download/v3.1/cdto_3_1.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "cd to.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "cd to.app"
+      },
+      "sha256": "2871b5324210a04eb13b27aa69ab572215a6ac11a33ca96de8e8526b39f77113"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cd-to",
+    "url": "https://formulae.brew.sh/api/cask/cd-to.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Finder Toolbar app to open the current directory in the Terminal",
+  "homepage": "https://github.com/jbtule/cdto",
+  "notes": "To complete installation:\n1. Open the Applications folder in finder.\n2. Drag \"cd to.app\" onto the Finder toolbar while holding down the\ncommand(⌘) and option(⌥) keys.\n\nTo use, just click on the new button and instantly opens a new Terminal.app\nwindow."
+}

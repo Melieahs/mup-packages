@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "switchy",
+  "name": "Switchy",
+  "version": "2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/benhursenabathi/mangobuns/releases/download/switchy-v2.0-build95/Switchy-2.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Switchy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Switchy.app"
+      },
+      "sha256": "ea244d8bd92a1c516ca17fc091d48f9dbc83e6f1ff96768fb52cbaeb03707478"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "switchy",
+    "url": "https://formulae.brew.sh/api/cask/switchy.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Switch Magic Keyboard, Trackpad and Mouse between Macs",
+  "homepage": "https://mangobuns.com/switchy/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 95"
+}

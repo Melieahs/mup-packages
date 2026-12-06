@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ioquake3",
+  "name": "ioquake3",
+  "version": "1.36",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://files.ioquake3.org/ioquake3_notarized.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ioquake3.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ioquake3.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ioquake3",
+    "url": "https://formulae.brew.sh/api/cask/ioquake3.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "First person shooter engine",
+  "homepage": "https://ioquake3.org/",
+  "notes": "未校验（上游 no_check）; To complete the installation of ioquake3, you will have to copy the file\n'pak0.pk3' from your Quake 3 Arena installation support directory into\n\n$APPDIR/ioquake3/baseq3/ or ~/Library/Application Support/Quake3/baseq3/\n\nand download patch data from https://ioquake3.org/extras/patch-data/"
+}

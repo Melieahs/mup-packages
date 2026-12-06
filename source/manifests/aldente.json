@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "aldente",
+  "name": "AlDente",
+  "version": "1.40.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://apphousekitchen.com/aldente/AlDente1.40.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AlDente.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AlDente.app"
+      },
+      "sha256": "47ef3b30415a049173ca564ec4d34bcedf22806934e613d1f9bf0723c88d7cdb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "aldente",
+    "url": "https://formulae.brew.sh/api/cask/aldente.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Menu bar tool to limit maximum charging percentage",
+  "homepage": "https://apphousekitchen.com/",
+  "os": {
+    "min": "12"
+  }
+}

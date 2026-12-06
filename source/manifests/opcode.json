@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "opcode",
+  "name": "opcode",
+  "version": "0.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/getAsterisk/opcode/releases/download/v0.2.0/opcode_v0.2.0_macOS_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "opcode.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "opcode.app"
+      },
+      "sha256": "9868d20b46fa3fba134049e931ef745571805b0e1919e7bad807ca454f5932f8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "opcode",
+    "url": "https://formulae.brew.sh/api/cask/opcode.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "GUI app and toolkit for Claude Code",
+  "homepage": "https://opcode.sh/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "openclaw",
+  "name": "OpenClaw",
+  "version": "2026.12.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/openclaw/openclaw/releases/download/v2026.12.3/OpenClaw-2026.12.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OpenClaw.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenClaw.app"
+      },
+      "sha256": "de74102b1ea3a1e378bea44567b857c5fefe2f30183325b1b75c560689eecd28"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "openclaw",
+    "url": "https://formulae.brew.sh/api/cask/openclaw.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Personal AI assistant",
+  "homepage": "https://openclaw.ai/",
+  "os": {
+    "min": "26"
+  }
+}

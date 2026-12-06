@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "elemental",
+  "name": "elemental",
+  "version": "7.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/evolvedbinary/elemental/releases/download/elemental-7.7.0/elemental-7.7.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Elemental.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Elemental.app"
+      },
+      "sha256": "a7b4e02d5eeb591816c43007d9a9f3a498d3a9a5e248f2bfbef8550a589a17f4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "elemental",
+    "url": "https://formulae.brew.sh/api/cask/elemental.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "上游声明冲突 cask: elemental@6"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Native XML Database with XQuery and XSLT",
+  "homepage": "https://www.elemental.xyz/",
+  "notes": "elemental requires Java 21. You can install it with:\n  brew install --cask temurin@21"
+}

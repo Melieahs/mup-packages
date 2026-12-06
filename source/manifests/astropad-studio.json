@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "astropad-studio",
+  "name": "Astropad Studio",
+  "version": "5.5.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.astropad.com/studio/mac/AstropadStudio-5.5.3.5019.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Astropad Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Astropad Studio.app"
+      },
+      "sha256": "55d0b89f15ea8efe827adfd7b7d2abb5212a733c0f584c26074c941671b6569d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "astropad-studio",
+    "url": "https://formulae.brew.sh/api/cask/astropad-studio.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Turn your iPad into a professional drawing tablet",
+  "homepage": "https://astropad.com/",
+  "notes": "build: 5019"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "willow-voice",
+  "name": "Willow Voice",
+  "version": "2.6.19",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/LiuLawrence45/stt-sparkle-update/releases/download/v2.6.19/Willow.Installer.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Willow Voice.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Willow Voice.app"
+      },
+      "sha256": "f9316d6005793fddd94e943f9e141dfd395161fc9089722caeec1fb457c4d3d6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "willow-voice",
+    "url": "https://formulae.brew.sh/api/cask/willow-voice.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "AI-powered voice dictation and writing assistant",
+  "homepage": "https://willowvoice.com/",
+  "os": {
+    "min": "14"
+  }
+}

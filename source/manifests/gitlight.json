@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "gitlight",
+  "name": "GitLight",
+  "version": "0.17.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/colinlienard/gitlight/releases/download/gitlight-v0.17.6/GitLight_0.17.6_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "GitLight.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GitLight.app"
+      },
+      "sha256": "76714506d4b3f5f1a2e4b5374e67b126b5b1a2e658223355e988806f55b2e845"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gitlight",
+    "url": "https://formulae.brew.sh/api/cask/gitlight.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Desktop notifications for GitHub & GitLab",
+  "homepage": "https://gitlight.app/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "petdex",
+  "name": "Petdex",
+  "version": "0.10.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/crafter-station/petdex/releases/download/desktop-v0.10.0/Petdex-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Petdex.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Petdex.app"
+      },
+      "sha256": "2c022d1941b409769c63fd165b417eb04b9ac60b6b4b4171a0aff62823c0f8bf"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "petdex",
+    "url": "https://formulae.brew.sh/api/cask/petdex.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Desktop pet that reflects coding agent activity",
+  "homepage": "https://petdex.dev/",
+  "os": {
+    "min": "13"
+  }
+}

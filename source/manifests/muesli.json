@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "muesli",
+  "name": "Muesli",
+  "version": "0.8.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Muesli-HQ/muesli/releases/download/v0.8.6/Muesli-0.8.6.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Muesli.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Muesli.app"
+      },
+      "sha256": "673b182fd75953fb48939af61db5f853c946e9c96ae65b6d75f100b0c1df7cf0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "muesli",
+    "url": "https://formulae.brew.sh/api/cask/muesli.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Local-first dictation and meeting transcription",
+  "homepage": "https://muesli.works/",
+  "os": {
+    "min": "14"
+  }
+}

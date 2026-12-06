@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ontime",
+  "name": "Ontime",
+  "version": "4.16.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/cpvalente/ontime/releases/download/v4.16.0/ontime-macOS-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "ontime.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ontime.app"
+      },
+      "sha256": "685927d64363d4b1f9a7417b0e5195a8ac5493dc8a7612e4b461efecb3e727f4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ontime",
+    "url": "https://formulae.brew.sh/api/cask/ontime.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Time keeping for live events",
+  "homepage": "https://getontime.no/",
+  "os": {
+    "min": "12"
+  }
+}

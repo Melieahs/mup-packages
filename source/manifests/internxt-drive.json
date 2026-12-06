@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "internxt-drive",
+  "name": "Internxt Drive",
+  "version": "2.7.1.90",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/internxt/drive-desktop-macos/releases/download/v2.7.1.90/Internxt_Drive_2.7.1.90.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Internxt Drive.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Internxt Drive.app"
+      },
+      "sha256": "00c5103820e45f201056105024bee3aefd67d2508212673efd08683a6164d7c5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "internxt-drive",
+    "url": "https://formulae.brew.sh/api/cask/internxt-drive.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Client for Internxt file storage service",
+  "homepage": "https://internxt.com/drive",
+  "os": {
+    "min": "13"
+  }
+}

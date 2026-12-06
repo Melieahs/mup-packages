@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "dictionaries",
+  "name": "Dictionaries",
+  "version": "3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.dictionaries.io/mac/Dictionaries-3.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Dictionaries.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dictionaries.app"
+      },
+      "sha256": "8ec8a8ba471238def7749364bdd9fe026554c00f4815f3042cdd11231c796680"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dictionaries",
+    "url": "https://formulae.brew.sh/api/cask/dictionaries.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Translate words without ever opening a dictionary",
+  "homepage": "https://dictionaries.io/"
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "tad",
+  "name": "Tad",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/antonycourtney/tad/releases/download/v1.0.0/Tad-1.0.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Tad.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tad.app"
+      },
+      "sha256": "f24aac7e2a03e6bc5f3483adf28acd3cc97567b5a4bd92091fab6c523d8bfbbf"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tad",
+    "url": "https://formulae.brew.sh/api/cask/tad.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Desktop application for viewing and analyzing tabular data",
+  "homepage": "https://www.tadviewer.com/",
+  "os": {
+    "min": "13"
+  }
+}

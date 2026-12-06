@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "genymotion",
+  "name": "Genymotion",
+  "version": "3.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.genymotion.com/releases/genymotion-3.5.0/genymotion-3.5.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Genymotion.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Genymotion.app"
+      },
+      "sha256": "c4be3f53a85908027340b7529dcdc79e7a6b19572056b354fc94d9688c0c10f7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "genymotion",
+    "url": "https://formulae.brew.sh/api/cask/genymotion.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Genymotion Shell.app，P0 只安装主应用"
+    },
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Android emulator",
+  "homepage": "https://www.genymotion.com/"
+}

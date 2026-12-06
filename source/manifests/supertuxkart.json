@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "supertuxkart",
+  "name": "SuperTuxKart",
+  "version": "1.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/supertuxkart/stk-code/releases/download/1.5/SuperTuxKart-1.5-mac-signed.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SuperTuxKart.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SuperTuxKart.app"
+      },
+      "sha256": "c266acdb8a63a3fe30f52652d9b749f5beba4abeb9e54382fbb934b00c53b303"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "supertuxkart",
+    "url": "https://formulae.brew.sh/api/cask/supertuxkart.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Kart racing game",
+  "homepage": "https://supertuxkart.net/Main_Page"
+}

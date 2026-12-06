@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "facescreen",
+  "name": "FaceScreen",
+  "version": "3.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://rampatra.github.io/facescreen-updates/FaceScreen-3.1.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "FaceScreen.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FaceScreen.app"
+      },
+      "sha256": "6ebe874358d96630904727bc631db459a1fea4f24f6a24dbd5e216c5d10bf09e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "facescreen",
+    "url": "https://formulae.brew.sh/api/cask/facescreen.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Camera and text overlay for presentations and screen sharing",
+  "homepage": "https://facescreenapp.com/",
+  "os": {
+    "min": "15"
+  }
+}

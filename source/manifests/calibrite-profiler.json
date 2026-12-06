@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "calibrite-profiler",
+  "name": "calibrite PROFILER",
+  "version": "3.1.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/LUMESCA/calibrite-profiler-releases/releases/download/v3.1.3/calibrite-PROFILER-3.1.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "calibrite PROFILER.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "calibrite PROFILER.app"
+      },
+      "sha256": "dce19872ab6e441aa87544fe184110f60a01a2f653edacc423d24e4707278098"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "calibrite-profiler",
+    "url": "https://formulae.brew.sh/api/cask/calibrite-profiler.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Display calibration software for Calibrite, ColorChecker and X-Rite devices",
+  "homepage": "https://calibrite.com/calibrite-profiler/",
+  "os": {
+    "min": "12"
+  }
+}

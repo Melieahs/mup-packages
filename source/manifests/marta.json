@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "marta",
+  "name": "Marta File Manager",
+  "version": "0.8.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updates.marta.sh/release/Marta-0.8.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Marta.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Marta.app"
+      },
+      "sha256": "960f3529c099a6e1429dbb15ab120c09ab9d76c6424133a18bdb954c4465bdb6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "marta",
+    "url": "https://formulae.brew.sh/api/cask/marta.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Extensible two-pane file manager",
+  "homepage": "https://marta.sh/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sync-my-l2p",
+  "name": "Sync-my-L2P",
+  "version": "2.5.1a",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/rwthmoodle/Sync-my-L2P/releases/download/v2.5.1a/SyncMyL2P-2.5.1-osx.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sync-my-L2P.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sync-my-L2P.app"
+      },
+      "sha256": "e7dd0afce765444f229c287bf40b67fe00a4692e1a441cda62fb9b88efc13351"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sync-my-l2p",
+    "url": "https://formulae.brew.sh/api/cask/sync-my-l2p.json",
+    "syncedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-06T16:22:34.000Z"
+  },
+  "description": "Synchronises your documents from the L2P and Moodle of RWTH Aachen",
+  "homepage": "https://www.syncmyl2p.de/"
+}
