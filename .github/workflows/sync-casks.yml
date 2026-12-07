@@ -50,7 +50,7 @@ jobs:
       - name: Merge manual contributions
         # Manual manifests overlay converted manifests and must validate; any
         # invalid manual manifest fails the job so nothing partial is published.
-        run: node /tmp/mup/scripts/merge-manual.mjs --source source --manual manual --report source/manual-report.json
+        run: node /tmp/mup/scripts/merge-manual.mjs --source source --manual manual --report /tmp/manual-report.json
 
       - name: Commit and push changed source files only
         run: |
