@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "id": "ray",
   "name": "Ray",
-  "version": "3.3.0",
+  "version": "4.0.2",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://ray-app.s3.eu-west-1.amazonaws.com/ray-app-updates-v3/stable/ray-3.3.0-latest-darwin-x64.dmg",
+      "url": "https://ray-app.s3.eu-west-1.amazonaws.com/ray-app-updates-v4/mac/stable/ray-4.0.2-stable-mac-universal.dmg",
       "arch": [
-        "x86_64"
+        "universal"
       ],
       "bundleName": "Ray.app",
       "install": {
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Ray.app"
       },
-      "sha256": "2d012da32df84b254a160c8245ddbc10d1fa2387075b99580c8ab81671cd3e8d"
+      "sha256": "282097095f760592747aaefccd8785d0f058ce06eeb828f2969101cc099934f7"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "ray",
     "url": "https://formulae.brew.sh/api/cask/ray.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Debug with Ray to fix problems faster",
   "homepage": "https://myray.app/",

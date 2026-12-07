@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "wpsoffice",
     "url": "https://formulae.brew.sh/api/cask/wpsoffice.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -31,7 +31,7 @@
   "unsupported": [
     {
       "feature": "conflicts_with",
-      "reason": "上游声明冲突 cask: wpsoffice-cn"
+      "reason": "declares upstream conflicts: cask: wpsoffice-cn (not enforced by mup)"
     }
   ],
   "provenance": {
@@ -40,7 +40,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "All-in-one office suite",
   "homepage": "https://www.wps.com/office/mac/",

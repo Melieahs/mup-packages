@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "neovide-app",
   "name": "Neovide",
-  "version": "0.17.6",
+  "version": "0.17.7",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/neovide/neovide/releases/download/0.17.6/Neovide-x86_64-apple-darwin.dmg",
+      "url": "https://github.com/neovide/neovide/releases/download/0.17.7/Neovide-x86_64-apple-darwin.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Neovide.app"
       },
-      "sha256": "5fb4a3eb239eba69f09939ce01dfbd4bbbae02d89382df47cf86e94d5ff3cc96"
+      "sha256": "10a2b79461e3f28fa8deffbfa11c9eb5a001c7843921f516156eb6364945f0a4"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "neovide-app",
     "url": "https://formulae.brew.sh/api/cask/neovide-app.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -45,7 +45,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Neovim Client",
   "homepage": "https://github.com/neovide/neovide",

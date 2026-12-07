@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "lasso-app",
     "url": "https://formulae.brew.sh/api/cask/lasso-app.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -35,7 +35,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Move and resize windows with mouse",
   "homepage": "https://thelasso.app/",

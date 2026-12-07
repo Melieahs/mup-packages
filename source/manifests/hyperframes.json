@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "hyperframes",
   "name": "HyperFrames",
-  "version": "1497",
+  "version": "1549",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://static.heygen.ai/hyperframes-oss/desktop/HyperFrames-b1497-21ea14caa-x64.zip",
+      "url": "https://static.heygen.ai/hyperframes-oss/desktop/HyperFrames-b1549-d16584cff-x64.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "HyperFrames.app"
       },
-      "sha256": "2c5feb64152bf46697363deabd90fda24f1c99b29e7934cb41d4720687854ce0"
+      "sha256": "3ee0102630cae116f26ce38ab62a717d9234c4db6d3a7859b71d62b6edc58f63"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "hyperframes",
     "url": "https://formulae.brew.sh/api/cask/hyperframes.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,12 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Video editor for HTML-based compositions",
   "homepage": "https://hyperframes.heygen.com/",
   "os": {
     "min": "13"
   },
-  "notes": "build: 21ea14caa"
+  "notes": "build: d16584cff"
 }

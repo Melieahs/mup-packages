@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "libreoffice-still",
     "url": "https://formulae.brew.sh/api/cask/libreoffice-still.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -40,7 +40,7 @@
     },
     {
       "feature": "conflicts_with",
-      "reason": "上游声明冲突 cask: libreoffice"
+      "reason": "declares upstream conflicts: cask: libreoffice (not enforced by mup)"
     }
   ],
   "provenance": {
@@ -49,7 +49,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Free cross-platform office suite, stable version recommended for enterprises",
   "homepage": "https://www.libreoffice.org/"

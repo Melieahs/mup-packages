@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "zotero",
     "url": "https://formulae.brew.sh/api/cask/zotero.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -32,7 +32,7 @@
   "unsupported": [
     {
       "feature": "conflicts_with",
-      "reason": "上游声明冲突 cask: zotero@beta"
+      "reason": "declares upstream conflicts: cask: zotero@beta (not enforced by mup)"
     }
   ],
   "provenance": {
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Collect, organise, cite, and share research sources",
   "homepage": "https://www.zotero.org/"

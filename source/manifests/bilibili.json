@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "bilibili",
+  "name": "Bilibili",
+  "version": "1.21.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.hdslb.com/mobile/fixed/pc_electron_mac/bili_mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "哔哩哔哩.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "哔哩哔哩.app"
+      },
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bilibili",
+    "url": "https://formulae.brew.sh/api/cask/bilibili.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Official bilibili video streaming and sharing platform",
+  "homepage": "https://app.bilibili.com/",
+  "notes": "aliases: 哔哩哔哩官方客户端; 未校验（上游 no_check）"
+}

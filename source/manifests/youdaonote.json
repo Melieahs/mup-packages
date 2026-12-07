@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "youdaonote",
+  "name": "youdaonote",
+  "version": "8.2.100",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://artifact.lx.netease.com/download/ynote-electron/%E6%9C%89%E9%81%93%E4%BA%91%E7%AC%94%E8%AE%B0-8.2.100.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "有道云笔记.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "有道云笔记.app"
+      },
+      "sha256": "967255a39f4cd0f53b01538be1a092032b7364fd5200cc304157ce14d1a45cd4",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "youdaonote",
+    "url": "https://formulae.brew.sh/api/cask/youdaonote.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Multi-platform note application",
+  "homepage": "https://note.youdao.com/",
+  "notes": "aliases: 有道云笔记"
+}

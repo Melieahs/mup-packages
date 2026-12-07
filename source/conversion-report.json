@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-06T16:34:11.000Z",
+  "generatedAt": "2026-12-07T13:53:46.000Z",
   "target": {
     "arch": "x86_64",
     "macos": "26"
   },
   "summary": {
-    "total": 7883,
-    "ok": 3178,
-    "skipped": 4618,
-    "failed": 87
+    "total": 7890,
+    "ok": 3259,
+    "skipped": 4572,
+    "failed": 59
   },
   "packages": [
     {
@@ -620,7 +620,7 @@
       "token": "adobe-creative-cloud-cleaner-tool",
       "id": "adobe-creative-cloud-cleaner-tool",
       "status": "ok",
-      "version": "4.3.0.1437",
+      "version": "4.3.0.1473",
       "format": "dmg",
       "variant": "base"
     },
@@ -794,7 +794,7 @@
       "token": "agent-orchestrator",
       "id": "agent-orchestrator",
       "status": "ok",
-      "version": "0.15.9",
+      "version": "0.15.10",
       "format": "zip",
       "variant": "tahoe",
       "unsupported": [
@@ -907,12 +907,10 @@
     {
       "token": "airbuddy",
       "id": "airbuddy",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "3.1",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "airbuild",
@@ -1276,7 +1274,7 @@
       "token": "alma",
       "id": "alma",
       "status": "ok",
-      "version": "0.4.1586",
+      "version": "0.4.1745",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -1465,9 +1463,10 @@
     {
       "token": "ammonite",
       "id": "ammonite",
-      "status": "failed",
-      "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "1.30",
+      "format": "tar",
+      "variant": "base"
     },
     {
       "token": "amneziavpn",
@@ -1523,7 +1522,7 @@
       "token": "anarlog",
       "id": "anarlog",
       "status": "ok",
-      "version": "2.0.8",
+      "version": "2.0.9",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -1714,7 +1713,7 @@
       "token": "annotate",
       "id": "annotate",
       "status": "ok",
-      "version": "1.8.0",
+      "version": "1.9.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -1732,7 +1731,7 @@
       "token": "anomaly-spaceman",
       "id": "anomaly-spaceman",
       "status": "ok",
-      "version": "0.3.9",
+      "version": "0.3.10",
       "format": "zip",
       "variant": "base",
       "unsupported": [
@@ -1821,7 +1820,7 @@
       "token": "anydrag",
       "id": "anydrag",
       "status": "ok",
-      "version": "26.11.129",
+      "version": "26.12.130",
       "format": "dmg",
       "variant": "base"
     },
@@ -1836,22 +1835,18 @@
     {
       "token": "anypointstudio",
       "id": "anypointstudio",
-      "status": "skipped",
-      "variant": "tahoe",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "7.29.2",
+      "format": "zip",
+      "variant": "tahoe"
     },
     {
       "token": "anythingllm",
       "id": "anythingllm",
-      "status": "skipped",
-      "variant": "tahoe",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "1.20.0",
+      "format": "dmg",
+      "variant": "tahoe"
     },
     {
       "token": "anytype",
@@ -1891,7 +1886,7 @@
       "id": "apache-directory-studio",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "ape",
@@ -1938,7 +1933,7 @@
       "id": "apipost",
       "status": "failed",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "app-buddy",
@@ -2010,7 +2005,7 @@
       "token": "appflowy",
       "id": "appflowy",
       "status": "ok",
-      "version": "0.15.1",
+      "version": "0.15.2",
       "format": "zip",
       "variant": "base"
     },
@@ -2139,9 +2134,10 @@
     {
       "token": "aqua-data-studio",
       "id": "aqua-data-studio",
-      "status": "failed",
-      "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "26.1.0",
+      "format": "tar",
+      "variant": "base"
     },
     {
       "token": "aqua-voice",
@@ -2339,10 +2335,9 @@
       "status": "skipped",
       "variant": "base",
       "unsupported": [
-        "artifact:installer",
-        "url_specs"
+        "artifact:installer"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "arm-performix",
@@ -2612,12 +2607,9 @@
     {
       "token": "attachecase",
       "id": "attachecase",
-      "status": "skipped",
+      "status": "failed",
       "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "atuin-desktop",
@@ -3088,7 +3080,7 @@
       "id": "backblaze-downloader",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "backblaze-restore",
@@ -3123,9 +3115,10 @@
     {
       "token": "backuploupe",
       "id": "backuploupe",
-      "status": "failed",
-      "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "3.15.4",
+      "format": "tar",
+      "variant": "base"
     },
     {
       "token": "backyard-ai",
@@ -3703,7 +3696,7 @@
       "token": "bettermacwidgets",
       "id": "bettermacwidgets",
       "status": "ok",
-      "version": "2.24.0",
+      "version": "2.25.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -3870,12 +3863,10 @@
     {
       "token": "bilibili",
       "id": "bilibili",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "1.21.0",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "bilimini",
@@ -3971,7 +3962,7 @@
       "token": "biscuit",
       "id": "biscuit",
       "status": "ok",
-      "version": "2.2.12",
+      "version": "2.2.13",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -4077,7 +4068,7 @@
       "id": "bitwig-studio",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "black-ink",
@@ -4309,12 +4300,10 @@
     {
       "token": "bloom",
       "id": "bloom",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "1.5.53",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "bloop",
@@ -4584,12 +4573,10 @@
     {
       "token": "boosteroid",
       "id": "boosteroid",
-      "status": "skipped",
-      "variant": "tahoe",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "1.10.24",
+      "format": "dmg",
+      "variant": "tahoe"
     },
     {
       "token": "bootstrap-studio",
@@ -4883,9 +4870,10 @@
     {
       "token": "browserstacklocal",
       "id": "browserstacklocal",
-      "status": "failed",
-      "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "3.7.8",
+      "format": "tar",
+      "variant": "base"
     },
     {
       "token": "bruno",
@@ -4991,7 +4979,7 @@
       "id": "burp-suite",
       "status": "failed",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "burp-suite@early-adopter",
@@ -5085,7 +5073,7 @@
       "token": "bytemail",
       "id": "bytemail",
       "status": "ok",
-      "version": "1.9.82",
+      "version": "1.9.83",
       "format": "dmg",
       "variant": "base"
     },
@@ -5418,7 +5406,7 @@
       "id": "cap",
       "status": "failed",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "capacities",
@@ -5454,7 +5442,7 @@
       "token": "capso",
       "id": "capso",
       "status": "ok",
-      "version": "1.2.11",
+      "version": "1.2.12",
       "format": "dmg",
       "variant": "base"
     },
@@ -5579,6 +5567,14 @@
       "variant": "base"
     },
     {
+      "token": "casement-home",
+      "id": "casement-home",
+      "status": "ok",
+      "version": "1.0.11",
+      "format": "dmg",
+      "variant": "base"
+    },
+    {
       "token": "cashnotify",
       "id": "cashnotify",
       "status": "ok",
@@ -5621,12 +5617,10 @@
     {
       "token": "catlight",
       "id": "catlight",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "3.10.1",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "cavalry",
@@ -5652,7 +5646,7 @@
       "token": "cc-switch",
       "id": "cc-switch",
       "status": "ok",
-      "version": "4.0.48",
+      "version": "4.0.49",
       "format": "dmg",
       "variant": "base"
     },
@@ -5760,12 +5754,10 @@
     {
       "token": "chalk",
       "id": "chalk",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "1.7.5",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "changes",
@@ -5996,9 +5988,10 @@
     {
       "token": "chipmunk",
       "id": "chipmunk",
-      "status": "failed",
-      "variant": "tahoe",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "4.3.0",
+      "format": "tar",
+      "variant": "tahoe"
     },
     {
       "token": "chiri",
@@ -6013,7 +6006,7 @@
       "id": "chitubox",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "choice-financial-terminal",
@@ -6186,12 +6179,10 @@
     {
       "token": "cinebench",
       "id": "cinebench",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "2026",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "circuitjs1",
@@ -6228,12 +6219,10 @@
     {
       "token": "cisdem-data-recovery",
       "id": "cisdem-data-recovery",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "20.9.0",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "cisdem-document-reader",
@@ -6246,22 +6235,18 @@
     {
       "token": "cisdem-duplicate-finder",
       "id": "cisdem-duplicate-finder",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "6.5.0",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "cisdem-pdf-converter-ocr",
       "id": "cisdem-pdf-converter-ocr",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "10.0.0",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "citrix-workspace",
@@ -6566,12 +6551,10 @@
     {
       "token": "clickcharts",
       "id": "clickcharts",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "9.50",
+      "format": "zip",
+      "variant": "base"
     },
     {
       "token": "clicker-for-netflix",
@@ -6779,7 +6762,7 @@
       "id": "cloud189",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "cloudash",
@@ -7108,7 +7091,7 @@
       "id": "codespace",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "codex",
@@ -7149,9 +7132,10 @@
     {
       "token": "codexmonitor",
       "id": "codexmonitor",
-      "status": "failed",
-      "variant": "tahoe",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "0.7.66",
+      "format": "tar",
+      "variant": "tahoe"
     },
     {
       "token": "codux",
@@ -7171,7 +7155,7 @@
       "token": "cog-app",
       "id": "cog-app",
       "status": "ok",
-      "version": "4039",
+      "version": "4040",
       "format": "zip",
       "variant": "base"
     },
@@ -7258,10 +7242,9 @@
       "status": "skipped",
       "variant": "base",
       "unsupported": [
-        "artifact:pkg",
-        "url_specs"
+        "artifact:pkg"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "colorpicker-materialdesign",
@@ -7317,7 +7300,7 @@
       "id": "comet",
       "status": "failed",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "comfy",
@@ -7388,7 +7371,7 @@
       "token": "companion",
       "id": "companion",
       "status": "ok",
-      "version": "5.1.3",
+      "version": "5.1.4",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -7396,7 +7379,7 @@
       "token": "companion-satellite",
       "id": "companion-satellite",
       "status": "ok",
-      "version": "3.8.0",
+      "version": "3.9.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -7426,7 +7409,7 @@
       "id": "conductor",
       "status": "failed",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "confectionery",
@@ -7823,7 +7806,7 @@
       "token": "cra",
       "id": "cra",
       "status": "ok",
-      "version": "0.1.65",
+      "version": "0.1.66",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -8031,9 +8014,13 @@
     {
       "token": "cuadriver",
       "id": "cuadriver",
-      "status": "failed",
+      "status": "ok",
+      "version": "0.73.3",
+      "format": "tar",
       "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "unsupported": [
+        "artifact:binary"
+      ]
     },
     {
       "token": "cubicsdr",
@@ -8106,7 +8093,7 @@
       "token": "cursorsense",
       "id": "cursorsense",
       "status": "ok",
-      "version": "2.5.1",
+      "version": "2.5.2",
       "format": "dmg",
       "variant": "base"
     },
@@ -8160,6 +8147,14 @@
       "version": "9.2.1",
       "format": "dmg",
       "variant": "base"
+    },
+    {
+      "token": "cycliqplus",
+      "id": "cycliqplus",
+      "status": "ok",
+      "version": "4.4.3",
+      "format": "dmg",
+      "variant": "tahoe"
     },
     {
       "token": "cyd",
@@ -8422,7 +8417,7 @@
       "token": "db-browser-for-sqlcipher@nightly",
       "id": "db-browser-for-sqlcipher",
       "status": "ok",
-      "version": "20261202",
+      "version": "20261207",
       "format": "dmg",
       "variant": "base"
     },
@@ -8555,63 +8550,63 @@
       "id": "dcp-o-matic",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "dcp-o-matic-batch-converter",
       "id": "dcp-o-matic-batch-converter",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "dcp-o-matic-combiner",
       "id": "dcp-o-matic-combiner",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "dcp-o-matic-disk-writer",
       "id": "dcp-o-matic-disk-writer",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "dcp-o-matic-editor",
       "id": "dcp-o-matic-editor",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "dcp-o-matic-encode-server",
       "id": "dcp-o-matic-encode-server",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "dcp-o-matic-kdm-creator",
       "id": "dcp-o-matic-kdm-creator",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "dcp-o-matic-player",
       "id": "dcp-o-matic-player",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "dcp-o-matic-playlist-editor",
       "id": "dcp-o-matic-playlist-editor",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "dcv-viewer",
@@ -8656,10 +8651,9 @@
       "variant": "base",
       "unsupported": [
         "artifact:binary",
-        "artifact:pkg",
-        "url_specs"
+        "artifact:pkg"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "deadbeef@nightly",
@@ -8840,12 +8834,10 @@
     {
       "token": "dehelper",
       "id": "dehelper",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "latest",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "deltachat",
@@ -9454,7 +9446,7 @@
       "token": "diversion-app",
       "id": "diversion-app",
       "status": "ok",
-      "version": "0.10.1",
+      "version": "0.11.0",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -10140,7 +10132,7 @@
       "token": "duckduckgo",
       "id": "duckduckgo",
       "status": "ok",
-      "version": "1.218.0",
+      "version": "1.219.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -10479,39 +10471,35 @@
       "id": "eclipse-cpp",
       "status": "failed",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "eclipse-dsl",
       "id": "eclipse-dsl",
-      "status": "ok",
-      "version": "4.41",
-      "format": "dmg",
+      "status": "failed",
       "variant": "tahoe",
-      "unsupported": [
-        "artifact:app"
-      ]
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "eclipse-ide",
       "id": "eclipse-ide",
       "status": "failed",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "eclipse-installer",
       "id": "eclipse-installer",
       "status": "failed",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "eclipse-java",
       "id": "eclipse-java",
       "status": "failed",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "eclipse-jee",
@@ -10540,7 +10528,7 @@
       "id": "eclipse-php",
       "status": "failed",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "eclipse-platform",
@@ -10558,7 +10546,7 @@
       "id": "eclipse-rcp",
       "status": "failed",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "ecodms-client",
@@ -10629,12 +10617,10 @@
     {
       "token": "egovframedev",
       "id": "egovframedev",
-      "status": "skipped",
-      "variant": "tahoe",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "5.0.2",
+      "format": "dmg",
+      "variant": "tahoe"
     },
     {
       "token": "eigent",
@@ -10681,7 +10667,7 @@
       "token": "electerm",
       "id": "electerm",
       "status": "ok",
-      "version": "6.2.8",
+      "version": "6.3.6",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -10917,12 +10903,10 @@
     {
       "token": "elgato-wave-link",
       "id": "elgato-wave-link",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "3.5.0",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "elmedia-player",
@@ -11374,12 +11358,10 @@
     {
       "token": "eudic",
       "id": "eudic",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "latest",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "eufymake-studio",
@@ -11549,7 +11531,7 @@
       "id": "expandrive",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "explorer",
@@ -12042,7 +12024,7 @@
       "token": "figcraft",
       "id": "figcraft",
       "status": "ok",
-      "version": "0.19.0",
+      "version": "0.20.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -12176,7 +12158,7 @@
       "token": "filmcraft",
       "id": "filmcraft",
       "status": "ok",
-      "version": "0.21.0",
+      "version": "0.21.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -12279,12 +12261,10 @@
     {
       "token": "firealpaca",
       "id": "firealpaca",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "2.16.4",
+      "format": "zip",
+      "variant": "base"
     },
     {
       "token": "firebase-admin",
@@ -12536,10 +12516,9 @@
       "status": "skipped",
       "variant": "ventura",
       "unsupported": [
-        "artifact:screen_saver",
-        "url_specs"
+        "artifact:screen_saver"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "flirc",
@@ -12563,6 +12542,14 @@
       "status": "ok",
       "version": "2.2.527",
       "format": "dmg",
+      "variant": "base"
+    },
+    {
+      "token": "floe",
+      "id": "floe",
+      "status": "ok",
+      "version": "0.6.1",
+      "format": "zip",
       "variant": "base"
     },
     {
@@ -20874,10 +20861,9 @@
       "variant": "base",
       "unsupported": [
         "artifact:font",
-        "rename",
-        "url_specs"
+        "rename"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "font-gideon-roman",
@@ -33658,10 +33644,9 @@
       "status": "skipped",
       "variant": "base",
       "unsupported": [
-        "artifact:font",
-        "url_specs"
+        "artifact:font"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "font-pt-astra-serif",
@@ -33669,10 +33654,9 @@
       "status": "skipped",
       "variant": "base",
       "unsupported": [
-        "artifact:font",
-        "url_specs"
+        "artifact:font"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "font-pt-mono",
@@ -33691,10 +33675,9 @@
       "status": "skipped",
       "variant": "base",
       "unsupported": [
-        "artifact:font",
-        "url_specs"
+        "artifact:font"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "font-pt-sans",
@@ -39679,6 +39662,14 @@
       "variant": "base"
     },
     {
+      "token": "foqos",
+      "id": "foqos",
+      "status": "ok",
+      "version": "0.1.7",
+      "format": "dmg",
+      "variant": "base"
+    },
+    {
       "token": "fore-studio-vitals",
       "id": "fore-studio-vitals",
       "status": "ok",
@@ -39706,7 +39697,7 @@
       "token": "forel",
       "id": "forel",
       "status": "ok",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "format": "dmg",
       "variant": "base"
     },
@@ -39795,7 +39786,7 @@
       "id": "foxmail",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "fpc-laz",
@@ -39904,7 +39895,7 @@
       "token": "free42-binary",
       "id": "free42-binary",
       "status": "ok",
-      "version": "3.5.4",
+      "version": "3.5.5",
       "format": "zip",
       "variant": "base"
     },
@@ -39912,7 +39903,7 @@
       "token": "free42-decimal",
       "id": "free42-decimal",
       "status": "ok",
-      "version": "3.5.4",
+      "version": "3.5.5",
       "format": "zip",
       "variant": "base"
     },
@@ -40076,12 +40067,10 @@
     {
       "token": "frhelper",
       "id": "frhelper",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "latest",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "front",
@@ -40129,7 +40118,7 @@
       "token": "fsnotes",
       "id": "fsnotes",
       "status": "ok",
-      "version": "7.6.2",
+      "version": "7.6.4",
       "format": "zip",
       "variant": "base"
     },
@@ -40215,12 +40204,13 @@
     {
       "token": "futubull",
       "id": "futubull",
-      "status": "skipped",
+      "status": "ok",
+      "version": "16.42.27808",
+      "format": "dmg",
       "variant": "base",
       "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+        "artifact:app"
+      ]
     },
     {
       "token": "futubull@legacy",
@@ -40310,7 +40300,7 @@
       "id": "gamehub",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "gamemaker",
@@ -40919,9 +40909,13 @@
     {
       "token": "gitbutler",
       "id": "gitbutler",
-      "status": "failed",
+      "status": "ok",
+      "version": "0.23.5",
+      "format": "tar",
       "variant": "tahoe",
-      "reason": "unsupported-format: tar download with app artifact"
+      "unsupported": [
+        "artifact:binary"
+      ]
     },
     {
       "token": "gitcomet",
@@ -41178,7 +41172,7 @@
       "id": "gluemotion",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "glyphs",
@@ -41250,7 +41244,7 @@
       "token": "go2tv",
       "id": "go2tv",
       "status": "ok",
-      "version": "2.9.0",
+      "version": "2.10.0",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -41607,7 +41601,7 @@
       "id": "gplates",
       "status": "failed",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "gpodder",
@@ -41709,7 +41703,7 @@
       "token": "grandperspective",
       "id": "grandperspective",
       "status": "ok",
-      "version": "3.8.1",
+      "version": "3.8.2",
       "format": "dmg",
       "variant": "base"
     },
@@ -41717,7 +41711,7 @@
       "token": "grandtotal",
       "id": "grandtotal",
       "status": "ok",
-      "version": "10.1.0.19",
+      "version": "10.1.0.21",
       "format": "dmg",
       "variant": "base"
     },
@@ -41799,7 +41793,7 @@
       "token": "greycard",
       "id": "greycard",
       "status": "ok",
-      "version": "0.13.1",
+      "version": "0.14.0",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -42082,10 +42076,9 @@
       "status": "skipped",
       "variant": "base",
       "unsupported": [
-        "artifact:pkg",
-        "url_specs"
+        "artifact:pkg"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "hancom-word",
@@ -42093,10 +42086,9 @@
       "status": "skipped",
       "variant": "base",
       "unsupported": [
-        "artifact:pkg",
-        "url_specs"
+        "artifact:pkg"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "handbrake-app",
@@ -42133,7 +42125,7 @@
       "token": "happ",
       "id": "happ",
       "status": "ok",
-      "version": "4.8.14",
+      "version": "4.8.17",
       "format": "dmg",
       "variant": "base"
     },
@@ -42216,9 +42208,10 @@
     {
       "token": "hdfview",
       "id": "hdfview",
-      "status": "failed",
-      "variant": "tahoe",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "3.5.0",
+      "format": "tar",
+      "variant": "tahoe"
     },
     {
       "token": "hdhomerun",
@@ -42511,12 +42504,10 @@
     {
       "token": "hol-guard",
       "id": "hol-guard",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "3.0.153",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "holavpn",
@@ -42569,12 +42560,10 @@
     {
       "token": "hookmark",
       "id": "hookmark",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "7.4",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "hop",
@@ -42587,12 +42576,10 @@
     {
       "token": "hopper-disassembler",
       "id": "hopper-disassembler",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "6.6.4",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "hoppscotch",
@@ -42667,7 +42654,7 @@
       "token": "hotovo-aider-desk",
       "id": "hotovo-aider-desk",
       "status": "ok",
-      "version": "0.94.0",
+      "version": "0.95.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -42746,7 +42733,7 @@
       "id": "hubstaff",
       "status": "failed",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "huggingchat",
@@ -42850,7 +42837,7 @@
       "token": "hyperframes",
       "id": "hyperframes",
       "status": "ok",
-      "version": "1497",
+      "version": "1549",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -43226,10 +43213,9 @@
       "status": "skipped",
       "variant": "base",
       "unsupported": [
-        "artifact:pkg",
-        "url_specs"
+        "artifact:pkg"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "iloader",
@@ -43295,9 +43281,10 @@
     {
       "token": "imageoptim",
       "id": "imageoptim",
-      "status": "failed",
-      "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "1.9.3",
+      "format": "tar",
+      "variant": "base"
     },
     {
       "token": "imagex",
@@ -43392,7 +43379,7 @@
       "token": "incy",
       "id": "incy",
       "status": "ok",
-      "version": "3.9.7",
+      "version": "3.9.9",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -43827,9 +43814,13 @@
     {
       "token": "irbis-zen",
       "id": "irbis-zen",
-      "status": "failed",
+      "status": "ok",
+      "version": "0.31.2",
+      "format": "tar",
       "variant": "tahoe",
-      "reason": "unsupported-format: tar download with app artifact"
+      "unsupported": [
+        "conflicts_with"
+      ]
     },
     {
       "token": "ireal-pro",
@@ -43991,9 +43982,10 @@
     {
       "token": "itch",
       "id": "itch",
-      "status": "failed",
-      "variant": "tahoe",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "26.22.0",
+      "format": "tar",
+      "variant": "tahoe"
     },
     {
       "token": "iterm2",
@@ -44132,12 +44124,10 @@
     {
       "token": "izip",
       "id": "izip",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "26.12",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "izotope-product-portal",
@@ -44221,9 +44211,10 @@
     {
       "token": "jamie",
       "id": "jamie",
-      "status": "failed",
-      "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "5.8.0",
+      "format": "tar",
+      "variant": "base"
     },
     {
       "token": "jamkazam",
@@ -44236,12 +44227,10 @@
     {
       "token": "jamovi",
       "id": "jamovi",
-      "status": "skipped",
-      "variant": "tahoe",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "28.21.0.0",
+      "format": "dmg",
+      "variant": "tahoe"
     },
     {
       "token": "jamulus",
@@ -44301,6 +44290,18 @@
       "reason": "no-app-artifact"
     },
     {
+      "token": "jayjay",
+      "id": "jayjay",
+      "status": "ok",
+      "version": "0.3.25",
+      "format": "zip",
+      "variant": "base",
+      "unsupported": [
+        "artifact:binary",
+        "depends:formula"
+      ]
+    },
+    {
       "token": "jazz2-resurrection",
       "id": "jazz2-resurrection",
       "status": "skipped",
@@ -44348,9 +44349,10 @@
     {
       "token": "jdk-mission-control",
       "id": "jdk-mission-control",
-      "status": "failed",
-      "variant": "tahoe",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "9.1.2",
+      "format": "tar",
+      "variant": "tahoe"
     },
     {
       "token": "jdownloader",
@@ -44458,10 +44460,9 @@
       "status": "skipped",
       "variant": "base",
       "unsupported": [
-        "artifact:pkg",
-        "url_specs"
+        "artifact:pkg"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "jettison",
@@ -44664,12 +44665,10 @@
     {
       "token": "jt-bridge",
       "id": "jt-bridge",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "3.4.3",
+      "format": "zip",
+      "variant": "base"
     },
     {
       "token": "jubler",
@@ -44731,12 +44730,10 @@
     {
       "token": "jump-desktop",
       "id": "jump-desktop",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "10.15.46",
+      "format": "zip",
+      "variant": "base"
     },
     {
       "token": "jump-desktop-connect",
@@ -44759,16 +44756,18 @@
     {
       "token": "jumpcut",
       "id": "jumpcut",
-      "status": "failed",
-      "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "0.84",
+      "format": "tar",
+      "variant": "base"
     },
     {
       "token": "jumpshare",
       "id": "jumpshare",
-      "status": "failed",
-      "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "3.6.0",
+      "format": "tar",
+      "variant": "base"
     },
     {
       "token": "junie",
@@ -44925,7 +44924,7 @@
       "id": "karafun",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "karing",
@@ -45261,12 +45260,10 @@
     {
       "token": "keycue",
       "id": "keycue",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "11.2.1",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "keyecho",
@@ -45468,7 +45465,7 @@
       "token": "kiri",
       "id": "kiri",
       "status": "ok",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -45689,9 +45686,10 @@
     {
       "token": "komet",
       "id": "komet",
-      "status": "failed",
-      "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "1.5.1",
+      "format": "tar",
+      "variant": "base"
     },
     {
       "token": "konica-minolta-bizhub-c750i-driver",
@@ -45808,22 +45806,18 @@
     {
       "token": "kstars",
       "id": "kstars",
-      "status": "skipped",
-      "variant": "tahoe",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "3.8.5",
+      "format": "dmg",
+      "variant": "tahoe"
     },
     {
       "token": "kuaitie",
       "id": "kuaitie",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "6.0.0",
+      "format": "zip",
+      "variant": "base"
     },
     {
       "token": "kubecontext",
@@ -45853,7 +45847,7 @@
       "token": "kugelblitz",
       "id": "kugelblitz",
       "status": "ok",
-      "version": "1.5.2",
+      "version": "1.5.3",
       "format": "dmg",
       "variant": "base"
     },
@@ -45867,9 +45861,10 @@
     {
       "token": "kunkun",
       "id": "kunkun",
-      "status": "failed",
-      "variant": "tahoe",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "0.1.37",
+      "format": "tar",
+      "variant": "tahoe"
     },
     {
       "token": "kvirc",
@@ -45922,7 +45917,7 @@
       "id": "lagrange",
       "status": "failed",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "landrop",
@@ -46062,12 +46057,10 @@
     {
       "token": "latexit",
       "id": "latexit",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "2.16.6",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "lattice",
@@ -46087,9 +46080,13 @@
     {
       "token": "launchcontrol",
       "id": "launchcontrol",
-      "status": "failed",
+      "status": "ok",
+      "version": "2.13.1",
+      "format": "tar",
       "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "unsupported": [
+        "artifact:binary"
+      ]
     },
     {
       "token": "launchie",
@@ -46489,9 +46486,10 @@
     {
       "token": "liclipse",
       "id": "liclipse",
-      "status": "failed",
-      "variant": "tahoe",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "12.0.1",
+      "format": "tar",
+      "variant": "tahoe"
     },
     {
       "token": "lidanglesensor",
@@ -47034,7 +47032,7 @@
       "token": "logmein-hamachi",
       "id": "logmein-hamachi",
       "status": "skipped",
-      "variant": "sonoma",
+      "variant": "base",
       "unsupported": [
         "artifact:installer"
       ],
@@ -47252,12 +47250,9 @@
     {
       "token": "ludwig",
       "id": "ludwig",
-      "status": "skipped",
+      "status": "failed",
       "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "lulu",
@@ -48008,7 +48003,7 @@
       "token": "maestri",
       "id": "maestri",
       "status": "ok",
-      "version": "0.63.5",
+      "version": "0.63.7",
       "format": "zip",
       "variant": "base"
     },
@@ -48047,7 +48042,7 @@
       "token": "magpie",
       "id": "magpie",
       "status": "ok",
-      "version": "0.1.5825",
+      "version": "0.1.5875",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -48080,12 +48075,10 @@
     {
       "token": "mailmaster",
       "id": "mailmaster",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "5.7.5.1555",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "mailmate",
@@ -48328,7 +48321,7 @@
       "token": "marked-app",
       "id": "marked-app",
       "status": "ok",
-      "version": "3.2.40",
+      "version": "3.2.41",
       "format": "zip",
       "variant": "base"
     },
@@ -48581,7 +48574,7 @@
       "token": "mdhero",
       "id": "mdhero",
       "status": "ok",
-      "version": "0.2.11",
+      "version": "0.2.12",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -48769,12 +48762,10 @@
     {
       "token": "meituxiuxiu",
       "id": "meituxiuxiu",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "2.2.80",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "meld",
@@ -48807,7 +48798,7 @@
       "token": "melodics",
       "id": "melodics",
       "status": "ok",
-      "version": "5.0.2055",
+      "version": "5.0.2083",
       "format": "zip",
       "variant": "base"
     },
@@ -49004,7 +48995,7 @@
       "id": "metaimage",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "metamer",
@@ -49050,7 +49041,7 @@
       "id": "metavideo",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "metaz",
@@ -49463,7 +49454,7 @@
       "id": "mimecast",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "mimestream",
@@ -49515,7 +49506,7 @@
       "token": "mindroom",
       "id": "mindroom",
       "status": "ok",
-      "version": "2026.12.40",
+      "version": "2026.12.220",
       "format": "dmg",
       "variant": "base"
     },
@@ -49569,9 +49560,10 @@
     {
       "token": "mini-vmac",
       "id": "mini-vmac",
-      "status": "failed",
-      "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "36.04",
+      "format": "tar",
+      "variant": "base"
     },
     {
       "token": "miniconda",
@@ -49691,9 +49683,10 @@
     {
       "token": "mission-control-plus",
       "id": "mission-control-plus",
-      "status": "failed",
-      "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "1.31",
+      "format": "tar",
+      "variant": "base"
     },
     {
       "token": "missive",
@@ -49752,7 +49745,7 @@
       "id": "mixed-in-key",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "mixed-in-key-live",
@@ -49873,7 +49866,7 @@
       "token": "mochi",
       "id": "mochi",
       "status": "ok",
-      "version": "26.11.6",
+      "version": "26.12.1",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -49949,7 +49942,7 @@
       "token": "mole-app",
       "id": "mole-app",
       "status": "ok",
-      "version": "1.22.0",
+      "version": "1.23.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -50085,7 +50078,7 @@
       "id": "mongrel",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "monitorcontrol",
@@ -50309,7 +50302,7 @@
       "token": "motty",
       "id": "motty",
       "status": "ok",
-      "version": "0.4.65",
+      "version": "0.4.66",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -50429,7 +50422,7 @@
       "token": "mp3tag",
       "id": "mp3tag",
       "status": "ok",
-      "version": "1.15.1",
+      "version": "1.15.2",
       "format": "zip",
       "variant": "base"
     },
@@ -50484,10 +50477,9 @@
       "variant": "base",
       "unsupported": [
         "artifact:installer",
-        "artifact:postflight_steps",
-        "url_specs"
+        "artifact:postflight_steps"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "mpluginmanager",
@@ -50651,7 +50643,7 @@
       "token": "multidock",
       "id": "multidock",
       "status": "ok",
-      "version": "2.18",
+      "version": "2.19",
       "format": "zip",
       "variant": "base"
     },
@@ -50729,9 +50721,10 @@
     {
       "token": "mumuplayer",
       "id": "mumuplayer",
-      "status": "failed",
-      "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "1.10.6",
+      "format": "tar",
+      "variant": "base"
     },
     {
       "token": "munki",
@@ -50973,20 +50966,17 @@
       "status": "skipped",
       "variant": "tahoe",
       "unsupported": [
-        "artifact:pkg",
-        "url_specs"
+        "artifact:pkg"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "mysqlworkbench",
       "id": "mysqlworkbench",
-      "status": "skipped",
-      "variant": "tahoe",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "8.0.47",
+      "format": "dmg",
+      "variant": "tahoe"
     },
     {
       "token": "mysteriumdark",
@@ -51378,7 +51368,7 @@
       "token": "neon-vision-editor",
       "id": "neon-vision-editor",
       "status": "ok",
-      "version": "2.3.1",
+      "version": "2.3.4",
       "format": "zip",
       "variant": "base"
     },
@@ -51386,7 +51376,7 @@
       "token": "neovide-app",
       "id": "neovide-app",
       "status": "ok",
-      "version": "0.17.6",
+      "version": "0.17.7",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -51451,12 +51441,10 @@
     {
       "token": "neteasemusic",
       "id": "neteasemusic",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "3.1.9",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "nethlink",
@@ -52020,14 +52008,14 @@
     {
       "token": "nova",
       "id": "nova",
-      "status": "skipped",
+      "status": "ok",
+      "version": "14.1",
+      "format": "zip",
       "variant": "base",
       "unsupported": [
         "artifact:binary",
-        "artifact:zsh_completion",
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+        "artifact:zsh_completion"
+      ]
     },
     {
       "token": "novabench",
@@ -52740,7 +52728,7 @@
       "token": "only-switch",
       "id": "only-switch",
       "status": "ok",
-      "version": "3.7.0",
+      "version": "3.8.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -52928,7 +52916,7 @@
       "token": "openclaw",
       "id": "openclaw",
       "status": "ok",
-      "version": "2026.12.3",
+      "version": "2026.12.4",
       "format": "dmg",
       "variant": "base"
     },
@@ -53191,9 +53179,10 @@
     {
       "token": "openpencil",
       "id": "openpencil",
-      "status": "failed",
-      "variant": "tahoe",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "0.18.0",
+      "format": "tar",
+      "variant": "tahoe"
     },
     {
       "token": "openpht",
@@ -53439,6 +53428,13 @@
       "variant": "tahoe"
     },
     {
+      "token": "openworker",
+      "id": "openworker",
+      "status": "skipped",
+      "variant": "base",
+      "reason": "arch-mismatch"
+    },
+    {
       "token": "openzfs",
       "id": "openzfs",
       "status": "skipped",
@@ -53663,7 +53659,7 @@
       "id": "origami-studio",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "orion",
@@ -53717,7 +53713,7 @@
       "token": "osaurus",
       "id": "osaurus",
       "status": "ok",
-      "version": "1.0.17",
+      "version": "1.0.18",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -54004,7 +54000,7 @@
       "token": "oxideterm",
       "id": "oxideterm",
       "status": "ok",
-      "version": "2.5.0",
+      "version": "2.5.1",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -54187,7 +54183,7 @@
       "token": "pallycompanion",
       "id": "pallycompanion",
       "status": "ok",
-      "version": "0.1.70",
+      "version": "0.1.72",
       "format": "dmg",
       "variant": "base"
     },
@@ -54420,13 +54416,13 @@
     {
       "token": "paraview",
       "id": "paraview",
-      "status": "skipped",
+      "status": "ok",
+      "version": "6.2.1",
+      "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
-        "artifact:binary",
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+        "artifact:binary"
+      ]
     },
     {
       "token": "pareto-security",
@@ -54467,7 +54463,7 @@
       "token": "paseo",
       "id": "paseo",
       "status": "ok",
-      "version": "0.19.2",
+      "version": "0.19.3",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -54571,9 +54567,13 @@
     {
       "token": "pcsx2",
       "id": "pcsx2",
-      "status": "failed",
+      "status": "ok",
+      "version": "2.8.2",
+      "format": "tar",
       "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "unsupported": [
+        "artifact:app"
+      ]
     },
     {
       "token": "pd",
@@ -54909,9 +54909,10 @@
     {
       "token": "phoenix",
       "id": "phoenix",
-      "status": "failed",
-      "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "4.0.1",
+      "format": "tar",
+      "variant": "base"
     },
     {
       "token": "phoenix-code",
@@ -54941,7 +54942,7 @@
       "token": "photocraft",
       "id": "photocraft",
       "status": "ok",
-      "version": "0.24.1",
+      "version": "0.24.2",
       "format": "dmg",
       "variant": "base"
     },
@@ -54960,7 +54961,7 @@
       "id": "photosrevive",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "photostickies",
@@ -54992,10 +54993,9 @@
       "status": "skipped",
       "variant": "base",
       "unsupported": [
-        "artifact:pkg",
-        "url_specs"
+        "artifact:pkg"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "phpstorm",
@@ -55087,10 +55087,9 @@
       "variant": "tahoe",
       "unsupported": [
         "artifact:pkg",
-        "conflicts_with",
-        "url_specs"
+        "conflicts_with"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "picoscope@beta",
@@ -55405,7 +55404,7 @@
       "id": "platinum-notes",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "platypus",
@@ -55598,7 +55597,7 @@
       "token": "plus42-binary",
       "id": "plus42-binary",
       "status": "ok",
-      "version": "1.5.4",
+      "version": "1.5.5",
       "format": "zip",
       "variant": "base"
     },
@@ -55606,7 +55605,7 @@
       "token": "plus42-decimal",
       "id": "plus42-decimal",
       "status": "ok",
-      "version": "1.5.4",
+      "version": "1.5.5",
       "format": "zip",
       "variant": "base"
     },
@@ -55948,7 +55947,7 @@
       "token": "postman",
       "id": "postman",
       "status": "ok",
-      "version": "12.39.6",
+      "version": "12.40.0",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -56091,12 +56090,10 @@
     {
       "token": "preference-manager",
       "id": "preference-manager",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "4.5.4",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "preferencecleaner",
@@ -56374,12 +56371,10 @@
     {
       "token": "profit",
       "id": "profit",
-      "status": "skipped",
-      "variant": "tahoe",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "1.0.0.63-stable",
+      "format": "dmg",
+      "variant": "tahoe"
     },
     {
       "token": "programmer-dvorak",
@@ -56642,7 +56637,7 @@
       "id": "pruneo",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "prusaslicer",
@@ -57251,7 +57246,7 @@
       "id": "qt-design-studio",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "qt3dstudio",
@@ -57772,16 +57767,16 @@
       "token": "ray",
       "id": "ray",
       "status": "ok",
-      "version": "3.3.0",
+      "version": "4.0.2",
       "format": "dmg",
-      "variant": "tahoe"
+      "variant": "base"
     },
     {
       "token": "raycast",
       "id": "raycast",
       "status": "failed",
       "variant": "sequoia",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "raycast-glaze",
@@ -57893,7 +57888,7 @@
       "token": "reader",
       "id": "reader",
       "status": "ok",
-      "version": "0.1.3690",
+      "version": "0.1.3693",
       "format": "dmg",
       "variant": "base"
     },
@@ -58261,7 +58256,7 @@
       "token": "renameclick",
       "id": "renameclick",
       "status": "ok",
-      "version": "4.2.6",
+      "version": "4.3.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -58414,7 +58409,7 @@
       "token": "responsively",
       "id": "responsively",
       "status": "ok",
-      "version": "1.18.0",
+      "version": "2.0.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -58770,7 +58765,7 @@
       "token": "riverscript",
       "id": "riverscript",
       "status": "ok",
-      "version": "1.4.2",
+      "version": "1.4.4",
       "format": "dmg",
       "variant": "base"
     },
@@ -58841,7 +58836,7 @@
       "token": "robbietilton-compositor",
       "id": "robbietilton-compositor",
       "status": "ok",
-      "version": "1.9.1",
+      "version": "1.9.2",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -59083,7 +59078,7 @@
       "token": "rowel",
       "id": "rowel",
       "status": "ok",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "format": "dmg",
       "variant": "base"
     },
@@ -59160,9 +59155,13 @@
     {
       "token": "ruffle",
       "id": "ruffle",
-      "status": "failed",
+      "status": "ok",
+      "version": "0.8.0",
+      "format": "tar",
       "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "unsupported": [
+        "artifact:binary"
+      ]
     },
     {
       "token": "runelite",
@@ -59192,7 +59191,7 @@
       "token": "runtimeviewer",
       "id": "runtimeviewer",
       "status": "ok",
-      "version": "2.1.2",
+      "version": "3.0.0",
       "format": "zip",
       "variant": "base"
     },
@@ -59215,7 +59214,7 @@
       "token": "rustdesk",
       "id": "rustdesk",
       "status": "ok",
-      "version": "1.5.3",
+      "version": "1.5.4",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -59874,7 +59873,7 @@
       "token": "seamly2d",
       "id": "seamly2d",
       "status": "ok",
-      "version": "2026.11.30.131",
+      "version": "2026.12.7.131",
       "format": "zip",
       "variant": "base"
     },
@@ -59914,7 +59913,7 @@
       "id": "secure-pipes",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "securesafe",
@@ -60233,7 +60232,7 @@
       "token": "sessionwatcher",
       "id": "sessionwatcher",
       "status": "ok",
-      "version": "7.5.35",
+      "version": "7.5.36",
       "format": "dmg",
       "variant": "base"
     },
@@ -60595,7 +60594,7 @@
       "id": "sigil",
       "status": "failed",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "sigmaos",
@@ -61376,7 +61375,7 @@
       "id": "snapmotion",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "snapndrag",
@@ -61571,7 +61570,7 @@
       "token": "solidcraft",
       "id": "solidcraft",
       "status": "ok",
-      "version": "0.56.0",
+      "version": "0.57.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -62572,7 +62571,7 @@
       "token": "stats",
       "id": "stats",
       "status": "ok",
-      "version": "3.1.2",
+      "version": "3.1.3",
       "format": "dmg",
       "variant": "base"
     },
@@ -62604,7 +62603,7 @@
       "id": "steam",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "steam-plus-plus",
@@ -62716,12 +62715,10 @@
     {
       "token": "stockbit",
       "id": "stockbit",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "2.11.0",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "stolendata-mpv",
@@ -62762,7 +62759,7 @@
       "token": "strawberry",
       "id": "strawberry",
       "status": "ok",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -62951,12 +62948,10 @@
     {
       "token": "subsurface",
       "id": "subsurface",
-      "status": "skipped",
-      "variant": "tahoe",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "6.0.5841",
+      "format": "dmg",
+      "variant": "tahoe"
     },
     {
       "token": "subtitle-edit",
@@ -63345,7 +63340,7 @@
       "token": "swiftformat-for-xcode",
       "id": "swiftformat-for-xcode",
       "status": "ok",
-      "version": "0.64.7",
+      "version": "0.64.8",
       "format": "zip",
       "variant": "base"
     },
@@ -63703,10 +63698,9 @@
       "status": "skipped",
       "variant": "tahoe",
       "unsupported": [
-        "artifact:pkg",
-        "url_specs"
+        "artifact:pkg"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "tableau-prep",
@@ -63714,10 +63708,9 @@
       "status": "skipped",
       "variant": "tahoe",
       "unsupported": [
-        "artifact:pkg",
-        "url_specs"
+        "artifact:pkg"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "tableau-public",
@@ -63725,10 +63718,9 @@
       "status": "skipped",
       "variant": "tahoe",
       "unsupported": [
-        "artifact:pkg",
-        "url_specs"
+        "artifact:pkg"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "tableau-reader",
@@ -63736,10 +63728,9 @@
       "status": "skipped",
       "variant": "tahoe",
       "unsupported": [
-        "artifact:pkg",
-        "url_specs"
+        "artifact:pkg"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "tablecruncher",
@@ -64653,7 +64644,7 @@
       "id": "textmate",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "textream",
@@ -64683,7 +64674,7 @@
       "token": "texturecraft",
       "id": "texturecraft",
       "status": "ok",
-      "version": "0.6.1",
+      "version": "0.7.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -64699,7 +64690,7 @@
       "token": "textus",
       "id": "textus",
       "status": "ok",
-      "version": "1.4.10",
+      "version": "1.4.11",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -65522,7 +65513,7 @@
       "token": "token-monitor",
       "id": "token-monitor",
       "status": "ok",
-      "version": "0.106.0",
+      "version": "0.107.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -65761,7 +65752,7 @@
       "id": "touchswitcher",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "tourbox-console",
@@ -65927,12 +65918,10 @@
     {
       "token": "transmit",
       "id": "transmit",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "5.11.7",
+      "format": "zip",
+      "variant": "base"
     },
     {
       "token": "transnomino",
@@ -66152,7 +66141,7 @@
       "id": "tuna",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "tunarr",
@@ -66190,7 +66179,7 @@
       "token": "tungsten-edge",
       "id": "tungsten-edge",
       "status": "ok",
-      "version": "0.19.0",
+      "version": "0.19.1",
       "format": "zip",
       "variant": "base"
     },
@@ -67049,9 +67038,10 @@
     {
       "token": "uu-booster",
       "id": "uu-booster",
-      "status": "failed",
-      "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "status": "ok",
+      "version": "2.9.3",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "uuremote",
@@ -67572,10 +67562,9 @@
       "variant": "base",
       "unsupported": [
         "artifact:pkg",
-        "rename",
-        "url_specs"
+        "rename"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "vimcal",
@@ -67595,9 +67584,13 @@
     {
       "token": "vimr",
       "id": "vimr",
-      "status": "failed",
+      "status": "ok",
+      "version": "0.68.0",
+      "format": "tar",
       "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "unsupported": [
+        "artifact:binary"
+      ]
     },
     {
       "token": "vimy",
@@ -67852,9 +67845,10 @@
     {
       "token": "vivaldi",
       "id": "vivaldi",
-      "status": "failed",
-      "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "8.3.4191.52",
+      "format": "tar",
+      "variant": "base"
     },
     {
       "token": "vivaldi@snapshot",
@@ -68070,7 +68064,7 @@
       "token": "volanta",
       "id": "volanta",
       "status": "ok",
-      "version": "1.19.2",
+      "version": "1.19.3",
       "format": "dmg",
       "variant": "base"
     },
@@ -68395,7 +68389,7 @@
       "id": "warp",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "warp-agent-cli",
@@ -68560,7 +68554,7 @@
       "token": "webcatalog",
       "id": "webcatalog",
       "status": "ok",
-      "version": "83.2.0",
+      "version": "84.0.3",
       "format": "dmg",
       "variant": "base"
     },
@@ -69061,7 +69055,7 @@
       "token": "wins",
       "id": "wins",
       "status": "ok",
-      "version": "3.6.1",
+      "version": "4.0",
       "format": "zip",
       "variant": "base"
     },
@@ -69358,7 +69352,7 @@
       "token": "wordcraft",
       "id": "wordcraft",
       "status": "ok",
-      "version": "0.20.1",
+      "version": "0.20.2",
       "format": "dmg",
       "variant": "base"
     },
@@ -69583,7 +69577,7 @@
       "id": "wxmacmolplt",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "x-air-edit",
@@ -69766,9 +69760,10 @@
     {
       "token": "xiv-on-mac",
       "id": "xiv-on-mac",
-      "status": "failed",
-      "variant": "base",
-      "reason": "unsupported-format: tar download with app artifact"
+      "status": "ok",
+      "version": "5.6.2",
+      "format": "tar",
+      "variant": "base"
     },
     {
       "token": "xkey",
@@ -70030,7 +70025,7 @@
       "id": "yandex-disk",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "yandex-document",
@@ -70066,7 +70061,7 @@
       "id": "yandextelemost",
       "status": "failed",
       "variant": "base",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints)"
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "yap-app",
@@ -70195,34 +70190,36 @@
       "variant": "base"
     },
     {
+      "token": "yosei",
+      "id": "yosei",
+      "status": "ok",
+      "version": "0.9.29",
+      "format": "dmg",
+      "variant": "base"
+    },
+    {
       "token": "youdaodict",
       "id": "youdaodict",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "11.3.30",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "youdaonote",
       "id": "youdaonote",
-      "status": "skipped",
-      "variant": "tahoe",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "8.2.100",
+      "format": "dmg",
+      "variant": "tahoe"
     },
     {
       "token": "youku",
       "id": "youku",
-      "status": "skipped",
-      "variant": "base",
-      "unsupported": [
-        "url_specs"
-      ],
-      "reason": "url_specs-unsupported"
+      "status": "ok",
+      "version": "9.5.6.1001",
+      "format": "dmg",
+      "variant": "base"
     },
     {
       "token": "youlean-loudness-meter",
@@ -70283,7 +70280,7 @@
       "token": "yuanbao",
       "id": "yuanbao",
       "status": "ok",
-      "version": "2.95.1.611",
+      "version": "2.96.0.604",
       "format": "dmg",
       "variant": "base"
     },
@@ -70530,7 +70527,7 @@
       "token": "znote",
       "id": "znote",
       "status": "ok",
-      "version": "4.11.0",
+      "version": "4.11.1",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -70669,10 +70666,9 @@
       "status": "skipped",
       "variant": "tahoe",
       "unsupported": [
-        "artifact:pkg",
-        "url_specs"
+        "artifact:pkg"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "zulu@11",
@@ -70715,10 +70711,9 @@
       "status": "skipped",
       "variant": "tahoe",
       "unsupported": [
-        "artifact:pkg",
-        "url_specs"
+        "artifact:pkg"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "zush",

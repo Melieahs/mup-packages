@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "forel",
   "name": "Forel",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/lab421/forel/releases/download/v1.2.1/Forel-v1.2.1.dmg",
+      "url": "https://github.com/lab421/forel/releases/download/v1.2.2/Forel-v1.2.2.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Forel.app"
       },
-      "sha256": "ceed5d8596e47a85cd7d6fb3f0d03324d6d70b55a1ba8e9805440fc360f7481b"
+      "sha256": "005dbf9a4c08eee19f0d55cecf144d82e80f7a6e3bedd218a1be3aee7a13ef58"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "forel",
     "url": "https://formulae.brew.sh/api/cask/forel.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Rule-based file automation",
   "homepage": "https://forel-app.github.io/",

@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "mac-mouse-fix",
     "url": "https://formulae.brew.sh/api/cask/mac-mouse-fix.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -32,7 +32,7 @@
   "unsupported": [
     {
       "feature": "conflicts_with",
-      "reason": "上游声明冲突 cask: mac-mouse-fix@2"
+      "reason": "declares upstream conflicts: cask: mac-mouse-fix@2 (not enforced by mup)"
     }
   ],
   "provenance": {
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Mouse utility to add gesture functions and smooth scrolling to 3rd party mice",
   "homepage": "https://macmousefix.com/"

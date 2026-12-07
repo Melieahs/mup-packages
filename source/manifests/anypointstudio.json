@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "anypointstudio",
+  "name": "Anypoint Studio",
+  "version": "7.29.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.mulesoft.com/downloads/studio/latest/AnypointStudio-7.29.2-macos64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "AnypointStudio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AnypointStudio.app"
+      },
+      "sha256": "d934cf87e02d1ee34f060d81bb8fb58dda97d3ecfc5b72b573cfe7b48ad663b4",
+      "headers": {
+        "referer": "https://www.mulesoft.com/api/products"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "anypointstudio",
+    "url": "https://formulae.brew.sh/api/cask/anypointstudio.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Eclipse-based IDE for designing and testing Mule applications",
+  "homepage": "https://www.mulesoft.com/platform/studio"
+}

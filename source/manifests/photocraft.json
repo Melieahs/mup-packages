@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "photocraft",
   "name": "PhotoCraft",
-  "version": "0.24.1",
+  "version": "0.24.2",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/storytold/photocraft/releases/download/v0.24.1/photocraft-0.24.1-macos-universal.dmg",
+      "url": "https://github.com/storytold/photocraft/releases/download/v0.24.2/photocraft-0.24.2-macos-universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "PhotoCraft.app"
       },
-      "sha256": "42f821625362b33d9c8877e8af6602efc8af1ba912963dbe8dc0b168c262310d"
+      "sha256": "d2356506df1532cc2f50e6f672c97cccc5cd84a23d8c80da5cb6e08502a77186"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "photocraft",
     "url": "https://formulae.brew.sh/api/cask/photocraft.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Image editor",
   "homepage": "https://getartcraft.com/apps/photocraft"

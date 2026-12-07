@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "yosei",
+  "name": "Yosei",
+  "version": "0.9.29",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://yosei.app/mac/updates/Yosei-0.9.29.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Yosei.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Yosei.app"
+      },
+      "sha256": "575cb9a1232a771df01984bd98ef89605dd17578382ec97d6597355791586587"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yosei",
+    "url": "https://formulae.brew.sh/api/cask/yosei.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Remote desktop server",
+  "homepage": "https://yosei.app/",
+  "os": {
+    "min": "26"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "aqua-data-studio",
+  "name": "Aquafold Aqua Data Studio",
+  "version": "26.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "tar",
+      "url": "https://downloads.aquafold.com/v26.1.0/osx/ads-osx-26.1.0.tar.gz",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Aqua Data Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Aqua Data Studio.app"
+      },
+      "sha256": "bbb1cb4d1074d8500ad24fa9a7c545a27957f806e5e30baac9cacf665f99ad4c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "aqua-data-studio",
+    "url": "https://formulae.brew.sh/api/cask/aqua-data-studio.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Database IDE with data management and visual analytics",
+  "homepage": "https://aquadatastudio.com/"
+}

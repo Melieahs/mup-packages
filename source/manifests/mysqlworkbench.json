@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mysqlworkbench",
+  "name": "MySQL Workbench",
+  "version": "8.0.47",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.mysql.com/archives/get/p/8/file/mysql-workbench-community-8.0.47-macos-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "MySQLWorkbench.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MySQLWorkbench.app"
+      },
+      "sha256": "9fb82446b8c89a5326f9c4b2ab59ab6ac76b389713f1f13553743f34952639a8",
+      "headers": {
+        "user-agent": ":curl"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mysqlworkbench",
+    "url": "https://formulae.brew.sh/api/cask/mysqlworkbench.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Visual tool to design, develop and administer MySQL servers",
+  "homepage": "https://www.mysql.com/products/workbench/"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "jdk-mission-control",
+  "name": "JDK Mission Control",
+  "version": "9.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "tar",
+      "url": "https://download.java.net/java/GA/jmc9/05/binaries/jmc-9.1.2_macos-x64.tar.gz",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "JDK Mission Control.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "JDK Mission Control.app"
+      },
+      "sha256": "dba06224d27461cf1378260dc23c54f4e581bb91002986abc8e03ebb5b81f281"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jdk-mission-control",
+    "url": "https://formulae.brew.sh/api/cask/jdk-mission-control.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tools to manage, monitor, profile and troubleshoot Java applications",
+  "homepage": "https://jdk.java.net/jmc/9/",
+  "notes": "build: 05; jdk-mission-control requires Java 21. You can install it with:\n  brew install --cask temurin@21"
+}

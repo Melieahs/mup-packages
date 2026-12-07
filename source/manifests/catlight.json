@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "catlight",
+  "name": "CatLight",
+  "version": "3.10.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.catlight.io/rel/mac/release/CatLightSetup-3.10.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Catlight.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Catlight.app"
+      },
+      "sha256": "823a434d10c2360b82340a44c4a2cb53aa0d8794715acbd6bbce1ca5e088b40e",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "catlight",
+    "url": "https://formulae.brew.sh/api/cask/catlight.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Action center for developers",
+  "homepage": "https://catlight.io/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "phoenix",
+  "name": "Phoenix",
+  "version": "4.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "tar",
+      "url": "https://github.com/kasper/phoenix/releases/download/4.0.1/phoenix-4.0.1.tar.gz",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Phoenix.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Phoenix.app"
+      },
+      "sha256": "7d194ca75f33f6c018fe8fb974e372544a61a058222d62d57e6c929fe91949c3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "phoenix",
+    "url": "https://formulae.brew.sh/api/cask/phoenix.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Window and app manager scriptable with JavaScript",
+  "homepage": "https://github.com/kasper/phoenix/"
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "kstars",
+  "name": "KStars",
+  "version": "3.8.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.indilib.org/jdownloads/kstars/kstars-3.8.5-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "kstars.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "kstars.app"
+      },
+      "sha256": "46494af5b4b41e54d5cb3571682c792cf8a7e6ba73ede084a3a33271b0c5bf72",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kstars",
+    "url": "https://formulae.brew.sh/api/cask/kstars.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Astronomy software",
+  "homepage": "https://kstars.kde.org/",
+  "os": {
+    "min": "13"
+  }
+}

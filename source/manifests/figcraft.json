@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "figcraft",
   "name": "FigCraft",
-  "version": "0.19.0",
+  "version": "0.20.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/storytold/figcraft/releases/download/v0.19.0/figcraft-0.19.0-macos-universal.dmg",
+      "url": "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-macos-universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "FigCraft.app"
       },
-      "sha256": "42310e6653ed43124a167a566e43a0837897579f008276323eda62ab4a51448e"
+      "sha256": "862249c3c6b1a814bd901e6d57275029324b84aa10175e4ed9b040e75d73887e"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "figcraft",
     "url": "https://formulae.brew.sh/api/cask/figcraft.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Interface design and prototyping tool",
   "homepage": "https://getartcraft.com/apps/figcraft"

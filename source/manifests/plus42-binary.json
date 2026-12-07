@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "plus42-binary",
   "name": "Plus42 Binary",
-  "version": "1.5.4",
+  "version": "1.5.5",
   "artifacts": [
     {
       "type": "app",
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "plus42-binary",
     "url": "https://formulae.brew.sh/api/cask/plus42-binary.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -35,7 +35,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "RPN calculator based on HP-42S",
   "homepage": "https://thomasokken.com/plus42/",

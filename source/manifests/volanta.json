@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "volanta",
   "name": "Volanta",
-  "version": "1.19.2",
+  "version": "1.19.3",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://cdn.volanta.app/software/volanta-app/1.19.2-edd889be/volanta-1.19.2.dmg",
+      "url": "https://cdn.volanta.app/software/volanta-app/1.19.3-25f8e5c8/volanta-1.19.3.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Volanta.app"
       },
-      "sha256": "0a8d405c43f7b16ba57a079b54fc905aba2ceac4b02348521fea7a8811dc0cf4"
+      "sha256": "4c814fcafe00392c82c8dc8e9c833d655817b974dbdf80700c223a3eaf7d8cf8"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "volanta",
     "url": "https://formulae.brew.sh/api/cask/volanta.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,12 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Personal flight tracker",
   "homepage": "https://volanta.app/",
   "os": {
     "min": "12"
   },
-  "notes": "build: edd889be"
+  "notes": "build: 25f8e5c8"
 }

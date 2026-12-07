@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "rowel",
   "name": "Rowel",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/fwdai/rowel/releases/download/v1.2.2/Rowel_1.2.2_universal.dmg",
+      "url": "https://github.com/fwdai/rowel/releases/download/v1.2.3/Rowel_1.2.3_universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Rowel.app"
       },
-      "sha256": "e9217db2d3fa086fa6a238c3458ea52cbc5d97234604413f4b56d2bc0fc0b572"
+      "sha256": "73aa7c7d0146d20a67e5f8dee0fb671e491b4bb9bc862424e432fe26efb316ce"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "rowel",
     "url": "https://formulae.brew.sh/api/cask/rowel.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Offline-first password manager",
   "homepage": "https://rowel.app/"

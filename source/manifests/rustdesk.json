@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "rustdesk",
   "name": "RustDesk",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.3/rustdesk-1.5.3-x86_64.dmg",
+      "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "RustDesk.app"
       },
-      "sha256": "74d06e6b2e273a128e8d36313e30d47db2063f453a4235ed4d9e5cdfdf9be538"
+      "sha256": "cfeeefec7576a4a2c2ab1d438edbb83060121c5c35db462de021a938873a0a00"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "rustdesk",
     "url": "https://formulae.brew.sh/api/cask/rustdesk.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Open source virtual/remote desktop application",
   "homepage": "https://rustdesk.com/",

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "greycard",
   "name": "greycard",
-  "version": "0.13.1",
+  "version": "0.14.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/jessolmstead/greycard/releases/download/v0.13.1/greycard-0.13.1-x86_64-macos.dmg",
+      "url": "https://github.com/jessolmstead/greycard/releases/download/v0.14.0/greycard-0.14.0-x86_64-macos.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "greycard.app"
       },
-      "sha256": "6cac6a30c214d1f28852a0b49d5d4c7b878daa49d46734cd6cf6513f90f22395"
+      "sha256": "cb005bd6352636d69e46f8f3c3d4f49c16ed1f21f91c1573e2b8981ab7b8bba1"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "greycard",
     "url": "https://formulae.brew.sh/api/cask/greycard.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Raw photo editor",
   "homepage": "https://greycard.org/",

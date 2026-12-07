@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "foqos",
+  "name": "Foqos",
+  "version": "0.1.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/awaseem/foqos/releases/download/mac-v0.1.7/Foqos-for-Mac-0.1.7.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Foqos for Mac.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Foqos for Mac.app"
+      },
+      "sha256": "d212bdb1be37ec4998149631b8e1951b51a3e61963a0531e8e9f00a91b6fef3d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "foqos",
+    "url": "https://formulae.brew.sh/api/cask/foqos.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Website blocker synced with the Foqos iPhone app",
+  "homepage": "https://www.foqos.app/mac.html",
+  "os": {
+    "min": "14"
+  }
+}

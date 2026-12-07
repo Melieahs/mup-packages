@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "jt-bridge",
+  "name": "JT-Bridge",
+  "version": "3.4.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://jt-bridge.eller.nu/download/JT-Bridge.app-3.4.3.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "JT-Bridge.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "JT-Bridge.app"
+      },
+      "sha256": "bce72da1bd44175b86f5eceec4716e212ad8eacbd2da999198112ab995b8d02f",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jt-bridge",
+    "url": "https://formulae.brew.sh/api/cask/jt-bridge.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Acts as a bridge between WSJT-X and ham radio logging application",
+  "homepage": "https://jt-bridge.eller.nu/"
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "mindroom",
   "name": "MindRoom",
-  "version": "2026.12.40",
+  "version": "2026.12.220",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/mindroom-ai/mindroom/releases/download/v2026.12.40/MindRoom.dmg",
+      "url": "https://github.com/mindroom-ai/mindroom/releases/download/v2026.12.220/MindRoom.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "MindRoom.app"
       },
-      "sha256": "6f40b0478057b91bcfdf5725138a59e81b693205af750f8121cd92a4db2f0faa"
+      "sha256": "03a71362d00051d8d5610b602902e4df8ce6dcaac00973f1c817cf51cd305cc7"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "mindroom",
     "url": "https://formulae.brew.sh/api/cask/mindroom.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Self-hostable AI stack for multi-user, multi-agent workflows on Matrix",
   "homepage": "https://github.com/mindroom-ai/mindroom",

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "airbuddy",
+  "name": "AirBuddy",
+  "version": "3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://su.airbuddy.app/lleMaylxgd/AirBuddy_v3.1-1055.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AirBuddy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AirBuddy.app"
+      },
+      "sha256": "4e12c51b3793310026062a1c1057b85cf9f21a2bf8b5e3e6d6bb7a28fa4c7cec",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "airbuddy",
+    "url": "https://formulae.brew.sh/api/cask/airbuddy.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "AirPods companion app",
+  "homepage": "https://airbuddy.app/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 1055"
+}

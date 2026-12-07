@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "agent-orchestrator",
   "name": "Agent Orchestrator",
-  "version": "0.15.9",
+  "version": "0.15.10",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://github.com/OrchestratorInc/agent-orchestrator/releases/download/v0.15.9/Agent.Orchestrator-darwin-x64-0.15.9.zip",
+      "url": "https://github.com/OrchestratorInc/agent-orchestrator/releases/download/v0.15.10/Agent.Orchestrator-darwin-x64-0.15.10.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Agent Orchestrator.app"
       },
-      "sha256": "0de8e5c7569e81addd1d2391a038f69f11bbd0bdae9323d93262f53ebef53627"
+      "sha256": "1250047f49512ae71af8224f4d7ccd65c2bd2f260f546a1688dec0ee78ddbcda"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "agent-orchestrator",
     "url": "https://formulae.brew.sh/api/cask/agent-orchestrator.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Supervisor for coding agents running in parallel Git worktrees",
   "homepage": "https://orchestrator.inc/",

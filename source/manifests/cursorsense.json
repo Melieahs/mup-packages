@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "cursorsense",
   "name": "CursorSense",
-  "version": "2.5.1",
+  "version": "2.5.2",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://plentycom.jp/ctrl/files_cs/CursorSense2.5.1.dmg",
+      "url": "https://plentycom.jp/ctrl/files_cs/CursorSense2.5.2.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "CursorSense.app"
       },
-      "sha256": "9a62a93ddadfa7331276bad4f261c92d839aa069bedac8f59ad3769b36282d8d"
+      "sha256": "0afa7f2dbc9d2875033834c0878eb63ebc9036201e56499accb0bc700546df40"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "cursorsense",
     "url": "https://formulae.brew.sh/api/cask/cursorsense.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Adjusts cursor acceleration and sensitivity",
   "homepage": "https://plentycom.jp/en/cursorsense/",

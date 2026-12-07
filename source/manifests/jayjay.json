@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "jayjay",
+  "name": "JayJay",
+  "version": "0.3.25",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/hewigovens/jayjay/releases/download/v0.3.25/JayJay-0.3.25.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "JayJay.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "JayJay.app"
+      },
+      "sha256": "ceced715e43bfc9b8031bf7911993f32dcb49f9243ef4ed02226d2b2e837d33d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jayjay",
+    "url": "https://formulae.brew.sh/api/cask/jayjay.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "depends:formula",
+      "reason": "mup 不处理 formula 依赖: jj"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Native GUI for Jujutsu version control",
+  "homepage": "https://jayjay.hewig.dev/",
+  "os": {
+    "min": "26"
+  }
+}

@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "docker-desktop",
     "url": "https://formulae.brew.sh/api/cask/docker-desktop.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -52,7 +52,7 @@
     },
     {
       "feature": "conflicts_with",
-      "reason": "上游声明冲突 cask: rancher"
+      "reason": "declares upstream conflicts: cask: rancher (not enforced by mup)"
     }
   ],
   "provenance": {
@@ -61,7 +61,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "App to build and share containerised applications and microservices",
   "homepage": "https://www.docker.com/products/docker-desktop",

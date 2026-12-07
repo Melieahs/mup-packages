@@ -7,7 +7,7 @@
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://static.ampcode.com/mac/Amp-1.0-1530.dmg",
+      "url": "https://static.ampcode.com/mac/Amp-1.0-1550.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Amp.app"
       },
-      "sha256": "afa5898c23c27c5674cb4a774936eb262e2db3a7779330d799ec5b3ec1ad61d3"
+      "sha256": "72b9184966a5ebf33f46f06e543c0f9dc9a92ca6f6335e4f258a3011e1d80b01"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "amp-app",
     "url": "https://formulae.brew.sh/api/cask/amp-app.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,12 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Coding agent and development environment",
   "homepage": "https://ampcode.com/app",
   "os": {
     "min": "26"
   },
-  "notes": "build: 1530"
+  "notes": "build: 1550"
 }

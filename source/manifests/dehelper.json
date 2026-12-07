@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "dehelper",
+  "name": "Dehelper",
+  "version": "latest",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://static.eudic.net/pkg/dhmac.dmg?version",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Dehelper.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dehelper.app"
+      },
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dehelper",
+    "url": "https://formulae.brew.sh/api/cask/dehelper.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Chinese-German dictionary",
+  "homepage": "https://www.eudic.net/v4/de/app/dehelper",
+  "notes": "aliases: 德语助手; 未校验（上游 no_check）"
+}

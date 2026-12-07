@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "surge",
     "url": "https://formulae.brew.sh/api/cask/surge.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
     },
     {
       "feature": "conflicts_with",
-      "reason": "上游声明冲突 cask: surge@4"
+      "reason": "declares upstream conflicts: cask: surge@4 (not enforced by mup)"
     }
   ],
   "provenance": {
@@ -45,7 +45,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Network toolbox",
   "homepage": "https://nssurge.com/",

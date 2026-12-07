@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "mochi",
   "name": "Mochi",
-  "version": "26.11.6",
+  "version": "26.12.1",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download.mochi.cards/releases/Mochi-26.11.6.dmg",
+      "url": "https://download.mochi.cards/releases/Mochi-26.12.1.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Mochi.app"
       },
-      "sha256": "80d970c91f7e05b6714269a9e423c788598e119c96d32890e10d87ea21ab9c5d"
+      "sha256": "f69921469f85c9cc52fedd886942ed32530489a75ceaf273140434e2f4726197"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "mochi",
     "url": "https://formulae.brew.sh/api/cask/mochi.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Study notes and flashcards using spaced repetition",
   "homepage": "https://mochi.cards/"

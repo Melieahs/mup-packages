@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "tungsten-edge",
   "name": "Tungsten Edge",
-  "version": "0.19.0",
+  "version": "0.19.1",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://tungstenedge.app/download/Tungsten-Edge-0.19.0.zip",
+      "url": "https://tungstenedge.app/download/Tungsten-Edge-0.19.1.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Tungsten Edge.app"
       },
-      "sha256": "cc2a5fe7d02ead9456c38fc0c2343dbc873afe641ae8b528e5b83bfa8ce7e686"
+      "sha256": "59ce40668ed5ce2cd218035308c1acff4637b93dc6fa7ff73822b1e50ffbe0de"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "tungsten-edge",
     "url": "https://formulae.brew.sh/api/cask/tungsten-edge.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Window-oriented taskbar that replaces the Dock",
   "homepage": "https://tungstenedge.app/",

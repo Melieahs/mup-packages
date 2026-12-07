@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "meituxiuxiu",
+  "name": "meituxiuxiu",
+  "version": "2.2.80",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://xiuxiupc-dl.meitudata.com/xiuxiumac_setup.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "美图秀秀.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "美图秀秀.app"
+      },
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "meituxiuxiu",
+    "url": "https://formulae.brew.sh/api/cask/meituxiuxiu.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Photo editing and beautification software",
+  "homepage": "https://pc.meitu.com/",
+  "notes": "aliases: 美图秀秀; 未校验（上游 no_check）"
+}

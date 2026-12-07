@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "wins",
   "name": "Wins",
-  "version": "3.6.1",
+  "version": "4.0",
   "artifacts": [
     {
       "type": "app",
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "wins",
     "url": "https://formulae.brew.sh/api/cask/wins.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -35,12 +35,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Window manager",
   "homepage": "https://wins.cool/",
   "os": {
     "min": "12"
   },
-  "notes": "build: 59; 未校验（上游 no_check）"
+  "notes": "build: 60; 未校验（上游 no_check）"
 }

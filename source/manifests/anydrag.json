@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "anydrag",
   "name": "AnyDrag",
-  "version": "26.11.129",
+  "version": "26.12.130",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/XueshiQiao/AnyDrag/releases/download/v26.11.129/AnyDrag.dmg",
+      "url": "https://github.com/XueshiQiao/AnyDrag/releases/download/v26.12.130/AnyDrag.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "AnyDrag.app"
       },
-      "sha256": "aa5ac0a0c2750ecaf62d64045186e201d0c959904f976418856abe13e4d7c002"
+      "sha256": "f667ad2a078c6439188bc9290752f8af50a2c0208f461644a0aa769202494d25"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "anydrag",
     "url": "https://formulae.brew.sh/api/cask/anydrag.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Move any window by holding a modifier key and dragging anywhere on it",
   "homepage": "https://github.com/XueshiQiao/AnyDrag",

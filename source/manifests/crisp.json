@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "crisp",
     "url": "https://formulae.brew.sh/api/cask/crisp.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Menu bar display manager: DDC brightness, HiDPI, presets, virtual displays",
   "homepage": "https://crispmac.app/",

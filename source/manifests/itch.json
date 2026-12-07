@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "itch",
+  "name": "itch",
+  "version": "26.22.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "tar",
+      "url": "https://github.com/itchio/itch/releases/download/v26.22.0/itch-v26.22.0-darwin-amd64.tar.gz",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "itch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "itch.app"
+      },
+      "sha256": "3a13b128b57a5b52e406b7b1ccf4439703d63b9326fe54bbaf5e60a2ab738c68"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "itch",
+    "url": "https://formulae.brew.sh/api/cask/itch.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Game client for itch.io",
+  "homepage": "https://itch.io/app",
+  "os": {
+    "min": "13"
+  }
+}

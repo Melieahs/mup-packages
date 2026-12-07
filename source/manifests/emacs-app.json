@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "emacs-app",
     "url": "https://formulae.brew.sh/api/cask/emacs-app.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -40,7 +40,7 @@
     },
     {
       "feature": "conflicts_with",
-      "reason": "上游声明冲突 cask: emacs-app@nightly, emacs-app@pretest"
+      "reason": "declares upstream conflicts: cask: emacs-app@nightly, emacs-app@pretest (not enforced by mup)"
     }
   ],
   "provenance": {
@@ -49,7 +49,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "GNU Emacs text editor",
   "homepage": "https://emacsformacosx.com/"

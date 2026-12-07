@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "sessionwatcher",
   "name": "SessionWatcher",
-  "version": "7.5.35",
+  "version": "7.5.36",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://sessionwatcher-updates.vercel.app/downloads/SessionWatcher-7.5.35.dmg",
+      "url": "https://sessionwatcher-updates.vercel.app/downloads/SessionWatcher-7.5.36.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "SessionWatcher.app"
       },
-      "sha256": "2bdc0b1c88a5a9a396738af8a2f1bc64afb6b060bdd595de9e031dd961a1c4c7"
+      "sha256": "a24a5fd9165fa48355db3a9d3c9c7796cfcd317b4cac18df94e99a8c0c0aa049"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "sessionwatcher",
     "url": "https://formulae.brew.sh/api/cask/sessionwatcher.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Menu bar monitor for AI coding assistant usage and limits",
   "homepage": "https://www.sessionwatcher.com/",

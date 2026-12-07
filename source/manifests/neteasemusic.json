@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "neteasemusic",
+  "name": "NetEase cloud music",
+  "version": "3.1.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://d1.music.126.net/dmusic/NeteaseCloudMusic_Music_official_3.1.9.3364.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "NeteaseMusic.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "NeteaseMusic.app"
+      },
+      "sha256": "6e117a5db6957650fff187cd6c8a3970d8784685ee72ec1cb97f957b46d4d5f7",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "neteasemusic",
+    "url": "https://formulae.brew.sh/api/cask/neteasemusic.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Music streaming platform",
+  "homepage": "https://music.163.com/",
+  "notes": "build: 3364; aliases: 网易云音乐"
+}

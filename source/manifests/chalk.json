@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "chalk",
+  "name": "Chalk",
+  "version": "1.7.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://pierre.chachatelier.fr/chalk/downloads/Chalk-1_7_5.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Chalk.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Chalk.app"
+      },
+      "sha256": "8906a8ffe54a3481fda6f73dbd850fbb7453cc6c78c7b396d30f9c44f24a8bec",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "chalk",
+    "url": "https://formulae.brew.sh/api/cask/chalk.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Calculator software",
+  "homepage": "https://www.chachatelier.fr/chalk/"
+}

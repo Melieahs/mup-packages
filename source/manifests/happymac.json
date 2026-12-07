@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "happymac",
     "url": "https://formulae.brew.sh/api/cask/happymac.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -35,7 +35,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Watches, suspends and resumes background processes that slow down your system",
   "homepage": "https://github.com/laffra/happymac",

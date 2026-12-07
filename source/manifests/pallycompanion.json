@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "pallycompanion",
   "name": "Pally Companion",
-  "version": "0.1.70",
+  "version": "0.1.72",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://downloads.pally.com/companion/Pally-0.1.70-370.1.dmg",
+      "url": "https://downloads.pally.com/companion/Pally-0.1.72-374.1.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "PallyCompanion.app"
       },
-      "sha256": "1372b6fac02c113c95304a8f5b0e3d0b0a4ebaa4e43019c21e51fddc57f29638"
+      "sha256": "fe298e1df40553c1abd31f52a628aa3a3f4ff24dd1b7e4a5e75dcbfba068c172"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "pallycompanion",
     "url": "https://formulae.brew.sh/api/cask/pallycompanion.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,12 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "AI personal assistant you text",
   "homepage": "https://pally.com/",
   "os": {
     "min": "13"
   },
-  "notes": "build: 370.1"
+  "notes": "build: 374.1"
 }

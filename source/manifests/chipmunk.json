@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "chipmunk",
+  "name": "Chipmunk Log Analyzer & Viewer",
+  "version": "4.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "tar",
+      "url": "https://github.com/esrlabs/chipmunk/releases/download/4.3.0/chipmunk@4.3.0-darwin-portable.tgz",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "chipmunk.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "chipmunk.app"
+      },
+      "sha256": "8f23bed186bf3e1da20241007374825dbe420cb2891d0d9da08ea267fdec3b16"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "chipmunk",
+    "url": "https://formulae.brew.sh/api/cask/chipmunk.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Log analysis tool",
+  "homepage": "https://github.com/esrlabs/chipmunk/"
+}

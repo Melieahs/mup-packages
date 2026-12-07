@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "teamviewer-quicksupport",
     "url": "https://formulae.brew.sh/api/cask/teamviewer-quicksupport.json",
-    "syncedAt": "2026-12-06T16:34:11.000Z"
+    "syncedAt": "2026-12-07T13:53:46.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -40,7 +40,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-06T16:34:11.000Z"
+    "convertedAt": "2026-12-07T13:53:46.000Z"
   },
   "description": "Remote support for computers and mobile devices",
   "homepage": "https://www.teamviewer.com/",

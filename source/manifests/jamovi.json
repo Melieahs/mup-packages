@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "jamovi",
+  "name": "jamovi",
+  "version": "28.21.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.jamovi.org/downloads/jamovi-28.21.0.0-macos-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "jamovi.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "jamovi.app"
+      },
+      "sha256": "fcc2b9ff2e518e6fd5e57e0dc632adc094dc0f15a8342b35cbc9b42075958f68",
+      "headers": {
+        "referer": "https://www.jamovi.org/download.html"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jamovi",
+    "url": "https://formulae.brew.sh/api/cask/jamovi.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Statistical software",
+  "homepage": "https://www.jamovi.org/",
+  "os": {
+    "min": "12"
+  }
+}

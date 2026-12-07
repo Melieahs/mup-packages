@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "frhelper",
+  "name": "Frhelper",
+  "version": "latest",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://static.eudic.net/pkg/fhmac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Frhelper.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Frhelper.app"
+      },
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "frhelper",
+    "url": "https://formulae.brew.sh/api/cask/frhelper.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "French-Chinese dictionary and learning tool",
+  "homepage": "https://www.eudic.net/v4/fr/app/frhelper",
+  "notes": "aliases: 法语助手; 未校验（上游 no_check）"
+}
