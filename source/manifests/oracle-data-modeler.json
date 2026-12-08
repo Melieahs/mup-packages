@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "oracle-data-modeler",
     "url": "https://formulae.brew.sh/api/cask/oracle-data-modeler.json",
-    "syncedAt": "2026-12-07T13:53:46.000Z"
+    "syncedAt": "2026-12-08T14:24:24.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-07T13:53:46.000Z"
+    "convertedAt": "2026-12-08T14:24:24.000Z"
   },
   "description": "Graphical tool for data modeling tasks",
   "homepage": "https://www.oracle.com/database/sqldeveloper/technologies/sql-data-modeler/",

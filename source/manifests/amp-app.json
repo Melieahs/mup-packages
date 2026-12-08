@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "amp-app",
     "url": "https://formulae.brew.sh/api/cask/amp-app.json",
-    "syncedAt": "2026-12-07T13:53:46.000Z"
+    "syncedAt": "2026-12-08T14:24:24.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-07T13:53:46.000Z"
+    "convertedAt": "2026-12-08T14:24:24.000Z"
   },
   "description": "Coding agent and development environment",
   "homepage": "https://ampcode.com/app",

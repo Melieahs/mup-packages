@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "rsyncui",
   "name": "RsyncUI",
-  "version": "3.5.0",
+  "version": "3.6.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/rsyncOSX/RsyncUI/releases/download/v3.5.0/RsyncUI.3.5.0.dmg",
+      "url": "https://github.com/rsyncOSX/RsyncUI/releases/download/v3.6.0/RsyncUI.3.6.0.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "RsyncUI.app"
       },
-      "sha256": "423c278da39c3e71ac8539f175ee009fd8d10946112b00f78f60e9922b81a846"
+      "sha256": "89feade62f9ce5ec50eba07d081f4c09092b66e07876cb29d6dab3d12da87f00"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "rsyncui",
     "url": "https://formulae.brew.sh/api/cask/rsyncui.json",
-    "syncedAt": "2026-12-07T13:53:46.000Z"
+    "syncedAt": "2026-12-08T14:24:24.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-07T13:53:46.000Z"
+    "convertedAt": "2026-12-08T14:24:24.000Z"
   },
   "description": "GUI for rsync",
   "homepage": "https://github.com/rsyncOSX/RsyncUI",

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "docker-desktop",
   "name": "Docker Desktop",
-  "version": "4.101.0",
+  "version": "4.102.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://desktop.docker.com/mac/main/amd64/247714/Docker.dmg",
+      "url": "https://desktop.docker.com/mac/main/amd64/247973/Docker.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Docker.app"
       },
-      "sha256": "cdb49be4fe1522a079395e77d418d2282176c54fd61348ef274a20c0c3fd9915"
+      "sha256": "8d1ae815ade25846b8d886bd5925b1552543cb74866a54062c29dee0588e8a65"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "docker-desktop",
     "url": "https://formulae.brew.sh/api/cask/docker-desktop.json",
-    "syncedAt": "2026-12-07T13:53:46.000Z"
+    "syncedAt": "2026-12-08T14:24:24.000Z"
   },
   "update": {
     "strategy": "self"
@@ -61,12 +61,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-07T13:53:46.000Z"
+    "convertedAt": "2026-12-08T14:24:24.000Z"
   },
   "description": "App to build and share containerised applications and microservices",
   "homepage": "https://www.docker.com/products/docker-desktop",
   "os": {
     "min": "14"
   },
-  "notes": "build: 247714; aliases: Docker Community Edition, Docker CE"
+  "notes": "build: 247973; aliases: Docker Community Edition, Docker CE"
 }

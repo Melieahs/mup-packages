@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "khua",
+  "name": "Khua Player",
+  "version": "0.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/nake13/khuaplayer/releases/download/v0.9.0/Khua-0.9.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Khua.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Khua.app"
+      },
+      "sha256": "05672c65ffbfc81e24dec3d495bd1e7bcf1fd7c5b8adb68de1a3914c908c5a7d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "khua",
+    "url": "https://formulae.brew.sh/api/cask/khua.json",
+    "syncedAt": "2026-12-08T14:24:24.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-08T14:24:24.000Z"
+  },
+  "description": "Video player",
+  "homepage": "https://khua.app/",
+  "os": {
+    "min": "14"
+  }
+}

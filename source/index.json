@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T13:53:46.000Z",
+  "generatedAt": "2026-12-08T14:24:24.000Z",
   "arch": "x86_64",
   "packages": [
     {
@@ -4587,7 +4587,7 @@
     {
       "id": "codebuddy-cn",
       "name": "CodeBuddy CN",
-      "version": "4.12.4.43368774",
+      "version": "5.0.0.45707234",
       "manifest": "manifests/codebuddy-cn.json",
       "download": {
         "format": "zip"
@@ -5280,7 +5280,7 @@
     {
       "id": "curseforge",
       "name": "CurseForge",
-      "version": "1.328.0-43478",
+      "version": "1.330.0-44587",
       "manifest": "manifests/curseforge.json",
       "download": {
         "format": "zip"
@@ -6099,7 +6099,7 @@
     {
       "id": "discord",
       "name": "Discord",
-      "version": "0.0.425",
+      "version": "0.0.426",
       "manifest": "manifests/discord.json",
       "download": {
         "format": "dmg"
@@ -6306,7 +6306,7 @@
     {
       "id": "docker-desktop",
       "name": "Docker Desktop",
-      "version": "4.101.0",
+      "version": "4.102.0",
       "manifest": "manifests/docker-desktop.json",
       "download": {
         "format": "dmg"
@@ -10840,15 +10840,6 @@
       }
     },
     {
-      "id": "impactor",
-      "name": "Impactor",
-      "version": "2.7.3",
-      "manifest": "manifests/impactor.json",
-      "download": {
-        "format": "dmg"
-      }
-    },
-    {
       "id": "incident-io",
       "name": "incident.io",
       "version": "1.4.19",
@@ -12253,6 +12244,15 @@
       }
     },
     {
+      "id": "khua",
+      "name": "Khua Player",
+      "version": "0.9.0",
+      "manifest": "manifests/khua.json",
+      "download": {
+        "format": "dmg"
+      }
+    },
+    {
       "id": "kid3",
       "name": "Kid3",
       "version": "3.10.2",
@@ -13101,7 +13101,7 @@
     {
       "id": "little-snitch",
       "name": "Little Snitch",
-      "version": "6.5",
+      "version": "7.0",
       "manifest": "manifests/little-snitch.json",
       "download": {
         "format": "dmg"
@@ -14113,6 +14113,15 @@
       "manifest": "manifests/mailsteward.json",
       "download": {
         "format": "zip"
+      }
+    },
+    {
+      "id": "mailx",
+      "name": "MailX",
+      "version": "0.7.1",
+      "manifest": "manifests/mailx.json",
+      "download": {
+        "format": "dmg"
       }
     },
     {
@@ -15560,15 +15569,6 @@
       "name": "Mos",
       "version": "4.4.1",
       "manifest": "manifests/mos.json",
-      "download": {
-        "format": "zip"
-      }
-    },
-    {
-      "id": "motion",
-      "name": "Motion",
-      "version": "0.117.0",
-      "manifest": "manifests/motion.json",
       "download": {
         "format": "zip"
       }
@@ -18150,7 +18150,7 @@
     {
       "id": "pangolin",
       "name": "Pangolin",
-      "version": "0.15.0",
+      "version": "0.16.0",
       "manifest": "manifests/pangolin.json",
       "download": {
         "format": "dmg"
@@ -18179,6 +18179,15 @@
       "name": "pap.er",
       "version": "5.6.5",
       "manifest": "manifests/paper.json",
+      "download": {
+        "format": "dmg"
+      }
+    },
+    {
+      "id": "paperback",
+      "name": "Paperback",
+      "version": "1.1.0",
+      "manifest": "manifests/paperback.json",
       "download": {
         "format": "dmg"
       }
@@ -18645,7 +18654,7 @@
     {
       "id": "photocraft",
       "name": "PhotoCraft",
-      "version": "0.24.2",
+      "version": "0.24.3",
       "manifest": "manifests/photocraft.json",
       "download": {
         "format": "dmg"
@@ -19696,6 +19705,15 @@
       }
     },
     {
+      "id": "programmabletooltip",
+      "name": "Programmable Tooltip",
+      "version": "4.1.0",
+      "manifest": "manifests/programmabletooltip.json",
+      "download": {
+        "format": "dmg"
+      }
+    },
+    {
       "id": "progressive-downloader",
       "name": "Progressive Downloader",
       "version": "10.1",
@@ -20168,6 +20186,15 @@
       "name": "Qoder",
       "version": "0.6.2",
       "manifest": "manifests/qoder.json",
+      "download": {
+        "format": "zip"
+      }
+    },
+    {
+      "id": "qoder-cn",
+      "name": "Qoder CN",
+      "version": "0.6.6",
+      "manifest": "manifests/qoder-cn.json",
       "download": {
         "format": "zip"
       }
@@ -21397,15 +21424,6 @@
       }
     },
     {
-      "id": "rockxy",
-      "name": "Rockxy",
-      "version": "0.42.1",
-      "manifest": "manifests/rockxy.json",
-      "download": {
-        "format": "dmg"
-      }
-    },
-    {
       "id": "roku-remote-tool",
       "name": "Roku Remote Tool",
       "version": "5.1.0",
@@ -21525,7 +21543,7 @@
     {
       "id": "rsyncui",
       "name": "RsyncUI",
-      "version": "3.5.0",
+      "version": "3.6.0",
       "manifest": "manifests/rsyncui.json",
       "download": {
         "format": "dmg"
@@ -23050,15 +23068,6 @@
       "manifest": "manifests/smartsynchronize.json",
       "download": {
         "format": "dmg"
-      }
-    },
-    {
-      "id": "smcfancontrol",
-      "name": "smcFanControl",
-      "version": "2.6",
-      "manifest": "manifests/smcfancontrol.json",
-      "download": {
-        "format": "zip"
       }
     },
     {
@@ -26122,15 +26131,6 @@
       }
     },
     {
-      "id": "tracexy",
-      "name": "Tracexy",
-      "version": "0.10.0",
-      "manifest": "manifests/tracexy.json",
-      "download": {
-        "format": "dmg"
-      }
-    },
-    {
       "id": "tradingview",
       "name": "TradingView Desktop",
       "version": "3.5.1",
@@ -26151,7 +26151,7 @@
     {
       "id": "trae-cn",
       "name": "Trae CN",
-      "version": "2.3.110868",
+      "version": "2.3.113839",
       "manifest": "manifests/trae-cn.json",
       "download": {
         "format": "dmg"
@@ -26727,7 +26727,7 @@
     {
       "id": "uniclipboard",
       "name": "UniClipboard",
-      "version": "1.6.2",
+      "version": "2.3.0",
       "manifest": "manifests/uniclipboard.json",
       "download": {
         "format": "dmg"
@@ -26932,15 +26932,6 @@
       }
     },
     {
-      "id": "uu-booster",
-      "name": "UU Booster",
-      "version": "2.9.3",
-      "manifest": "manifests/uu-booster.json",
-      "download": {
-        "format": "dmg"
-      }
-    },
-    {
       "id": "valkey-admin",
       "name": "Valkey Admin",
       "version": "1.4.0",
@@ -27015,7 +27006,7 @@
     {
       "id": "vectorcraft",
       "name": "VectorCraft",
-      "version": "0.25.2",
+      "version": "0.25.3",
       "manifest": "manifests/vectorcraft.json",
       "download": {
         "format": "dmg"

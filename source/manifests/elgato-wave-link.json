@@ -27,7 +27,7 @@
     "source": "homebrew-cask",
     "ref": "elgato-wave-link",
     "url": "https://formulae.brew.sh/api/cask/elgato-wave-link.json",
-    "syncedAt": "2026-12-07T13:53:46.000Z"
+    "syncedAt": "2026-12-08T14:24:24.000Z"
   },
   "update": {
     "strategy": "self"
@@ -39,7 +39,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-07T13:53:46.000Z"
+    "convertedAt": "2026-12-08T14:24:24.000Z"
   },
   "description": "Software custom-built for content creation",
   "homepage": "https://www.elgato.com/ww/en/s/wave-link-app",

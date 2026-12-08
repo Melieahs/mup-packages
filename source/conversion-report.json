@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-07T13:53:46.000Z",
+  "generatedAt": "2026-12-08T14:24:24.000Z",
   "target": {
     "arch": "x86_64",
     "macos": "26"
   },
   "summary": {
-    "total": 7890,
-    "ok": 3259,
-    "skipped": 4572,
-    "failed": 59
+    "total": 7895,
+    "ok": 3258,
+    "skipped": 4577,
+    "failed": 60
   },
   "packages": [
     {
@@ -6997,7 +6997,7 @@
       "token": "codebuddy-cn",
       "id": "codebuddy-cn",
       "status": "ok",
-      "version": "4.12.4.43368774",
+      "version": "5.0.0.45707234",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -8065,7 +8065,7 @@
       "token": "curseforge",
       "id": "curseforge",
       "status": "ok",
-      "version": "1.328.0-43478",
+      "version": "1.330.0-44587",
       "format": "zip",
       "variant": "base"
     },
@@ -9262,7 +9262,7 @@
       "token": "discord",
       "id": "discord",
       "status": "ok",
-      "version": "0.0.425",
+      "version": "0.0.426",
       "format": "dmg",
       "variant": "base"
     },
@@ -9593,7 +9593,7 @@
       "token": "docker-desktop",
       "id": "docker-desktop",
       "status": "ok",
-      "version": "4.101.0",
+      "version": "4.102.0",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -43355,10 +43355,9 @@
     {
       "token": "impactor",
       "id": "impactor",
-      "status": "ok",
-      "version": "2.7.3",
-      "format": "dmg",
-      "variant": "base"
+      "status": "skipped",
+      "variant": "base",
+      "reason": "deprecated"
     },
     {
       "token": "inav-configurator",
@@ -45358,6 +45357,14 @@
       "variant": "base"
     },
     {
+      "token": "khua",
+      "id": "khua",
+      "status": "ok",
+      "version": "0.9.0",
+      "format": "dmg",
+      "variant": "base"
+    },
+    {
       "token": "kicad",
       "id": "kicad",
       "status": "skipped",
@@ -46693,7 +46700,7 @@
       "token": "little-snitch",
       "id": "little-snitch",
       "status": "ok",
-      "version": "6.5",
+      "version": "7.0",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -46709,6 +46716,13 @@
     },
     {
       "token": "little-snitch@5",
+      "id": "little-snitch",
+      "status": "skipped",
+      "variant": "base",
+      "reason": "duplicate-base-id"
+    },
+    {
+      "token": "little-snitch@6",
       "id": "little-snitch",
       "status": "skipped",
       "variant": "base",
@@ -48129,6 +48143,14 @@
       "status": "skipped",
       "variant": "base",
       "reason": "disabled"
+    },
+    {
+      "token": "mailx",
+      "id": "mailx",
+      "status": "ok",
+      "version": "0.7.1",
+      "format": "dmg",
+      "variant": "tahoe"
     },
     {
       "token": "maintenance",
@@ -50267,10 +50289,9 @@
     {
       "token": "motion",
       "id": "motion",
-      "status": "ok",
-      "version": "0.117.0",
-      "format": "zip",
-      "variant": "tahoe"
+      "status": "skipped",
+      "variant": "tahoe",
+      "reason": "deprecated"
     },
     {
       "token": "motionik",
@@ -54207,7 +54228,7 @@
       "token": "pangolin",
       "id": "pangolin",
       "status": "ok",
-      "version": "0.15.0",
+      "version": "0.16.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -54248,6 +54269,17 @@
       "status": "skipped",
       "variant": "base",
       "reason": "arch-mismatch"
+    },
+    {
+      "token": "paperback",
+      "id": "paperback",
+      "status": "ok",
+      "version": "1.1.0",
+      "format": "dmg",
+      "variant": "base",
+      "unsupported": [
+        "artifact:binary"
+      ]
     },
     {
       "token": "papercut-mobility-print-client",
@@ -54942,7 +54974,7 @@
       "token": "photocraft",
       "id": "photocraft",
       "status": "ok",
-      "version": "0.24.2",
+      "version": "0.24.3",
       "format": "dmg",
       "variant": "base"
     },
@@ -56377,6 +56409,14 @@
       "variant": "tahoe"
     },
     {
+      "token": "programmabletooltip",
+      "id": "programmabletooltip",
+      "status": "ok",
+      "version": "4.1.0",
+      "format": "dmg",
+      "variant": "tahoe"
+    },
+    {
       "token": "programmer-dvorak",
       "id": "programmer-dvorak",
       "status": "skipped",
@@ -57156,6 +57196,14 @@
       "id": "qoder",
       "status": "ok",
       "version": "0.6.2",
+      "format": "zip",
+      "variant": "tahoe"
+    },
+    {
+      "token": "qoder-cn",
+      "id": "qoder-cn",
+      "status": "ok",
+      "version": "0.6.6",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -58929,10 +58977,9 @@
     {
       "token": "rockxy",
       "id": "rockxy",
-      "status": "ok",
-      "version": "0.42.1",
-      "format": "dmg",
-      "variant": "base"
+      "status": "skipped",
+      "variant": "base",
+      "reason": "disabled"
     },
     {
       "token": "rode-central",
@@ -59137,7 +59184,7 @@
       "token": "rsyncui",
       "id": "rsyncui",
       "status": "ok",
-      "version": "3.5.0",
+      "version": "3.6.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -61265,13 +61312,9 @@
     {
       "token": "smcfancontrol",
       "id": "smcfancontrol",
-      "status": "ok",
-      "version": "2.6",
-      "format": "zip",
+      "status": "skipped",
       "variant": "base",
-      "unsupported": [
-        "conflicts_with"
-      ]
+      "reason": "deprecated"
     },
     {
       "token": "smcfancontrol@beta",
@@ -64173,7 +64216,7 @@
       "token": "teamviewer",
       "id": "teamviewer",
       "status": "skipped",
-      "variant": "monterey",
+      "variant": "ventura",
       "unsupported": [
         "artifact:pkg",
         "artifact:postflight_steps",
@@ -65373,13 +65416,6 @@
       "reason": "disabled"
     },
     {
-      "token": "tip",
-      "id": "tip",
-      "status": "skipped",
-      "variant": "base",
-      "reason": "disabled"
-    },
-    {
       "token": "tiptoi-manager",
       "id": "tiptoi-manager",
       "status": "skipped",
@@ -65796,10 +65832,9 @@
     {
       "token": "tracexy",
       "id": "tracexy",
-      "status": "ok",
-      "version": "0.10.0",
-      "format": "dmg",
-      "variant": "base"
+      "status": "skipped",
+      "variant": "base",
+      "reason": "disabled"
     },
     {
       "token": "trackerzapper",
@@ -65839,7 +65874,7 @@
       "token": "trae-cn",
       "id": "trae-cn",
       "status": "ok",
-      "version": "2.3.110868",
+      "version": "2.3.113839",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -66666,7 +66701,7 @@
       "token": "uniclipboard",
       "id": "uniclipboard",
       "status": "ok",
-      "version": "1.6.2",
+      "version": "2.3.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -67038,10 +67073,9 @@
     {
       "token": "uu-booster",
       "id": "uu-booster",
-      "status": "ok",
-      "version": "2.9.3",
-      "format": "dmg",
-      "variant": "base"
+      "status": "failed",
+      "variant": "base",
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "uuremote",
@@ -67257,7 +67291,7 @@
       "token": "vectorcraft",
       "id": "vectorcraft",
       "status": "ok",
-      "version": "0.25.2",
+      "version": "0.25.3",
       "format": "dmg",
       "variant": "base"
     },

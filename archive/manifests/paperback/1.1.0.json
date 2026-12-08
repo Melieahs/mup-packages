@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "paperback",
+  "name": "Paperback",
+  "version": "1.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/trypsynth/paperback/releases/download/1.1.0/paperback.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Paperback.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Paperback.app"
+      },
+      "sha256": "912bd0966b23325762171a6092b15cfb7708d9dccd0a2e3f261e0e2ea794c8b8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "paperback",
+    "url": "https://formulae.brew.sh/api/cask/paperback.json",
+    "syncedAt": "2026-12-08T14:24:24.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-08T14:24:24.000Z"
+  },
+  "description": "Accessible ebook and document reader",
+  "homepage": "https://paperback.dev/",
+  "os": {
+    "min": "15"
+  }
+}

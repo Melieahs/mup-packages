@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mailx",
+  "name": "MailX",
+  "version": "0.7.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/GuqierMcl/MailX/releases/download/v0.7.1/MailX_0.7.1_macos-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "MailX.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MailX.app"
+      },
+      "sha256": "2c10819ab43bd64ee34fd160fe183ab4368c56582a6e944d6e07c4692ee5d565"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mailx",
+    "url": "https://formulae.brew.sh/api/cask/mailx.json",
+    "syncedAt": "2026-12-08T14:24:24.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-08T14:24:24.000Z"
+  },
+  "description": "Email client",
+  "homepage": "https://mailxapp.com/"
+}

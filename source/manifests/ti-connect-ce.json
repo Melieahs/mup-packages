@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "ti-connect-ce",
     "url": "https://formulae.brew.sh/api/cask/ti-connect-ce.json",
-    "syncedAt": "2026-12-07T13:53:46.000Z"
+    "syncedAt": "2026-12-08T14:24:24.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-07T13:53:46.000Z"
+    "convertedAt": "2026-12-08T14:24:24.000Z"
   },
   "description": "Connectivity software for the TI-84 Plus family of graphing calculators",
   "homepage": "https://education.ti.com/en/products/computer-software/ti-connect-ce-sw",

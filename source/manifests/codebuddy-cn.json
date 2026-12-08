@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "codebuddy-cn",
   "name": "CodeBuddy CN",
-  "version": "4.12.4.43368774",
+  "version": "5.0.0.45707234",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://acc-1258344699.cos.accelerate.myqcloud.com/aiide/darwin-x64/CodeBuddy-darwin-x64-4.12.4.43368774-62ef1801-cn.zip",
+      "url": "https://acc-1258344699.cos.accelerate.myqcloud.com/aiide/darwin-x64/CodeBuddy-darwin-x64-5.0.0.45707234-80058dbc-cn.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "CodeBuddy CN.app"
       },
-      "sha256": "c75f18f5589a0df067e7e4986752fb9f328d6fba655e7dcfb2ca9b5ef8e4c6bd"
+      "sha256": "02ab6a135ccd9c8db165503acc6492fd3f0689241b05205b170712682c7ee468"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "codebuddy-cn",
     "url": "https://formulae.brew.sh/api/cask/codebuddy-cn.json",
-    "syncedAt": "2026-12-07T13:53:46.000Z"
+    "syncedAt": "2026-12-08T14:24:24.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,9 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-07T13:53:46.000Z"
+    "convertedAt": "2026-12-08T14:24:24.000Z"
   },
   "description": "AI-powered adaptive IDE (Chinese version)",
   "homepage": "https://copilot.tencent.com/ide/",
-  "notes": "build: 62ef1801"
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 80058dbc"
 }

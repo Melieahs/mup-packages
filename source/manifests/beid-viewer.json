@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "beid-viewer",
     "url": "https://formulae.brew.sh/api/cask/beid-viewer.json",
-    "syncedAt": "2026-12-07T13:53:46.000Z"
+    "syncedAt": "2026-12-08T14:24:24.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-07T13:53:46.000Z"
+    "convertedAt": "2026-12-08T14:24:24.000Z"
   },
   "description": "Belgian ID card reader",
   "homepage": "https://eid.belgium.be/",

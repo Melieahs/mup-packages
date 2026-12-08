@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "neo4j-desktop",
     "url": "https://formulae.brew.sh/api/cask/neo4j-desktop.json",
-    "syncedAt": "2026-12-07T13:53:46.000Z"
+    "syncedAt": "2026-12-08T14:24:24.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-07T13:53:46.000Z"
+    "convertedAt": "2026-12-08T14:24:24.000Z"
   },
   "description": "Developer IDE or Management Environment for Neo4j instances",
   "homepage": "https://neo4j.com/download/",

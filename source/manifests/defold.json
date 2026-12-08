@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "defold",
     "url": "https://formulae.brew.sh/api/cask/defold.json",
-    "syncedAt": "2026-12-07T13:53:46.000Z"
+    "syncedAt": "2026-12-08T14:24:24.000Z"
   },
   "update": {
     "strategy": "self"
@@ -40,7 +40,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-07T13:53:46.000Z"
+    "convertedAt": "2026-12-08T14:24:24.000Z"
   },
   "description": "Game engine for development of desktop, mobile and web games",
   "homepage": "https://defold.com/",

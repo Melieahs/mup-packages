@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "discord",
+  "name": "Discord",
+  "version": "0.0.426",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.426/Discord.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Discord.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Discord.app"
+      },
+      "sha256": "0a35144e88882bf11af124679beb7a681d8b7b161880dad9613728e13509853f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "discord",
+    "url": "https://formulae.brew.sh/api/cask/discord.json",
+    "syncedAt": "2026-12-08T14:24:24.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-08T14:24:24.000Z"
+  },
+  "description": "Voice and text chat software",
+  "homepage": "https://discord.com/",
+  "os": {
+    "min": "13"
+  }
+}

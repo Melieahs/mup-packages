@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "adobe-creative-cloud-cleaner-tool",
     "url": "https://formulae.brew.sh/api/cask/adobe-creative-cloud-cleaner-tool.json",
-    "syncedAt": "2026-12-07T13:53:46.000Z"
+    "syncedAt": "2026-12-08T14:24:24.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -35,7 +35,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-07T13:53:46.000Z"
+    "convertedAt": "2026-12-08T14:24:24.000Z"
   },
   "description": "Utility to clean up corrupted installations of Adobe software",
   "homepage": "https://helpx.adobe.com/creative-cloud/kb/cc-cleaner-tool-installation-problems.html",

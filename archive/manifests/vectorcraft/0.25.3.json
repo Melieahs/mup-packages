@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "vectorcraft",
+  "name": "VectorCraft",
+  "version": "0.25.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VectorCraft.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VectorCraft.app"
+      },
+      "sha256": "140024ce2f21ad467207f4d87aa7e815024cfc1e49c3e4ab26d19a942135c6f1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vectorcraft",
+    "url": "https://formulae.brew.sh/api/cask/vectorcraft.json",
+    "syncedAt": "2026-12-08T14:24:24.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-08T14:24:24.000Z"
+  },
+  "description": "Vector editor",
+  "homepage": "https://getartcraft.com/apps/vectorcraft"
+}

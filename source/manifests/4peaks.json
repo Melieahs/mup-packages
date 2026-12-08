@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "4peaks",
     "url": "https://formulae.brew.sh/api/cask/4peaks.json",
-    "syncedAt": "2026-12-07T13:53:46.000Z"
+    "syncedAt": "2026-12-08T14:24:24.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -35,7 +35,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-07T13:53:46.000Z"
+    "convertedAt": "2026-12-08T14:24:24.000Z"
   },
   "description": "Visualise and edit DNA sequence trace files",
   "homepage": "https://nucleobytes.com/4peaks/index.html",

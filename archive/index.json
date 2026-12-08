@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T04:23:19.068Z",
+  "generatedAt": "2026-12-08T14:47:45.505Z",
   "packages": [
     {
       "id": "0-ad",
@@ -3059,6 +3059,7 @@
     {
       "id": "codebuddy-cn",
       "versions": [
+        "5.0.0.45707234",
         "4.12.4.43368774"
       ]
     },
@@ -3521,6 +3522,7 @@
     {
       "id": "curseforge",
       "versions": [
+        "1.330.0-44587",
         "1.328.0-43478"
       ]
     },
@@ -4067,6 +4069,7 @@
     {
       "id": "discord",
       "versions": [
+        "0.0.426",
         "0.0.425"
       ]
     },
@@ -4205,6 +4208,7 @@
     {
       "id": "docker-desktop",
       "versions": [
+        "4.102.0",
         "4.101.0"
       ]
     },
@@ -8169,6 +8173,12 @@
       ]
     },
     {
+      "id": "khua",
+      "versions": [
+        "0.9.0"
+      ]
+    },
+    {
       "id": "kid3",
       "versions": [
         "3.10.2"
@@ -8735,6 +8745,7 @@
     {
       "id": "little-snitch",
       "versions": [
+        "7.0",
         "6.5"
       ]
     },
@@ -9408,6 +9419,12 @@
       "id": "mailsteward",
       "versions": [
         "18.2.2"
+      ]
+    },
+    {
+      "id": "mailx",
+      "versions": [
+        "0.7.1"
       ]
     },
     {
@@ -12101,6 +12118,7 @@
     {
       "id": "pangolin",
       "versions": [
+        "0.16.0",
         "0.15.0"
       ]
     },
@@ -12120,6 +12138,12 @@
       "id": "paper",
       "versions": [
         "5.6.5"
+      ]
+    },
+    {
+      "id": "paperback",
+      "versions": [
+        "1.1.0"
       ]
     },
     {
@@ -12431,6 +12455,7 @@
     {
       "id": "photocraft",
       "versions": [
+        "0.24.3",
         "0.24.2"
       ]
     },
@@ -13131,6 +13156,12 @@
       ]
     },
     {
+      "id": "programmabletooltip",
+      "versions": [
+        "4.1.0"
+      ]
+    },
+    {
       "id": "progressive-downloader",
       "versions": [
         "10.1"
@@ -13446,6 +13477,12 @@
       "id": "qoder",
       "versions": [
         "0.6.2"
+      ]
+    },
+    {
+      "id": "qoder-cn",
+      "versions": [
+        "0.6.6"
       ]
     },
     {
@@ -14351,6 +14388,7 @@
     {
       "id": "rsyncui",
       "versions": [
+        "3.6.0",
         "3.5.0"
       ]
     },
@@ -17435,6 +17473,7 @@
     {
       "id": "trae-cn",
       "versions": [
+        "2.3.113839",
         "2.3.110868"
       ]
     },
@@ -17819,6 +17858,7 @@
     {
       "id": "uniclipboard",
       "versions": [
+        "2.3.0",
         "1.6.2"
       ]
     },
@@ -18011,6 +18051,7 @@
     {
       "id": "vectorcraft",
       "versions": [
+        "0.25.3",
         "0.25.2"
       ]
     },
