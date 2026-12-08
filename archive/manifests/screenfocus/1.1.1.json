@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "screenfocus",
+  "name": "ScreenFocus",
+  "version": "1.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.apptorium.com/public/products/screenfocus/releases/ScreenFocus-1.1.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ScreenFocus.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ScreenFocus.app"
+      },
+      "sha256": "4b4bafc62e0f17896c11b3683cff2dbc7f4dc68f0d46a32c817bf9a6eb254959"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "screenfocus",
+    "url": "https://formulae.brew.sh/api/cask/screenfocus.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to manage multiple screens",
+  "homepage": "https://www.apptorium.com/screenfocus"
+}

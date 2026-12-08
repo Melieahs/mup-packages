@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "graphicconverter",
+  "name": "GraphicConverter",
+  "version": "12.5.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.lemkesoft.info/files/graphicconverter/gc12_build7351.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "GraphicConverter 12.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GraphicConverter 12.app"
+      },
+      "sha256": "594ae6c5ea30b425796991f91e09b38183c7b6dcbf5ece97168dfe70df1dd2d1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "graphicconverter",
+    "url": "https://formulae.brew.sh/api/cask/graphicconverter.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "For browsing, enhancing and converting images",
+  "homepage": "https://www.lemkesoft.de/en/products/graphicconverter/",
+  "notes": "build: 7351"
+}

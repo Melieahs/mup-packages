@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mail-assistant",
+  "name": "Mail Assistant",
+  "version": "0.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://s3-us-west-2.amazonaws.com/downloads.agiletortoise.com/Mail+Assistant.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mail Assistant.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mail Assistant.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mail-assistant",
+    "url": "https://formulae.brew.sh/api/cask/mail-assistant.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Companion tool for Drafts to allow sending HTML formatted email",
+  "homepage": "https://docs.getdrafts.com/misc/mail-assistant",
+  "notes": "未校验（上游 no_check）"
+}

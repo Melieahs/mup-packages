@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "notesnook",
+  "name": "Notesnook",
+  "version": "3.4.14",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/streetwriters/notesnook/releases/download/v3.4.14/notesnook_mac_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Notesnook.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Notesnook.app"
+      },
+      "sha256": "173abfc8098bb84f8b9d4a8ced2a6246d674ceae9f263efa4272244179059822"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "notesnook",
+    "url": "https://formulae.brew.sh/api/cask/notesnook.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Privacy-focused note taking app",
+  "homepage": "https://notesnook.com/"
+}

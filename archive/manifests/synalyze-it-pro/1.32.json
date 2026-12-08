@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "synalyze-it-pro",
+  "name": "Synalyze It! Pro",
+  "version": "1.32",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.synalyze-it.com/Downloads/SynalyzeItProTA_1.32.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Synalyze It! Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Synalyze It! Pro.app"
+      },
+      "sha256": "cdf639e201a7e859050f61d0b31a598e71f1df9795613bed351e619596f31fc9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "synalyze-it-pro",
+    "url": "https://formulae.brew.sh/api/cask/synalyze-it-pro.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Hex editing and binary file analysis app",
+  "homepage": "https://www.synalysis.net/"
+}

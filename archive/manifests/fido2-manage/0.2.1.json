@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "fido2-manage",
+  "name": "FIDO2.1 Security Key Management Tool",
+  "version": "0.2.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.token2.swiss/soft/fido2-manage.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "fido2-manage.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "fido2-manage.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fido2-manage",
+    "url": "https://formulae.brew.sh/api/cask/fido2-manage.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Manage FIDO2.1 security keys",
+  "homepage": "https://www.token2.swiss/site/page/fido2-1-security-key-management-tool-for-macos-user-guide",
+  "notes": "未校验（上游 no_check）"
+}

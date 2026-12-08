@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "dosbox-staging-app",
+  "name": "DOSBox Staging",
+  "version": "0.83.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/dosbox-staging/dosbox-staging/releases/download/v0.83.1/dosbox-staging-macOS-v0.83.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DOSBox Staging.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DOSBox Staging.app"
+      },
+      "sha256": "a016f04c25b0c27cc3dfa4165cd7242feb36d647fc9b3e4990ca83257d1012ad"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dosbox-staging-app",
+    "url": "https://formulae.brew.sh/api/cask/dosbox-staging-app.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "DOS game emulator",
+  "homepage": "https://github.com/dosbox-staging/dosbox-staging/",
+  "os": {
+    "min": "12"
+  }
+}

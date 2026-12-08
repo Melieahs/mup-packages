@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "t3-code",
+  "name": "T3 Code",
+  "version": "0.1.14",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.14/T3-Code-0.1.14-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "T3 Code (Beta).app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "T3 Code (Beta).app"
+      },
+      "sha256": "91e50dfba9f57461e3fc8f934e1565c4cbc91a0ecd0f75c1b4bac824ee0346ce"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "t3-code",
+    "url": "https://formulae.brew.sh/api/cask/t3-code.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Minimal GUI for AI code agents",
+  "homepage": "https://t3.codes/",
+  "os": {
+    "min": "13"
+  }
+}

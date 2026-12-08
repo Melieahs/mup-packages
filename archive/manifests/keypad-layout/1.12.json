@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "keypad-layout",
+  "name": "Keypad Layout",
+  "version": "1.12",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/janten/keypad-layout/releases/download/1.12/Keypad-Layout.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Keypad Layout.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Keypad Layout.app"
+      },
+      "sha256": "3c4ec7dbe0d50918b4bfb126347d33e29bd7af0a5ae31aa48d68eb91c03e4ad0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "keypad-layout",
+    "url": "https://formulae.brew.sh/api/cask/keypad-layout.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Utility to control window layout using the Ctrl key and the numeric keypad",
+  "homepage": "https://github.com/janten/keypad-layout"
+}

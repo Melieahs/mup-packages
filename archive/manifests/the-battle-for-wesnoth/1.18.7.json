@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "the-battle-for-wesnoth",
+  "name": "The Battle for Wesnoth",
+  "version": "1.18.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.sourceforge.net/wesnoth/Wesnoth_1.18.7.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "The Battle for Wesnoth.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "The Battle for Wesnoth.app"
+      },
+      "sha256": "258f797ad4ae1f82b4479706875a372857c17130e221689c56647234513eca5f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "the-battle-for-wesnoth",
+    "url": "https://formulae.brew.sh/api/cask/the-battle-for-wesnoth.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Fantasy-themed turn-based strategy game",
+  "homepage": "https://www.wesnoth.org/"
+}

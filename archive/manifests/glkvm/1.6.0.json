@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "glkvm",
+  "name": "GLKVM",
+  "version": "1.6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://static.gl-inet.com/edge-app-staging/kvm-mac/1.6.0-release/1789007253290/gl-kvm-1.6.0-release1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "GLKVM.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GLKVM.app"
+      },
+      "sha256": "9d62edd809623caf2382f6d9f10f53610a05fcd143c1b1539115562fcf414288"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "glkvm",
+    "url": "https://formulae.brew.sh/api/cask/glkvm.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "App for controlling GL.iNet KVM devices",
+  "homepage": "https://www.gl-inet.com/app-rm/",
+  "notes": "build: 1789007253290,release,release1"
+}

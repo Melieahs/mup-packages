@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "bonjeff",
+  "name": "Bonjeff",
+  "version": "2.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/lapcat/Bonjeff/releases/download/v2.0.1/Bonjeff2.0.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Bonjeff.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Bonjeff.app"
+      },
+      "sha256": "def276e47c60d8ffa7922356c6b6c7a90671590d283b48fb46d78a15dbd43772"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bonjeff",
+    "url": "https://formulae.brew.sh/api/cask/bonjeff.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Shows a live display of the Bonjour services published on your network",
+  "homepage": "https://github.com/lapcat/Bonjeff"
+}

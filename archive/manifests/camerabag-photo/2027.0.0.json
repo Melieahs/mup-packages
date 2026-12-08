@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "camerabag-photo",
+  "name": "CameraBag",
+  "version": "2027.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://nevercenter.com/camerabag/download/filearchive/Install_CameraBag_Photo_2027_0_0_mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CameraBag Photo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CameraBag Photo.app"
+      },
+      "sha256": "89fe1bf44d9ae56e45e57d6eb3208feca7bf5ebff6adf2a54e4b683a3e2717d1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "camerabag-photo",
+    "url": "https://formulae.brew.sh/api/cask/camerabag-photo.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Filter and edit photos",
+  "homepage": "https://nevercenter.com/camerabag/photo/"
+}

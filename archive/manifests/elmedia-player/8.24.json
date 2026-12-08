@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "elmedia-player",
+  "name": "Elmedia Player",
+  "version": "8.24",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.electronic.us/products/elmedia/mac/download/elmediaplayer.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Elmedia Player.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Elmedia Player.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "elmedia-player",
+    "url": "https://formulae.brew.sh/api/cask/elmedia-player.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Video and audio player",
+  "homepage": "https://www.electronic.us/products/elmedia/",
+  "notes": "未校验（上游 no_check）"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "bartender",
+  "name": "Bartender",
+  "version": "7.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://downloads.macbartender.com/Bartender7/updates/7-3-0/Bartender%207.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Bartender 7.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Bartender 7.app"
+      },
+      "sha256": "e71e44ddc419a442096fa4206bef70cd91069c19ccd98f89ed81eb45d7ea15e7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bartender",
+    "url": "https://formulae.brew.sh/api/cask/bartender.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Menu bar icon organiser",
+  "homepage": "https://www.macbartender.com/",
+  "os": {
+    "min": "14"
+  }
+}

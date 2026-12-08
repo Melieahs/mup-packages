@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "jlcone",
+  "name": "JLCONE",
+  "version": "1.0.74",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://rs.jlcone.com/static/APP/app_version/jlcone-1.0.74-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "JLCONE.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "JLCONE.app"
+      },
+      "sha256": "a957e37789d9a704153250cb79cca43bea796a822478312b2198208e7596855f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jlcone",
+    "url": "https://formulae.brew.sh/api/cask/jlcone.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Desktop client for JLCPCB quoting, ordering and order tracking",
+  "homepage": "https://jlcone.com/download"
+}

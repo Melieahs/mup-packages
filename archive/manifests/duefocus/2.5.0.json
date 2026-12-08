@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "duefocus",
+  "name": "DueFocus",
+  "version": "2.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://web.duefocus.com/distribution/darwin/v3/DueFocus-2.5.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DueFocus.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DueFocus.app"
+      },
+      "sha256": "28c9029ee71701ecc1daa8d6ed070f33232d3a5c0c9cf878d916dbec63a8dc7a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "duefocus",
+    "url": "https://formulae.brew.sh/api/cask/duefocus.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Time tracking and productivity software",
+  "homepage": "https://duefocus.com/"
+}

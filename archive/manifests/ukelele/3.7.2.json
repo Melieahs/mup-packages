@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ukelele",
+  "name": "Ukelele",
+  "version": "3.7.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://software.sil.org/downloads/r/ukelele/Ukelele_3.7.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Ukelele.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ukelele.app"
+      },
+      "sha256": "aa8d869ba6af498bd8e4f10181d1f81c6218e5fe3d054ff74e785b4465e898f4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ukelele",
+    "url": "https://formulae.brew.sh/api/cask/ukelele.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Unicode keyboard layout editor",
+  "homepage": "https://software.sil.org/ukelele/",
+  "os": {
+    "min": "12"
+  }
+}

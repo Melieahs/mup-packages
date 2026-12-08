@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "upscayl",
+  "name": "Upscayl",
+  "version": "2.15.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/upscayl/upscayl/releases/download/v2.15.0/upscayl-2.15.0-mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Upscayl.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Upscayl.app"
+      },
+      "sha256": "0e53c9ee8c1800cb3e2ce0f574e4e1a35a51945e19ff2b93f33928bbd7fd4c5a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "upscayl",
+    "url": "https://formulae.brew.sh/api/cask/upscayl.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "AI image upscaler",
+  "homepage": "https://upscayl.org/",
+  "os": {
+    "min": "12"
+  }
+}

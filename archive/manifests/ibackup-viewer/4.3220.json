@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ibackup-viewer",
+  "name": "iBackup Viewer",
+  "version": "4.3220",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.imactools.com/download/iBackupViewer.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "iBackup Viewer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "iBackup Viewer.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ibackup-viewer",
+    "url": "https://formulae.brew.sh/api/cask/ibackup-viewer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Extract Data from iPhone Backups",
+  "homepage": "https://www.imactools.com/iphonebackupviewer/",
+  "notes": "未校验（上游 no_check）"
+}

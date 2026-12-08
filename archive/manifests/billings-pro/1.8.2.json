@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "billings-pro",
+  "name": "Billings Pro",
+  "version": "1.8.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.marketcircle.com/appcasts/releases/billingspro-releases-1.8.2.b39121.2026-10-27-1410.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Billings Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Billings Pro.app"
+      },
+      "sha256": "c64a651a7e487f1f98c23b96e64731a24928c10dfc336f4729ac356e98316ecf"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "billings-pro",
+    "url": "https://formulae.brew.sh/api/cask/billings-pro.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Invoices, estimates, quotes and time-tracking",
+  "homepage": "https://www.marketcircle.com/billingspro/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 39121,2026-10-27-1410"
+}

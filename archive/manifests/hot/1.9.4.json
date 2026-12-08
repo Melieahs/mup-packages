@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "hot",
+  "name": "Hot",
+  "version": "1.9.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/macmade/Hot/releases/download/1.9.4/Hot.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Hot.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Hot.app"
+      },
+      "sha256": "e4f6ccf7606673ee611870bfb1d4cc8be86a508058db8f9bb5cf41e997ed61ca"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hot",
+    "url": "https://formulae.brew.sh/api/cask/hot.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Menu bar application that displays the CPU speed limit due to thermal issues",
+  "homepage": "https://github.com/macmade/Hot"
+}

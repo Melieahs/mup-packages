@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "gitify",
+  "name": "Gitify",
+  "version": "8.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/gitify-app/gitify/releases/download/v8.3.0/Gitify-8.3.0-universal-mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Gitify.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Gitify.app"
+      },
+      "sha256": "e6d6dd6cdbf09050a414e108658b067cdf42dfacaad774d9625599fb03e8aead"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gitify",
+    "url": "https://formulae.brew.sh/api/cask/gitify.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Git notifications on your menu bar",
+  "homepage": "https://github.com/gitify-app/gitify",
+  "os": {
+    "min": "13"
+  }
+}

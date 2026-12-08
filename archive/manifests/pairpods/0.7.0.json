@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "pairpods",
+  "name": "PairPods",
+  "version": "0.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/wozniakpawel/PairPods/releases/download/v0.7.0/PairPods-0.7.0.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PairPods.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PairPods.app"
+      },
+      "sha256": "08c900877a33c2f3c54398001e129933a98d3e931d102929a97efc6c995bc1b0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pairpods",
+    "url": "https://formulae.brew.sh/api/cask/pairpods.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Share audio between two Bluetooth devices",
+  "homepage": "https://pairpods.app/",
+  "os": {
+    "min": "13"
+  }
+}

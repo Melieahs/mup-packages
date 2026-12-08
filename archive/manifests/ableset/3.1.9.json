@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ableset",
+  "name": "AbleSet",
+  "version": "3.1.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://s3.amazonaws.com/download.ableset.app/mac/AbleSet-3.1.9.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "AbleSet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AbleSet.app"
+      },
+      "sha256": "27a0cc8d003f8a77dbaa21c2d510b348f2fc7197aa8235239442f049373398eb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ableset",
+    "url": "https://formulae.brew.sh/api/cask/ableset.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Ableton setlist manager",
+  "homepage": "https://ableset.app/",
+  "os": {
+    "min": "12"
+  }
+}

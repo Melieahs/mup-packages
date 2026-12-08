@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tunarr",
+  "name": "tunarr",
+  "version": "2026.11.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/chrisbenincasa/tunarr/releases/download/v2026.11.3/Tunarr-v2026.11.3-macos-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Tunarr.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tunarr.app"
+      },
+      "sha256": "89a525948a4bdd640af77e26e75df629e70d44f857ebb99ffdcefff120936285"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tunarr",
+    "url": "https://formulae.brew.sh/api/cask/tunarr.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Create your own live TV channels from media on Plex, Jellyfin, Emby",
+  "homepage": "https://tunarr.com/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "timecamp",
+  "name": "TimeCamp",
+  "version": "1.8.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://timecamp.s3.amazonaws.com/downloadsoft/1.8.4.0/TimeCampSetup_macOS.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TimeCamp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TimeCamp.app"
+      },
+      "sha256": "93005f0778689dcd5a40e8c6b928177037fbcfa811d7aaa30bf2a91827f8ec52"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "timecamp",
+    "url": "https://formulae.brew.sh/api/cask/timecamp.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Client application for TimeCamp software - track time and change tasks",
+  "homepage": "https://www.timecamp.com/"
+}

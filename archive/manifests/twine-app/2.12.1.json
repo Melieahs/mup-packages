@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "twine-app",
+  "name": "Twine",
+  "version": "2.12.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/klembot/twinejs/releases/download/2.12.1/Twine-2.12.1-macOS.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Twine.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Twine.app"
+      },
+      "sha256": "33de0146b3ac39db8746ed3bd670ff57ae47c75518d151f4276c08370a1edaab"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "twine-app",
+    "url": "https://formulae.brew.sh/api/cask/twine-app.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool for telling interactive, nonlinear stories",
+  "homepage": "https://twinery.org/",
+  "os": {
+    "min": "12"
+  }
+}

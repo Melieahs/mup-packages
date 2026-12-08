@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "spires",
+  "name": "spires",
+  "version": "2.0.12",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://member.ipmu.jp/yuji.tachikawa/spires/zips/spires_2.0.12.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "spires.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "spires.app"
+      },
+      "sha256": "21e1ce6de6605ad0b0ee6ec85e801fcd876428bfa10681baa4ccb138d0bd1d24"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "spires",
+    "url": "https://formulae.brew.sh/api/cask/spires.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Frontend for inspire-hep and arxiv",
+  "homepage": "https://member.ipmu.jp/yuji.tachikawa/spires/"
+}

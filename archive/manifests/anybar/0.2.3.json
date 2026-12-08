@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "anybar",
+  "name": "AnyBar",
+  "version": "0.2.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/tonsky/AnyBar/releases/download/0.2.3/AnyBar-0.2.3.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AnyBar.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AnyBar.app"
+      },
+      "sha256": "c87dbc6aff5411676a471e84905d69c671b62b93b1210bd95c9d776d087de95c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "anybar",
+    "url": "https://formulae.brew.sh/api/cask/anybar.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Menu bar status indicator",
+  "homepage": "https://github.com/tonsky/AnyBar"
+}

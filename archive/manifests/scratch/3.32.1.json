@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "scratch",
+  "name": "Scratch",
+  "version": "3.32.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.scratch.mit.edu/desktop/Scratch%203.32.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Scratch 3.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Scratch 3.app"
+      },
+      "sha256": "a0184df50e26ba3fbffd665b972108dfa3f0d7ce07b3fa7096a7c6749af3ff29"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "scratch",
+    "url": "https://formulae.brew.sh/api/cask/scratch.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Programmes interactive stories, games, and animations",
+  "homepage": "https://scratch.mit.edu/download",
+  "os": {
+    "min": "12"
+  }
+}

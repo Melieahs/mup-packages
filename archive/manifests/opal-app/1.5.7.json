@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "opal-app",
+  "name": "Opal",
+  "version": "1.5.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.opal.so/mac/Opal%201.5.7.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Opal.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Opal.app"
+      },
+      "sha256": "2b506a6a8305672128fe778bc18e9c58fa2dbc4dc3cf4631e29f5a19f8925eb9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "opal-app",
+    "url": "https://formulae.brew.sh/api/cask/opal-app.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Screen time app",
+  "homepage": "https://www.opal.so/",
+  "os": {
+    "min": "13"
+  }
+}

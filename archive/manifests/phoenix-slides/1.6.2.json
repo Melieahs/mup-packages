@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "phoenix-slides",
+  "name": "Phoenix Slides",
+  "version": "1.6.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/gobbledegook/creevey/releases/download/v1.6.2/phoenix-slides-162.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Phoenix Slides.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Phoenix Slides.app"
+      },
+      "sha256": "0abfb07aca4dbfce3c35dc4263d0ad52c803ced67f90449bdc0bd07a65334298"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "phoenix-slides",
+    "url": "https://formulae.brew.sh/api/cask/phoenix-slides.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Full-screen slideshow program",
+  "homepage": "https://blyt.net/phxslides/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sqlpro-for-mssql",
+  "name": "SQLPro for MSSQL",
+  "version": "2026.337",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://d3fwkemdw8spx3.cloudfront.net/mssql/SQLProMSSQL.2026.337.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SQLPro for MSSQL.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SQLPro for MSSQL.app"
+      },
+      "sha256": "9bdbb393df79f398358804e85d34c7b22f30ab53391d18e7361c4dbae197fffd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sqlpro-for-mssql",
+    "url": "https://formulae.brew.sh/api/cask/sqlpro-for-mssql.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Microsoft SQL Server database client",
+  "homepage": "https://www.macsqlclient.com/",
+  "os": {
+    "min": "14"
+  }
+}

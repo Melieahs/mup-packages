@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "bitmuse",
+  "name": "BitMuse",
+  "version": "1.6.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updates.bitmuse.app/BitMuse-1.6.9.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "BitMuse.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BitMuse.app"
+      },
+      "sha256": "4f7538aae3f1c05cf6f517b60db00db0af0626dce0da25de23a7d0d255a769df"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bitmuse",
+    "url": "https://formulae.brew.sh/api/cask/bitmuse.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Bit-perfect music player for local hi-res libraries",
+  "homepage": "https://bitmuse.app/",
+  "os": {
+    "min": "15"
+  }
+}

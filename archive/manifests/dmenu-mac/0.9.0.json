@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "dmenu-mac",
+  "name": "dmenu-mac",
+  "version": "0.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/oNaiPs/dmenu-mac/releases/download/0.9.0/dmenu-mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "dmenu-mac.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "dmenu-mac.app"
+      },
+      "sha256": "5dea2941858de1ee7f37d45e86ae4ed2a0bb017a526126fa12a69e8f925d8547"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dmenu-mac",
+    "url": "https://formulae.brew.sh/api/cask/dmenu-mac.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Keyboard-only application launcher",
+  "homepage": "https://github.com/oNaiPs/dmenu-mac",
+  "os": {
+    "min": "13"
+  }
+}

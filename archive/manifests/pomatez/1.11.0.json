@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "pomatez",
+  "name": "Pomatez",
+  "version": "1.11.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/zidoro/pomatez/releases/download/v1.11.0/Pomatez-v1.11.0-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Pomatez.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pomatez.app"
+      },
+      "sha256": "22eb0ac33b60d098e8c8b8ed846f3c0f9a1bb5aefdc3c69a3efb264c44ef4a90"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pomatez",
+    "url": "https://formulae.brew.sh/api/cask/pomatez.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Pomodoro timer",
+  "homepage": "https://zidoro.github.io/pomatez"
+}

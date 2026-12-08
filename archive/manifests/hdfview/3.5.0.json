@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "hdfview",
+  "name": "HDFView",
+  "version": "3.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "tar",
+      "url": "https://github.com/HDFGroup/hdfview/releases/download/v3.5.0/HDFView-3.5.0App-Darwin-x86_64.tar.gz",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "HDFView.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "HDFView.app"
+      },
+      "sha256": "e5b02e5af56b8d641722acab4ae258020877774a1ad6f914cfa6f439bc831815"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hdfview",
+    "url": "https://formulae.brew.sh/api/cask/hdfview.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool for browsing and editing HDF files",
+  "homepage": "https://www.hdfgroup.org/download-hdfview/"
+}

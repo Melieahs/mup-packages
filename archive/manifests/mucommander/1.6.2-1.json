@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mucommander",
+  "name": "muCommander",
+  "version": "1.6.2-1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/mucommander/mucommander/releases/download/1.6.2-1/muCommander-1.6.2-1-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "muCommander.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "muCommander.app"
+      },
+      "sha256": "ad9ca8c42076f6b68be81efa95d66a7d4727c1f12616dba2d4be9108651ab4da"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mucommander",
+    "url": "https://formulae.brew.sh/api/cask/mucommander.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "File manager with a dual-pane interface",
+  "homepage": "https://www.mucommander.com/"
+}

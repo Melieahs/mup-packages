@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "pallycompanion",
+  "name": "Pally Companion",
+  "version": "0.1.72",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.pally.com/companion/Pally-0.1.72-374.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PallyCompanion.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PallyCompanion.app"
+      },
+      "sha256": "fe298e1df40553c1abd31f52a628aa3a3f4ff24dd1b7e4a5e75dcbfba068c172"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pallycompanion",
+    "url": "https://formulae.brew.sh/api/cask/pallycompanion.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "AI personal assistant you text",
+  "homepage": "https://pally.com/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 374.1"
+}

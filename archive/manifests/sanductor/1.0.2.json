@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "sanductor",
+  "name": "Sanductor",
+  "version": "1.0.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/MikeMcQuaid/Sanductor/releases/download/1.0.2/Sanductor-1.0.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sanductor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sanductor.app"
+      },
+      "sha256": "3247c416983c42a3dcb15903f5368e08ef2ef27063fb6d88363d2c1b99b640ec"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sanductor",
+    "url": "https://formulae.brew.sh/api/cask/sanductor.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "depends:formula",
+      "reason": "mup 不处理 formula 依赖: herdr, ripgrep, gh, sandvault"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Native workspace for sandboxed coding agents",
+  "homepage": "https://mikemcquaid.com/sanductor/",
+  "os": {
+    "min": "26"
+  }
+}

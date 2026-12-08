@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "rocket-typist",
+  "name": "Rocket Typist",
+  "version": "3.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://witt-software.com/downloads/rockettypist/Rocket%20Typist.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Rocket Typist.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Rocket Typist.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rocket-typist",
+    "url": "https://formulae.brew.sh/api/cask/rocket-typist.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Text expander for common phrases",
+  "homepage": "https://witt-software.com/rockettypist/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "未校验（上游 no_check）"
+}

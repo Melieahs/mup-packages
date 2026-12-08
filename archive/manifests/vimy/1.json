@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "vimy",
+  "name": "Vimy",
+  "version": "1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://eclecticlight.co/wp-content/uploads/2026/11/vimy1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Vimy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Vimy.app"
+      },
+      "sha256": "d9d4bc3c914bfa1937a2053b3044aa985116427e6427b5fbfd02e37f8c4834de"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vimy",
+    "url": "https://formulae.brew.sh/api/cask/vimy.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "depends:cask",
+      "reason": "mup 不处理 cask 依赖: viable"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Double-click to run macOS virtual machines on Apple silicon Macs",
+  "homepage": "https://eclecticlight.co/virtualisation-on-apple-silicon/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 2026.11"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "lunatask",
+  "name": "Lunatask",
+  "version": "2.1.29",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/lunatask/lunatask/releases/download/v2.1.29/Lunatask-2.1.29-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Lunatask.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Lunatask.app"
+      },
+      "sha256": "93dedebb249e12250c798738d50599b60a14d1adcc60a2cf0714ef2d6c1ec2e9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lunatask",
+    "url": "https://formulae.brew.sh/api/cask/lunatask.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Encrypted to-do list, habit tracker, journaling, life-tracking and notes app",
+  "homepage": "https://lunatask.app/",
+  "os": {
+    "min": "12"
+  }
+}

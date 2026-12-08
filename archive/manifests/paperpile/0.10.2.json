@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "paperpile",
+  "name": "Paperpile",
+  "version": "0.10.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.paperpile.com/download/desktop/Paperpile-0.10.2.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Paperpile.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Paperpile.app"
+      },
+      "sha256": "ed69e5f63eca98bcdce10d5009a8bed7aab8d082a5480f2d3d0da50137edea93"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "paperpile",
+    "url": "https://formulae.brew.sh/api/cask/paperpile.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Citation plugin for Microsoft Word",
+  "homepage": "https://paperpile.com/word-plugin/"
+}

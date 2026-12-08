@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "white-rabbit",
+  "name": "White Rabbit",
+  "version": "1.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://delivery.kadomaru.app/white-rabbit/White%20Rabbit.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "White Rabbit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "White Rabbit.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "white-rabbit",
+    "url": "https://formulae.brew.sh/api/cask/white-rabbit.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "SVG utility and optimiser",
+  "homepage": "https://kadomaru.app/white-rabbit/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "未校验（上游 no_check）"
+}

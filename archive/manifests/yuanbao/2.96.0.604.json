@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "yuanbao",
+  "name": "Yuanbao",
+  "version": "2.96.0.604",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn-hybrid-prod.hunyuan.tencent.com/Desktop/official/51d9ac5d9ce57067ce614583b2f22eaa/yuanbao_2.96.0.604_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "元宝.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "元宝.app"
+      },
+      "sha256": "a06dc17a6da1137089cd31cd3a533b3a58815b4cd0f3b40118e6fb86122854dd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yuanbao",
+    "url": "https://formulae.brew.sh/api/cask/yuanbao.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tencent AI Assistant with Hunyuan and DeepSeek LLMs",
+  "homepage": "https://yuanbao.tencent.com/",
+  "notes": "build: 51d9ac5d9ce57067ce614583b2f22eaa"
+}

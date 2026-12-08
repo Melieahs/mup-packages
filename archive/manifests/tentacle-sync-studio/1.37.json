@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "tentacle-sync-studio",
+  "name": "Tentacle Sync Studio",
+  "version": "1.37",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cms.tentaclesync.com/assets/downloads/download-files/ttsyncstudio-v1_37.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Tentacle Sync Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tentacle Sync Studio.app"
+      },
+      "sha256": "383cd519b647594254ffc6deb744e47c5f939932d96711a60158e6e40d2fe16e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tentacle-sync-studio",
+    "url": "https://formulae.brew.sh/api/cask/tentacle-sync-studio.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Automatically synchronise video and audio via timecode",
+  "homepage": "https://tentaclesync.com/"
+}

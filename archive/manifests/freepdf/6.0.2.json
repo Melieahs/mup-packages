@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "freepdf",
+  "name": "FreePDF",
+  "version": "6.0.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/zstar1003/FreePDF/releases/download/v6.0.2/FreePDF_v6.0.2_macOS.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "FreePDF.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FreePDF.app"
+      },
+      "sha256": "95741be668c24b6bbc258adaa168b77bdd8dec5903e2c621b1e03aa0a69c735a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "freepdf",
+    "url": "https://formulae.brew.sh/api/cask/freepdf.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Reader that supports translating PDF documents",
+  "homepage": "https://github.com/zstar1003/FreePDF"
+}

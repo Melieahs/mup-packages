@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "geomap",
+  "name": "GeoMapApp",
+  "version": "3.7.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://app.geomapapp.org/MapApp/GeoMapApp-3.7.8-Intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "GeoMapApp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GeoMapApp.app"
+      },
+      "sha256": "c3e3e3c0c8261fa0272578cff9f258201b7c40751bc8943e7c56a2e423e319f4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "geomap",
+    "url": "https://formulae.brew.sh/api/cask/geomap.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Browse, visualise and analyze geoscience data sets",
+  "homepage": "https://www.geomapapp.org/"
+}

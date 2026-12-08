@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "znote",
+  "name": "Znote",
+  "version": "4.11.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/alagrede/znote-app/releases/download/v4.11.1/znote-4.11.1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "znote.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "znote.app"
+      },
+      "sha256": "a24f7305b02298f1a37915967615e5ba5f86c97169219e3451da871d3d750ca9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "znote",
+    "url": "https://formulae.brew.sh/api/cask/znote.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Notes-taking app",
+  "homepage": "https://znote.io/"
+}

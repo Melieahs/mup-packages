@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "afterglow",
+  "name": "Afterglow",
+  "version": "1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://morphing.cloud/afterglow/Afterglow-v1.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Afterglow.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Afterglow.app"
+      },
+      "sha256": "4a2aa46aac35c2bf1c951e55ea700f2e5dd91f98cd764cdafa9a246e3b382771"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "afterglow",
+    "url": "https://formulae.brew.sh/api/cask/afterglow.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Classic After Dark screen savers emulator",
+  "homepage": "https://morphing.cloud/afterglow/",
+  "os": {
+    "min": "14"
+  }
+}

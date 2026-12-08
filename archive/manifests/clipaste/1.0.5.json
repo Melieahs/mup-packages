@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "clipaste",
+  "name": "Clipaste",
+  "version": "1.0.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.ntwind.com/files/Clipaste_1.0.5-mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Clipaste.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Clipaste.app"
+      },
+      "sha256": "89daed9982e60c560730e3c2edbffc0098c6aebdca208c23563f17e355e88ee8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "clipaste",
+    "url": "https://formulae.brew.sh/api/cask/clipaste.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Clipboard history manager",
+  "homepage": "https://www.ntwind.com/cross-platform/clipaste.html"
+}

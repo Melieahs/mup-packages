@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "keystore-explorer",
+  "name": "KeyStore Explorer",
+  "version": "5.7.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/kaikramer/keystore-explorer/releases/download/v5.7.1/kse-571-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "KeyStore Explorer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "KeyStore Explorer.app"
+      },
+      "sha256": "34d4f7dbf3714d508e8f5bcb5b54baeea74c533757b95a2586afdd5316b6717f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "keystore-explorer",
+    "url": "https://formulae.brew.sh/api/cask/keystore-explorer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "GUI replacement for the Java command-line utilities keytool and jarsigner",
+  "homepage": "https://keystore-explorer.org/"
+}

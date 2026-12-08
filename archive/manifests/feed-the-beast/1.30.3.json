@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "feed-the-beast",
+  "name": "Feed the Beast",
+  "version": "1.30.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://piston.feed-the-beast.com/app/ftb-app-macos-1.30.3-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "FTB Electron App.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FTB Electron App.app"
+      },
+      "sha256": "f03aaa9c12de079f1b2d7688d9ae1bd6eb520bfeb90c39ec865f3c320c0a7536"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "feed-the-beast",
+    "url": "https://formulae.brew.sh/api/cask/feed-the-beast.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Minecraft mod downloader and manager",
+  "homepage": "https://www.feed-the-beast.com/",
+  "os": {
+    "min": "12"
+  }
+}

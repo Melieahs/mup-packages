@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "shortcutor",
+  "name": "Shortcutor",
+  "version": "2021.1.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.shortcutor.com/download/darwin/Shortcutor-2021.1.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Shortcutor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Shortcutor.app"
+      },
+      "sha256": "9acacb652a31e4dfd1343184976f64fedfe1a0f01b56a3190a9ae42bff30bc08"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "shortcutor",
+    "url": "https://formulae.brew.sh/api/cask/shortcutor.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "iOS shortcuts editor",
+  "homepage": "https://shortcutor.com/"
+}

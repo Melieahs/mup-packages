@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "httpie-desktop",
+  "name": "HTTPie for Desktop",
+  "version": "2025.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/httpie/desktop/releases/download/v2025.2.0/HTTPie-2025.2.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "HTTPie.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "HTTPie.app"
+      },
+      "sha256": "57f2fda42ac1ca41365338d606bf347b41da2433989487dc68831caf0bd7cf1b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "httpie-desktop",
+    "url": "https://formulae.brew.sh/api/cask/httpie-desktop.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Testing client for REST, GraphQL, and HTTP APIs",
+  "homepage": "https://httpie.io/product"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "qqnews",
+  "name": "qqnews",
+  "version": "2.4.50",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://h5.news.qq.com/qqnews-desk/mac-intel/qqnews_2.4.50_x64_signed.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "腾讯新闻.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "腾讯新闻.app"
+      },
+      "sha256": "8ab586bfbc13507695a1ee0cecdf1f622737dff4a3d17b8fe1d754345e18e0da"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qqnews",
+    "url": "https://formulae.brew.sh/api/cask/qqnews.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tencent News client",
+  "homepage": "https://news.qq.com/",
+  "notes": "aliases: 腾讯新闻"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "scribus",
+  "name": "Scribus",
+  "version": "1.6.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.sourceforge.net/scribus/scribus/1.6.7/scribus-1.6.7.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Scribus.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Scribus.app"
+      },
+      "sha256": "b059b246abf27c7a6ca6c5c0ad16e7e2df5303a0c62447935f2f155bae73e150"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "scribus",
+    "url": "https://formulae.brew.sh/api/cask/scribus.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Free and open-source page layout program",
+  "homepage": "https://www.scribus.net/",
+  "os": {
+    "min": "13"
+  }
+}

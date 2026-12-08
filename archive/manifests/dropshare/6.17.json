@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "dropshare",
+  "name": "Dropshare",
+  "version": "6.17",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://d2wvuuix8c9e48.cloudfront.net/Dropshare6-6293.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Dropshare 6.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dropshare 6.app"
+      },
+      "sha256": "df2f9b45882ab3dfce48410bac1f886622d1ed1a8e0bb96f4645e96f1c33b50d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dropshare",
+    "url": "https://formulae.brew.sh/api/cask/dropshare.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "File sharing solution",
+  "homepage": "https://dropshare.app/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 6293"
+}

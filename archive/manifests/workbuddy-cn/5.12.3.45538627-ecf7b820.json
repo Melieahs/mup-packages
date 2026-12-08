@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "workbuddy-cn",
+  "name": "WorkBuddy",
+  "version": "5.12.3.45538627-ecf7b820",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.codebuddy.cn/workbuddy/saas/darwin-x64/WorkBuddy-darwin-x64-5.12.3.45538627-ecf7b820.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "WorkBuddy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WorkBuddy.app"
+      },
+      "sha256": "b669f13fb061a029dabb5647d0c56b49417ed1a141330aa06c0d94b052d26f12"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "workbuddy-cn",
+    "url": "https://formulae.brew.sh/api/cask/workbuddy-cn.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "AI agent for everyday office work",
+  "homepage": "https://www.workbuddy.cn/"
+}

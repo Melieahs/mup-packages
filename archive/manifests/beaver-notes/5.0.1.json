@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "beaver-notes",
+  "name": "Beaver Notes",
+  "version": "5.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Beaver-Notes/Beaver-Notes/releases/download/v5.0.1/Beaver.Notes_5.0.1_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Beaver Notes.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Beaver Notes.app"
+      },
+      "sha256": "689eabc198121d61fe0b4f4d35d7ea77e9f67ad198242fec5ea750e153bb8e27"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "beaver-notes",
+    "url": "https://formulae.brew.sh/api/cask/beaver-notes.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Privacy-focused note-taking app",
+  "homepage": "https://beavernotes.com/",
+  "os": {
+    "min": "12"
+  }
+}

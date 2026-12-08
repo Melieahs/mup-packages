@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "bose-updater",
+  "name": "Bose Device Updater",
+  "version": "7.1.13.5404",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.bose.com/ced/boseupdater/mac/BoseUpdater_7.1.13.5404.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Bose Updater.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Bose Updater.app"
+      },
+      "sha256": "9281944be4a50bc383a691fd630a32da9b3b7aaf0b766f6d590a8a6eccaae9f8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bose-updater",
+    "url": "https://formulae.brew.sh/api/cask/bose-updater.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Software updates for Bose products",
+  "homepage": "https://btu.bose.com/",
+  "notes": "Installing bose-updater means you have AGREED to the license at:\n  https://btu.bose.com/#section=install"
+}

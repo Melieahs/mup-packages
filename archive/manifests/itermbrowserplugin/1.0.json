@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "itermbrowserplugin",
+  "name": "iTerm2 Browser Plugin",
+  "version": "1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://iterm2.com/downloads/browser-plugin/iTermBrowserPlugin-1.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "iTermBrowserPlugin.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "iTermBrowserPlugin.app"
+      },
+      "sha256": "6d41bd32fd1022cf935d3fdf92bc530f90c4d17666b981137efdfcfe42128fbd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "itermbrowserplugin",
+    "url": "https://formulae.brew.sh/api/cask/itermbrowserplugin.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Enables an integrated web browser in iTerm2",
+  "homepage": "https://iterm2.com/browser-plugin.html",
+  "os": {
+    "min": "12"
+  }
+}

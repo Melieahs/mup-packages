@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "spectrolite",
+  "name": "Spectrolite",
+  "version": "1.4.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://spectrolite.app/downloads/Spectrolite-1.4.5-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Spectrolite.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Spectrolite.app"
+      },
+      "sha256": "5a6eacdeb47eee28031c66ed78452e8d03c6dead8efe293931fc022ca8340847"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "spectrolite",
+    "url": "https://formulae.brew.sh/api/cask/spectrolite.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "App for making risograph prints",
+  "homepage": "https://spectrolite.app/"
+}

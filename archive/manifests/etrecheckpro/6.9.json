@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "etrecheckpro",
+  "name": "EtreCheck",
+  "version": "6.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.etrecheck.com/EtreCheckPro.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "EtreCheckPro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "EtreCheckPro.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "etrecheckpro",
+    "url": "https://formulae.brew.sh/api/cask/etrecheckpro.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Utility to find and fix problems on computer systems",
+  "homepage": "https://etrecheck.com/",
+  "notes": "未校验（上游 no_check）"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "vpn-tracker-365",
+  "name": "VPN Tracker 365",
+  "version": "26.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.equinux.com/files/other/VPN%20Tracker%20365%20-%2026.9.98.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VPN Tracker 365.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VPN Tracker 365.app"
+      },
+      "sha256": "dcb2b0e6b347e3ede033cd0bf1cfc4d77f57bcb5c579af1760844ed40600d330"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vpn-tracker-365",
+    "url": "https://formulae.brew.sh/api/cask/vpn-tracker-365.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "VPN client: IPsec, L2TP, OpenVPN, PPTP, SSTP, SonicWALL/AnyConnect/Fortinet SSL",
+  "homepage": "https://vpntracker.com/",
+  "notes": "build: 98"
+}

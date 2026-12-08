@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "supremo",
+  "name": "Supremo",
+  "version": "4.12.0.3004",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://assets.nanosystems.com/AutoUpdateS/macOS/standard/stable/Supremo_4.12.0.3004.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Supremo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Supremo.app"
+      },
+      "sha256": "878611cd82a49c6a9f26c35a1ed473e97546f3f1083f39ae20f212ffa3e79307"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "supremo",
+    "url": "https://formulae.brew.sh/api/cask/supremo.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Remote desktop software",
+  "homepage": "https://www.supremocontrol.com/"
+}

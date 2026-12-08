@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "lobehub",
+  "name": "LobeHub",
+  "version": "2.3.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/lobehub/lobe-chat/releases/download/v2.3.7/LobeHub-2.3.7-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "LobeHub.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LobeHub.app"
+      },
+      "sha256": "81e530447f6856fe1b58ca698f7f7feb3314d912990e8c15e25a7f1f212d4dd6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lobehub",
+    "url": "https://formulae.brew.sh/api/cask/lobehub.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "AI chat framework",
+  "homepage": "https://github.com/lobehub/lobe-chat",
+  "os": {
+    "min": "13"
+  }
+}

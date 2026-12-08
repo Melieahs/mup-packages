@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "runelite",
+  "name": "RuneLite",
+  "version": "2.8.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/runelite/launcher/releases/download/2.8.1/RuneLite-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "RuneLite.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RuneLite.app"
+      },
+      "sha256": "915c4d598a1972db789a2feaf188c34c5bcd89036d5ab5cd49f40c5a9902f230"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "runelite",
+    "url": "https://formulae.brew.sh/api/cask/runelite.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Client for Old School RuneScape",
+  "homepage": "https://runelite.net/"
+}

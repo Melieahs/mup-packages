@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "airi",
+  "name": "AIRI",
+  "version": "0.16.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/moeru-ai/airi/releases/download/v0.16.0/AIRI-0.16.0-darwin-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "airi.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "airi.app"
+      },
+      "sha256": "3694b51d25bf8badeb30a231419bacb5a145f3880a37d5e39875b18c4459d72a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "airi",
+    "url": "https://formulae.brew.sh/api/cask/airi.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "AI companion and VTuber application",
+  "homepage": "https://airi.moeru.ai/",
+  "os": {
+    "min": "12"
+  }
+}

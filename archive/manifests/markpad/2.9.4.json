@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "markpad",
+  "name": "Markpad",
+  "version": "2.9.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/sftwrdotdev/Markpad/releases/download/v2.9.4/Markpad_2.9.4_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Markpad.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Markpad.app"
+      },
+      "sha256": "6605c7600a06a01534b07785c75ed04bb147142d56b19c928bb8010912a21792"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "markpad",
+    "url": "https://formulae.brew.sh/api/cask/markpad.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Markdown viewer and editor",
+  "homepage": "https://markpad.dev/"
+}

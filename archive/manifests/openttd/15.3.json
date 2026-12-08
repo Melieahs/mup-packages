@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "openttd",
+  "name": "OpenTTD",
+  "version": "15.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.openttd.org/openttd-releases/15.3/openttd-15.3-macos-universal.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OpenTTD.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenTTD.app"
+      },
+      "sha256": "c2ac22ab3ac9ac1e82a8d9029b7e4ab069e425904420076605d860e64460f579"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "openttd",
+    "url": "https://formulae.brew.sh/api/cask/openttd.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Open-source transport simulation game",
+  "homepage": "https://www.openttd.org/"
+}

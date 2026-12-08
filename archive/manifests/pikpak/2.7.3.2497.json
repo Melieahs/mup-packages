@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "pikpak",
+  "name": "PikPak",
+  "version": "2.7.3.2497",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://static.mypikpak.com/mac/PikPak-v2.7.3.2497-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "PikPak.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PikPak.app"
+      },
+      "sha256": "1241450d24078af1463573fa8eeeb99e1c80ad86081f537105fe97a607a867f6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pikpak",
+    "url": "https://formulae.brew.sh/api/cask/pikpak.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Client for PikPak cloud storage service",
+  "homepage": "https://mypikpak.com/",
+  "os": {
+    "min": "12"
+  }
+}

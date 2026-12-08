@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "proxy-audio-device",
+  "name": "Proxy Audio Device",
+  "version": "1.1.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/briankendall/proxy-audio-device/releases/download/v1.1.0.1/ProxyAudioDevice_v1.1.0.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Proxy Audio Device Settings.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Proxy Audio Device Settings.app"
+      },
+      "sha256": "60dd384136444cf7e529685bf52b267ca96324778417b03529f8c6862daa753d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "proxy-audio-device",
+    "url": "https://formulae.brew.sh/api/cask/proxy-audio-device.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:postflight_steps",
+      "reason": "P0 不执行安装后步骤"
+    },
+    {
+      "feature": "artifact:uninstall_postflight_steps",
+      "reason": "P0 不执行卸载后步骤"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Sound and audio controller",
+  "homepage": "https://github.com/briankendall/proxy-audio-device"
+}

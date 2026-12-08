@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "daisydisk",
+  "name": "DaisyDisk",
+  "version": "4.34.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://daisydiskapp.com/download/DaisyDisk.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DaisyDisk.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DaisyDisk.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "daisydisk",
+    "url": "https://formulae.brew.sh/api/cask/daisydisk.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Disk space visualiser",
+  "homepage": "https://daisydiskapp.com/",
+  "notes": "未校验（上游 no_check）"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "proton-mail-bridge",
+  "name": "Proton Mail Bridge",
+  "version": "3.27.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ProtonMail/proton-bridge/releases/download/v3.27.2/Bridge-Installer.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Proton Mail Bridge.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Proton Mail Bridge.app"
+      },
+      "sha256": "e9d9a0edf7fc9cd6cd42d518bfebafa5c2b5657f39b54637d1f4cd85b0a45c61"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "proton-mail-bridge",
+    "url": "https://formulae.brew.sh/api/cask/proton-mail-bridge.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Bridges Proton Mail to email clients supporting IMAP and SMTP protocols",
+  "homepage": "https://proton.me/mail/bridge"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "prepros",
+  "name": "Prepros",
+  "version": "7.40.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://downloads.prepros.io/v7/7.40.8/Prepros-7.40.8.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Prepros.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Prepros.app"
+      },
+      "sha256": "4b0405c887f739268c6f0f1d9dec8ebf73cade91ece7a40073e53e9a747351b1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "prepros",
+    "url": "https://formulae.brew.sh/api/cask/prepros.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Web development companion",
+  "homepage": "https://prepros.io/"
+}

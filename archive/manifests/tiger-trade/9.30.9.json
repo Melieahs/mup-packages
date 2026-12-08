@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "tiger-trade",
+  "name": "Tiger Trade",
+  "version": "9.30.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.tigerfintech.com/desktop/cdn/f/TigerTrade_9.30.9.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Tiger Trade.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tiger Trade.app"
+      },
+      "sha256": "04b4d40dfe0bbe45d7fff2f337b3973fddd8afb056a23804fd248cac1fb942ee"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tiger-trade",
+    "url": "https://formulae.brew.sh/api/cask/tiger-trade.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Trading platform",
+  "homepage": "https://www.itiger.com/sg/download/",
+  "notes": "aliases: 老虎证券"
+}

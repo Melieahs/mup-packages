@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "screens-assist",
+  "name": "Screens Assist",
+  "version": "2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://updates.edovia.com/com.edovia.screens.connect.express/ScreensAssist_5.2b32600.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Screens Assist.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Screens Assist.app"
+      },
+      "sha256": "15f24e0ea123082c7321df9e9782eff14a4ecc1ed494779dc0e461254b5b1c96"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "screens-assist",
+    "url": "https://formulae.brew.sh/api/cask/screens-assist.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Share screens link",
+  "homepage": "https://edovia.com/en/screens-assist/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 32600,5.2"
+}

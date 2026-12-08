@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "youdaodict",
+  "name": "YoudaoDict",
+  "version": "11.3.30",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://codown.youdao.com/cidian/download/MacDict.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "网易有道翻译.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "网易有道翻译.app"
+      },
+      "headers": {
+        "referer": "https://fanyi.youdao.com/"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "youdaodict",
+    "url": "https://formulae.brew.sh/api/cask/youdaodict.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Youdao Dictionary",
+  "homepage": "https://cidian.youdao.com/index-mac.html",
+  "notes": "build: 1096; aliases: 网易有道词典; 未校验（上游 no_check）"
+}

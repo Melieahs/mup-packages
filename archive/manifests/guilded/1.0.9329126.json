@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "guilded",
+  "name": "Guilded",
+  "version": "1.0.9329126",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.guilded.gg/AppBuilds/mac/Guilded-1.0.9329126-release.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Guilded.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Guilded.app"
+      },
+      "sha256": "9bc9cf6eba9db14351be4be5cf1f3f1f8f233671645cf5ffa93628d854fc70e6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "guilded",
+    "url": "https://formulae.brew.sh/api/cask/guilded.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Group chat platform",
+  "homepage": "https://www.guilded.gg/"
+}

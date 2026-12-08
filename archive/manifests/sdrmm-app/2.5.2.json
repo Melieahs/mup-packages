@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "sdrmm-app",
+  "name": "SDR--",
+  "version": "2.5.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Newspicel/sdrmm/releases/download/v2.5.2/SDRmm_2.5.2_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "SDRmm.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SDRmm.app"
+      },
+      "sha256": "183a6755254f2712f5ee3630b992d64392ae40aee62b0e56bbb16caea4f8cdcc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sdrmm-app",
+    "url": "https://formulae.brew.sh/api/cask/sdrmm-app.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Modular, client-server software-defined radio",
+  "homepage": "https://github.com/Newspicel/sdrmm",
+  "os": {
+    "min": "12"
+  },
+  "notes": "aliases: sdrmm"
+}

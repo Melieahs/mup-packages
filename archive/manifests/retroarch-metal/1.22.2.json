@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "retroarch-metal",
+  "name": "RetroArch",
+  "version": "1.22.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://buildbot.libretro.com/stable/1.22.2/apple/osx/universal/RetroArch_Metal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "RetroArch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RetroArch.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "retroarch-metal",
+    "url": "https://formulae.brew.sh/api/cask/retroarch-metal.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: retroarch (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Frontend for emulators, game engines and media players (Metal graphics API)",
+  "homepage": "https://www.retroarch.com/",
+  "notes": "未校验（上游 no_check）"
+}

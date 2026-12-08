@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "ogdesign-eagle",
+  "name": "Eagle",
+  "version": "4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://r2-app.eagle.cool/releases/Eagle-4.0-x64-build23.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Eagle.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Eagle.app"
+      },
+      "sha256": "aa8ad2e62726ea1252fd63f802050d519b5728c2eb6ad2dc608938d9589a12a1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ogdesign-eagle",
+    "url": "https://formulae.brew.sh/api/cask/ogdesign-eagle.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Organise all your reference images in one place",
+  "homepage": "https://eagle.cool/",
+  "notes": "build: 23"
+}

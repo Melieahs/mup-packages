@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "alfred",
+  "name": "Alfred",
+  "version": "6.0.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cachefly.alfredapp.com/Alfred_6.0.5_3238.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Alfred 6.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Alfred 6.app"
+      },
+      "sha256": "0f1e8169cb5a35ba673d598f33094a6a9502ee3e374938cc88b475f6e805512a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "alfred",
+    "url": "https://formulae.brew.sh/api/cask/alfred.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: alfred@prerelease (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Application launcher and productivity software",
+  "homepage": "https://www.alfredapp.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 3238"
+}

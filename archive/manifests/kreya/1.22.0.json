@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "kreya",
+  "name": "Kreya",
+  "version": "1.22.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://stable-downloads.kreya.app/1.22.0/Kreya-osx-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Kreya.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Kreya.app"
+      },
+      "sha256": "c27404e6d5f9b510c7b4be5a881e27b4fcb314e6c956d1e239ca06086e5c5325"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kreya",
+    "url": "https://formulae.brew.sh/api/cask/kreya.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "GUI Client for interacting with gRPC, REST and WebSocket services",
+  "homepage": "https://kreya.app/",
+  "os": {
+    "min": "14"
+  }
+}

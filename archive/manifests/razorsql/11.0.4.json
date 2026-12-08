@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "razorsql",
+  "name": "RazorSQL",
+  "version": "11.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://s3.amazonaws.com/downloads.razorsql.com/downloads/11_0_4/razorsql11_0_4.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "RazorSQL.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RazorSQL.app"
+      },
+      "sha256": "deda7d7dabbe365d3eac553f44c1fd1ffa562d9b9f2ea0aac8031ba40c5acadb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "razorsql",
+    "url": "https://formulae.brew.sh/api/cask/razorsql.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "SQL query tool and SQL editor",
+  "homepage": "https://razorsql.com/"
+}

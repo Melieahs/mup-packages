@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "tcp-viewer",
+  "name": "TCP Viewer",
+  "version": "1.28.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://assets-tcpviewer.proxyman.com/release/production/1.28.0/128/tcpviewer_1.28.0_128.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TCP Viewer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TCP Viewer.app"
+      },
+      "sha256": "689baeb1885e4d60cd3fc2b10a3ea3c9c70541bc3f806b68f82428fdb7616715"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tcp-viewer",
+    "url": "https://formulae.brew.sh/api/cask/tcp-viewer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Packet capture and inspection tool",
+  "homepage": "https://tcpviewer.proxyman.com/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "build: 128"
+}

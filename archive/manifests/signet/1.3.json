@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "signet",
+  "name": "Signet",
+  "version": "1.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://eclecticlight.co/wp-content/uploads/2020/09/signet13.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Signet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Signet.app"
+      },
+      "sha256": "ea48e77577e46848d5a3861782ddaaf05a725e6a4f14802ee29bc20bd88aeb50"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "signet",
+    "url": "https://formulae.brew.sh/api/cask/signet.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Scans and checks bundle signatures",
+  "homepage": "https://eclecticlight.co/taccy-signet-precize-alifix-utiutility-alisma/",
+  "notes": "build: 2020.09"
+}

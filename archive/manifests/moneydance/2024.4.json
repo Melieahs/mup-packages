@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "moneydance",
+  "name": "Moneydance",
+  "version": "2024.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://infinitekind.com/stabledl/current/Moneydance.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Moneydance.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Moneydance.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "moneydance",
+    "url": "https://formulae.brew.sh/api/cask/moneydance.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Personal financial management application focused on privacy",
+  "homepage": "https://infinitekind.com/moneydance",
+  "notes": "build: 5253; 未校验（上游 no_check）"
+}

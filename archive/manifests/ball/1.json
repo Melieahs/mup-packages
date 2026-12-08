@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ball",
+  "name": "Ball",
+  "version": "1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/nate-parrott/ball/releases/download/v1/Ball.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Ball.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ball.app"
+      },
+      "sha256": "f3b1794971cc34fadcd817c8c4ed1ad9e791143254696fb6e78fea1294bccbd1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ball",
+    "url": "https://formulae.brew.sh/api/cask/ball.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Utility that adds a ball to your dock",
+  "homepage": "https://github.com/nate-parrott/ball",
+  "os": {
+    "min": "13"
+  }
+}

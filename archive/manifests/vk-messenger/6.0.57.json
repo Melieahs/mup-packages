@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "vk-messenger",
+  "name": "VK Messenger",
+  "version": "6.0.57",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://upload.object2.vk-apps.com/vk-me-desktop-dev-5837a06d-5f28-484a-ac22-045903cb1b1a/6.0.57/vk-messenger-6.0.57-build.41-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VK Мессенджер.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VK Мессенджер.app"
+      },
+      "sha256": "f2ea309b7d0e9941467c0e2715d56f463d1bcffeb548bc3d94556da861c50a2f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vk-messenger",
+    "url": "https://formulae.brew.sh/api/cask/vk-messenger.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Messenger app",
+  "homepage": "https://vk.me/app",
+  "notes": "build: 41"
+}

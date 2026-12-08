@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sigmaos",
+  "name": "SigmaOS",
+  "version": "1.19.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://releases.sigmaos.com/SigmaOS-1.19.0.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SigmaOS.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SigmaOS.app"
+      },
+      "sha256": "70d308c4ed1a9830fff186c0c6edced1d5bab1369a1fca2bd4b7b93f58879d18"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sigmaos",
+    "url": "https://formulae.brew.sh/api/cask/sigmaos.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Web browser",
+  "homepage": "https://sigmaos.com/",
+  "os": {
+    "min": "12"
+  }
+}

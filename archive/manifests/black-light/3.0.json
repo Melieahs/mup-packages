@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "black-light",
+  "name": "Black Light",
+  "version": "3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://littoral.michelf.ca/apps/black-light/black-light-3.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "BLack Light.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BLack Light.app"
+      },
+      "sha256": "f74395a35574e1edf27fa6e58f1b79180c946de881e9fee1733de04586989b82"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "black-light",
+    "url": "https://formulae.brew.sh/api/cask/black-light.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Apply special vision effects on your screen",
+  "homepage": "https://michelf.ca/projects/black-light/"
+}

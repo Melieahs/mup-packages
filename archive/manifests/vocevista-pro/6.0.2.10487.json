@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "vocevista-pro",
+  "name": "VoceVista Pro",
+  "version": "6.0.2.10487",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.sygyt.com/6.0.2/VoceVistaPro_macOS_6.0.2.10487.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VoceVista Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VoceVista Pro.app"
+      },
+      "sha256": "597e5c2d009ef510b372b99457e1c243e8b250799afd8e85aeb52851d3d1b051"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vocevista-pro",
+    "url": "https://formulae.brew.sh/api/cask/vocevista-pro.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "High-resolution voice spectrum and vibrato analyzer",
+  "homepage": "https://www.vocevista.com/en/",
+  "os": {
+    "min": "13"
+  }
+}

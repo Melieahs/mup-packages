@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "navigraph-charts",
+  "name": "Navigraph Charts",
+  "version": "8.45.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.navigraph.com/software/charts/mac/Navigraph%20Charts%208.45.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Navigraph Charts.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Navigraph Charts.app"
+      },
+      "sha256": "039b4b9095827bac79af9d0ee8ecf1e7dbe22a2466c4237a5158ab34218f06ef"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "navigraph-charts",
+    "url": "https://formulae.brew.sh/api/cask/navigraph-charts.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Access professional and updated Jeppesen charts for flight simulation",
+  "homepage": "https://navigraph.com/",
+  "os": {
+    "min": "12"
+  }
+}

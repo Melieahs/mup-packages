@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "xcodepilot",
+  "name": "XcodePilot",
+  "version": "1.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://raw.githubusercontent.com/TMTBO/XcodePilotPages/refs/heads/main/docs/packages/appcast/XcodePilot.v1.5.0_27.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "XcodePilot.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "XcodePilot.app"
+      },
+      "sha256": "3de58f7b2ef6f19d6a4202421dfdfe8ec9a1456e7e0c170871725969c064c15b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "xcodepilot",
+    "url": "https://formulae.brew.sh/api/cask/xcodepilot.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Toolset for Apple developers to increase productivity and efficiency",
+  "homepage": "https://xcodepilot.thriller.fun/docs/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 27"
+}

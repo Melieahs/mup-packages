@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "octo-browser",
+  "name": "Octo Browser",
+  "version": "3.2.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://binaries.octobrowser.org/releases/installer/Octo_Browser_3.2.7b_mac.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Octo Browser.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Octo Browser.app"
+      },
+      "sha256": "94c4eb179b2890a7dce34231aed860e98661955c1247efc82cf1d0faa0c92c19"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "octo-browser",
+    "url": "https://formulae.brew.sh/api/cask/octo-browser.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Anti-detect browser for managing multiple profiles",
+  "homepage": "https://octobrowser.net/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sc-menu",
+  "name": "SC Menu",
+  "version": "2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/boberito/sc_menu/releases/download/2.2/SC_Menu.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SC Menu.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SC Menu.app"
+      },
+      "sha256": "482341d649c72d13c8ee266456325e74e498bc848c7f6af03609549d022aaff3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sc-menu",
+    "url": "https://formulae.brew.sh/api/cask/sc-menu.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Simple smartcard menu item",
+  "homepage": "https://github.com/boberito/sc_menu",
+  "os": {
+    "min": "14"
+  }
+}

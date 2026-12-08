@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "screenflick",
+  "name": "Screenflick",
+  "version": "3.3.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://store.araelium.com/screenflick/downloads/versions/Screenflick3.3.3.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Screenflick.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Screenflick.app"
+      },
+      "sha256": "564768ebfd4db626c460824f4ccaac39de8f136afc715afc0c5e731b07acde46"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "screenflick",
+    "url": "https://formulae.brew.sh/api/cask/screenflick.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Screen recorder with audio",
+  "homepage": "https://www.araelium.com/screenflick-mac-screen-recorder",
+  "os": {
+    "min": "12"
+  }
+}

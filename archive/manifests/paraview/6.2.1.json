@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "paraview",
+  "name": "ParaView",
+  "version": "6.2.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.paraview.org/paraview-downloads/download.php?submit=Download&version=v6.2&type=binary&os=macOS%20Intel&downloadFile=ParaView-6.2.1-MPI-OSX10.15-Python3.12-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "ParaView-6.2.1.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ParaView-6.2.1.app"
+      },
+      "sha256": "4b33a67f2c7209c0b4124eb47bb6834dc3bcf6e4be15a6843ef82c106de15852",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "paraview",
+    "url": "https://formulae.brew.sh/api/cask/paraview.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Data analysis and visualization application",
+  "homepage": "https://www.paraview.org/",
+  "notes": "build: MPI-OSX10.15-Python3.12"
+}

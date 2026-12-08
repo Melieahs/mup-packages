@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "quba",
+  "name": "Quba-Viewer",
+  "version": "1.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ZUGFeRD/quba-viewer/releases/download/v1.5.1/Quba-1.5.1-universal.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Quba.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Quba.app"
+      },
+      "sha256": "7558b83c03847c872a80fe658eabcde17db2e1f02eab5a79c43141508fd85ba2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "quba",
+    "url": "https://formulae.brew.sh/api/cask/quba.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Viewer for electronic invoices",
+  "homepage": "https://quba-viewer.org/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "zxpinstaller",
+  "name": "ZXPInstaller",
+  "version": "1.8.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/elements-storage/ZXPInstaller/releases/download/v1.8.2/ZXPInstaller-1.8.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ZXPInstaller.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ZXPInstaller.app"
+      },
+      "sha256": "0d42ee30105096529bc89394c67733069c56b2139fd09dea69944d7e188f0972"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zxpinstaller",
+    "url": "https://formulae.brew.sh/api/cask/zxpinstaller.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Adobe extensions installer",
+  "homepage": "https://zxpinstaller.com/"
+}

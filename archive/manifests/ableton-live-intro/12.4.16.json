@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ableton-live-intro",
+  "name": "Ableton Live Intro",
+  "version": "12.4.16",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn-downloads.ableton.com/channels/12.4.16/ableton_live_intro_12.4.16_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Ableton Live 12 Intro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ableton Live 12 Intro.app"
+      },
+      "sha256": "53c652ee3265d55224ceb5669e48828d9838f00ff3536b4c213765ec0835dc63"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ableton-live-intro",
+    "url": "https://formulae.brew.sh/api/cask/ableton-live-intro.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Sound and music editor",
+  "homepage": "https://www.ableton.com/en/live/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ios-app-signer",
+  "name": "iOS App Signer",
+  "version": "1.14",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/DanTheMan827/ios-app-signer/releases/download/1.14/iOS.App.Signer.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "iOS App Signer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "iOS App Signer.app"
+      },
+      "sha256": "7738a2b75b72ca9493a6f9c8ee4a7a6118fbfc77c61ddf6f02d41bfac8c739d2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ios-app-signer",
+    "url": "https://formulae.brew.sh/api/cask/ios-app-signer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "App for (re)signing iOS apps and bundling them",
+  "homepage": "https://dantheman827.github.io/ios-app-signer/"
+}

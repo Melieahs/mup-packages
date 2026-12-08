@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "plex",
+  "name": "Plex",
+  "version": "1.115.0.426",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://downloads.plex.tv/plex-desktop/1.115.0.426-4e960a1d/macos/Plex-1.115.0.426-4e960a1d-universal.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Plex.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Plex.app"
+      },
+      "sha256": "273fbc9b36938772abc5c5579923d758a6c9c158cd1d9c0f0689627d5f1af14f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "plex",
+    "url": "https://formulae.brew.sh/api/cask/plex.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Home media player",
+  "homepage": "https://www.plex.tv/",
+  "notes": "build: 4e960a1d"
+}

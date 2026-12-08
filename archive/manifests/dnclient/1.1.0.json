@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "dnclient",
+  "name": "DNClient",
+  "version": "1.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.defined.net/stable/binaries/dnclient/v1.1.0/macos/DNClient-Desktop.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DNClient Desktop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DNClient Desktop.app"
+      },
+      "sha256": "98f967d3df5c4b0268fa02845fcf38e6d5496b81dcf7a4cd94681d5709d8d57b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dnclient",
+    "url": "https://formulae.brew.sh/api/cask/dnclient.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Peer-to-peer VPN client for managed nebula networks",
+  "homepage": "https://www.defined.net/",
+  "os": {
+    "min": "13"
+  }
+}

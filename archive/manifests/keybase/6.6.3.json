@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "keybase",
+  "name": "Keybase",
+  "version": "6.6.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://prerelease.keybase.io/Keybase.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Keybase.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Keybase.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "keybase",
+    "url": "https://formulae.brew.sh/api/cask/keybase.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:postflight_steps",
+      "reason": "P0 不执行安装后步骤"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "End-to-end encryption software",
+  "homepage": "https://keybase.io/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 20260603140308,f60f2ff97e; 未校验（上游 no_check）"
+}

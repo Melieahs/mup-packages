@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "keychron-assistant",
+  "name": "Keychron Assistant",
+  "version": "1.1.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://launcher.keychron.com/static/assist/KeychronAssist-1.1.6.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Keychron-Assistant.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Keychron-Assistant.app"
+      },
+      "sha256": "19ff27030e2ab17810179931c9d848e039d066b629243b253d8f5ebf9d07040d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "keychron-assistant",
+    "url": "https://formulae.brew.sh/api/cask/keychron-assistant.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Companion app for Keychron Launcher's Quick Start feature",
+  "homepage": "https://www.keychron.com/blogs/news/how-to-download-and-install-keychron-assist"
+}

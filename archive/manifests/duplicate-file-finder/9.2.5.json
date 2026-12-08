@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "duplicate-file-finder",
+  "name": "Duplicate File Finder",
+  "version": "9.2.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.nektony.com/download/duplicate-file-finder/duplicate-file-finder.dmg?build=1146",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Duplicate File Finder 9.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Duplicate File Finder 9.app"
+      },
+      "sha256": "5016580da53a2a4addf27b7d8a76934b24d529dd931924d85821a47342dffd90"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "duplicate-file-finder",
+    "url": "https://formulae.brew.sh/api/cask/duplicate-file-finder.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Find and remove unwanted duplicate files and folders",
+  "homepage": "https://nektony.com/duplicate-finder-free",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 1146"
+}

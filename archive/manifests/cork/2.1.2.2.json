@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cork",
+  "name": "Cork",
+  "version": "2.1.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://corkmac.app/RLS/2.1.2.2/Cork.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Cork.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Cork.app"
+      },
+      "sha256": "2208f623cf54eed5cf0720c20e32471ad9f96b0fcfe36eef0d0c91f9b3d350a3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cork",
+    "url": "https://formulae.brew.sh/api/cask/cork.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "GUI companion app for Homebrew",
+  "homepage": "https://corkmac.app/",
+  "os": {
+    "min": "14"
+  }
+}

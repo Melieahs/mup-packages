@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "bitcoin-core",
+  "name": "Bitcoin Core",
+  "version": "32.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://bitcoincore.org/bin/bitcoin-core-32.1/bitcoin-32.1-x86_64-apple-darwin.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Bitcoin-Qt.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Bitcoin-Qt.app"
+      },
+      "sha256": "c23e112cfce25918789cfb639b49d896c2d6ab450c226b55f981222ef9744d52"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bitcoin-core",
+    "url": "https://formulae.brew.sh/api/cask/bitcoin-core.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Bitcoin Core.app，P0 只安装主应用"
+    },
+    {
+      "feature": "artifact:preflight_steps",
+      "reason": "P0 不执行安装前步骤"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Bitcoin client and wallet",
+  "homepage": "https://bitcoincore.org/",
+  "os": {
+    "min": "14"
+  }
+}

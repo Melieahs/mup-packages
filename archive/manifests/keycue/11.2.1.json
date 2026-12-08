@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "keycue",
+  "name": "KeyCue",
+  "version": "11.2.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.ergonis.com/downloads/products/keycue/KeyCue1121-Install.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "KeyCue.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "KeyCue.app"
+      },
+      "sha256": "22cd3f36c7327b92405569ab9d548e0fbc8d834d7cab99be84ef5176e0b5abff",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "keycue",
+    "url": "https://formulae.brew.sh/api/cask/keycue.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Finds, learns and remembers keyboard shortcuts",
+  "homepage": "https://ergonis.com/keycue",
+  "os": {
+    "min": "13"
+  }
+}

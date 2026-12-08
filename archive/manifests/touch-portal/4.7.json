@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "touch-portal",
+  "name": "Touch Portal",
+  "version": "4.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.touch-portal.com/downloads/releases/mac/TouchPortalMacRelease.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "TouchPortal.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TouchPortal.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "touch-portal",
+    "url": "https://formulae.brew.sh/api/cask/touch-portal.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Macro remote control",
+  "homepage": "https://www.touch-portal.com/",
+  "notes": "build: 2; 未校验（上游 no_check）"
+}

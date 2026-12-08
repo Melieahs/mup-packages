@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mattermost",
+  "name": "Mattermost",
+  "version": "6.4.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://releases.mattermost.com/desktop/6.4.1/mattermost-desktop-6.4.1-mac-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Mattermost.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mattermost.app"
+      },
+      "sha256": "5ed554e5a7e5644f432139e583f2a49d0c73d26d74fbf8532828802a8b763a61"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mattermost",
+    "url": "https://formulae.brew.sh/api/cask/mattermost.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Open-source, self-hosted Slack-alternative",
+  "homepage": "https://mattermost.com/",
+  "os": {
+    "min": "13"
+  }
+}

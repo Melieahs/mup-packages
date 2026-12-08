@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "dremel-slicer",
+  "name": "Dremel DigiLab 3D Slicer",
+  "version": "1.2.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dremel3d.blob.core.windows.net/dremel3dslicer/1.2.3/Dremel3DSlicer-1.2.3-mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Dremel DigiLab 3D Slicer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dremel DigiLab 3D Slicer.app"
+      },
+      "sha256": "d2d78f1f7d45af36e446ff0ea7f0b5f99b442aca72d354522945d38a90ab5d51"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dremel-slicer",
+    "url": "https://formulae.brew.sh/api/cask/dremel-slicer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Securely slice your CAD files",
+  "homepage": "https://3pitech.com/pages/desktop-slicer-software"
+}

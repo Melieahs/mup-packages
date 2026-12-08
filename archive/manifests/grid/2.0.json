@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "grid",
+  "name": "Grid",
+  "version": "2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://macgrid.app/download/Grid-2.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Grid.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Grid.app"
+      },
+      "sha256": "2ab676c9577184c12051dc999e05fb9829743412c6b42f5755463f8045aa8532"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "grid",
+    "url": "https://formulae.brew.sh/api/cask/grid.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Window manager",
+  "homepage": "https://macgrid.app/",
+  "os": {
+    "min": "13"
+  }
+}

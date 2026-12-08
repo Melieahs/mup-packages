@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "happ",
+  "name": "Happ",
+  "version": "4.8.17",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Happ-proxy/happ-desktop/releases/download/4.8.17/Happ.macOS.universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Happ.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Happ.app"
+      },
+      "sha256": "6e928ab84af21198a3deda2d4dc9ceb5b4a1dcdd54086d8602e2cce8722d8815"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "happ",
+    "url": "https://formulae.brew.sh/api/cask/happ.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Platform for building proxies to bypass network restrictions",
+  "homepage": "https://www.happ.su/main/",
+  "os": {
+    "min": "13"
+  }
+}

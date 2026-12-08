@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "dynobase",
+  "name": "Dynobase",
+  "version": "3.0.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.todesktop.com/220811zswf4aj4x/Dynobase%203.0.9%20-%20Build%20261028lve7nvlx0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Dynobase.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dynobase.app"
+      },
+      "sha256": "45cf8999cbc163b6dc69a3c9511011723b1dec34bbdabdce71edb6b8a7c8af45"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dynobase",
+    "url": "https://formulae.brew.sh/api/cask/dynobase.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "GUI Client for DynamoDB",
+  "homepage": "https://dynobase.dev/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 261028lve7nvlx0"
+}

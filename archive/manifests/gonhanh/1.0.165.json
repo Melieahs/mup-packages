@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "gonhanh",
+  "name": "Gõ Nhanh",
+  "version": "1.0.165",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/khaphanspace/gonhanh.org/releases/download/v1.0.165/GoNhanh.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "GoNhanh.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GoNhanh.app"
+      },
+      "sha256": "2d4c6dcd3422efc0573151415f7cad56bc0ef3f8423784047a50ad43091ffd1f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gonhanh",
+    "url": "https://formulae.brew.sh/api/cask/gonhanh.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Vietnamese input method engine",
+  "homepage": "https://github.com/khaphanspace/gonhanh.org",
+  "os": {
+    "min": "13"
+  }
+}

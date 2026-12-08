@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "picmal",
+  "name": "Picmal",
+  "version": "2.4.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://picmal.app/downloads/Picmal-2.4.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Picmal.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Picmal.app"
+      },
+      "sha256": "f90b5c63aae24b38ca6ced0d2ff57bc0d7aaa5cd5a0ddca2a05e402d9bd0c203"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "picmal",
+    "url": "https://formulae.brew.sh/api/cask/picmal.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Converts and compresses images, video, audio and PDFs locally",
+  "homepage": "https://picmal.app/",
+  "os": {
+    "min": "15"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "langdock",
+  "name": "Langdock",
+  "version": "1.1.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://desktop.langdock.com/global/stable/Langdock-1.1.8.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Langdock.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Langdock.app"
+      },
+      "sha256": "1a54871f27eefc358d45ade24e408f560c885db628f974dde16af80856c2dba6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "langdock",
+    "url": "https://formulae.brew.sh/api/cask/langdock.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Platform for AI Adoption",
+  "homepage": "https://langdock.com/products/desktop",
+  "os": {
+    "min": "14"
+  }
+}

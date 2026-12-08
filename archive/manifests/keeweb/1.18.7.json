@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "keeweb",
+  "name": "KeeWeb",
+  "version": "1.18.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/keeweb/keeweb/releases/download/v1.18.7/KeeWeb-1.18.7.mac.x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "KeeWeb.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "KeeWeb.app"
+      },
+      "sha256": "f99146aebc34b59ec5ea56ffde2048c860feb69d69b958643efd7485fa7a0135"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "keeweb",
+    "url": "https://formulae.brew.sh/api/cask/keeweb.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:uninstall_preflight_steps",
+      "reason": "P0 不执行卸载前步骤"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Password manager compatible with KeePass",
+  "homepage": "https://keeweb.info/"
+}

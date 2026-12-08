@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "cleanmymac-cli",
+  "name": "CleanMyMac CLI",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cli.cleanmymac.com/1.0.0/CleanMyMac-CLI-1.0.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CleanMyMac_5_CLI.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CleanMyMac_5_CLI.app"
+      },
+      "sha256": "f22dcf72e26a680e16e7d4deb0f36c0588f5beb0f7a892248e0ddacf68fb737a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cleanmymac-cli",
+    "url": "https://formulae.brew.sh/api/cask/cleanmymac-cli.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Command-line interface for CleanMyMac",
+  "homepage": "https://github.com/MacPaw/cleanmymac-cli"
+}

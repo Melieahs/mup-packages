@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "zoom-m3-edit-and-play",
+  "name": "ZOOM M3 Edit & Play",
+  "version": "1.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://zoomcorp.com/documents/2850/M3_Edit__Play_Mac_v1.1.2_E.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ZOOM M3 Edit & Play.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ZOOM M3 Edit & Play.app"
+      },
+      "sha256": "babd77d9864ac67233fcfb1f3324067fc455048dce529419f119a2803af9d448"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zoom-m3-edit-and-play",
+    "url": "https://formulae.brew.sh/api/cask/zoom-m3-edit-and-play.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Software for ZOOM M3 MicTrak",
+  "homepage": "https://zoomcorp.com/en/us/software-product-page/software-sub-cat/m3-edit-and-play/",
+  "notes": "build: 2850"
+}

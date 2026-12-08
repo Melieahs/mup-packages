@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "locu",
+  "name": "Locu",
+  "version": "0.34.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://locu.sfo2.digitaloceanspaces.com/Locu-0.34.0-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Locu.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Locu.app"
+      },
+      "sha256": "5cda21a2ecda7de72f691ecc7970eb5637306cc3b9f8fb8cc1d336dcd96b3d3a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "locu",
+    "url": "https://formulae.brew.sh/api/cask/locu.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Daily planner and focus timer",
+  "homepage": "https://locu.app/",
+  "os": {
+    "min": "12"
+  }
+}

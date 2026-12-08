@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "arduino-ide",
+  "name": "Arduino IDE",
+  "version": "2.3.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/arduino/arduino-ide/releases/download/2.3.11/arduino-ide_2.3.11_macOS_64bit.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Arduino IDE.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Arduino IDE.app"
+      },
+      "sha256": "30bfa077dd94cbcb6a87acd8064458530acb3fec70cbc53448645539e638c0b5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "arduino-ide",
+    "url": "https://formulae.brew.sh/api/cask/arduino-ide.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: arduino-ide@nightly (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Electronics prototyping platform",
+  "homepage": "https://www.arduino.cc/en/software"
+}

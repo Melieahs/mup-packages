@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "miktex-console",
+  "name": "MiKTeX",
+  "version": "22.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://miktex.org/download/ctan/systems/win32/miktex/setup/darwin-x86_64/miktex-22.1-darwin-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "MiKTeX Console.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MiKTeX Console.app"
+      },
+      "sha256": "a5b531a60fc51c1f01c1af46bf859863c6974ef8d71213e476642acb788a4e4f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "miktex-console",
+    "url": "https://formulae.brew.sh/api/cask/miktex-console.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "TeX distribution",
+  "homepage": "https://miktex.org/"
+}

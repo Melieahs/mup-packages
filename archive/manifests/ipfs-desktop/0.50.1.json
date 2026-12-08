@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ipfs-desktop",
+  "name": "IPFS Desktop",
+  "version": "0.50.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ipfs/ipfs-desktop/releases/download/v0.50.1/ipfs-desktop-0.50.1-mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "IPFS Desktop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "IPFS Desktop.app"
+      },
+      "sha256": "d06f4a74f9a368300f653d71c9bb0145a8740ac36c5f14a3f4c818975dbb067b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ipfs-desktop",
+    "url": "https://formulae.brew.sh/api/cask/ipfs-desktop.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Menu bar application for the IPFS peer-to-peer network",
+  "homepage": "https://github.com/ipfs/ipfs-desktop",
+  "os": {
+    "min": "13"
+  }
+}

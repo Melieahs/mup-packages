@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "godspeed",
+  "name": "Godspeed",
+  "version": "1.9.24",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://app-updates.godspeedapp.com/1.9.24%2FGodspeed.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Godspeed.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Godspeed.app"
+      },
+      "sha256": "5ac11480162b3b0d313e197ee06806f5d6c6379e397778fb5726327eb89fe149"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "godspeed",
+    "url": "https://formulae.brew.sh/api/cask/godspeed.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Keyboard-focused todo manager",
+  "homepage": "https://godspeedapp.com/",
+  "os": {
+    "min": "12"
+  }
+}

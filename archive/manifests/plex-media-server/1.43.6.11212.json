@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "plex-media-server",
+  "name": "Plex Media Server",
+  "version": "1.43.6.11212",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://downloads.plex.tv/plex-media-server-new/1.43.6.11212-fa660d0cd/macos/PlexMediaServer-1.43.6.11212-fa660d0cd-universal.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Plex Media Server.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Plex Media Server.app"
+      },
+      "sha256": "696a0ef5c971ac3212e178aa69a3bac6d9e1a038327afcc04a9c87654656f0d4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "plex-media-server",
+    "url": "https://formulae.brew.sh/api/cask/plex-media-server.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Home media server",
+  "homepage": "https://www.plex.tv/",
+  "notes": "build: fa660d0cd"
+}

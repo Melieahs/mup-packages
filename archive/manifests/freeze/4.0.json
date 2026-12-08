@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "freeze",
+  "name": "Freeze",
+  "version": "4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.freezeapp.net/download/Freeze-4.0-316.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Freeze.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Freeze.app"
+      },
+      "sha256": "0145982cf6c97910a299cc06487d4fb1f74d7b2c9090ed9bac220fd487c3cd94"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "freeze",
+    "url": "https://formulae.brew.sh/api/cask/freeze.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Amazon Glacier file transfer client",
+  "homepage": "https://www.freezeapp.net/",
+  "notes": "build: 316"
+}

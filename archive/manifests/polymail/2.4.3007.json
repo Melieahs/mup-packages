@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "polymail",
+  "name": "Polymail",
+  "version": "2.4.3007",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://builds.polymail.io/macos-intel/current",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Polymail.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Polymail.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "polymail",
+    "url": "https://formulae.brew.sh/api/cask/polymail.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Email productivity application",
+  "homepage": "https://polymail.io/",
+  "notes": "未校验（上游 no_check）"
+}

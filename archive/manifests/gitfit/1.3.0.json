@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "gitfit",
+  "name": "GitFit",
+  "version": "1.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/rebelchris/git-fit/releases/download/v1.3.0/GitFit-1.3.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "GitFit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GitFit.app"
+      },
+      "sha256": "d5ccd1fa2f2c7506baa343accef09010de662815b41f769a940e6e5aa224fb64"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gitfit",
+    "url": "https://formulae.brew.sh/api/cask/gitfit.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Micro-workouts while waiting for AI code generation",
+  "homepage": "https://git-fit.app/",
+  "os": {
+    "min": "26"
+  }
+}

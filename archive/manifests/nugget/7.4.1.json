@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "nugget",
+  "name": "Nugget",
+  "version": "7.4.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/leminlimez/Nugget/releases/download/v7.4.1/Nugget_macOS_intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Nugget.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Nugget.app"
+      },
+      "sha256": "c5cb31316c30d7d33694a3dfbf4f71fb31f827be34b9717716ebe03c485d6f7d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nugget",
+    "url": "https://formulae.brew.sh/api/cask/nugget.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Customise your iOS device with animated wallpapers, disable daemons and more",
+  "homepage": "https://github.com/leminlimez/Nugget"
+}

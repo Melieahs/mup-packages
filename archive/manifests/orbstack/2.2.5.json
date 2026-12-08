@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "orbstack",
+  "name": "OrbStack",
+  "version": "2.2.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn-updates.orbstack.dev/amd64/OrbStack_v2.2.5_21124_amd64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "OrbStack.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OrbStack.app"
+      },
+      "sha256": "48f66df42357ba0294ea9c625dda84ac72e10f0d23710d5afcf079bcb6ae865b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "orbstack",
+    "url": "https://formulae.brew.sh/api/cask/orbstack.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:bash_completion",
+      "reason": "P0 不安装 shell 补全"
+    },
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "artifact:fish_completion",
+      "reason": "P0 不安装 shell 补全"
+    },
+    {
+      "feature": "artifact:postflight_steps",
+      "reason": "P0 不执行安装后步骤"
+    },
+    {
+      "feature": "artifact:zsh_completion",
+      "reason": "P0 不安装 shell 补全"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Replacement for Docker Desktop",
+  "homepage": "https://orbstack.dev/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 21124; Open the OrbStack app to finish setup."
+}

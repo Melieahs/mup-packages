@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "taobao",
+  "name": "taobao",
+  "version": "2.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://tblifecdn.taobao.com/taobaopc/shop/taobao-setup-darwin-x64-2.5.1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "淘宝桌面版.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "淘宝桌面版.app"
+      },
+      "sha256": "51640fd574a9ff8e097bd14e8a085a095f9e72c6fb5619884ea61740b64625c7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "taobao",
+    "url": "https://formulae.brew.sh/api/cask/taobao.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Online Shopping Client",
+  "homepage": "https://pc.taobao.com/",
+  "notes": "aliases: 淘宝桌面版"
+}

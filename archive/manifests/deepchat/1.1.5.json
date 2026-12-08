@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "deepchat",
+  "name": "DeepChat",
+  "version": "1.1.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ThinkInAIXYZ/deepchat/releases/download/v1.1.5/DeepChat-1.1.5-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "DeepChat.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DeepChat.app"
+      },
+      "sha256": "94965bb1f69b517855caba34806e026a722e26c655ae4dc1aa7f371c3d65cea9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "deepchat",
+    "url": "https://formulae.brew.sh/api/cask/deepchat.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "AI assistant",
+  "homepage": "https://deepchat.thinkinai.xyz/",
+  "os": {
+    "min": "12"
+  }
+}

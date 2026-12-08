@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "drovio",
+  "name": "Drovio",
+  "version": "3.7.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://repository.drovio.com/stable/drovio/macos_universal/3.x/3.7.2/drovio.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Drovio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Drovio.app"
+      },
+      "sha256": "ff578b5ce5eb67f1ce53f22a3eb2b6bdc7f54b712cbd6cade48611001ab4466d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "drovio",
+    "url": "https://formulae.brew.sh/api/cask/drovio.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Remote pair programming and team collaboration tool",
+  "homepage": "https://www.drovio.com/",
+  "os": {
+    "min": "13"
+  }
+}

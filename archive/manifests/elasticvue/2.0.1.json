@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "elasticvue",
+  "name": "Elasticvue",
+  "version": "2.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/cars10/elasticvue/releases/download/v2.0.1/elasticvue_2.0.1_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "elasticvue.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "elasticvue.app"
+      },
+      "sha256": "728240acb3a9e2acacf5bc8eb6216646d13a5bbd1a2f7001f67da70e78efc5e9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "elasticvue",
+    "url": "https://formulae.brew.sh/api/cask/elasticvue.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Elasticsearch GUI",
+  "homepage": "https://elasticvue.com/"
+}

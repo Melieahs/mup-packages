@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "dcv-viewer",
+  "name": "NICE DCV Viewer",
+  "version": "2026.0.14555",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://d1uj6qtbmh3dt5.cloudfront.net/2026.0/Clients/nice-dcv-viewer-2026.0.14555.x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "DCV Viewer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DCV Viewer.app"
+      },
+      "sha256": "6ac566bac142047212e026097a3e52aa8146e9544b3cdc244a555c6fbbdb66a6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dcv-viewer",
+    "url": "https://formulae.brew.sh/api/cask/dcv-viewer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Client for NICE DCV remote display protocol",
+  "homepage": "https://www.amazondcv.com/",
+  "os": {
+    "min": "14"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "lunar-client",
+  "name": "Lunar Client",
+  "version": "3.8.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://launcher-releases.lunarclientprod.com/master/6e18b5a4f4ebbd4c7ecff572f1700cedce1f248bcb157adce5ec49be9e081a23/Lunar%20Client%20v3.8.5-ow-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Lunar Client.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Lunar Client.app"
+      },
+      "sha256": "0b27a4393479754cf85660c0c1d4dc294c07e24ff188780f1e60e325b1590563"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lunar-client",
+    "url": "https://formulae.brew.sh/api/cask/lunar-client.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Minecraft modpack",
+  "homepage": "https://www.lunarclient.com/",
+  "os": {
+    "min": "13"
+  }
+}

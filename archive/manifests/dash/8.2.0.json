@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "dash",
+  "name": "Dash",
+  "version": "8.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://kapeli.com/downloads/v8/Dash.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Dash.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dash.app"
+      },
+      "sha256": "cbf3043980c21de346bbcb5d3e5a50956330525a175aaba76b11c49196f933db"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dash",
+    "url": "https://formulae.brew.sh/api/cask/dash.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: dash@6 (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "API documentation browser and code snippet manager",
+  "homepage": "https://kapeli.com/dash"
+}

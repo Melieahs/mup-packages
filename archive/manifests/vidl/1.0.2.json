@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "vidl",
+  "name": "ViDL for Mac",
+  "version": "1.0.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://omz-software.com/vidl/ViDL102.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ViDL.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ViDL.app"
+      },
+      "sha256": "af79d4f190fc9370abbd7c92e61be18b7c7c7bdd6cea235bd5e6c133ea153b2b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vidl",
+    "url": "https://formulae.brew.sh/api/cask/vidl.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "GUI frontend for youtube-dl",
+  "homepage": "https://omz-software.com/vidl/"
+}

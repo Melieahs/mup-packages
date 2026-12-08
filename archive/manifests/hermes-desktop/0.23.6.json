@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "hermes-desktop",
+  "name": "Hermes Agent Desktop",
+  "version": "0.23.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://hermes-assets.nousresearch.com/Hermes-Setup.dmg?build=4ca1d3b7596d",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Hermes.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Hermes.app"
+      },
+      "sha256": "b61e047efe3059faf1c55fec3252e661f2d2a993a7a3eebf5cc6a9aa5c1790f5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hermes-desktop",
+    "url": "https://formulae.brew.sh/api/cask/hermes-desktop.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Open-source desktop AI agent",
+  "homepage": "https://hermes-agent.nousresearch.com/desktop",
+  "notes": "build: 4ca1d3b7596d"
+}

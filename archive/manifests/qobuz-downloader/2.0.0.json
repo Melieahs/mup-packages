@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "qobuz-downloader",
+  "name": "Qobuz Downloader",
+  "version": "2.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://apps.qobuz.com/downloader/releases/macos/2.0.0+1/qobuz_downloader.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Qobuz Downloader.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Qobuz Downloader.app"
+      },
+      "sha256": "914c782dd7d25e9a17865a48eeead7ffa43fba7acb638b062a1f8eefe40c0a01"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qobuz-downloader",
+    "url": "https://formulae.brew.sh/api/cask/qobuz-downloader.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to download entire purchases simultaneously",
+  "homepage": "https://www.qobuz.com/applications",
+  "notes": "build: 1"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "velaterm",
+  "name": "VelaTerm",
+  "version": "0.3.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.velaterm.com/0.3.9/VelaTerm_0.3.9_x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "VelaTerm.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VelaTerm.app"
+      },
+      "sha256": "e68f7bf570e0ab10d7862fe9b010ff8f0b849e3cd91f2ba1048aeb4454db74c4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "velaterm",
+    "url": "https://formulae.brew.sh/api/cask/velaterm.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Terminal multiplexer and agentic development environment for AI coding agents",
+  "homepage": "https://velaterm.com/"
+}

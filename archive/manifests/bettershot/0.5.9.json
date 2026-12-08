@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "bettershot",
+  "name": "Better Shot",
+  "version": "0.5.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/KartikLabhshetwar/better-shot/releases/download/v0.5.9/BetterShot-0.5.9_x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "BetterShot.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BetterShot.app"
+      },
+      "sha256": "a1959fb6d2dd835bf7ebb0190fa3bce6531294675dd425bf90df3ad6e444d2e0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bettershot",
+    "url": "https://formulae.brew.sh/api/cask/bettershot.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Screen capturing and editing tool",
+  "homepage": "https://bettershot.site/",
+  "os": {
+    "min": "14"
+  }
+}

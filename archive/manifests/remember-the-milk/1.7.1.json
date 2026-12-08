@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "remember-the-milk",
+  "name": "Remember The Milk",
+  "version": "1.7.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.rememberthemilk.com/download/mac/RememberTheMilk-1.7.1-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Remember The Milk.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Remember The Milk.app"
+      },
+      "sha256": "1ea2b33d6b072b7c5bee9a5fb7f8a5ee98e87b733d597fd07f789b36d6232dd5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "remember-the-milk",
+    "url": "https://formulae.brew.sh/api/cask/remember-the-milk.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "To-do app",
+  "homepage": "https://www.rememberthemilk.com/",
+  "os": {
+    "min": "12"
+  }
+}

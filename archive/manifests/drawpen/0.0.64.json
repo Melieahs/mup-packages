@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "drawpen",
+  "name": "DrawPen",
+  "version": "0.0.64",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/DmytroVasin/DrawPen/releases/download/v0.0.64/DrawPen-0.0.64-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "DrawPen.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DrawPen.app"
+      },
+      "sha256": "eccc5423406e57df503e9be4a58423c922ac9094fb4a2b2bf18440efae26ae9d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "drawpen",
+    "url": "https://formulae.brew.sh/api/cask/drawpen.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Screen annotation tool",
+  "homepage": "https://github.com/DmytroVasin/DrawPen",
+  "os": {
+    "min": "13"
+  }
+}

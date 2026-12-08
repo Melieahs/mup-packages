@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "thinlinc-client",
+  "name": "ThinLinc",
+  "version": "4.21.0_4588",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.cendio.com/downloads/clients/tl-4.21.0_4588-client-macos.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ThinLinc Client.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ThinLinc Client.app"
+      },
+      "sha256": "e398bce58c233fc6626fc0ace72e467f313d21082734d8839d552a3124427ec6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "thinlinc-client",
+    "url": "https://formulae.brew.sh/api/cask/thinlinc-client.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Remote desktop client for ThinLinc servers",
+  "homepage": "https://www.cendio.com/thinlinc/what-is-thinlinc/",
+  "os": {
+    "min": "13"
+  }
+}

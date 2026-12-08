@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "rowmote-helper",
+  "name": "Rowmote Helper",
+  "version": "4.2.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://regularrateandrhythm.com/rowmote-pro/rh/rowmote-helper-4.2.5.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Rowmote Helper.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Rowmote Helper.app"
+      },
+      "sha256": "acf5bf794d7b7b0da253d33a7dd5bdf6b33f0af83a9411c6e86a8816f899794d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rowmote-helper",
+    "url": "https://formulae.brew.sh/api/cask/rowmote-helper.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Control system with Rowmote Pro remote control",
+  "homepage": "https://regularrateandrhythm.com/apps/rowmote-pro/"
+}

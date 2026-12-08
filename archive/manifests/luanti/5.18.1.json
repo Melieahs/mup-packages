@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "luanti",
+  "name": "Luanti",
+  "version": "5.18.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/luanti-org/luanti/releases/download/5.18.1/luanti_5.18.1_macos12.3_x86_64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "luanti.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "luanti.app"
+      },
+      "sha256": "f27d22eb62971e3678e7aa114b8bde799e064e4b8fd39d1634ccdc7032197292"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "luanti",
+    "url": "https://formulae.brew.sh/api/cask/luanti.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Voxel game-creation platform",
+  "homepage": "https://www.luanti.org/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 12.3"
+}

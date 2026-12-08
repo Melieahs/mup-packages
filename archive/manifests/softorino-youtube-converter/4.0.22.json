@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "softorino-youtube-converter",
+  "name": "Softorino YouTube Converter",
+  "version": "4.0.22",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://ushining.softorino.com/shine_uploads/softorinoyoutubeconverter2mac_4.0.22.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Softorino YouTube Converter 2.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Softorino YouTube Converter 2.app"
+      },
+      "sha256": "de3a41bed8fc157b6b82607556213a4fe28fc8ec8370bef28a99670950fb5f36"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "softorino-youtube-converter",
+    "url": "https://formulae.brew.sh/api/cask/softorino-youtube-converter.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "YouTube downloader and converter",
+  "homepage": "https://softorino.com/youtube-converter/"
+}

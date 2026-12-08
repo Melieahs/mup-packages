@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "atomic-wallet",
+  "name": "Atomic Wallet",
+  "version": "2.106.12",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://releases.atomicwallet.io/AtomicWallet-2.106.12.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Atomic Wallet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Atomic Wallet.app"
+      },
+      "sha256": "e43568761db10d58e2470fdb93e6a94b7f6f88c4a3438fbc479e89dde9f1d343"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "atomic-wallet",
+    "url": "https://formulae.brew.sh/api/cask/atomic-wallet.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Manage Bitcoin, Ethereum, XRP, Litecoin, XLM and over 300 other coins and tokens",
+  "homepage": "https://atomicwallet.io/",
+  "os": {
+    "min": "12"
+  }
+}

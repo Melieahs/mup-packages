@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mighty-mike",
+  "name": "Mighty Mike",
+  "version": "3.0.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/jorio/MightyMike/releases/download/v3.0.2/MightyMike-3.0.2-mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mighty Mike.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mighty Mike.app"
+      },
+      "sha256": "7643e45f480ef148655ab76790b8fa5b7688f041bf174244f8741e285e6092d9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mighty-mike",
+    "url": "https://formulae.brew.sh/api/cask/mighty-mike.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Top-down action game from Pangea Software (a.k.a. Power Pete)",
+  "homepage": "https://jorio.itch.io/mightymike"
+}

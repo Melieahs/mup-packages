@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mysteriumdark",
+  "name": "Mysterium VPN",
+  "version": "10.17.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/mysteriumnetwork/mysterium-vpn-desktop/releases/download/10.17.10/MysteriumDark-10.17.10-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MysteriumDark.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MysteriumDark.app"
+      },
+      "sha256": "268aa1d0695aa4d6c65341c99902e0aeae85aadd8539f30aadb71e7c78057143"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mysteriumdark",
+    "url": "https://formulae.brew.sh/api/cask/mysteriumdark.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "VPN client",
+  "homepage": "https://www.mysteriumvpn.com/"
+}

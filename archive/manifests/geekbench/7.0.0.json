@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "geekbench",
+  "name": "Geekbench",
+  "version": "7.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.geekbench.com/Geekbench-7.0.0-Mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Geekbench 7.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Geekbench 7.app"
+      },
+      "sha256": "68e8e3821aa65f1b5d7e3b3e307c9f002c0f1efc02b3e62b96244a9e54bf1933"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "geekbench",
+    "url": "https://formulae.brew.sh/api/cask/geekbench.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to measure the computer system's performance",
+  "homepage": "https://www.geekbench.com/",
+  "os": {
+    "min": "15"
+  }
+}

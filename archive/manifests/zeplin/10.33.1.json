@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "zeplin",
+  "name": "Zeplin",
+  "version": "10.33.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://pkg.zeplin.io/macos/latest/zeplin-darwin-universal.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Zeplin.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Zeplin.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zeplin",
+    "url": "https://formulae.brew.sh/api/cask/zeplin.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Share, organise and collaborate on designs",
+  "homepage": "https://zeplin.io/",
+  "notes": "未校验（上游 no_check）"
+}

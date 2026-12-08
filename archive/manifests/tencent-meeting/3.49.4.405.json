@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "tencent-meeting",
+  "name": "Tencent Meeting",
+  "version": "3.49.4.405",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updatecdn.meeting.qq.com/cos/99522126eec9081334bc3cca34788c46/TencentMeeting_0300000000_3.49.4.405.publish.x86_64.officialwebsite.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "TencentMeeting.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TencentMeeting.app"
+      },
+      "sha256": "4b86ae7ba73593395033eeb1d7b80a7a320db5239ad40a6471f59205aee5d9aa"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tencent-meeting",
+    "url": "https://formulae.brew.sh/api/cask/tencent-meeting.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Cloud video conferencing",
+  "homepage": "https://meeting.tencent.com/",
+  "notes": "build: 99522126eec9081334bc3cca34788c46; aliases: 腾讯会议"
+}

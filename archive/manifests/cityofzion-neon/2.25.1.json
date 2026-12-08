@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "cityofzion-neon",
+  "name": "Neon Wallet",
+  "version": "2.25.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/CityOfZion/neon-wallet/releases/download/v2.25.1/Neon.2.25.1.x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Neon.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Neon.app"
+      },
+      "sha256": "224141c65c163a6c8aa721a9e03064a7dbaeb63aa199e08d1c4230b53ac5f117"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cityofzion-neon",
+    "url": "https://formulae.brew.sh/api/cask/cityofzion-neon.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Light wallet for the NEO blockchain",
+  "homepage": "https://github.com/CityOfZion/neon-wallet"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "notepadexe",
+  "name": "Notepad.exe",
+  "version": "1.6.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/notepadhq/notepadexe-public/releases/download/1.6.11/Notepad.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Notepad.exe.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Notepad.exe.app"
+      },
+      "sha256": "f6b833c8d2dd5588ec34551f973bd0042a03f68aa4cdbf9b85352ec53f7fa663"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "notepadexe",
+    "url": "https://formulae.brew.sh/api/cask/notepadexe.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Lightweight code editor",
+  "homepage": "https://notepadexe.com/",
+  "os": {
+    "min": "15"
+  }
+}

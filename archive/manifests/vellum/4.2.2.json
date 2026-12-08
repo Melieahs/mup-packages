@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "vellum",
+  "name": "Vellum",
+  "version": "4.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://180g.s3.amazonaws.com/downloads/Vellum-42200.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Vellum.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Vellum.app"
+      },
+      "sha256": "c48545a2992c6078fb5b59ac32d3c8c7702086c9f858fc2adf653adaa530b238"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vellum",
+    "url": "https://formulae.brew.sh/api/cask/vellum.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Ebook creation software",
+  "homepage": "https://vellum.pub/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 42200"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "stringz",
+  "name": "Stringz",
+  "version": "0.7.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/mohakapt/Stringz/releases/download/v0.7.5/Stringz-0.7.5.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Stringz.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Stringz.app"
+      },
+      "sha256": "12b4172a1c98802fdadcd22777d6d9574906acdd09184019664fd3aef3edd722"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "stringz",
+    "url": "https://formulae.brew.sh/api/cask/stringz.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Editor for localizable files",
+  "homepage": "https://github.com/mohakapt/Stringz"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "xbar",
+  "name": "xbar",
+  "version": "2.1.7-beta",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/matryer/xbar/releases/download/v2.1.7-beta/xbar.v2.1.7-beta.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "xbar.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "xbar.app"
+      },
+      "sha256": "0a7ea7c40e4d4e2ecce0dae3c9c3773d459ddf5af86744f70c44b9f9901bc73f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "xbar",
+    "url": "https://formulae.brew.sh/api/cask/xbar.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "View output from scripts in the menu bar",
+  "homepage": "https://xbarapp.com/"
+}

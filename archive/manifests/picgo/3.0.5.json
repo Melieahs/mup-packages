@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "picgo",
+  "name": "PicGo",
+  "version": "3.0.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Molunerfinn/PicGo/releases/download/v3.0.5/PicGo-3.0.5-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "PicGo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PicGo.app"
+      },
+      "sha256": "8d25999fa88e73c750800d2e2926b16e45e5f4a07e39e55b3996518b8dfc981d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "picgo",
+    "url": "https://formulae.brew.sh/api/cask/picgo.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool for uploading images",
+  "homepage": "https://picgo.app/",
+  "os": {
+    "min": "12"
+  }
+}

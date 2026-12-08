@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "rcloneview",
+  "name": "RcloneView",
+  "version": "1.7.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.bdrive.com/rclone_view/builds/RcloneView-1.7.7.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "RcloneView.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RcloneView.app"
+      },
+      "sha256": "537c5ef3ddaf5fbdf77a9a7a8cc544e10d6d8e7a255144cabab44e423abf8441"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rcloneview",
+    "url": "https://formulae.brew.sh/api/cask/rcloneview.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "GUI for rclone",
+  "homepage": "https://rcloneview.com/",
+  "os": {
+    "min": "12"
+  }
+}

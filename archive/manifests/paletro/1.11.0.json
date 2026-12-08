@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "paletro",
+  "name": "Paletro",
+  "version": "1.11.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://appmakes.io/paletro/download/Paletro-1.11.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Paletro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Paletro.app"
+      },
+      "sha256": "6b2d354e9d46d42c51011592940d1375e8e3d6da6953b6872d22958a8ff37430"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "paletro",
+    "url": "https://formulae.brew.sh/api/cask/paletro.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Command palette in any application",
+  "homepage": "https://appmakes.io/paletro"
+}

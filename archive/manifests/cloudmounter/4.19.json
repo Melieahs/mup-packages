@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cloudmounter",
+  "name": "Eltima CloudMounter",
+  "version": "4.19",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.electronic.us/products/cloudmounter/mac/download/cloudmounter.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CloudMounter.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CloudMounter.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cloudmounter",
+    "url": "https://formulae.brew.sh/api/cask/cloudmounter.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Mounts cloud storages as local discs",
+  "homepage": "https://mac.eltima.com/mount-cloud-drive.html",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

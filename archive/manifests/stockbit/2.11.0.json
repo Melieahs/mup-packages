@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "stockbit",
+  "name": "Stockbit",
+  "version": "2.11.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://sda-release-v2.stockbit.com/release/2.11.0/macos/Stockbit.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Stockbit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Stockbit.app"
+      },
+      "sha256": "a5c9910872b6be95e0e5235674077ae14532825fd07508797f9556ecb5e3a2f9",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "stockbit",
+    "url": "https://formulae.brew.sh/api/cask/stockbit.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Indonesian stock trading and analysis platform",
+  "homepage": "https://stockbit.com/desktop",
+  "os": {
+    "min": "12"
+  }
+}

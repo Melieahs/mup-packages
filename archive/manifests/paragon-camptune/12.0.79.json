@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "paragon-camptune",
+  "name": "Paragon CampTune",
+  "version": "12.0.79",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.paragon-software.com/demo/camptune_demo_12.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Paragon CampTune.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Paragon CampTune.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "paragon-camptune",
+    "url": "https://formulae.brew.sh/api/cask/paragon-camptune.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Manage disk space on Macs with Boot Camp",
+  "homepage": "https://www.paragon-software.com/home/camptune/",
+  "notes": "未校验（上游 no_check）"
+}

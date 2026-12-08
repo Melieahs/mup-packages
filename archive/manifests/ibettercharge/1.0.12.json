@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "ibettercharge",
+  "name": "iBetterCharge",
+  "version": "1.0.12",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dl.devmate.com/com.softorino.iBetterCharge/1.0.12/1568119585/iBetterCharge-1.0.12.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "iBetterCharge.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "iBetterCharge.app"
+      },
+      "sha256": "33de59c5a1157b23f9313348ef60e213200d007e2b16c4f53859ddcb4c66d696"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ibettercharge",
+    "url": "https://formulae.brew.sh/api/cask/ibettercharge.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Battery level monitoring software",
+  "homepage": "https://softorino.com/ibettercharge/",
+  "notes": "build: 1568119585"
+}

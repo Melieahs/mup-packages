@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "launchos",
+  "name": "LaunchOS",
+  "version": "2.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://static.remixdesign.app/launchos/LaunchOS-2.5.1-546.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "LaunchOS.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LaunchOS.app"
+      },
+      "sha256": "fcf3f7b3403de65d758659a38b622f1cfbe692b9fb998eaf44a3b79eb2346633"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "launchos",
+    "url": "https://formulae.brew.sh/api/cask/launchos.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Launchpad alternative",
+  "homepage": "https://launchosapp.com/",
+  "os": {
+    "min": "26"
+  },
+  "notes": "build: 546"
+}

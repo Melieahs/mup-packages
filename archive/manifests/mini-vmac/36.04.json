@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mini-vmac",
+  "name": "Mini vMac",
+  "version": "36.04",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "tar",
+      "url": "https://www.gryphel.com/d/minivmac/minivmac-36.04/minivmac-36.04-mc64.bin.tgz",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mini vMac.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mini vMac.app"
+      },
+      "sha256": "e8564a9827fe6a616489e29ee89f4bae85d4ecde76ea982e4a86af56b0108662"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mini-vmac",
+    "url": "https://formulae.brew.sh/api/cask/mini-vmac.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Allows modern computers to run software made for early Apple computers",
+  "homepage": "https://www.gryphel.com/c/minivmac/"
+}

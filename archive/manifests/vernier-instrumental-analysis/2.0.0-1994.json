@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "vernier-instrumental-analysis",
+  "name": "Vernier Instrumental Analysis",
+  "version": "2.0.0-1994",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://software-releases.graphicalanalysis.com/ia/mac/release/Vernier-Instrumental-Analysis-2.0.0-1994.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Vernier Instrumental Analysis.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Vernier Instrumental Analysis.app"
+      },
+      "sha256": "8b0b7096d99a1b09e72b5ef768767651c03989016985a28d7668d1a54181005b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vernier-instrumental-analysis",
+    "url": "https://formulae.brew.sh/api/cask/vernier-instrumental-analysis.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Instrument data acquisition tool",
+  "homepage": "https://www.vernier.com/product/instrumental-analysis/",
+  "os": {
+    "min": "12"
+  }
+}

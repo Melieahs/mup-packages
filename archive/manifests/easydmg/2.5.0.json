@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "easydmg",
+  "name": "EasyDMG",
+  "version": "2.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/jeff-schumann/EasyDMG/releases/download/v2.5.0/EasyDMG.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "EasyDMG.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "EasyDMG.app"
+      },
+      "sha256": "c320cae3ea6cc6d90035a42220543710f8b42de54b8df55ab0b1d99110a4e68c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "easydmg",
+    "url": "https://formulae.brew.sh/api/cask/easydmg.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "One click DMG installs",
+  "homepage": "https://easydmg.app/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "amadeus-pro",
+  "name": "Amadeus Pro",
+  "version": "3.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://s3.amazonaws.com/HairerSoftPublic/AmadeusPro3/AmadeusPro.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Amadeus Pro 3.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Amadeus Pro 3.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "amadeus-pro",
+    "url": "https://formulae.brew.sh/api/cask/amadeus-pro.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Multi-purpose audio recorder, editor and converter",
+  "homepage": "https://www.hairersoft.com/pro.html",
+  "os": {
+    "min": "13"
+  },
+  "notes": "未校验（上游 no_check）"
+}

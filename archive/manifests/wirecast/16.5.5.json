@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "wirecast",
+  "name": "Wirecast",
+  "version": "16.5.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.telestream.net/download-files/wirecast/16-5/Wirecast-16.5.5.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Wirecast.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Wirecast.app"
+      },
+      "sha256": "b1a26580347467ca399a096cf425f5899c6da44d4b71775f8f3de3a53622ec9c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wirecast",
+    "url": "https://formulae.brew.sh/api/cask/wirecast.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Live video streaming production tool",
+  "homepage": "https://www.telestream.net/wirecast/",
+  "os": {
+    "min": "14"
+  }
+}

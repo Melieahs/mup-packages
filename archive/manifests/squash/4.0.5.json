@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "squash",
+  "name": "squash",
+  "version": "4.0.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dl.devant-cdn.io/v1/app/4ad73d1f-7ab7-4f7f-b9df-8d2d906ef718/Squash-1129.zip/Squash.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Squash.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Squash.app"
+      },
+      "sha256": "4dae7be1d27ef4bf20154b3d238127e9e400122bebffb4b0a0793aea951a7edb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "squash",
+    "url": "https://formulae.brew.sh/api/cask/squash.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Batch image processor, resizer, and converter",
+  "homepage": "https://www.realmacsoftware.com/squash/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 1129"
+}

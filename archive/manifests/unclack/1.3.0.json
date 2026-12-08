@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "unclack",
+  "name": "Unclack",
+  "version": "1.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/robotsquidward/unclack-releases/releases/download/v1.3.0/Unclack.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Unclack.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Unclack.app"
+      },
+      "sha256": "68d9a96cd3b7d6d85cb72e2b414cd097b287cc36d275c8c9078f73766c782a3b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "unclack",
+    "url": "https://formulae.brew.sh/api/cask/unclack.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Mutes your keyboard while you type",
+  "homepage": "https://unclack.app/",
+  "os": {
+    "min": "15"
+  }
+}

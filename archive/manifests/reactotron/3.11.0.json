@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "reactotron",
+  "name": "Reactotron",
+  "version": "3.11.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/infinitered/reactotron/releases/download/reactotron-app%403.11.0/Reactotron-3.11.0-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Reactotron.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Reactotron.app"
+      },
+      "sha256": "53d8b29b3ee39f0b6ba0dcf06df6e43a6b529f8e9a0acd76402dd55d7059f4a5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "reactotron",
+    "url": "https://formulae.brew.sh/api/cask/reactotron.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Desktop app for inspecting React JS and React Native projects",
+  "homepage": "https://github.com/infinitered/reactotron"
+}

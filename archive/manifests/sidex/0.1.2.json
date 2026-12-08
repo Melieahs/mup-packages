@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sidex",
+  "name": "SideX",
+  "version": "0.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Sidenai/sidex/releases/download/v0.1.2/SideX_0.1.2_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "SideX.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SideX.app"
+      },
+      "sha256": "67b1d7be4d273e9cae3297cb5ee0fd422046c29bb8a862ecbb6de411ee8beb47"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sidex",
+    "url": "https://formulae.brew.sh/api/cask/sidex.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Code editor based on VS Code and Tauri",
+  "homepage": "https://github.com/Sidenai/sidex"
+}

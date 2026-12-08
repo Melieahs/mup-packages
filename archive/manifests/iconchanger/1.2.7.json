@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "iconchanger",
+  "name": "IconChanger",
+  "version": "1.2.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/underthestars-zhy/IconChanger/releases/download/v1.2.7/IconChanger.2022-12-22.11-45-17.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "IconChanger.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "IconChanger.app"
+      },
+      "sha256": "65952531d571375a60b8b1082f2d655040bf566d4e8692449476a8e2582e8b46"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "iconchanger",
+    "url": "https://formulae.brew.sh/api/cask/iconchanger.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Change your app's icon",
+  "homepage": "https://github.com/underthestars-zhy/IconChanger",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 2022-12-22,11-45-17"
+}

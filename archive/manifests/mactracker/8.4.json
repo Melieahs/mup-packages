@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mactracker",
+  "name": "Mactracker",
+  "version": "8.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://mactracker.ca/downloads/Mactracker_8.4.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mactracker.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mactracker.app"
+      },
+      "sha256": "989615d7f1cb7eebc46d0a5457bf2b3afca0d0c34faedb6433ad3c12ed4e0c1b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mactracker",
+    "url": "https://formulae.brew.sh/api/cask/mactracker.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Detailed information on every Apple product ever made",
+  "homepage": "https://mactracker.ca/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "omnigraffle",
+  "name": "OmniGraffle",
+  "version": "7.25.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.omnigroup.com/software/macOS/12/OmniGraffle-7.25.3.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "OmniGraffle.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OmniGraffle.app"
+      },
+      "sha256": "97c9b8a264ec380a4955c1c8a3cf583010003881dd1b0cf46f712d73ef33480b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "omnigraffle",
+    "url": "https://formulae.brew.sh/api/cask/omnigraffle.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Visual communication software",
+  "homepage": "https://www.omnigroup.com/omnigraffle/"
+}

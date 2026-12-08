@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "softraid",
+  "name": "SoftRAID",
+  "version": "9.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.owc.com/softraid/mac/9/softraid-9.0.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SoftRAID.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SoftRAID.app"
+      },
+      "sha256": "d371b6b26a90de68e43d128e92c869c25433ad193c5f99cca8377a464c300c16"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "softraid",
+    "url": "https://formulae.brew.sh/api/cask/softraid.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Powerful and intuitive software RAID utility",
+  "homepage": "https://www.softraid.com/"
+}

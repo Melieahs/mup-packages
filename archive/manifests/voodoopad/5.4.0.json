@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "voodoopad",
+  "name": "VoodooPad",
+  "version": "5.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://voodoopad.s3.amazonaws.com/VoodooPad-5.4.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VoodooPad.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VoodooPad.app"
+      },
+      "sha256": "17f9bf20ade564f59cc65f7f6ca63419635f8350d1dee7e64ca9b8ba46fd9043"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "voodoopad",
+    "url": "https://formulae.brew.sh/api/cask/voodoopad.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Notes organiser",
+  "homepage": "https://www.voodoopad.com/"
+}

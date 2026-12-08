@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "headset",
+  "name": "Headset",
+  "version": "4.2.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/headsetapp/headset-electron/releases/download/v4.2.1/Headset-4.2.1-mac-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Headset.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Headset.app"
+      },
+      "sha256": "a46fde8dfebbe4e4d19a5645e79b80954f1d26e2b58696e57383b94d36a140f3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "headset",
+    "url": "https://formulae.brew.sh/api/cask/headset.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Music player powered by YouTube and Reddit",
+  "homepage": "https://headsetapp.co/"
+}

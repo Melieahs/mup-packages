@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "fontra-pak",
+  "name": "Fontra Pak",
+  "version": "2026.10.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/fontra/fontra-pak/releases/download/2026.10.2/FontraPak-macOS.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Fontra Pak.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Fontra Pak.app"
+      },
+      "sha256": "8e259c57cf19393d7867a00a921576678968bfbfd3b1dabfc7f026a88315c42f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fontra-pak",
+    "url": "https://formulae.brew.sh/api/cask/fontra-pak.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Browser-based font editor",
+  "homepage": "https://fontra.xyz/"
+}

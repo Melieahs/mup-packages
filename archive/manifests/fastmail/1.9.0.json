@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "fastmail",
+  "name": "Fastmail",
+  "version": "1.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dl.fastmailcdn.com/desktop/production/mac/x64/Fastmail-1.9.0-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Fastmail.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Fastmail.app"
+      },
+      "sha256": "f5898e39236285b84af12a7a0a8d64a22e20da0f298800e0b1aa4367d17283c5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fastmail",
+    "url": "https://formulae.brew.sh/api/cask/fastmail.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Email client",
+  "homepage": "https://www.fastmail.com/",
+  "os": {
+    "min": "12"
+  }
+}

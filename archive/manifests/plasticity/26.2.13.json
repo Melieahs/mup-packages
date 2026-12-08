@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "plasticity",
+  "name": "Plasticity",
+  "version": "26.2.13",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/nkallen/plasticity/releases/download/v26.2.13/Plasticity-darwin-x64-26.2.13.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Plasticity.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Plasticity.app"
+      },
+      "sha256": "f8854c8fa5075d1b6ef4c847ea3ebb8b6250fb7fc39441554ef7760e1a17b73a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "plasticity",
+    "url": "https://formulae.brew.sh/api/cask/plasticity.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "3D modeling software for concept artists and designers",
+  "homepage": "https://www.plasticity.xyz/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "music-remote",
+  "name": "Music Remote",
+  "version": "1.7.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://marioaguzman.github.io/musicremote/updater/Music%20Remote.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Music Remote.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Music Remote.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "music-remote",
+    "url": "https://formulae.brew.sh/api/cask/music-remote.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Remote application for Music.app",
+  "homepage": "https://marioaguzman.github.io/musicremote/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "tencent-yingyongbao",
+  "name": "腾讯应用宝",
+  "version": "0.8.8.2428",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downmac.yyb.qq.com/channel/formal/raw/fpxL6kvmfyvGjp4E/mac_yyb_0.8.8.2428.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "YYBMacApp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "YYBMacApp.app"
+      },
+      "sha256": "b10bfcca0a2023e81024bd6c5262136eb028a461cd603a58b6ff2f58c11d4463"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tencent-yingyongbao",
+    "url": "https://formulae.brew.sh/api/cask/tencent-yingyongbao.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tencent application store",
+  "homepage": "https://sj.qq.com/download/macbrand",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: fpxL6kvmfyvGjp4E"
+}

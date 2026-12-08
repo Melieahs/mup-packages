@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "jamulus",
+  "name": "Jamulus",
+  "version": "3.12.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/jamulussoftware/jamulus/releases/download/r3_12_6/jamulus_3.12.6_mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Jamulus.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Jamulus.app"
+      },
+      "sha256": "d1fd341d327a027144f83156f5e958807779a69d22876bbde5a21d90c381432c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jamulus",
+    "url": "https://formulae.brew.sh/api/cask/jamulus.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 JamulusServer.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Play music online with friends",
+  "homepage": "https://jamulus.io/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "aphera",
+  "name": "Aphera",
+  "version": "1.10.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://releases.aphera.app/Aphera.1.10.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Aphera.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Aphera.app"
+      },
+      "sha256": "9108d538fc8a68814dd3c3536d597efee3535d1b4c1ee7c7019b6a4e1bb9ebc3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "aphera",
+    "url": "https://formulae.brew.sh/api/cask/aphera.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Raw photo editing software",
+  "homepage": "https://aphera.co/",
+  "os": {
+    "min": "15"
+  }
+}

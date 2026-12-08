@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "scatter",
+  "name": "Scatter",
+  "version": "12.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/GetScatter/ScatterDesktop/releases/download/12.1.1/mac-scatter-12.1.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Scatter.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Scatter.app"
+      },
+      "sha256": "b7db4b8bb63547e4313520fa906e149646ee4f7344d916921af5c57dc885ebc2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "scatter",
+    "url": "https://formulae.brew.sh/api/cask/scatter.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Desktop wallet for EOS",
+  "homepage": "https://get-scatter.com/"
+}

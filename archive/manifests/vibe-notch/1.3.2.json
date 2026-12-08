@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "vibe-notch",
+  "name": "Vibe Notch",
+  "version": "1.3.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/farouqaldori/vibe-notch/releases/download/v1.3.2/VibeNotch-1.3.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Vibe Notch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Vibe Notch.app"
+      },
+      "sha256": "c7595669d24cb7c05da490fae4fbee2b412c07ba0a215f86dad6d410cd0ddcc0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vibe-notch",
+    "url": "https://formulae.brew.sh/api/cask/vibe-notch.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Dynamic Island-style notifications for Claude Code CLI sessions",
+  "homepage": "https://vibenotch.app/",
+  "os": {
+    "min": "15"
+  }
+}

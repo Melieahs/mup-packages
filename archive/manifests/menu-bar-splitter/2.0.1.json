@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "menu-bar-splitter",
+  "name": "Menu Bar Splitter",
+  "version": "2.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/jwhamilton99/menu-bar-splitter/releases/download/2.0.1/menu-bar-splitter.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Menu Bar Splitter.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Menu Bar Splitter.app"
+      },
+      "sha256": "3a48c97cb3594933c5b2f97b0e31373a45847b8aefec7aeceaf7f0ea350b789e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "menu-bar-splitter",
+    "url": "https://formulae.brew.sh/api/cask/menu-bar-splitter.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Utility that adds dividers to your menu bar",
+  "homepage": "https://github.com/jwhamilton99/menu-bar-splitter"
+}

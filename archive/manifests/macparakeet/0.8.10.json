@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "macparakeet",
+  "name": "MacParakeet",
+  "version": "0.8.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/moona3k/macparakeet/releases/download/v0.8.10/MacParakeet.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MacParakeet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MacParakeet.app"
+      },
+      "sha256": "a80a4d401ad538dc37c4b2c826b47077064b7f085f3f24cbda481d8219634090"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macparakeet",
+    "url": "https://formulae.brew.sh/api/cask/macparakeet.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Local speech-to-text, transcription, and meeting recording",
+  "homepage": "https://macparakeet.com/",
+  "os": {
+    "min": "14"
+  }
+}

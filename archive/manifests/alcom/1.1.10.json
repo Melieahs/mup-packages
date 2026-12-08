@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "alcom",
+  "name": "ALCOM",
+  "version": "1.1.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/vrc-get/vrc-get/releases/download/gui-v1.1.10/ALCOM-1.1.10-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ALCOM.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ALCOM.app"
+      },
+      "sha256": "53d62c3750e07426631aeffb1a16cd656038e9e61d5da3dd37c57ec44641f506"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "alcom",
+    "url": "https://formulae.brew.sh/api/cask/alcom.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Graphical frontend of vrc-get, open source alternative to VRChat Package Manager",
+  "homepage": "https://vrc-get.anatawa12.com/alcom"
+}

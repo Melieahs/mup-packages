@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "time-out",
+  "name": "Time Out",
+  "version": "4.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.dejal.com/download/timeout-4.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Time Out.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Time Out.app"
+      },
+      "sha256": "054f2847e014243a02364e296e480f3aad7b6fe5a68205a9d3b22479dbfcf562"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "time-out",
+    "url": "https://formulae.brew.sh/api/cask/time-out.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Customizable timing of breaks",
+  "homepage": "https://www.dejal.com/timeout/",
+  "os": {
+    "min": "26"
+  }
+}

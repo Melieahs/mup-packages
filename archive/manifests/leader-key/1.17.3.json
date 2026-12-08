@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "leader-key",
+  "name": "Leader Key",
+  "version": "1.17.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/mikker/LeaderKey/releases/download/v1.17.3/Leader.Key.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Leader Key.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Leader Key.app"
+      },
+      "sha256": "07fabeef4a0704b7568f323389b509d3ff5f79df6f8b59f27abec1174886346f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "leader-key",
+    "url": "https://formulae.brew.sh/api/cask/leader-key.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Application launcher",
+  "homepage": "https://github.com/mikker/LeaderKey",
+  "os": {
+    "min": "13"
+  }
+}

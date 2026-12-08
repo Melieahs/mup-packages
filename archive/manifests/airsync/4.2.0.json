@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "airsync",
+  "name": "AirSync",
+  "version": "4.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/sameerasw/airsync-mac/releases/download/v4.2.0/AirSync.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AirSync.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AirSync.app"
+      },
+      "sha256": "2cd6d587ce39a590b571c1baa2ee2dec28578d637666306011571521b5171da2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "airsync",
+    "url": "https://formulae.brew.sh/api/cask/airsync.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Continuity tools for use with Android devices",
+  "homepage": "https://github.com/sameerasw/airsync-mac",
+  "os": {
+    "min": "14"
+  }
+}

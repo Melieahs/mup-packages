@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "anytype",
+  "name": "Anytype",
+  "version": "0.57.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://anytype-release.fra1.cdn.digitaloceanspaces.com/Anytype-0.57.7-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Anytype.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Anytype.app"
+      },
+      "sha256": "8eef5ee92759c038673b00ebe16a1c6b863fe747a308f973b4b1ed8d872fa9c1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "anytype",
+    "url": "https://formulae.brew.sh/api/cask/anytype.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: anytype@alpha, anytype@beta (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Local-first and end-to-end encrypted notes app",
+  "homepage": "https://anytype.io/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "wiso-steuer-2020",
+  "name": "WISO Steuer 2020",
+  "version": "10.21.5040-RC1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://update.buhl-data.com/Updates/Steuer/2020/Mac/Files/10.21.5040-RC1/steuerMac2020-10.21.5040.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SteuerMac 2020.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SteuerMac 2020.app"
+      },
+      "sha256": "6bfc96a1aedff7a9e21f576a075dcc11fd960570efcea180499215cf189c412e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wiso-steuer-2020",
+    "url": "https://formulae.brew.sh/api/cask/wiso-steuer-2020.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 WISO Steuer 2020.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tax declaration for the fiscal year 2019",
+  "homepage": "https://www.buhl.de/produkte/wiso-steuer-mac/"
+}

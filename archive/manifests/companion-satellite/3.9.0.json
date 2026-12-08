@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "companion-satellite",
+  "name": "Bitfocus Satellite",
+  "version": "3.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://s4.bitfocus.io/builds/companion-satellite/companion-satellite-x64-817-a055972.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Companion Satellite.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Companion Satellite.app"
+      },
+      "sha256": "b4821f9078d02b4edf50c6043aaeb0c06421ac528827e989318bf1428396e373"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "companion-satellite",
+    "url": "https://formulae.brew.sh/api/cask/companion-satellite.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Satellite connection client for Bitfocus Companion",
+  "homepage": "https://bitfocus.io/companion-satellite",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 817,a055972"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "bean",
+  "name": "Bean",
+  "version": "3.7.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.bean-osx.com/releases/Bean-Install-3-7-8.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Bean.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Bean.app"
+      },
+      "sha256": "1283262944ce064d9f966643c84d1f78e9ab18243727a4ddc3e6253b5db35d8c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bean",
+    "url": "https://formulae.brew.sh/api/cask/bean.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Word processor",
+  "homepage": "https://www.bean-osx.com/Bean.html"
+}

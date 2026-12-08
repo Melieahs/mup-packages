@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "homerow",
+  "name": "Homerow",
+  "version": "3.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://builds.homerow.app/v3.0.0/Homerow.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Homerow.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Homerow.app"
+      },
+      "sha256": "3590a02640fb22bdd0425df9967375fb135b0bd6aecb0b6c687e5a584acb3276"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "homerow",
+    "url": "https://formulae.brew.sh/api/cask/homerow.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Keyboard shortcuts for every button on your screen",
+  "homepage": "https://www.homerow.app/",
+  "os": {
+    "min": "13"
+  }
+}

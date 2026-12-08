@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "embyserver",
+  "name": "Emby Server",
+  "version": "4.10.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/MediaBrowser/Emby.Releases/releases/download/4.10.3.0/embyserver-osx-x64-4.10.3.0.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "EmbyServer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "EmbyServer.app"
+      },
+      "sha256": "47c7b5b43c724cef82ed828997ee2680182e89d1db1de8b47119fe4be5764286"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "embyserver",
+    "url": "https://formulae.brew.sh/api/cask/embyserver.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Personal media server with apps on just about every device",
+  "homepage": "https://emby.media/"
+}

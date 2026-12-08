@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "macbreakz",
+  "name": "MacBreakZ",
+  "version": "5.48",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.publicspace.net/download/MacBreakZ5.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MacBreakZ 5.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MacBreakZ 5.app"
+      },
+      "sha256": "711867e43d35f513d8ad95f3ad8cef4a053b93eff78ed835e71522b772c6a82e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macbreakz",
+    "url": "https://formulae.brew.sh/api/cask/macbreakz.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Ergonomic Assistant to prevent health problems",
+  "homepage": "https://www.publicspace.net/MacBreakZ/",
+  "os": {
+    "min": "13"
+  }
+}

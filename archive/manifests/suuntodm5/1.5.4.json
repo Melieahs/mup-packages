@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "suuntodm5",
+  "name": "Suunto DM5",
+  "version": "1.5.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dm5.movescount.com/SuuntoDM5.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SuuntoDM5.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SuuntoDM5.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "suuntodm5",
+    "url": "https://formulae.brew.sh/api/cask/suuntodm5.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Create dive plans and analyze your dives",
+  "homepage": "https://www.suunto.com/Support/software-support/dm5/",
+  "notes": "未校验（上游 no_check）"
+}

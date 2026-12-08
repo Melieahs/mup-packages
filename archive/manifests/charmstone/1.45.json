@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "charmstone",
+  "name": "Charmstone",
+  "version": "1.45",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://charmstone.app/downloads/Charmstone1.45.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Charmstone.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Charmstone.app"
+      },
+      "sha256": "aa91d7ce26c09a6a7e051bdab83c7ba7a68c3320414946c3b9dda5db821d0086"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "charmstone",
+    "url": "https://formulae.brew.sh/api/cask/charmstone.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "App launcher and switcher",
+  "homepage": "https://charmstone.app/",
+  "os": {
+    "min": "14"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "gitup-app",
+  "name": "GitUp",
+  "version": "1.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/git-up/GitUp/releases/download/v1.5.0/GitUp.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "GitUp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GitUp.app"
+      },
+      "sha256": "5e1d915ed533334e1691f9c01eb3cb9d2e5f459fb7aa2631b71120ff59ad585b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gitup-app",
+    "url": "https://formulae.brew.sh/api/cask/gitup-app.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Git interface focused on visual interaction",
+  "homepage": "https://gitup.co/",
+  "os": {
+    "min": "12"
+  }
+}

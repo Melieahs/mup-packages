@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "cardpresso",
+  "name": "cardPresso",
+  "version": "1.7.140",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.cardpressodownloads.com/downloads/cardpresso_releases/for_mac_osx/cardPresso1.7.140.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "cardPresso.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "cardPresso.app"
+      },
+      "sha256": "fccb6c5de6de364136b49d84bbac9e337ab220a7e53846304cb85e6e81dcfc4c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cardpresso",
+    "url": "https://formulae.brew.sh/api/cask/cardpresso.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Card software tool for professional card production",
+  "homepage": "https://www.cardpresso.com/"
+}

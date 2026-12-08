@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "dockspace",
+  "name": "Dockspace",
+  "version": "0.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://s4.getdockspace.app/releases/Dockspace-0.9.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Dockspace.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dockspace.app"
+      },
+      "sha256": "3bfe9ac33d22da5ca365435d12ee432fd96aa0aca618fb1c03211d3cab3d6e02"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dockspace",
+    "url": "https://formulae.brew.sh/api/cask/dockspace.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Widgets for your dock",
+  "homepage": "https://getdockspace.app/",
+  "os": {
+    "min": "14"
+  }
+}

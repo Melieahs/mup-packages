@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "aptakube",
+  "name": "Aptakube",
+  "version": "1.23.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://releases.aptakube.com/Aptakube_1.23.1_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Aptakube.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Aptakube.app"
+      },
+      "sha256": "9dc6f2977b09d7188d488a8118c93b242bdb6d1b094c568438d916dd04122a27"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "aptakube",
+    "url": "https://formulae.brew.sh/api/cask/aptakube.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Kubernetes desktop client",
+  "homepage": "https://aptakube.com/"
+}

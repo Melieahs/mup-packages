@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "neofinder",
+  "name": "NeoFinder",
+  "version": "9.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.wfs-apps.de/updates/neofinder-mac.9.3.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "NeoFinder.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "NeoFinder.app"
+      },
+      "sha256": "375ef64fb0ed84930f7961fc2a5200e2aa06e0294c15e70d4b60513e804b006f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "neofinder",
+    "url": "https://formulae.brew.sh/api/cask/neofinder.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Digital media asset manager",
+  "homepage": "https://www.cdfinder.de/"
+}

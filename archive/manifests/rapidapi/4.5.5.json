@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "rapidapi",
+  "name": "RapidAPI",
+  "version": "4.5.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn-builds.paw.cloud/paw/RapidAPI-4.5.5.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "RapidAPI.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RapidAPI.app"
+      },
+      "sha256": "d5447b2e3ff87dd870608be55a3b28f2d1833bed2c1fc5e48b2b173768baffbf"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rapidapi",
+    "url": "https://formulae.brew.sh/api/cask/rapidapi.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "HTTP client that helps testing and describing APIs",
+  "homepage": "https://paw.cloud/",
+  "os": {
+    "min": "13"
+  }
+}

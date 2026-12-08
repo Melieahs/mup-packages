@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "tolaria",
+  "name": "Tolaria",
+  "version": "2026.12.04",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/refactoringhq/tolaria/releases/download/v2026-12-04/Tolaria_2026.12.4_macOS_Intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Tolaria.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tolaria.app"
+      },
+      "sha256": "744b46b7d83b326bfd3d2c6e3418ba70702a06de94a8557f0c2fdd76114a7ed6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tolaria",
+    "url": "https://formulae.brew.sh/api/cask/tolaria.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Markdown knowledgebase manager",
+  "homepage": "https://tolaria.md/",
+  "notes": "build: 2026.12.4"
+}

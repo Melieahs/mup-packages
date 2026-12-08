@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ankerwork",
+  "name": "AnkerWork",
+  "version": "3.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://ankerwork.s3.amazonaws.com/electron/AnkerWork-Setup-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "AnkerWork.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AnkerWork.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ankerwork",
+    "url": "https://formulae.brew.sh/api/cask/ankerwork.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Webcam & audio device software",
+  "homepage": "https://us.ankerwork.com/pages/download-software",
+  "notes": "未校验（上游 no_check）"
+}

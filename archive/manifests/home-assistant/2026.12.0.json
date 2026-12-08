@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "home-assistant",
+  "name": "Home Assistant",
+  "version": "2026.12.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/home-assistant/iOS/releases/download/release%2F2026.12.0%2F2026.3418/home-assistant-mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Home Assistant.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Home Assistant.app"
+      },
+      "sha256": "64aa2762e2092e339f153c0d3dc4bedbee11cc76e382d2140fd5599891b503fb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "home-assistant",
+    "url": "https://formulae.brew.sh/api/cask/home-assistant.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Companion app for Home Assistant home automation software",
+  "homepage": "https://companion.home-assistant.io/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 2026.3418"
+}

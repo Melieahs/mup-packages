@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "neo-network-utility",
+  "name": "Neo Network Utility",
+  "version": "2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.devontechnologies.com/download/freeware/networkutility/2.0/Neo_Network_Utility.dmg.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Network Utility.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Network Utility.app"
+      },
+      "sha256": "803a4590c5c15a224f7418989e5c4e5bec490317b7cc9415b2a97a88cdb60ff6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "neo-network-utility",
+    "url": "https://formulae.brew.sh/api/cask/neo-network-utility.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Network information and diagnostics utility",
+  "homepage": "https://www.devontechnologies.com/apps/freeware",
+  "os": {
+    "min": "13"
+  }
+}

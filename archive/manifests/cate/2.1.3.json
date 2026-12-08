@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cate",
+  "name": "Cate",
+  "version": "2.1.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/0-AI-UG/cate/releases/download/v2.1.3/Cate-2.1.3.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Cate.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Cate.app"
+      },
+      "sha256": "f693769792a5e282f2da3a3f2ff2a1017320c9f4018727ba86e340d572af8205"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cate",
+    "url": "https://formulae.brew.sh/api/cask/cate.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Infinite zoomable canvas with editor, terminal, and browser panels",
+  "homepage": "https://cate.cero-ai.com/",
+  "os": {
+    "min": "13"
+  }
+}

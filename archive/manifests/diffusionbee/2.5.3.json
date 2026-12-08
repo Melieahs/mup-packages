@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "diffusionbee",
+  "name": "Diffusion Bee",
+  "version": "2.5.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases/download/2.5.3/DiffusionBee_MPS_intel-2.5.3.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "DiffusionBee.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DiffusionBee.app"
+      },
+      "sha256": "2917b6beeb1dc127a8ef041e2f29a96c74a09314b6baf95ae9a2b45ad0ae5fea"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "diffusionbee",
+    "url": "https://formulae.brew.sh/api/cask/diffusionbee.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Run Stable Diffusion locally",
+  "homepage": "https://diffusionbee.com/",
+  "os": {
+    "min": "13"
+  }
+}

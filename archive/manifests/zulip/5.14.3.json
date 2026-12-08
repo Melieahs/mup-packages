@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "zulip",
+  "name": "Zulip",
+  "version": "5.14.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/zulip/zulip-desktop/releases/download/v5.14.3/Zulip-5.14.3-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Zulip.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Zulip.app"
+      },
+      "sha256": "84a05ad0efeb764ca663d4759c413d1da0395ef3a11fd590c30405e0e71ad998"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zulip",
+    "url": "https://formulae.brew.sh/api/cask/zulip.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Desktop client for the Zulip team chat platform",
+  "homepage": "https://zulip.com/",
+  "os": {
+    "min": "13"
+  }
+}

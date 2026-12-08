@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "runway",
+  "name": "Runway",
+  "version": "0.19.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://runway-releases.s3.amazonaws.com/Runway-0.19.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Runway.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Runway.app"
+      },
+      "sha256": "25ef6c07a8c0c3832a35d414cfc11ee12f45a8f7c159dcc45129e1514041c474"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "runway",
+    "url": "https://formulae.brew.sh/api/cask/runway.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Creative toolkit powered by machine learning",
+  "homepage": "https://runwayml.com/"
+}

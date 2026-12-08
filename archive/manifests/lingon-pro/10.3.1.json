@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "lingon-pro",
+  "name": "Lingon Pro",
+  "version": "10.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.peterborgapps.com/downloads/LingonPro10.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Lingon Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Lingon Pro.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lingon-pro",
+    "url": "https://formulae.brew.sh/api/cask/lingon-pro.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Automator software to start apps, run scripts or commands and more",
+  "homepage": "https://www.peterborgapps.com/lingon/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "未校验（上游 no_check）"
+}

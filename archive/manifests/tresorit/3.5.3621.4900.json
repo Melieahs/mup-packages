@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "tresorit",
+  "name": "Tresorit",
+  "version": "3.5.3621.4900",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://installer.tresorit.com/Tresorit.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Tresorit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tresorit.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tresorit",
+    "url": "https://formulae.brew.sh/api/cask/tresorit.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Client for the Tresorit cloud storage service",
+  "homepage": "https://tresorit.com/",
+  "notes": "未校验（上游 no_check）"
+}

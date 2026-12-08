@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "icanhazshortcut",
+  "name": "iCanHazShortcut",
+  "version": "2.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/deseven/icanhazshortcut/releases/download/2.0.1/ichs.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "iCanHazShortcut.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "iCanHazShortcut.app"
+      },
+      "sha256": "95de7bfaf4a986ec5426ca720e4eda80fb233ad93b8294d2e5b65c3fd2ae6e7d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "icanhazshortcut",
+    "url": "https://formulae.brew.sh/api/cask/icanhazshortcut.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Shortcut manager",
+  "homepage": "https://icanhazapps.d7.wtf/shortcut",
+  "os": {
+    "min": "13"
+  }
+}

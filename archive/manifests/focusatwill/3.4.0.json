@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "focusatwill",
+  "name": "Focus@Will",
+  "version": "3.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://faw-desktop.s3.amazonaws.com/focusatwill-3.4.0-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "focusatwill.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "focusatwill.app"
+      },
+      "sha256": "b5e2cfdd30e1f4ba69f41c06cc5c2e7c803b28541d24954d454b91e7af892524"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "focusatwill",
+    "url": "https://formulae.brew.sh/api/cask/focusatwill.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Personalised focus music",
+  "homepage": "https://www.focusatwill.com/"
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "cirrus",
+  "name": "Cirrus",
+  "version": "1.17",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://eclecticlight.co/wp-content/uploads/2026/10/cirrus117.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Cirrus.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Cirrus.app"
+      },
+      "sha256": "ac50ab7223fc3a1f95538c9639cd1ff56a4be0aae17e9a8f5368f74309418ab8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cirrus",
+    "url": "https://formulae.brew.sh/api/cask/cirrus.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Inspector for iCloud Drive folders",
+  "homepage": "https://eclecticlight.co/cirrus-bailiff/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 2026.10"
+}

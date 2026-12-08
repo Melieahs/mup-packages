@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "hp-easy-start",
+  "name": "HP Easy Start",
+  "version": "2.16.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://ftp.hp.com/pub/softlib/software12/HP_Quick_Start/osx/HP_Easy_Start.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "HP Easy Start.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "HP Easy Start.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hp-easy-start",
+    "url": "https://formulae.brew.sh/api/cask/hp-easy-start.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Set up your HP printer",
+  "homepage": "https://support.hp.com/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 261022; 未校验（上游 no_check）"
+}

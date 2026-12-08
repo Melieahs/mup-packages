@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "foobar2000",
+  "name": "foobar2000",
+  "version": "2.26.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.foobar2000.org/files/foobar2000-v2.26.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "foobar2000.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "foobar2000.app"
+      },
+      "sha256": "f35864f94f4e90a656ee94b4331eb84cf94b724c165fd591bc5a822cd7998b35"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "foobar2000",
+    "url": "https://formulae.brew.sh/api/cask/foobar2000.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Audio player",
+  "homepage": "https://www.foobar2000.org/mac"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "hp-easy-admin",
+  "name": "HP Easy Admin",
+  "version": "2.17.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://ftp.hp.com/pub/softlib/software12/HP_Quick_Start/osx/Applications/HP_Easy_Admin.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "HP Easy Admin.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "HP Easy Admin.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hp-easy-admin",
+    "url": "https://formulae.brew.sh/api/cask/hp-easy-admin.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to directly download HP printing and/or scanning drivers",
+  "homepage": "https://support.hp.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 261105; 未校验（上游 no_check）"
+}

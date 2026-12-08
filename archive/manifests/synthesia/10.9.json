@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "synthesia",
+  "name": "Synthesia",
+  "version": "10.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://synthesia.s3.amazonaws.com/files/Synthesia-10.9.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Synthesia.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Synthesia.app"
+      },
+      "sha256": "de6ed94576b990cf39809ee19d6351080738228f97ef0e16caed4d1a98a4d96a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "synthesia",
+    "url": "https://formulae.brew.sh/api/cask/synthesia.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Learn how to play the piano using falling notes",
+  "homepage": "https://www.synthesiagame.com/"
+}

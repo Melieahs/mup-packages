@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "kiwidesk",
+  "name": "KiwiDesk",
+  "version": "6.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/KiwiCanopy/KiwiDesk/releases/download/v6.0.3/KiwiDesk-6.0.3.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "KiwiDesk.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "KiwiDesk.app"
+      },
+      "sha256": "92d85660cb2268381594b1d518aaf00d3f3d58037fec9c9bcc04aeb052939bab"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kiwidesk",
+    "url": "https://formulae.brew.sh/api/cask/kiwidesk.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tiling window manager",
+  "homepage": "https://kiwidesk.kiwicanopy.com/",
+  "os": {
+    "min": "14"
+  }
+}

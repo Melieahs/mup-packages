@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "one-switch",
+  "name": "One Switch",
+  "version": "1.35.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://fireball.studio/media/uploads/files/OneSwitchOfficial-440.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "One Switch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "One Switch.app"
+      },
+      "sha256": "3c52cfa634a0806385527aea1053bf09ef556d50e97a18ba4349d9a5b481ce9a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "one-switch",
+    "url": "https://formulae.brew.sh/api/cask/one-switch.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "All system and utility switches in one place",
+  "homepage": "https://fireball.studio/oneswitch",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 440"
+}

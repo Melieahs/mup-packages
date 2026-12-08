@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "xdeck",
+  "name": "XDeck",
+  "version": "4.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/morishin/XDeck/releases/download/4.2/XDeck-4.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "XDeck.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "XDeck.app"
+      },
+      "sha256": "ac65f9bf6d3002fcef72b8a3a957a8f7d51e1b9b38c4ea9133ebfbb235c94103"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "xdeck",
+    "url": "https://formulae.brew.sh/api/cask/xdeck.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "TweetDeck-style X/Twitter client",
+  "homepage": "https://github.com/morishin/XDeck",
+  "os": {
+    "min": "13"
+  }
+}

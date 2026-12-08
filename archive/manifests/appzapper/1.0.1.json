@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "appzapper",
+  "name": "AppZapper 3000",
+  "version": "1.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://appzapper.com/3000-updates/AppZapper-3000-1.0.1-32.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AppZapper 3000.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AppZapper 3000.app"
+      },
+      "sha256": "46d46777c25fadb536dde14f6b15439a0f4a6c054cf065e488916cf7efe0925a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "appzapper",
+    "url": "https://formulae.brew.sh/api/cask/appzapper.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to uninstall unwanted applications and their support files",
+  "homepage": "https://appzapper.com/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "build: 32"
+}

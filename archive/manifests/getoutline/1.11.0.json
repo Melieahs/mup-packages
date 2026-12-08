@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "getoutline",
+  "name": "Outline",
+  "version": "1.11.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.todesktop.com/2211128hgkdcltv/Outline%201.11.0%20-%20Build%20261022knge4t6rc-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Outline.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Outline.app"
+      },
+      "sha256": "59fbec230170646d21e00710e93922887a2076cd79353ed23f4dabe4b455279a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "getoutline",
+    "url": "https://formulae.brew.sh/api/cask/getoutline.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: outline (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Knowledge management tool",
+  "homepage": "https://getoutline.com/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 261022knge4t6rc"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "shop-different",
+  "name": "Apple Store Time Machine",
+  "version": "1.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://files.departmentmap.store/file/AppleStoreTimeMachine/Shop+Different+1.0.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Shop Different.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Shop Different.app"
+      },
+      "sha256": "513f2d0a9492ca7efd36dfc921229be4771bf86f3734faf5a13218e6a6d8173c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "shop-different",
+    "url": "https://formulae.brew.sh/api/cask/shop-different.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "3D reconstruction of Apple Retail Stores on their opening days",
+  "homepage": "https://departmentmap.store/timemachine/"
+}

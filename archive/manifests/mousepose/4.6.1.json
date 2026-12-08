@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "mousepose",
+  "name": "Mouseposé",
+  "version": "4.6.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.boinx.com/software/mousepose/Boinx_Mousepose_4.6.1-10317.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mousepose.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mousepose.app"
+      },
+      "sha256": "0a778a7b23b397c079448dd9ae4e620b024ea6b1c7eec1e05f474268fda8c4a6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mousepose",
+    "url": "https://formulae.brew.sh/api/cask/mousepose.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Mouseposé.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Highlight your mouse pointer and cursor position",
+  "homepage": "https://boinx.com/mousepose/overview/",
+  "notes": "build: 10317"
+}

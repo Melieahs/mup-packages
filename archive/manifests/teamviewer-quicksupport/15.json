@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "teamviewer-quicksupport",
+  "name": "TeamViewer QuickSupport",
+  "version": "15",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.teamviewer.com/download/version_15x/TeamViewerQS.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TeamViewerQS.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TeamViewerQS.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "teamviewer-quicksupport",
+    "url": "https://formulae.brew.sh/api/cask/teamviewer-quicksupport.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 TeamViewer QuickSupport.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Remote support for computers and mobile devices",
+  "homepage": "https://www.teamviewer.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "aliases: TeamViewer QS; 未校验（上游 no_check）"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "modrinth",
+  "name": "Modrinth App",
+  "version": "0.24.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://launcher-files.modrinth.com/versions/0.24.0/macos/Modrinth%20App_0.24.0_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Modrinth App.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Modrinth App.app"
+      },
+      "sha256": "a42f9596b5b9c07854effbfe4b15560d5d8435a25a2c92359ad3c050ff1c75a3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "modrinth",
+    "url": "https://formulae.brew.sh/api/cask/modrinth.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Minecraft modding platform",
+  "homepage": "https://modrinth.com/"
+}

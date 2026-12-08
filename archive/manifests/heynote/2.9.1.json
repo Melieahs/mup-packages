@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "heynote",
+  "name": "Heynote",
+  "version": "2.9.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/heyman/heynote/releases/download/v2.9.1/Heynote_2.9.1_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Heynote.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Heynote.app"
+      },
+      "sha256": "f24a919f37e24dfd5cdd69f6e4f2c330f6033384521cead8a9b8968b8150540f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "heynote",
+    "url": "https://formulae.brew.sh/api/cask/heynote.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Dedicated scratchpad for developers",
+  "homepage": "https://heynote.com/",
+  "os": {
+    "min": "12"
+  }
+}

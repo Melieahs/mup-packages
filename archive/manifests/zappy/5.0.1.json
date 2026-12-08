@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "zappy",
+  "name": "Zappy",
+  "version": "5.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://zappy.zapier.com/releases/zappy_5.0.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Zappy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Zappy.app"
+      },
+      "sha256": "fc838e7aec7c54ed61893b607bc7a974294ac2630975dfed47385d2b3157b9b3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zappy",
+    "url": "https://formulae.brew.sh/api/cask/zappy.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Screen capture tool for remote teams",
+  "homepage": "https://zapier.com/zappy",
+  "os": {
+    "min": "15"
+  }
+}

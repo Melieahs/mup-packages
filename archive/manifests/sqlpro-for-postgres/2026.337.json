@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sqlpro-for-postgres",
+  "name": "SQLPro for Postgres",
+  "version": "2026.337",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://d3fwkemdw8spx3.cloudfront.net/postgres/SQLProPostgres.2026.337.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SQLPro for Postgres.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SQLPro for Postgres.app"
+      },
+      "sha256": "9e830bb01ff165cb8d87ebe4fe91a6ebf7a29626bf87de823fa2358d017f85b5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sqlpro-for-postgres",
+    "url": "https://formulae.brew.sh/api/cask/sqlpro-for-postgres.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Lightweight PostgreSQL database client",
+  "homepage": "https://www.macpostgresclient.com/SQLProPostgres",
+  "os": {
+    "min": "14"
+  }
+}

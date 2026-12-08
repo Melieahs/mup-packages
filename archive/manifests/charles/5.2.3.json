@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "charles",
+  "name": "Charles",
+  "version": "5.2.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.charlesproxy.com/assets/release/5.2.3/charles-proxy-5.2.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Charles.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Charles.app"
+      },
+      "sha256": "c6f08d40d39fc865b0d4e4989f89c428f43ba25b0e5404c7943bd981317ff0d2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "charles",
+    "url": "https://formulae.brew.sh/api/cask/charles.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:uninstall_postflight_steps",
+      "reason": "P0 不执行卸载后步骤"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: charles@4 (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Web debugging Proxy application",
+  "homepage": "https://www.charlesproxy.com/"
+}

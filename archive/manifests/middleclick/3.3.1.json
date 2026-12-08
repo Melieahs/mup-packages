@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "middleclick",
+  "name": "MiddleClick",
+  "version": "3.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/artginzburg/MiddleClick/releases/download/3.3.1/MiddleClick.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MiddleClick.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MiddleClick.app"
+      },
+      "sha256": "475e5e62aa1bf23702f3655ac1b9e92fe79cd3481b2ff37c912df7b79e3d5923"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "middleclick",
+    "url": "https://formulae.brew.sh/api/cask/middleclick.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Utility to extend trackpad functionality",
+  "homepage": "https://github.com/artginzburg/MiddleClick"
+}

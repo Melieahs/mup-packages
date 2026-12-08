@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "gg",
+  "name": "GG",
+  "version": "0.46.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/gulbanana/gg/releases/download/v0.46.0/gg_0.46.0_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "gg.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "gg.app"
+      },
+      "sha256": "3b1c360bf8e95f8ff16b78c86471982553416dc46efaae289fd831b262cf01f8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gg",
+    "url": "https://formulae.brew.sh/api/cask/gg.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "GUI for Jujutsu",
+  "homepage": "https://github.com/gulbanana/gg"
+}

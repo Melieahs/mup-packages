@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "itsytv",
+  "name": "Itsytv",
+  "version": "1.10.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/nickustinov/itsytv-macos/releases/download/v1.10.0/Itsytv-1.10.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Itsytv.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Itsytv.app"
+      },
+      "sha256": "fe47d778c2604d0cf766353763f72cb26beb098722420a114d02e7c546c927b8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "itsytv",
+    "url": "https://formulae.brew.sh/api/cask/itsytv.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Menu bar app for controlling your Apple TV",
+  "homepage": "https://itsytv.app/",
+  "os": {
+    "min": "14"
+  }
+}

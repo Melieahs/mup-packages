@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "flykey",
+  "name": "FlyKey",
+  "version": "1.7.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.better365.cn/FlyKey/2026/FlyKey1.7.2_2026043002.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "FlyKey.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FlyKey.app"
+      },
+      "sha256": "e89ce587dcdbbd9a47f638d9cea53e8bb40701a9f1e9ce13006ca3a0c881341c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "flykey",
+    "url": "https://formulae.brew.sh/api/cask/flykey.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "One-click display of shortcuts",
+  "homepage": "https://www.better365.cn/FlyKey.html",
+  "notes": "build: 2026043002"
+}

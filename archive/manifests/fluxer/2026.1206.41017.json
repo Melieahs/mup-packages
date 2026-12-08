@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "fluxer",
+  "name": "Fluxer",
+  "version": "2026.1206.41017",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://pkgs.fluxer.com/desktop/stable/darwin/x64/2026.1206.41017/dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Fluxer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Fluxer.app"
+      },
+      "sha256": "5f5e00f88e121ced0039c30829dad1e938a26a7554faf99771fe615a429072b1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fluxer",
+    "url": "https://formulae.brew.sh/api/cask/fluxer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Chat for friends, groups, and communities with text, voice, and video",
+  "homepage": "https://fluxer.app/",
+  "os": {
+    "min": "13"
+  }
+}

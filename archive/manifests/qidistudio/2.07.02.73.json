@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "qidistudio",
+  "name": "QIDI Studio",
+  "version": "2.07.02.73",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/QIDITECH/QIDIStudio/releases/download/v2.07.02.73/QIDIStudio_v02.07.02.73_MacOS_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "QIDIStudio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "QIDIStudio.app"
+      },
+      "sha256": "ee0e3194572ea436ba4b7821fc3b4a6b455d219667dd91b85143d5c656524637"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qidistudio",
+    "url": "https://formulae.brew.sh/api/cask/qidistudio.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Slicer software for QIDI 3D printers",
+  "homepage": "https://us.qidi3d.com/pages/qidi-studio"
+}

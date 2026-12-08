@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "yingfu-online",
+  "name": "Yingfu Online",
+  "version": "1.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://online.yingfu.com.cn/cdn/desktop-release/stable/darwin/x64/%E8%8B%B1%E5%AD%9A%E4%B9%90%E5%AD%A6%201.2.2%20(x64).dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "英孚乐学.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "英孚乐学.app"
+      },
+      "sha256": "144be9104c0d988ecd3beaa6a6685d4ea49200f89090567a99a3ba4e29227015"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yingfu-online",
+    "url": "https://formulae.brew.sh/api/cask/yingfu-online.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Education app for teens",
+  "homepage": "https://online.yingfu.com.cn/pc-official-website/index.html",
+  "os": {
+    "min": "12"
+  }
+}

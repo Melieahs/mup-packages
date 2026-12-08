@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "butterkit",
+  "name": "ButterKit",
+  "version": "3.3.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.butterkit.app/updates/ButterKit-Direct-3.3.11-macOS.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ButterKit-Direct-3.3.11-macOS.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ButterKit-Direct-3.3.11-macOS.app"
+      },
+      "sha256": "2ad925022a6a488554c956ac0e79c008e97fc11686e4633e57d1c91033071d9f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "butterkit",
+    "url": "https://formulae.brew.sh/api/cask/butterkit.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 ButterKit.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "App Store screenshots editor",
+  "homepage": "https://butterkit.app/",
+  "os": {
+    "min": "26"
+  }
+}

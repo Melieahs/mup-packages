@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "agentiloop-agent",
+  "name": "Agent!",
+  "version": "1.1.103.303",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/AgentiLoop/Agent/releases/download/v1.1.103.303/Agent-v1.1.103.303-macOS.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Agent!.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Agent!.app"
+      },
+      "sha256": "a087acaadc5d3fe8b2dc2930482e37b56a3259bae6f6b6a64037b5a25fba4f4a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "agentiloop-agent",
+    "url": "https://formulae.brew.sh/api/cask/agentiloop-agent.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Autonomous agent",
+  "homepage": "https://github.com/AgentiLoop/Agent",
+  "os": {
+    "min": "14"
+  },
+  "notes": "aliases: AgentiLoop Agent!"
+}

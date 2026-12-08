@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "tunetag",
+  "name": "TuneTag",
+  "version": "1.14",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://sweetpproductions.com/products/tunetag/TuneTag.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TuneTag.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TuneTag.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tunetag",
+    "url": "https://formulae.brew.sh/api/cask/tunetag.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "ID3 and metadata editor for audio files",
+  "homepage": "https://tunetag.sweetpproductions.com/",
+  "notes": "未校验（上游 no_check）"
+}

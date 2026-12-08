@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "multipatch",
+  "name": "MultiPatch",
+  "version": "2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://projects.sappharad.com/multipatch/multipatch20.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MultiPatch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MultiPatch.app"
+      },
+      "sha256": "92d4077bc10802c7b4395d6716afc5c23bbdb34788be4a672fd5fef807a2072b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "multipatch",
+    "url": "https://formulae.brew.sh/api/cask/multipatch.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "File patching utility",
+  "homepage": "https://projects.sappharad.com/multipatch/"
+}

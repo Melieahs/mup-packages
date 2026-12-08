@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sidequest",
+  "name": "SideQuest",
+  "version": "1.4.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/SideQuestVR/SideQuest/releases/download/v1.4.2/SideQuest-1.4.2.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "SideQuest.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SideQuest.app"
+      },
+      "sha256": "80bc0884af3c9dc474d61be0f0c2401fc8a103603569edd640810a88dcb3cf40"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sidequest",
+    "url": "https://formulae.brew.sh/api/cask/sidequest.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Virtual reality content platform",
+  "homepage": "https://sidequestvr.com/",
+  "os": {
+    "min": "12"
+  }
+}

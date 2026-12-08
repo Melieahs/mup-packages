@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "batfi",
+  "name": "BatFi",
+  "version": "4.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://files.micropixels.software/batfi/BatFi-latest.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "BatFi.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BatFi.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "batfi",
+    "url": "https://formulae.brew.sh/api/cask/batfi.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "App for managing battery charging",
+  "homepage": "https://micropixels.software/batfi",
+  "os": {
+    "min": "14"
+  },
+  "notes": "未校验（上游 no_check）"
+}

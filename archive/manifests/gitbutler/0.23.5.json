@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "gitbutler",
+  "name": "GitButler",
+  "version": "0.23.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "tar",
+      "url": "https://releases.gitbutler.com/releases/release/0.23.5-3373/macos/x86_64/GitButler.app.tar.gz",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "GitButler.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GitButler.app"
+      },
+      "sha256": "9236906a74ebc14ddc0a1b04bf86c2873eaba1abe5b7d94a5c8d1bea439e95e4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gitbutler",
+    "url": "https://formulae.brew.sh/api/cask/gitbutler.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Git client for simultaneous branches on top of your existing workflow",
+  "homepage": "https://gitbutler.com/",
+  "notes": "build: 3373"
+}

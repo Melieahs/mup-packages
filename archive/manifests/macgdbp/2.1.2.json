@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "macgdbp",
+  "name": "MacGDBp",
+  "version": "2.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.bluestatic.org/downloads/macgdbp/macgdbp-2.1.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MacGDBp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MacGDBp.app"
+      },
+      "sha256": "2951d17fadbdb50df79f50a386265d0cdcd8fb5526348712a86e2a801d4064cc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macgdbp",
+    "url": "https://formulae.brew.sh/api/cask/macgdbp.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Live, interactive debugging of your running PHP applications",
+  "homepage": "https://www.bluestatic.org/software/macgdbp/"
+}

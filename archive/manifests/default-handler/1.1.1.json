@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "default-handler",
+  "name": "Default Handler",
+  "version": "1.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://updates.edovia.com/com.edovia.Default-Handler/DefaultHandler_1.1.1b8.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Default Handler.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Default Handler.app"
+      },
+      "sha256": "f35f3a171f99adf337d7be762ba4627186c26519c17683ddf15776a151c17602"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "default-handler",
+    "url": "https://formulae.brew.sh/api/cask/default-handler.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Utility for changing default URL scheme handlers",
+  "homepage": "https://blog.edovia.com/en/introducing-default-handler/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 8"
+}

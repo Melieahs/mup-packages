@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "murus",
+  "name": "Murus Firewall",
+  "version": "3.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/TheMurusTeam/Murus/releases/download/v3.0.1/murus-3.0.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Murus.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Murus.app"
+      },
+      "sha256": "53f98000d33b3d2b99cc939ba06bcd55122b6da35a6ad8b378d0f2c7d80d8afd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "murus",
+    "url": "https://formulae.brew.sh/api/cask/murus.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Firewall app",
+  "homepage": "https://www.murusfirewall.com/",
+  "os": {
+    "min": "14"
+  }
+}

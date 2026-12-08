@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "kid3",
+  "name": "Kid3",
+  "version": "3.10.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.sourceforge.net/kid3/kid3-3.10.2-Darwin-amd64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "kid3.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "kid3.app"
+      },
+      "sha256": "11431916bb623141fafcb65fa18c8a421415926c9c4a2f10f7ac5fbed100c6b2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kid3",
+    "url": "https://formulae.brew.sh/api/cask/kid3.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Audio tagger focusing on efficiency",
+  "homepage": "https://kid3.kde.org/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "bezel",
+  "name": "Bezel",
+  "version": "5.6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.nonstrict.eu/bezel/Bezel-5.6.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Bezel.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Bezel.app"
+      },
+      "sha256": "614fad7ba57aec2e59b36c14e3838980f5c264b3d7e557c9f4bf08900d3a010c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bezel",
+    "url": "https://formulae.brew.sh/api/cask/bezel.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "iOS screen output recorder",
+  "homepage": "https://getbezel.app/",
+  "os": {
+    "min": "14"
+  }
+}

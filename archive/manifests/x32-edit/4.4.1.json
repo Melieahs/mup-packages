@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "x32-edit",
+  "name": "X32 Edit",
+  "version": "4.4.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn-media.empowertribe.com/2f082091ef134225b3095541559bfb41/X32-Edit_MAC_4.4.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "X32-Edit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "X32-Edit.app"
+      },
+      "sha256": "65ad5512474beb5c54da421185d9a7e9479c95237fd6ca6c6f914c30b3dcd5ef"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "x32-edit",
+    "url": "https://formulae.brew.sh/api/cask/x32-edit.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Remote control for Behringer X32 audio consoles",
+  "homepage": "https://www.behringer.com/en/products/0603-ACE",
+  "notes": "build: 2f082091ef134225b3095541559bfb41"
+}

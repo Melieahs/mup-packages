@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "kodelife",
+  "name": "KodeLife",
+  "version": "1.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://hexler.net/pub/kodelife/kodelife-1.3.0.216-macos.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "KodeLife.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "KodeLife.app"
+      },
+      "sha256": "af884c04511b8616da334b14deefc755aaba11b4ee220e404b6f121b6c67c941"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kodelife",
+    "url": "https://formulae.brew.sh/api/cask/kodelife.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Real-time GPU shader editor",
+  "homepage": "https://hexler.net/kodelife",
+  "notes": "build: 216"
+}

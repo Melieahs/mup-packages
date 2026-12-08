@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tiny-player",
+  "name": "Tiny Player for Mac",
+  "version": "1.7.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.catnapgames.com/TinyPlayer-1.7.3.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Tiny Player.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tiny Player.app"
+      },
+      "sha256": "7c7e3ddd570826b324bdd390813fd95acaf1c15278cf5841b56ba9ae4cc637d8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tiny-player",
+    "url": "https://formulae.brew.sh/api/cask/tiny-player.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Media player",
+  "homepage": "https://www.catnapgames.com/tiny-player-for-mac/",
+  "os": {
+    "min": "13"
+  }
+}

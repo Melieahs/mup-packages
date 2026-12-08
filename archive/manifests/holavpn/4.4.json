@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "holavpn",
+  "name": "Hola VPN",
+  "version": "4.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn4.hola.org/static/HolaVPN2E-4.4-1.262.246.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "HolaVPN2E.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "HolaVPN2E.app"
+      },
+      "sha256": "675d5e9ad954f3815fa72db2e8c0e9977c1b7d5e8ffc7b675b2324cc00c69301"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "holavpn",
+    "url": "https://formulae.brew.sh/api/cask/holavpn.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Peer-to-peer VPN",
+  "homepage": "https://hola.org/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 1.262.246"
+}

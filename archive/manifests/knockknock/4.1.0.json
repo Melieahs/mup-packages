@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "knockknock",
+  "name": "KnockKnock",
+  "version": "4.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/objective-see/KnockKnock/releases/download/v4.1.0/KnockKnock_4.1.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "KnockKnock.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "KnockKnock.app"
+      },
+      "sha256": "98eae6cda5a7e122e6c7e68622617c00d6533a909f505f002c93dd90941a3f9e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "knockknock",
+    "url": "https://formulae.brew.sh/api/cask/knockknock.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to show what is persistently installed on the computer",
+  "homepage": "https://objective-see.org/products/knockknock.html"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "mints",
+  "name": "Mints",
+  "version": "1.22",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://eclecticlight.co/wp-content/uploads/2026/07/mints122.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mints.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mints.app"
+      },
+      "sha256": "9c6e7485e6f563a1913b457ed4b830f3dcc953a283edb2088e611e63658243b8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mints",
+    "url": "https://formulae.brew.sh/api/cask/mints.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Logging tool suite",
+  "homepage": "https://eclecticlight.co/mints-a-multifunction-utility/",
+  "notes": "build: 2026.07"
+}

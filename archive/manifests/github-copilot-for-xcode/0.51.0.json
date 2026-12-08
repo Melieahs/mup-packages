@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "github-copilot-for-xcode",
+  "name": "GitHub Copilot for Xcode",
+  "version": "0.51.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://githubcopilotide.z13.web.core.windows.net/0.51.0/GitHubCopilotForXcode.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "GitHub Copilot for Xcode.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GitHub Copilot for Xcode.app"
+      },
+      "sha256": "4bdf74338a366f166bbe85fa2e06616036de7bde41fa154becc95e6ec34adbf0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "github-copilot-for-xcode",
+    "url": "https://formulae.brew.sh/api/cask/github-copilot-for-xcode.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Xcode extension for GitHub Copilot",
+  "homepage": "https://github.com/github/CopilotForXcode",
+  "os": {
+    "min": "13"
+  }
+}

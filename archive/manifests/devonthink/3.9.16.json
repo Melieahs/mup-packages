@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "devonthink",
+  "name": "DEVONthink",
+  "version": "3.9.16",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.devontechnologies.com/download/devonthink/3.9.16/DEVONthink_3.app.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "DEVONthink 3.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DEVONthink 3.app"
+      },
+      "sha256": "986cf1b1caf2b1bd1052da18891e6b44eb91bceb5346f3d907e5560c11dca88d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "devonthink",
+    "url": "https://formulae.brew.sh/api/cask/devonthink.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Collect, organise, edit and annotate documents",
+  "homepage": "https://www.devontechnologies.com/apps/devonthink"
+}

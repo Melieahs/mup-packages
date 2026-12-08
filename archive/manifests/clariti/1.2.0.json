@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "clariti",
+  "name": "Clariti",
+  "version": "1.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://d3dsf8uz95lw15.cloudfront.net/builds/macos/Clariti-1.2.0.81.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Clariti.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Clariti.app"
+      },
+      "sha256": "94c4f3a78c71c9014f615887a4027d2d00733a14a56b17dc6c81e991cb523055"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "clariti",
+    "url": "https://formulae.brew.sh/api/cask/clariti.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Focus and relaxation soundscapes",
+  "homepage": "https://clariti.io/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 81"
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "melodics",
+  "name": "Melodics",
+  "version": "5.0.2083",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://web-cdn.melodics.com/download/53A3C2E9-BBD2-4BFE-9178-572BB16F53F9.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Melodics.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Melodics.app"
+      },
+      "sha256": "07aa6c95434666e9728f2697a45788a4c7b518485247753783f0a40a3c43bb9d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "melodics",
+    "url": "https://formulae.brew.sh/api/cask/melodics.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Helps you learn to play your instrument",
+  "homepage": "https://melodics.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 53A3C2E9-BBD2-4BFE-9178-572BB16F53F9"
+}

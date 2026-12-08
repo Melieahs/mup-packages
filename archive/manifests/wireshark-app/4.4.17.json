@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "id": "wireshark-app",
+  "name": "Wireshark",
+  "version": "4.4.17",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.wireshark.org/download/osx/all-versions/Wireshark%204.4.17%20Intel%2064.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Wireshark.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Wireshark.app"
+      },
+      "sha256": "344ec1a1c85f6a46c3446392544dc179a25f94f4fdf7dbcad1159e3e5dc60fba"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wireshark-app",
+    "url": "https://formulae.brew.sh/api/cask/wireshark-app.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "artifact:manpage",
+      "reason": "P0 不安装 man 手册"
+    },
+    {
+      "feature": "artifact:pkg",
+      "reason": "P0 不支持 pkg 安装: Add Wireshark to the system path.pkg"
+    },
+    {
+      "feature": "artifact:pkg",
+      "reason": "P0 不支持 pkg 安装: Install ChmodBPF.pkg"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: wireshark-chmodbpf (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Network protocol analyzer",
+  "homepage": "https://www.wireshark.org/"
+}

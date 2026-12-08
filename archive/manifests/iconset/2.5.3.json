@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "iconset",
+  "name": "Iconset",
+  "version": "2.5.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/IconsetApp/iconset/releases/download/v2.5.3/Iconset-2.5.3-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Iconset.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Iconset.app"
+      },
+      "sha256": "7db15ea4d7c88272d18b7dfee941b7b9769321e3d90dcdf5cfa5a59197f7d1a4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "iconset",
+    "url": "https://formulae.brew.sh/api/cask/iconset.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Organise icon sets and packs in one place",
+  "homepage": "https://iconset.io/"
+}

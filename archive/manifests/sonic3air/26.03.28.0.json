@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sonic3air",
+  "name": "Sonic 3 A.I.R.",
+  "version": "26.03.28.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://projects.sappharad.com/s3air_mac/sonic3air_mac_260328.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sonic 3 AIR.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sonic 3 AIR.app"
+      },
+      "sha256": "1e71f975cf6cb401b1780b8ccf1cee5a276946bad55b21860b05e14471e485da"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sonic3air",
+    "url": "https://formulae.brew.sh/api/cask/sonic3air.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Reimplementation of Sonic 3 & Knuckles (requires original game)",
+  "homepage": "https://sonic3air.org/"
+}

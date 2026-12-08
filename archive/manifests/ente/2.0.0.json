@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ente",
+  "name": "Ente",
+  "version": "2.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ente-io/photos-desktop/releases/download/v2.0.0/ente-2.0.0-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ente.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ente.app"
+      },
+      "sha256": "8a7c1953abcabd0089501ec0d844cc2fd8cfdf5fca5f4fcaa3b84fae72c127a7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ente",
+    "url": "https://formulae.brew.sh/api/cask/ente.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Desktop client for Ente Photos",
+  "homepage": "https://ente.io/",
+  "os": {
+    "min": "13"
+  }
+}

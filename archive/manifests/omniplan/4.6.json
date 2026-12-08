@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "omniplan",
+  "name": "OmniPlan",
+  "version": "4.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.omnigroup.com/software/macOS/11/OmniPlan-4.6.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "OmniPlan.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OmniPlan.app"
+      },
+      "sha256": "2d674c80ee5c60e3697a38b4933084958ea2b1f990a28827722b803257e7722d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "omniplan",
+    "url": "https://formulae.brew.sh/api/cask/omniplan.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Project planning and management software",
+  "homepage": "https://www.omnigroup.com/omniplan/"
+}

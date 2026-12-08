@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "elgato-studio",
+  "name": "Elgato Studio",
+  "version": "2.0.0.2230",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://edge.elgato.com/egc/macos/estm/release/ElgatoStudio-2.0.0.2230.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Elgato Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Elgato Studio.app"
+      },
+      "sha256": "7a9735e3a48ec181c704c5e8a1b163272dfd284b6e2c2ca5cbf5739874fb0095"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "elgato-studio",
+    "url": "https://formulae.brew.sh/api/cask/elgato-studio.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Capture and manage Elgato devices for content creation",
+  "homepage": "https://www.elgato.com/ww/en/s/downloads",
+  "os": {
+    "min": "15"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tinderbox",
+  "name": "Tinderbox",
+  "version": "12.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.eastgate.com/download/tbx1200.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Tinderbox 12.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tinderbox 12.app"
+      },
+      "sha256": "2d3e7b1e7a9170a1de74af49f68a619b41e5f4575b4ee55527556efc34b82915"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tinderbox",
+    "url": "https://formulae.brew.sh/api/cask/tinderbox.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to take, visualise and analyze notes",
+  "homepage": "https://eastgate.com/Tinderbox/",
+  "os": {
+    "min": "12"
+  }
+}

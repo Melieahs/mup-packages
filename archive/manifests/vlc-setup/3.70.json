@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "vlc-setup",
+  "name": "VLC Remote Setup Helper",
+  "version": "3.70",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://hobbyistsoftware.com/Downloads/VLCRemote/Versions/VLCSetup_3.70.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VLC Setup.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VLC Setup.app"
+      },
+      "sha256": "61db4b11491cfffaa9c54184e99ae75dbf288a5f4ffff88a9f0f318c8b983d54"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vlc-setup",
+    "url": "https://formulae.brew.sh/api/cask/vlc-setup.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Set up VLC for VLC Remote",
+  "homepage": "https://hobbyistsoftware.com/VLC"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "trimmy",
+  "name": "Trimmy",
+  "version": "0.11.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/steipete/Trimmy/releases/download/v0.11.7/Trimmy-0.11.7.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Trimmy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Trimmy.app"
+      },
+      "sha256": "c619a731cfc2113951a7fbe11c9432dadafec1f2b3e8ab15a37284e23bf93212"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "trimmy",
+    "url": "https://formulae.brew.sh/api/cask/trimmy.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Paste-once, run-once clipboard cleaner for terminal snippets",
+  "homepage": "https://github.com/steipete/Trimmy",
+  "os": {
+    "min": "15"
+  }
+}

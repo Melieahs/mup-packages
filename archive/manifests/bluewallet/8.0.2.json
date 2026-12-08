@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "bluewallet",
+  "name": "BlueWallet",
+  "version": "8.0.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/BlueWallet/BlueWallet/releases/download/v8.0.2/BlueWallet.8.0.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "BlueWallet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BlueWallet.app"
+      },
+      "sha256": "48a00b77db731de45d2de8262a9047c06c43547f359730f966400eaf88fbf019"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bluewallet",
+    "url": "https://formulae.brew.sh/api/cask/bluewallet.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Bitcoin wallet and Lightning wallet",
+  "homepage": "https://bluewallet.io/",
+  "os": {
+    "min": "14"
+  }
+}

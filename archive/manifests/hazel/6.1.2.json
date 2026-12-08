@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "hazel",
+  "name": "Hazel",
+  "version": "6.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://s3.amazonaws.com/Noodlesoft/Hazel-6.1.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Hazel.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Hazel.app"
+      },
+      "sha256": "5f169b65ef2527901119187559c40fd17d693d8db723b738f3b8dbe3ab9f5726"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hazel",
+    "url": "https://formulae.brew.sh/api/cask/hazel.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Automated organisation",
+  "homepage": "https://www.noodlesoft.com/",
+  "os": {
+    "min": "13"
+  }
+}

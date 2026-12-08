@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "opendisplay-receiver",
+  "name": "OpenDisplay Receiver",
+  "version": "1.31.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/peetzweg/opendisplay/releases/download/v1.31.1/OpenDisplayReceiver.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OpenDisplay Receiver.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenDisplay Receiver.app"
+      },
+      "sha256": "3efd984c974c95464051da68f82588c2d4172099f6b3cfa5ddd8e05b70788c89"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "opendisplay-receiver",
+    "url": "https://formulae.brew.sh/api/cask/opendisplay-receiver.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Receiver that turns a computer into a second display for OpenDisplay",
+  "homepage": "https://opendisplay.app/",
+  "os": {
+    "min": "12"
+  }
+}

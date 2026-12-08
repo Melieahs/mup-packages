@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "shearwater-cloud",
+  "name": "Shearwater Cloud",
+  "version": "2.12.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.shearwater.com/livedownloads/ShearwaterCloudInstaller_2.12.10.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Shearwater Cloud.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Shearwater Cloud.app"
+      },
+      "sha256": "f5c19f5f61db66a03cb9f71eaedae3a4a5f58c61a306c3403b61d05e868cb79e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "shearwater-cloud",
+    "url": "https://formulae.brew.sh/api/cask/shearwater-cloud.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Review, edit and share dive log data",
+  "homepage": "https://shearwater.com/"
+}

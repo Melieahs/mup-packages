@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "macshot-offline",
+  "name": "macshot Offline",
+  "version": "4.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/sw33tLie/macshot/releases/download/v4.4.0/MacShot-Offline.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "macshot Offline.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "macshot Offline.app"
+      },
+      "sha256": "fd845b5e691c9094cf012d466bd4754350d6df6e0142098172c04c1ca5d951bc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macshot-offline",
+    "url": "https://formulae.brew.sh/api/cask/macshot-offline.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Screenshot and screen recording tool without upload integrations",
+  "homepage": "https://github.com/sw33tLie/macshot",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "hoppscotch-selfhost",
+  "name": "Hoppscotch SelfHost",
+  "version": "26.11.1-0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_SelfHost_mac_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Hoppscotch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Hoppscotch.app"
+      },
+      "sha256": "af9eb670236e1dc275109dfc5f3f302a8023781fbf861d53f26ee05c46e73939"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hoppscotch-selfhost",
+    "url": "https://formulae.brew.sh/api/cask/hoppscotch-selfhost.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: hoppscotch (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Desktop client for SelfHost version of the Hoppscotch API development ecosystem",
+  "homepage": "https://hoppscotch.com/"
+}

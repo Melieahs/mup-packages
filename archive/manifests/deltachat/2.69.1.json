@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "deltachat",
+  "name": "Delta Chat",
+  "version": "2.69.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.delta.chat/desktop/v2.69.1/DeltaChat-2.69.1-universal.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "DeltaChat.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DeltaChat.app"
+      },
+      "sha256": "13ecda04fc7f1bf4294d3d8f42a9d24ee427d9ad9fab02dab8c931d6f9602936"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "deltachat",
+    "url": "https://formulae.brew.sh/api/cask/deltachat.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Secure and reliable decentralised instant messenger",
+  "homepage": "https://delta.chat/",
+  "os": {
+    "min": "13"
+  }
+}

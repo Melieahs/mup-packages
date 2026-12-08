@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "navicat-for-oracle",
+  "name": "Navicat for Oracle",
+  "version": "17.3.13",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dn.navicat.com/download/navicat17_ora_en.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Navicat for Oracle.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Navicat for Oracle.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "navicat-for-oracle",
+    "url": "https://formulae.brew.sh/api/cask/navicat-for-oracle.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [
+    {
+      "feature": "language",
+      "reason": "只生成默认语言 en"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Database administration and development tool for Oracle",
+  "homepage": "https://www.navicat.com/products/navicat-for-oracle",
+  "notes": "language: en; 未校验（上游 no_check）"
+}

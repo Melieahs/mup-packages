@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "wrkspace",
+  "name": "Wrkspace",
+  "version": "2.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updater.wrkspace.co/download/version/2.1.1/darwin-x64",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Wrkspace.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Wrkspace.app"
+      },
+      "sha256": "31518a410aa9bcb69f23fd8fcd6ee7a8fb2f47ac45ba94e3474a73f73bcdac56"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wrkspace",
+    "url": "https://formulae.brew.sh/api/cask/wrkspace.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "All-in-one dev bootstrapper: one-click startup Docker, scripts, editor, and URLs",
+  "homepage": "https://wrkspace.co/"
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "monal",
+  "name": "Monal",
+  "version": "1102",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://downloads.monal-im.org/monal-im/stable/macOS/Monal-1102.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Monal.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Monal.app"
+      },
+      "sha256": "22dbea89fbec3b8456f0bdb41b559dc78fbc6d29131998497c6e7cc83b7754ff"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "monal",
+    "url": "https://formulae.brew.sh/api/cask/monal.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: monal@beta (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "XMPP chat client",
+  "homepage": "https://monal-im.org/"
+}

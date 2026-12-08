@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "yojimbo",
+  "name": "Yojimbo",
+  "version": "4.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://s3.amazonaws.com/BBSW-download/Yojimbo_4.7.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Yojimbo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Yojimbo.app"
+      },
+      "sha256": "53d4776a1b90c18f76a264ae21cad29d725078a38a6fb9e761648ef873e78dc2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yojimbo",
+    "url": "https://formulae.brew.sh/api/cask/yojimbo.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Your effortless, reliable information organiser",
+  "homepage": "https://www.barebones.com/products/yojimbo/"
+}

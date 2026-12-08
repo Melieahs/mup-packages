@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "kubernetic",
+  "name": "Kubernetic",
+  "version": "4.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://kubernetic.s3.amazonaws.com/Kubernetic-4.4.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Kubernetic.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Kubernetic.app"
+      },
+      "sha256": "176f3210c3b53b882dee831af622010cf1ba74b54d4d71cdfe4ab4bc4eef17ed"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kubernetic",
+    "url": "https://formulae.brew.sh/api/cask/kubernetic.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Kubernetes desktop client",
+  "homepage": "https://kubernetic.com/"
+}

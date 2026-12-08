@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "gitcomet",
+  "name": "GitComet",
+  "version": "0.3.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Auto-Explore/GitComet/releases/download/v0.3.6/gitcomet-v0.3.6-macos-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "GitComet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GitComet.app"
+      },
+      "sha256": "0696fe5aab14088725f7a358572e133c38d25046b240d5199e309d8929f50c47"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gitcomet",
+    "url": "https://formulae.brew.sh/api/cask/gitcomet.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Git GUI",
+  "homepage": "https://gitcomet.dev/",
+  "os": {
+    "min": "13"
+  }
+}

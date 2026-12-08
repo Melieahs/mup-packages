@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "qgroundcontrol",
+  "name": "QGroundControl",
+  "version": "5.1.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/mavlink/qgroundcontrol/releases/download/v5.1.5/QGroundControl.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "QGroundControl.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "QGroundControl.app"
+      },
+      "sha256": "3af1c44ee5f5c9a3357e28293dee1b7da4da7d9ac278ad09a3fa963f737bcaa8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qgroundcontrol",
+    "url": "https://formulae.brew.sh/api/cask/qgroundcontrol.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Ground control station for drones",
+  "homepage": "https://qgroundcontrol.com/",
+  "os": {
+    "min": "13"
+  }
+}

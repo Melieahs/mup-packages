@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "macdive",
+  "name": "MacDive",
+  "version": "2.16.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.mac-dive.com/downloads/MacDive_2.16.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MacDive.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MacDive.app"
+      },
+      "sha256": "558ac4b14ae99391f425d31b44b86b6f28f3daeb46c738909be32de24a39d160"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macdive",
+    "url": "https://formulae.brew.sh/api/cask/macdive.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Digital dive log",
+  "homepage": "https://www.mac-dive.com/"
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "chime",
+  "name": "Chime",
+  "version": "2.2.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://updates.chimehq.com/com.chimehq.Edit/157/Chime.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Chime.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Chime.app"
+      },
+      "sha256": "0a52a3cf970e38f07dd45c2854e1096926e4960219b438f3601b5af55a747453"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "chime",
+    "url": "https://formulae.brew.sh/api/cask/chime.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: chime@alpha (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Text and code editor",
+  "homepage": "https://www.chimehq.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 157"
+}

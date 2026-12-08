@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "creative",
+  "name": "Creative",
+  "version": "1.5.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://files.creative.com/manualdn/Applications/100396/0dGyI1IHqu/Creative%201.5.3%20build%20103.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Creative.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Creative.app"
+      },
+      "sha256": "6f81b1d8b0cbcfc7cf57573f459bf29b680d1bb52ef413a8cf2b74364bbb0aed"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "creative",
+    "url": "https://formulae.brew.sh/api/cask/creative.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Control panel for the Creative hardware",
+  "homepage": "https://support.creative.com/",
+  "notes": "build: 103"
+}

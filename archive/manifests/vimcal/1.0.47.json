@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "vimcal",
+  "name": "Vimcal",
+  "version": "1.0.47",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://vimcal-production.s3.amazonaws.com/Vimcal-1.0.47.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Vimcal.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Vimcal.app"
+      },
+      "sha256": "00596285cbe1f34aa171a02f6cb9ce043e501ea83e8783dd54e1864b0f6de897"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vimcal",
+    "url": "https://formulae.brew.sh/api/cask/vimcal.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Calendar",
+  "homepage": "https://vimcal.com/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sameboy",
+  "name": "SameBoy",
+  "version": "1.0.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/LIJI32/SameBoy/releases/download/v1.0.5/sameboy_cocoa_v1.0.5.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SameBoy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SameBoy.app"
+      },
+      "sha256": "a80890e3b9ef59c31cb4da458f30b13430ec2b887d9f884cea4cb55376e2a3ef"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sameboy",
+    "url": "https://formulae.brew.sh/api/cask/sameboy.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Game Boy and Game Boy Color emulator",
+  "homepage": "https://sameboy.github.io/"
+}

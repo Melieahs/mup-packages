@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "paparazzi",
+  "name": "Paparazzi!",
+  "version": "1.0b11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://derailer.org/paparazzi/Paparazzi!%201.0b11.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Paparazzi!.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Paparazzi!.app"
+      },
+      "sha256": "106c31b4297f3a9671648db75adfbb79c929de3af306b537aa141b7bac668a7c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "paparazzi",
+    "url": "https://formulae.brew.sh/api/cask/paparazzi.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Utility to take screenshots of webpages",
+  "homepage": "https://derailer.org/paparazzi/"
+}

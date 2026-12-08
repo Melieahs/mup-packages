@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "responsively",
+  "name": "Responsively",
+  "version": "2.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/responsively-org/responsively-app-releases/releases/download/v2.0.0/ResponsivelyApp-2.0.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "ResponsivelyApp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ResponsivelyApp.app"
+      },
+      "sha256": "a8391bebede07f79f33529e3830ca847b5b6affcb6f15511ec889ce17a85601b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "responsively",
+    "url": "https://formulae.brew.sh/api/cask/responsively.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Modified browser that helps in responsive web development",
+  "homepage": "https://responsively.app/",
+  "os": {
+    "min": "13"
+  }
+}

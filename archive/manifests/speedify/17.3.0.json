@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "speedify",
+  "name": "Speedify",
+  "version": "17.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.speedify.com/Speedify-17.3.0.4125.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Speedify.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Speedify.app"
+      },
+      "sha256": "afabfe8443f657ad5fb0d87c8d96faa65a0185b110bd8b3f5fc1db21af74ad72"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "speedify",
+    "url": "https://formulae.brew.sh/api/cask/speedify.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "VPN client",
+  "homepage": "https://speedify.com/",
+  "notes": "build: 4125"
+}

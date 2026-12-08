@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "igv-desktop",
+  "name": "Integrative Genomics Viewer (IGV)",
+  "version": "2.19.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://data.broadinstitute.org/igv/projects/downloads/2.19/IGV_MacApp_2.19.9.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "IGV_2.19.9.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "IGV_2.19.9.app"
+      },
+      "sha256": "364ec8692ee0c0fed026281f747f00ef6f23a9b7c5ac4a8e1a7ecb16cc72600a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "igv-desktop",
+    "url": "https://formulae.brew.sh/api/cask/igv-desktop.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Visual exploration of genomic data",
+  "homepage": "https://igv.org/doc/desktop/",
+  "notes": "igv-desktop requires Java 21+. You can install the latest version with:\n  brew install --cask temurin"
+}

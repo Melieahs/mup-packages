@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "lookaway",
+  "name": "LookAway",
+  "version": "2.5.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/mysticalbits/lookaway-releases/releases/download/2.5.2/LookAway.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "LookAway.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LookAway.app"
+      },
+      "sha256": "0c4eab5d2914fcff22a5720a0f8584161a6de45f0cfc6f46449ae01f975cac61"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lookaway",
+    "url": "https://formulae.brew.sh/api/cask/lookaway.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Break time reminder app",
+  "homepage": "https://lookaway.com/",
+  "os": {
+    "min": "13"
+  }
+}

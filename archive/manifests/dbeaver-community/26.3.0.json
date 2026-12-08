@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "dbeaver-community",
+  "name": "DBeaver Community Edition",
+  "version": "26.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dbeaver.io/files/26.3.0/dbeaver-ce-26.3.0-macos-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "DBeaver.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DBeaver.app"
+      },
+      "sha256": "50482819bc13f917c248f415d63c0a9731e85bff05c5e10b48803ff9149dc5dc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dbeaver-community",
+    "url": "https://formulae.brew.sh/api/cask/dbeaver-community.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Universal database tool and SQL client",
+  "homepage": "https://dbeaver.io/"
+}

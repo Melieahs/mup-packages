@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "modern-csv",
+  "name": "Modern CSV",
+  "version": "3.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.moderncsv.com/release/ModernCSV-Mac-v3.0.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Modern CSV.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Modern CSV.app"
+      },
+      "sha256": "7fffc0fe46185016c48085817ec41065485c8ae9f7cb78e470b6d038a76c4d7d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "modern-csv",
+    "url": "https://formulae.brew.sh/api/cask/modern-csv.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "CSV editor",
+  "homepage": "https://www.moderncsv.com/",
+  "os": {
+    "min": "13"
+  }
+}

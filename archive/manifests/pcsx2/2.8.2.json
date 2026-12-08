@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "pcsx2",
+  "name": "PCSX2",
+  "version": "2.8.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "tar",
+      "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.8.2/pcsx2-v2.8.2-macos-Qt.tar.xz",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PCSX2-v2.8.2.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PCSX2-v2.8.2.app"
+      },
+      "sha256": "3ed9eb40a33eae67134142c24255a079be444f0616ca29575a04a37981f7d426"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pcsx2",
+    "url": "https://formulae.brew.sh/api/cask/pcsx2.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 PCSX2.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Playstation 2 Emulator",
+  "homepage": "https://pcsx2.net/"
+}

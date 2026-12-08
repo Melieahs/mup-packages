@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "komet",
+  "name": "Komet",
+  "version": "1.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "tar",
+      "url": "https://zgcoder.net/software/komet/Komet_1.5.1_54.tar.xz",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Komet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Komet.app"
+      },
+      "sha256": "bce616503ab914cf9140dde87395a39a8069e008f71bee1467f0f85255a9b227"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "komet",
+    "url": "https://formulae.brew.sh/api/cask/komet.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Commit message editor",
+  "homepage": "https://zgcoder.net/#komet",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 54"
+}

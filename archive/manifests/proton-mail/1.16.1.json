@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "proton-mail",
+  "name": "Proton Mail",
+  "version": "1.16.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://proton.me/download/mail/macos/1.16.1/ProtonMail-desktop.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Proton Mail.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Proton Mail.app"
+      },
+      "sha256": "9e6926d6dc6c6caa5404fb4b4e98d94a12ba32b2201b33e938ef46f8bb40bee9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "proton-mail",
+    "url": "https://formulae.brew.sh/api/cask/proton-mail.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Client for Proton Mail and Proton Calendar",
+  "homepage": "https://proton.me/mail",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "localsend",
+  "name": "LocalSend",
+  "version": "1.19.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/localsend/localsend/releases/download/v1.19.0/LocalSend-1.19.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "LocalSend.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LocalSend.app"
+      },
+      "sha256": "5645789cc976298b893267c025f0945d8673baed3bb302a201eb8b96991e43d4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "localsend",
+    "url": "https://formulae.brew.sh/api/cask/localsend.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Open-source cross-platform alternative to AirDrop",
+  "homepage": "https://localsend.org/"
+}

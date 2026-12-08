@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "mouseless",
+  "name": "Mouseless",
+  "version": "1.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/cymian/mouseless/releases/download/v1.1.0/mouseless-installer_v1.1.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mouseless.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mouseless.app"
+      },
+      "sha256": "1e3fb57febaff24f3a62e81ac14b0351167d95fcd2e446bfc688100f4b77d8b0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mouseless",
+    "url": "https://formulae.brew.sh/api/cask/mouseless.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: mouseless@preview (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Mouse control with the keyboard",
+  "homepage": "https://mouseless.click/",
+  "os": {
+    "min": "12"
+  }
+}

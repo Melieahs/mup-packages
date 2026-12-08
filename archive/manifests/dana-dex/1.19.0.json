@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "dana-dex",
+  "name": "Dex",
+  "version": "1.19.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.todesktop.com/201210b49whoa4k/Dex%201.19.0-x64-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Dex.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dex.app"
+      },
+      "sha256": "9d19121fc8382a3b4a544824e40192fdd1549a55490680ad53f87d3031c2a5a6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dana-dex",
+    "url": "https://formulae.brew.sh/api/cask/dana-dex.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Personal CRM that reminds you to keep in touch",
+  "homepage": "https://getdex.com/",
+  "os": {
+    "min": "12"
+  }
+}

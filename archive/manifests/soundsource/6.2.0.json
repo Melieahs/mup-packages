@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "soundsource",
+  "name": "SoundSource",
+  "version": "6.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.rogueamoeba.com/soundsource/download/SoundSource.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SoundSource.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SoundSource.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "soundsource",
+    "url": "https://formulae.brew.sh/api/cask/soundsource.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: soundsource@test (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Sound and audio controller",
+  "homepage": "https://rogueamoeba.com/soundsource/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "未校验（上游 no_check）"
+}

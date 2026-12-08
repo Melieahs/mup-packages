@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cleanclip",
+  "name": "CleanClip",
+  "version": "2.4.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cleanclip.cc/releases/download/v2.4.7/CleanClip.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CleanClip.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CleanClip.app"
+      },
+      "sha256": "a5e4d694dbd97a1b5371e88bef148dc4e31311bf1f05fdda7693285bdafb088b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cleanclip",
+    "url": "https://formulae.brew.sh/api/cask/cleanclip.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Clipboard manager",
+  "homepage": "https://cleanclip.cc/",
+  "os": {
+    "min": "12"
+  }
+}

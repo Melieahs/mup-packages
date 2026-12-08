@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "spectra-app",
+  "name": "Spectra",
+  "version": "3.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/kaochenlong/spectra-app/releases/download/v3.1.0/Spectra_3.1.0_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Spectra.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Spectra.app"
+      },
+      "sha256": "9c983405dd483c2a6c792dadca5293decf14a1d48c6d958a5fbe1cfd251c7ba9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "spectra-app",
+    "url": "https://formulae.brew.sh/api/cask/spectra-app.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "OpenSpec document management desktop app",
+  "homepage": "https://spectra.5xcamp.us/"
+}

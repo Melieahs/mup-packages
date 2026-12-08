@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "hagimimonitordirect",
+  "name": "Hagimi Monitor",
+  "version": "1.8.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Acerola-1/hagimi-monitor/releases/download/v1.8.5/HagimiMonitor.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "HagimiMonitorDirect.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "HagimiMonitorDirect.app"
+      },
+      "sha256": "0c5a85b4198242e87a0414685667fbc8dfb221f867928aa771f6b780d7730e6d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hagimimonitordirect",
+    "url": "https://formulae.brew.sh/api/cask/hagimimonitordirect.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Menu bar monitor for system performance and hardware",
+  "homepage": "https://acerola-1.github.io/hagimi-monitor/",
+  "os": {
+    "min": "15"
+  }
+}

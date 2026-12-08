@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "adobe-creative-cloud-cleaner-tool",
+  "name": "Adobe Creative Cloud Cleaner Tool",
+  "version": "4.3.0.1473",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://swupmf.adobe.com/webfeed/CleanerTool/mac/AdobeCreativeCloudCleanerTool.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Adobe Creative Cloud Cleaner Tool.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Adobe Creative Cloud Cleaner Tool.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "adobe-creative-cloud-cleaner-tool",
+    "url": "https://formulae.brew.sh/api/cask/adobe-creative-cloud-cleaner-tool.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Utility to clean up corrupted installations of Adobe software",
+  "homepage": "https://helpx.adobe.com/creative-cloud/kb/cc-cleaner-tool-installation-problems.html",
+  "notes": "未校验（上游 no_check）"
+}

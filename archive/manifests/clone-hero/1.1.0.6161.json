@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "clone-hero",
+  "name": "Clone Hero",
+  "version": "1.1.0.6161",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/clonehero-game/releases/releases/download/v1.1.0.6161-final/CloneHero.v1.1.0.6161-final.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Clone Hero.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Clone Hero.app"
+      },
+      "sha256": "e1bbaf69514ef9a986014cc82dfce62dbe9c4d4f8120555e27ab48ec3ea5c1b6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "clone-hero",
+    "url": "https://formulae.brew.sh/api/cask/clone-hero.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Guitar Hero clone",
+  "homepage": "https://clonehero.net/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: -final"
+}

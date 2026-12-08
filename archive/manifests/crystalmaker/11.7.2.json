@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "crystalmaker",
+  "name": "CrystalMaker",
+  "version": "11.7.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://crystalmaker.com/downloads/crystalmaker11_mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CrystalMaker.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CrystalMaker.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "crystalmaker",
+    "url": "https://formulae.brew.sh/api/cask/crystalmaker.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Energy modelling for crystal & molecular structures",
+  "homepage": "https://crystalmaker.com/crystalmaker/index.html",
+  "notes": "未校验（上游 no_check）"
+}

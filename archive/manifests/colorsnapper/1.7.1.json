@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "colorsnapper",
+  "name": "ColorSnapper 2",
+  "version": "1.7.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cs2-binaries.s3.amazonaws.com/ColorSnapper2-1_7_1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ColorSnapper2.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ColorSnapper2.app"
+      },
+      "sha256": "82617dffd3ddeda0eeeb30e75deab5249b5c667affd02bb2995ad57ffb9d3145"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "colorsnapper",
+    "url": "https://formulae.brew.sh/api/cask/colorsnapper.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Colour picker",
+  "homepage": "https://colorsnapper.com/",
+  "os": {
+    "min": "14"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "amore",
+  "name": "Amore",
+  "version": "0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.amore.computer/releases/com.lucas-fischer.Amore/0.1-56/Amore.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Amore.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Amore.app"
+      },
+      "sha256": "9cc576abf7c04378ffe0898cfa90b21710aca02a61fadb9e8b7015bb68c8f446"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "amore",
+    "url": "https://formulae.brew.sh/api/cask/amore.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "App distribution platform with Sparkle, code signing, and notarization",
+  "homepage": "https://amore.computer/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "build: 56"
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "insomnia",
+  "name": "Insomnia",
+  "version": "13.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Kong/insomnia/releases/download/core%4013.5.0/Insomnia.Core-13.5.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Insomnia.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Insomnia.app"
+      },
+      "sha256": "bf10dc8e0bd59636938b9122fc957632f74e5a8843b6f511101c9083c3a73337"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "insomnia",
+    "url": "https://formulae.brew.sh/api/cask/insomnia.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: insomnia@alpha (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "HTTP and GraphQL Client",
+  "homepage": "https://insomnia.rest/",
+  "os": {
+    "min": "12"
+  }
+}

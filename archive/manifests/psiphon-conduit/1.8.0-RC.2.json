@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "psiphon-conduit",
+  "name": "Psiphon Conduit",
+  "version": "1.8.0-RC.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Psiphon-Inc/conduit/releases/download/release-mac-1.8.0-RC.2/conduit.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Conduit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Conduit.app"
+      },
+      "sha256": "56a6be1708a2e458965fcc31743cfd8ecd186f3b6e739baaa9e027996bbf1ae4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "psiphon-conduit",
+    "url": "https://formulae.brew.sh/api/cask/psiphon-conduit.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Psiphon network proxy tool",
+  "homepage": "https://conduit.psiphon.ca/",
+  "os": {
+    "min": "12"
+  }
+}

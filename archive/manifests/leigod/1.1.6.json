@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "leigod",
+  "name": "LeiGod",
+  "version": "1.1.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://update.leigod.com/soft/leigod/osx/1.0.0.0/LeiGodSetup_1.1.6_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "雷神加速器.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "雷神加速器.app"
+      },
+      "sha256": "c8bfe91fff51eabcbc383f32e0599a241ad6d744fbedf747febecbf7dc0c2de9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "leigod",
+    "url": "https://formulae.brew.sh/api/cask/leigod.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Game network accelerator",
+  "homepage": "https://www.leigod.com/",
+  "notes": "aliases: 雷神加速器"
+}

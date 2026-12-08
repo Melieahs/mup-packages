@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "monero-wallet",
+  "name": "Monero Wallet",
+  "version": "0.18.5.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.getmonero.org/gui/monero-gui-mac-x64-v0.18.5.4.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "monero-wallet-gui.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "monero-wallet-gui.app"
+      },
+      "sha256": "7fe280c14a6f8791245c8fdc75941d54eeb2c11c864b9e2df98395ce399a8435"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "monero-wallet",
+    "url": "https://formulae.brew.sh/api/cask/monero-wallet.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Untraceable cryptocurrency wallet",
+  "homepage": "https://getmonero.org/",
+  "os": {
+    "min": "13"
+  }
+}

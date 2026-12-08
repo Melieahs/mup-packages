@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "ringcentral-phone",
+  "name": "RingCentral Phone",
+  "version": "24.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.ringcentral.com/sp/RingCentral-Phone-24.3.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "RingCentral for Mac.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RingCentral for Mac.app"
+      },
+      "sha256": "e3f04da58464e60f74e7852a85f7ed3294e007515e6398718254a755680dd858"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ringcentral-phone",
+    "url": "https://formulae.brew.sh/api/cask/ringcentral-phone.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 RingCentral Phone.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Phone system manager",
+  "homepage": "https://www.ringcentral.com/apps/rc-phone"
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "librewolf",
+  "name": "LibreWolf",
+  "version": "161.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.librewolf.net/librewolf/161.0.1-1/librewolf-161.0.1-1-macos-x86_64-package.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "LibreWolf.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LibreWolf.app"
+      },
+      "sha256": "92093dfcf60323c522b350aa2b256cbfaa58af4948f3354f5b1e46d7a2f1e174"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "librewolf",
+    "url": "https://formulae.brew.sh/api/cask/librewolf.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Web browser",
+  "homepage": "https://librewolf.net/",
+  "notes": "build: 1"
+}

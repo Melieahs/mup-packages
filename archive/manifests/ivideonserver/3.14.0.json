@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ivideonserver",
+  "name": "Ivideon Client",
+  "version": "3.14.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updates.iv-cdn.com/bundles/ivideon_server/3.14.0/IvideonServer_3.14.0_macosx-x86-64.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "IvideonServer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "IvideonServer.app"
+      },
+      "sha256": "2728954313606436037da60d8f15510e7f50cebab87e4de667adde50b5d85396"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ivideonserver",
+    "url": "https://formulae.brew.sh/api/cask/ivideonserver.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Watch surveillance videos in your browser via your Ivideon account",
+  "homepage": "https://www.ivideon.com/"
+}

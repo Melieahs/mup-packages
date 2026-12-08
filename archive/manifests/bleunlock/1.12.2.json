@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "bleunlock",
+  "name": "BLEUnlock",
+  "version": "1.12.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/ts1/BLEUnlock/releases/download/1.12.2/BLEUnlock-1.12.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "BLEUnlock.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BLEUnlock.app"
+      },
+      "sha256": "9ceddc874cf519efc7411c8340abab9e1ff8a4b5b252eff6ca32a94b8cafef5b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bleunlock",
+    "url": "https://formulae.brew.sh/api/cask/bleunlock.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Proximity lock and unlock using a Bluetooth Low Energy device",
+  "homepage": "https://github.com/ts1/BLEUnlock"
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "libreoffice",
+  "name": "LibreOffice",
+  "version": "26.8.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.documentfoundation.org/libreoffice/stable/26.8.3/mac/x86_64/LibreOffice_26.8.3_MacOS_x86-64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "LibreOffice.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LibreOffice.app"
+      },
+      "sha256": "b9d0061af6f447c2aa3a866a11a77d66e56fe1b7cbd7020442ade7a92a3a6f6b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "libreoffice",
+    "url": "https://formulae.brew.sh/api/cask/libreoffice.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: libreoffice-still (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Free cross-platform office suite, fresh version",
+  "homepage": "https://www.libreoffice.org/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "fastscripts",
+  "name": "FastScripts",
+  "version": "3.3.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://redsweater.com/fastscripts/FastScripts3.3.9.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "FastScripts.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FastScripts.app"
+      },
+      "sha256": "9f92dbe3d899982a2a34f155ed2ecd94de1b0803a8057c6503600427996a5534"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fastscripts",
+    "url": "https://formulae.brew.sh/api/cask/fastscripts.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool for running time-saving scripts",
+  "homepage": "https://redsweater.com/fastscripts/"
+}

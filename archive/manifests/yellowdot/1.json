@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "yellowdot",
+  "name": "Yellow Dot",
+  "version": "1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/FuzzyIdeas/YellowDot/releases/download/v1/YellowDot.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "YellowDot.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "YellowDot.app"
+      },
+      "sha256": "6ef028d450c3a102f0031e70bffe2c22dc8363661bc463673130a01b0e186fde"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yellowdot",
+    "url": "https://formulae.brew.sh/api/cask/yellowdot.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Hides privacy indicators",
+  "homepage": "https://lowtechguys.com/yellowdot"
+}

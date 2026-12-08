@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "mindmaster-cn",
+  "name": "MindMaster",
+  "version": "13.0.13",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cc-download.edrawsoft.cn/cbs_down/mindmaster_cn_full5379.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "亿图脑图MindMaster.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "亿图脑图MindMaster.app"
+      },
+      "sha256": "b94f8d9596325306ed476f856f329c74c370405e7c664c37c68b2631268dc476"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mindmaster-cn",
+    "url": "https://formulae.brew.sh/api/cask/mindmaster-cn.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Mind mapping software",
+  "homepage": "https://www.edrawsoft.cn/mindmaster/",
+  "notes": "build: 5379; aliases: 亿图脑图MindMaster"
+}

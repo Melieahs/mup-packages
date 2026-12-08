@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "picview",
+  "name": "PicView",
+  "version": "5.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Ruben2776/PicView/releases/download/5.3.0/PicView-5.3.0-macOS-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "PicView.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PicView.app"
+      },
+      "sha256": "bf787b1a65daff17e67dae60ad4dea147eb048e672734cfdfcb6794011e1b8af"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "picview",
+    "url": "https://formulae.brew.sh/api/cask/picview.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Picture viewer",
+  "homepage": "https://picview.org/"
+}

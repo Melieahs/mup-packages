@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "picfindr",
+  "name": "PicFindr",
+  "version": "1.6.13",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://ushining.softorino.com/shine_uploads/picfindr_1.6.13.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PicFindr.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PicFindr.app"
+      },
+      "sha256": "93c939e551036805295a59105cc479a3b8b8e522cfdff11ae6b67d85c5900144"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "picfindr",
+    "url": "https://formulae.brew.sh/api/cask/picfindr.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Search engine & manager for free stock images",
+  "homepage": "https://softorino.com/picfindr/"
+}

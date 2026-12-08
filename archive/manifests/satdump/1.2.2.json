@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "satdump",
+  "name": "SatDump",
+  "version": "1.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/SatDump/SatDump/releases/download/1.2.2/SatDump-macOS-Intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "SatDump.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SatDump.app"
+      },
+      "sha256": "009e48d0b243a1090e07ffe71b2678a0aab314129802522c6aafef4c83b7dcd7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "satdump",
+    "url": "https://formulae.brew.sh/api/cask/satdump.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Generic satellite data processing software",
+  "homepage": "https://www.satdump.org/"
+}

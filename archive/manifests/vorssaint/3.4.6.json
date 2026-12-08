@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "vorssaint",
+  "name": "Vorssaint",
+  "version": "3.4.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/vorssaint/vorssaint-utils/releases/download/v3.4.6/Vorssaint-3.4.6.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Vorssaint.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Vorssaint.app"
+      },
+      "sha256": "38adcdfd768502cf14b926eff73c5be1b8c41b5c008ef9f0ce086204f86169de"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vorssaint",
+    "url": "https://formulae.brew.sh/api/cask/vorssaint.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Menu bar toolkit with keep-awake, system monitor and volume mixer",
+  "homepage": "https://github.com/vorssaint/vorssaint-utils",
+  "os": {
+    "min": "14"
+  }
+}

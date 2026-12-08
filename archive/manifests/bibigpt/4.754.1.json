@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "bibigpt",
+  "name": "BibiGPT",
+  "version": "4.754.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://bibigpt-apps.chatvid.ai/desktop-releases/BibiGPT-4.754.1-darwin-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "BibiGPT.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BibiGPT.app"
+      },
+      "sha256": "0abc238c847c9591127bf939d32cdf966fa7d7d9de07036fd42ab59f330d6ff6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bibigpt",
+    "url": "https://formulae.brew.sh/api/cask/bibigpt.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "AI video and audio summariser",
+  "homepage": "https://bibigpt.co/"
+}

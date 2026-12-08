@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "electron-cash",
+  "name": "Electron Cash",
+  "version": "4.4.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://electroncash.org/downloads/4.4.6/mac/Electron-Cash-4.4.6-macosx-intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Electron-Cash.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Electron-Cash.app"
+      },
+      "sha256": "be1e4a94334d9b41187763334948c8d541f6cf6bf7fd80051870d1ef13bf2006"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "electron-cash",
+    "url": "https://formulae.brew.sh/api/cask/electron-cash.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Thin client for Bitcoin Cash",
+  "homepage": "https://electroncash.org/"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "start",
+  "name": "START",
+  "version": "0.301.23903",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://imgcdn.start.qq.com/cdn/mac.client/installer/0.301.23903/START-Installer-universal-0.301.23903-10000000.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "START.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "START.app"
+      },
+      "sha256": "df97ccd749000955f70288d3f00cce0196db4375c69203c539e1ff0a677b469e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "start",
+    "url": "https://formulae.brew.sh/api/cask/start.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tencent cloud gaming platform",
+  "homepage": "https://start.qq.com/",
+  "notes": "build: 10000000; aliases: 腾讯云游戏"
+}

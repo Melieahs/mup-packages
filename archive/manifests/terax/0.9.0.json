@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "terax",
+  "name": "Terax",
+  "version": "0.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/crynta/terax-ai/releases/download/v0.9.0/Terax_0.9.0_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Terax.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Terax.app"
+      },
+      "sha256": "3d7bcecebb59ef3b7cadaac41ad1f2fd7ee2c958c7110def05571d63ac26a739"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "terax",
+    "url": "https://formulae.brew.sh/api/cask/terax.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Terminal-first AI-native developer workspace",
+  "homepage": "https://terax.app/",
+  "os": {
+    "min": "13"
+  }
+}

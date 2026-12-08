@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "pppc-utility",
+  "name": "PPPC Utility",
+  "version": "2.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/jamf/PPPC-Utility/releases/download/2.0.0/PPPC-Utility.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PPPC Utility.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PPPC Utility.app"
+      },
+      "sha256": "acf3bf97f79f1a9cbd51b5bc13eb88e7608eb55a32b3e281042824b04a8a98c5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pppc-utility",
+    "url": "https://formulae.brew.sh/api/cask/pppc-utility.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Create configuration profiles containing a PPPC payload",
+  "homepage": "https://github.com/jamf/PPPC-Utility",
+  "os": {
+    "min": "13"
+  },
+  "notes": "aliases: Privacy Preferences Policy Control Utility"
+}

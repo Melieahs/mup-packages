@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "binary-ninja-free",
+  "name": "Binary Ninja",
+  "version": "6.0.10905",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.binary.ninja/installers/binaryninja_free_macosx.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Binary Ninja.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Binary Ninja.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "binary-ninja-free",
+    "url": "https://formulae.brew.sh/api/cask/binary-ninja-free.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Reverse engineering platform",
+  "homepage": "https://binary.ninja/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

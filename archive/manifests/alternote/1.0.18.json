@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "alternote",
+  "name": "Alternote",
+  "version": "1.0.18",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://alternoteapp.com/assets/downloads/Alternote1018.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Alternote.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Alternote.app"
+      },
+      "sha256": "b1a3c0d311b0633bae1a327d393c61a82bf21e2a0363109ef984e8f1c99549ff"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "alternote",
+    "url": "https://formulae.brew.sh/api/cask/alternote.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Note-taking App for Evernote",
+  "homepage": "https://alternoteapp.com/",
+  "notes": "build: 1018"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "popo",
+  "name": "NetEase POPO",
+  "version": "4.37.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://popo.netease.com/file/popomac/POPO-setup_4.37.1_intel_prod_1794498421653.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "popo_mac.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "popo_mac.app"
+      },
+      "sha256": "c0fae2575a5d687700c8986a306e6ab8a8ddad59dbf87eb2e9bddd06f6032cf8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "popo",
+    "url": "https://formulae.brew.sh/api/cask/popo.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Instant messaging platform",
+  "homepage": "https://popo.netease.com/",
+  "notes": "build: 1794498421653"
+}

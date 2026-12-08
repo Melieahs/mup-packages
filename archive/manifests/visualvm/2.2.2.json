@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "visualvm",
+  "name": "VisualVM",
+  "version": "2.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/oracle/visualvm/releases/download/2.2.2/VisualVM_222.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VisualVM.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VisualVM.app"
+      },
+      "sha256": "2ae9fe572b76320789b8f1a32674477b095659ba120e99e3386225cfa71991d0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "visualvm",
+    "url": "https://formulae.brew.sh/api/cask/visualvm.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "All-in-One Java Troubleshooting Tool",
+  "homepage": "https://visualvm.github.io/",
+  "notes": "visualvm requires Java. You can install the latest version with:\n  brew install --cask temurin"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "http-toolkit",
+  "name": "HTTP Toolkit",
+  "version": "1.27.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/httptoolkit/httptoolkit-desktop/releases/download/v1.27.4/HttpToolkit-1.27.4-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "HTTP Toolkit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "HTTP Toolkit.app"
+      },
+      "sha256": "1a71439ff7dcf4374f5de1fcc251bb553c8546327e4c465dc760a8a62a9b04f9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "http-toolkit",
+    "url": "https://formulae.brew.sh/api/cask/http-toolkit.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "HTTP(S) debugging proxy, analyzer, and client",
+  "homepage": "https://httptoolkit.tech/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sqlectron",
+  "name": "Sqlectron",
+  "version": "1.39.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/sqlectron/sqlectron-gui/releases/download/v1.39.0/sqlectron-1.39.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "sqlectron.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "sqlectron.app"
+      },
+      "sha256": "4babd40df186b88cf47c10c61b3c4883a6f889934bbf20da23ea7430e6af6157"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sqlectron",
+    "url": "https://formulae.brew.sh/api/cask/sqlectron.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "SQL client",
+  "homepage": "https://sqlectron.github.io/"
+}

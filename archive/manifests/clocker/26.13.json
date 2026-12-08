@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "clocker",
+  "name": "Clocker",
+  "version": "26.13",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/n0shake/Clocker/releases/download/v26.13/Clocker.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Clocker.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Clocker.app"
+      },
+      "sha256": "b649851b978850e52841778caeb7af046b071bf9881af2acdbc8580e96d2ea56"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "clocker",
+    "url": "https://formulae.brew.sh/api/cask/clocker.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Menu bar timezone tracker and compact calendar",
+  "homepage": "https://abhishekbanthia.com/clocker",
+  "os": {
+    "min": "14"
+  }
+}

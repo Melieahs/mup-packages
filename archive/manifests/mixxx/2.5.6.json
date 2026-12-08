@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "mixxx",
+  "name": "Mixxx",
+  "version": "2.5.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.mixxx.org/releases/2.5.6/mixxx-2.5.6-macosintel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Mixxx.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mixxx.app"
+      },
+      "sha256": "2a4bfc0c5813edd6acdf042b519a8d81f414e44b03490e5a5faee2e28bcaa450"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mixxx",
+    "url": "https://formulae.brew.sh/api/cask/mixxx.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: mixxx@snapshot (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Open-source DJ software",
+  "homepage": "https://www.mixxx.org/"
+}

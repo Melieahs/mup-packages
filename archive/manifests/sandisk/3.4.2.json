@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sandisk",
+  "name": "SANDISK",
+  "version": "3.4.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.sandisk.com/downloads/sandiskapp-mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SANDISK.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SANDISK.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sandisk",
+    "url": "https://formulae.brew.sh/api/cask/sandisk.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Managing SanDisk external drives",
+  "homepage": "https://www.sandisk.com/topics/accessories/sandisk-app-for-backups",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 2717; 未校验（上游 no_check）"
+}

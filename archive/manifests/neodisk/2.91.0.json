@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "neodisk",
+  "name": "Neodisk",
+  "version": "2.91.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/tkslucas/Neodisk/releases/download/v2.91.0/Neodisk-2.91.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Neodisk.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Neodisk.app"
+      },
+      "sha256": "6c5bb7b5620994203d8b7d0680110ef0c61937c62c3b0e42da28808f781767b6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "neodisk",
+    "url": "https://formulae.brew.sh/api/cask/neodisk.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Read-only disk space visualiser",
+  "homepage": "https://neodisk.app/",
+  "os": {
+    "min": "14"
+  }
+}

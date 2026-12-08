@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "monofocus",
+  "name": "MonoFocus",
+  "version": "1.0.beta36",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updates.monofocus.app/MonoFocus.1.0.beta36.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MonoFocus.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MonoFocus.app"
+      },
+      "sha256": "17a885fcba482c23e26539275f8bb75812d00675ac26e78879848bded435f69e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "monofocus",
+    "url": "https://formulae.brew.sh/api/cask/monofocus.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Keep all tasks from your todo apps on your menu bar",
+  "homepage": "https://monofocus.app/"
+}

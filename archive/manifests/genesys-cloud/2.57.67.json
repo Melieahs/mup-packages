@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "genesys-cloud",
+  "name": "Genesys Cloud for macOS",
+  "version": "2.57.67",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://app.mypurecloud.com/directory-mac/build-assets/2.57.67-222/genesys-cloud-mac-2.57.67.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Genesys Cloud.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Genesys Cloud.app"
+      },
+      "sha256": "c78ed77ee3511509dba9bf50ac9f33e8e401922f79fe815e4f6782f8e80f6592"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "genesys-cloud",
+    "url": "https://formulae.brew.sh/api/cask/genesys-cloud.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Run Genesys Cloud as a stand-alone program, keeping it separate from web browser",
+  "homepage": "https://apps.mypurecloud.com/directory-mac/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 222"
+}

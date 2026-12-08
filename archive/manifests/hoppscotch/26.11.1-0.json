@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "hoppscotch",
+  "name": "Hoppscotch",
+  "version": "26.11.1-0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_mac_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Hoppscotch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Hoppscotch.app"
+      },
+      "sha256": "97db4984d6b403edc7834121c50940044d688e46289e4117b1ab8e629d6de77f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hoppscotch",
+    "url": "https://formulae.brew.sh/api/cask/hoppscotch.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: hoppscotch-selfhost (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Open source API development ecosystem",
+  "homepage": "https://hoppscotch.com/"
+}

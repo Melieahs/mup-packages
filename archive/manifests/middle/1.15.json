@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "middle",
+  "name": "Middle",
+  "version": "1.15",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://middleclick.app/downloads/Middle1.15.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Middle.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Middle.app"
+      },
+      "sha256": "b9b924e909fa7ab953c71ba8e2fc197f958bdd23c445839539271348691436f0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "middle",
+    "url": "https://formulae.brew.sh/api/cask/middle.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Add middle click for Trackpad and Magic Mouse",
+  "homepage": "https://middleclick.app/",
+  "os": {
+    "min": "14"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "calmly-writer",
+  "name": "Calmly Writer",
+  "version": "2.0.66",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.calmlywriter.com/releases/Calmly%20Writer-2.0.66.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Calmly Writer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Calmly Writer.app"
+      },
+      "sha256": "59ba1f8ffd667fba623e30bd68950b824353068c45d2a5c825ae9f7662ba7053"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "calmly-writer",
+    "url": "https://formulae.brew.sh/api/cask/calmly-writer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Word processor with markdown formatting and select themes",
+  "homepage": "https://calmlywriter.com/"
+}

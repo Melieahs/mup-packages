@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cmd",
+  "name": "cmd",
+  "version": "0.2.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/getcmd-dev/cmd/releases/download/v0.2.3/cmd.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "cmd.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "cmd.app"
+      },
+      "sha256": "4353828e77a46e39c44041aebfb65474e41eb18c7237ac16e9fc21841959877a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cmd",
+    "url": "https://formulae.brew.sh/api/cask/cmd.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "AI assistant for development in Xcode",
+  "homepage": "https://getcmd.dev/",
+  "os": {
+    "min": "15"
+  }
+}

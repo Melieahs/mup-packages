@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "lens",
+  "name": "Lens",
+  "version": "2026.11.261430",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://api.k8slens.dev/binaries/Lens-2026.11.261430-latest.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Lens.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Lens.app"
+      },
+      "sha256": "61ad4c6ef191b5794252c3ee1a248d4867859482ccca51be4a2746541d772875"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lens",
+    "url": "https://formulae.brew.sh/api/cask/lens.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Kubernetes IDE",
+  "homepage": "https://lenshq.io/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "dbvisualizer",
+  "name": "DbVisualizer",
+  "version": "26.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.dbvis.com/product_download/dbvis-26.3.1/media/dbvis_macos-x64_26_3_1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "DbVisualizer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DbVisualizer.app"
+      },
+      "sha256": "ea4e2b91ea0b81da8e0bed3f54ab328d92189102df62e75bc99fa6451637216e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dbvisualizer",
+    "url": "https://formulae.brew.sh/api/cask/dbvisualizer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Database management and analysis tool",
+  "homepage": "https://www.dbvis.com/"
+}

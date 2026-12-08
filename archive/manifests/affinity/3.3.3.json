@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "affinity",
+  "name": "Affinity",
+  "version": "3.3.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://affinity-update.s3.amazonaws.com/mac2/retail/Affinity%20Affinity%20Store%205004.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Affinity.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Affinity.app"
+      },
+      "sha256": "91fb16eadeea616831da95dcd7093cae4ce81d979640e5588a01cdd8c462025f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "affinity",
+    "url": "https://formulae.brew.sh/api/cask/affinity.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Image editing and design software",
+  "homepage": "https://www.affinity.studio/",
+  "notes": "build: 5004"
+}

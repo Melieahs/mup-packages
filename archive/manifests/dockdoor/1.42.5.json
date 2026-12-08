@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "dockdoor",
+  "name": "DockDoor",
+  "version": "1.42.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ejbills/DockDoor/releases/download/1.42.5/DockDoor.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DockDoor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DockDoor.app"
+      },
+      "sha256": "dced8f338319ab22e49101b00d44cbac79c33ab96c16abc2414abcf1c0825021"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dockdoor",
+    "url": "https://formulae.brew.sh/api/cask/dockdoor.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Window peeking utility app",
+  "homepage": "https://dockdoor.net/",
+  "os": {
+    "min": "13"
+  }
+}

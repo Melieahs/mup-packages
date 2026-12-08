@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "bramble",
+  "name": "Bramble",
+  "version": "0.25.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/flythenimbus/bramble/releases/download/0.25.1-desktop/Bramble_0.25.1_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Bramble.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Bramble.app"
+      },
+      "sha256": "ed82300feb0a8559f0bda4448a134d3735b570d62cba6378dd8bbf85f34f21ba"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bramble",
+    "url": "https://formulae.brew.sh/api/cask/bramble.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Password manager",
+  "homepage": "https://bramble.sh/"
+}

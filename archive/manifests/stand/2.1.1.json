@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "stand",
+  "name": "Stand",
+  "version": "2.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://f001.backblazeb2.com/file/stand-app/2.1.1/Stand.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Stand.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Stand.app"
+      },
+      "sha256": "5fce7d525ea7154d1df58b25d1902731f533a18656330593a7d3d2456fc1f314"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "stand",
+    "url": "https://formulae.brew.sh/api/cask/stand.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Reminds you to stand up once an hour",
+  "homepage": "https://getstandapp.com/"
+}

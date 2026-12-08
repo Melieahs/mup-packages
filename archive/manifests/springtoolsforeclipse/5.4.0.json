@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "springtoolsforeclipse",
+  "name": "Spring Tools for Eclipse",
+  "version": "5.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.spring.io/spring-tools/release/dist/5.4.0.RELEASE/e4.41/spring-tools-for-eclipse-5.4.0.RELEASE-e4.41.0-macosx.cocoa.x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "SpringToolsForEclipse.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SpringToolsForEclipse.app"
+      },
+      "sha256": "d5e38267445cfd02d6f52aaa2239fd90be46450983a48b55bc19a8653b3afa5b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "springtoolsforeclipse",
+    "url": "https://formulae.brew.sh/api/cask/springtoolsforeclipse.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Next generation tooling for Spring Boot",
+  "homepage": "https://spring.io/tools/",
+  "notes": "build: 4.41.0"
+}

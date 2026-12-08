@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "inform",
+  "name": "Inform",
+  "version": "10.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ganelson/inform/releases/download/v10.1.2/Inform_10_1_2_macOS_1_82_3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Inform.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Inform.app"
+      },
+      "sha256": "01160096f0d19b1674c56c2dd2c8dc6f39b09cdccc1452b549843690c82b4a94"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "inform",
+    "url": "https://formulae.brew.sh/api/cask/inform.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Writing system for interactive fiction based on natural language",
+  "homepage": "https://ganelson.github.io/inform-website",
+  "notes": "build: 1_82_3"
+}

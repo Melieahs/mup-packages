@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "typeless",
+  "name": "Typeless",
+  "version": "2.14.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://typeless-static.com/desktop-release/Typeless-2.14.0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Typeless.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Typeless.app"
+      },
+      "sha256": "aa1326d04e7252ffca37abbc0f5326af92c2e61f1d526fa3c995a10bfb0be5da"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "typeless",
+    "url": "https://formulae.brew.sh/api/cask/typeless.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "AI voice dictation that turns speech into polished text",
+  "homepage": "https://typeless.com/",
+  "os": {
+    "min": "12"
+  }
+}

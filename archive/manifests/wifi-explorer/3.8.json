@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "wifi-explorer",
+  "name": "WiFi Explorer",
+  "version": "3.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.intuitibits.com/downloads/WiFiExplorer_3.8.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WiFi Explorer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WiFi Explorer.app"
+      },
+      "sha256": "d622b95824af229d03c63248d921d6bcc19da58d399850939436533d39126051"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wifi-explorer",
+    "url": "https://formulae.brew.sh/api/cask/wifi-explorer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Scan, monitor, and troubleshoot wireless networks",
+  "homepage": "https://www.intuitibits.com/products/wifi-explorer/",
+  "os": {
+    "min": "13"
+  }
+}

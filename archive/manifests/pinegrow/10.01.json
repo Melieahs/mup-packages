@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "pinegrow",
+  "name": "Pinegrow",
+  "version": "10.01",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Pinegrow/PinegrowReleases/releases/download/pg10.01/PinegrowMacX64.10.01.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Pinegrow.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pinegrow.app"
+      },
+      "sha256": "f3f2cf29a27029000aeae2f69a634d796bf1c2d99be4c81f10acdde31da07e91"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pinegrow",
+    "url": "https://formulae.brew.sh/api/cask/pinegrow.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Web editor",
+  "homepage": "https://pinegrow.com/"
+}

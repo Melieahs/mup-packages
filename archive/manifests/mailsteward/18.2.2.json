@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mailsteward",
+  "name": "MailSteward",
+  "version": "18.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://s3.amazonaws.com/mailsteward/images/MailSteward_18.2.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MailSteward.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MailSteward.app"
+      },
+      "sha256": "271366882033d7418a1307f977804457845c27c9a760dde1024fd2a54678c9b1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mailsteward",
+    "url": "https://formulae.brew.sh/api/cask/mailsteward.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Email management tool for Apple Mail and Postbox",
+  "homepage": "https://mailsteward.com/",
+  "os": {
+    "min": "12"
+  }
+}

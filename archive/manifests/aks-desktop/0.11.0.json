@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "aks-desktop",
+  "name": "AKS desktop",
+  "version": "0.11.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Azure/aks-desktop/releases/download/v0.11.0/aks-desktop-0.11.0-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "AKS desktop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AKS desktop.app"
+      },
+      "sha256": "6f92c1b932a1c642c0c3c5951734e912d2afd5849a19df26babe1c2ea4ec9a72"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "aks-desktop",
+    "url": "https://formulae.brew.sh/api/cask/aks-desktop.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Azure Kubernetes Service desktop application",
+  "homepage": "https://github.com/Azure/aks-desktop",
+  "os": {
+    "min": "12"
+  }
+}

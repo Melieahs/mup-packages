@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "aqua-voice",
+  "name": "Aqua Voice",
+  "version": "0.17.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://updates.aquavoice.com/stable/darwin/x64/Aqua%20Voice-darwin-x64-0.17.2.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Aqua Voice.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Aqua Voice.app"
+      },
+      "sha256": "a7bd44419154861a6950af31e027530d51674956d0fe79cf19e3ebcb3d6a5d63"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "aqua-voice",
+    "url": "https://formulae.brew.sh/api/cask/aqua-voice.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Speech-to-text system",
+  "homepage": "https://aquavoice.com/"
+}

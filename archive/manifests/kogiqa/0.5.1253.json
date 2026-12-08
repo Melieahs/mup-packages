@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "kogiqa",
+  "name": "kogiQA",
+  "version": "0.5.1253",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updater.kogiqa.com/release/kogi-qa-0.5.1253-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "kogiQA.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "kogiQA.app"
+      },
+      "sha256": "8e8ec032ac0f6fe81870b75d184d71aa34dd728addbedce7dcb2ebf34f147aee"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kogiqa",
+    "url": "https://formulae.brew.sh/api/cask/kogiqa.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "UI automation tool using natural language descriptions",
+  "homepage": "https://kogiQA.com/",
+  "os": {
+    "min": "13"
+  }
+}

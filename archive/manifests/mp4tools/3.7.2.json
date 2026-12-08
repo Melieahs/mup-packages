@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mp4tools",
+  "name": "MP4tools",
+  "version": "3.7.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.emmgunn.com/downloads/mp4tools3.7.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MP4Tools.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MP4Tools.app"
+      },
+      "sha256": "e4101837c5539f3f0441af3a1f02219636124a0f80e02f733f04cbf05ec11123"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mp4tools",
+    "url": "https://formulae.brew.sh/api/cask/mp4tools.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Create and edit MP4 videos",
+  "homepage": "https://www.emmgunn.com/mp4tools-home/"
+}

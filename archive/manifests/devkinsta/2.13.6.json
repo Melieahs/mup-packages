@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "devkinsta",
+  "name": "DevKinsta",
+  "version": "2.13.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://devkinsta-updates.s3.amazonaws.com/DevKinsta-2.13.6-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "DevKinsta.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DevKinsta.app"
+      },
+      "sha256": "ebac05a7b79900c6cd700d1bd8e795ad568f8c1bfa10a1b1f12ea7bfaafa2231"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "devkinsta",
+    "url": "https://formulae.brew.sh/api/cask/devkinsta.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Local WordPress Development Suite by Kinsta",
+  "homepage": "https://devkinsta.com/"
+}

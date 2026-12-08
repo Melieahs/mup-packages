@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "zight",
+  "name": "Zight",
+  "version": "8.8.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://downloads.zight.com/mac/Zight-8.8.0.3688.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Zight.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Zight.app"
+      },
+      "sha256": "50c8ec830d573b3a0f20d35f583c564d419e00d39cd2d2044d37cfcbd7e1493a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zight",
+    "url": "https://formulae.brew.sh/api/cask/zight.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Visual communication platform",
+  "homepage": "https://zight.com/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 3688"
+}

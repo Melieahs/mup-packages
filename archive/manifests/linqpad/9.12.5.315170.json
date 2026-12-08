@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "linqpad",
+  "name": "LINQPad",
+  "version": "9.12.5.315170",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.linqpad.net/public/LINQPad9.dmg?cache=9.12.5.315170",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "LINQPad 9.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LINQPad 9.app"
+      },
+      "sha256": "7b67e8affbc3c5375dc5aa4a14f36e5a0024e21a595300a4d48af99116c4c9f6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "linqpad",
+    "url": "https://formulae.brew.sh/api/cask/linqpad.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": ".NET LINQ database query tool and code scratchpad",
+  "homepage": "https://www.linqpad.net/",
+  "notes": "Installing linqpad means you have AGREED to the license at:\n  https://www.linqpad.net/eula.txt"
+}

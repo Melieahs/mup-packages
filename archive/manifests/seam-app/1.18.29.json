@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "seam-app",
+  "name": "Seam",
+  "version": "1.18.29",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://releases.getseam.app/1.18.29/Seam.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Seam.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Seam.app"
+      },
+      "sha256": "be99d3b2efc9591e479930277ad73bfbb1a2f9b609234e3f29b4ab426f18fe6e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "seam-app",
+    "url": "https://formulae.brew.sh/api/cask/seam-app.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Productivity-first Dynamic Island for your Notch",
+  "homepage": "https://getseam.app/",
+  "os": {
+    "min": "14"
+  }
+}

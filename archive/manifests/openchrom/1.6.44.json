@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "openchrom",
+  "name": "OpenChrom",
+  "version": "1.6.44",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://products.lablicate.com/openchrom/1.6.44/OpenChrom_1.6.44_x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "OpenChrom.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenChrom.app"
+      },
+      "sha256": "dacd19ef3962455198f18635996f1e31f7187cfd36b6cfde768548ef88ba9353"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "openchrom",
+    "url": "https://formulae.brew.sh/api/cask/openchrom.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Data analysis for analytical chemistry",
+  "homepage": "https://www.openchrom.net/"
+}

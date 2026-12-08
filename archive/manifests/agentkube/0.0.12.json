@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "agentkube",
+  "name": "Agentkube",
+  "version": "0.0.12",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/agentkube/agentkube/releases/download/v0.0.12/agentkube_0.0.12_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Agentkube.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Agentkube.app"
+      },
+      "sha256": "a29e56e28ef9a2d837281e0c3add6f7eeee43c27cbe8ee8d04b04292aef10bf6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "agentkube",
+    "url": "https://formulae.brew.sh/api/cask/agentkube.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "AI-powered Kubernetes IDE",
+  "homepage": "https://agentkube.com/"
+}

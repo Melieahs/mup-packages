@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "pdf-squeezer",
+  "name": "PDF Squeezer",
+  "version": "4.9.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.witt-software.com/downloads/pdfsqueezer/PDF%20Squeezer.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PDF Squeezer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PDF Squeezer.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pdf-squeezer",
+    "url": "https://formulae.brew.sh/api/cask/pdf-squeezer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "PDF compression tool",
+  "homepage": "https://witt-software.com/pdfsqueezer/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "未校验（上游 no_check）"
+}

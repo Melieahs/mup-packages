@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cardinal-search",
+  "name": "Cardinal Search",
+  "version": "0.1.23",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/cardisoft/cardinal/releases/download/v0.1.23/Cardinal_0.1.23_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Cardinal.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Cardinal.app"
+      },
+      "sha256": "a33b57a569e16cab35188453b220cd1e2ffd6cb9bef802699edff807401f428e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cardinal-search",
+    "url": "https://formulae.brew.sh/api/cask/cardinal-search.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Fastest file searching tool",
+  "homepage": "https://github.com/cardisoft/Cardinal",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "jubler",
+  "name": "Jubler",
+  "version": "10.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/teras/Jubler/releases/download/v10.0.0/Jubler-10.0.0-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Jubler.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Jubler.app"
+      },
+      "sha256": "3f8fabd5195a65c0c1a82e4b95d6bf76de83cc2796fe42ea554f433464dfaeca"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jubler",
+    "url": "https://formulae.brew.sh/api/cask/jubler.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Subtitle editor",
+  "homepage": "https://www.jubler.org/"
+}

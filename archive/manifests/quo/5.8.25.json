@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "quo",
+  "name": "Quo",
+  "version": "5.8.25",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.quo.com/Quo-5.8.25-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Quo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Quo.app"
+      },
+      "sha256": "8de54a4170e48549fded5025b4522ffc7da366bb1bd6cd2dcb7d65259a463e75"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "quo",
+    "url": "https://formulae.brew.sh/api/cask/quo.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Business phone for professionals, teams, and companies",
+  "homepage": "https://www.quo.com/",
+  "os": {
+    "min": "12"
+  }
+}

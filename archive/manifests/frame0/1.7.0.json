@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "frame0",
+  "name": "Frame0",
+  "version": "1.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://files.frame0.app/releases/darwin/x64/Frame0-1.7.0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Frame0.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Frame0.app"
+      },
+      "sha256": "4169a8381d0aaa64a74145409675acd065da1056a9fad1944a36576fd5e80cdd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "frame0",
+    "url": "https://formulae.brew.sh/api/cask/frame0.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Wireframing tool",
+  "homepage": "https://frame0.app/"
+}

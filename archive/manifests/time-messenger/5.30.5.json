@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "time-messenger",
+  "name": "Time",
+  "version": "5.30.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://messenger-desktop-clients.t-static.ru/on-premise/desktop/time-desktop-5.30.5-mac-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Time.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Time.app"
+      },
+      "sha256": "6a98bf129eedf6a58e973fc938c3f118b4d33e3f8fdac8b1aa1e7f6d47d0e91f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "time-messenger",
+    "url": "https://formulae.brew.sh/api/cask/time-messenger.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Corporate messenger",
+  "homepage": "https://time-messenger.ru/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "shichizip-zs",
+  "name": "ShichiZip ZS",
+  "version": "0.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/idawnlight/ShichiZip/releases/download/v0.4.0/ShichiZipZS-v0.4.0-x86_64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "ShichiZip ZS.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ShichiZip ZS.app"
+      },
+      "sha256": "53b16c330907e02e8e7365d0f59edc07ecd9f308a3d5d4cd81b1e8f4defee981"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "shichizip-zs",
+    "url": "https://formulae.brew.sh/api/cask/shichizip-zs.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "7-Zip derivative GUI based on mcmilk/7-Zip-zstd",
+  "homepage": "https://github.com/idawnlight/ShichiZip",
+  "os": {
+    "min": "14"
+  }
+}

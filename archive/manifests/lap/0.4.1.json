@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "lap",
+  "name": "Lap",
+  "version": "0.4.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/julyx10/lap/releases/download/v0.4.1/Lap_0.4.1_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Lap.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Lap.app"
+      },
+      "sha256": "f32866482ce1f6a6620caf8c7f6e9472929dac0cd7aa380e3d54df1a53790c79"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lap",
+    "url": "https://formulae.brew.sh/api/cask/lap.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Local-first photo manager",
+  "homepage": "https://julyx10.github.io/lap/",
+  "os": {
+    "min": "13"
+  }
+}

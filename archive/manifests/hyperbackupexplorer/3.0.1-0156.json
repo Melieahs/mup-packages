@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "hyperbackupexplorer",
+  "name": "HyperBackupExplorer",
+  "version": "3.0.1-0156",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://global.download.synology.com/download/Utility/HyperBackupExplorer/3.0.1-0156/Mac/x86_64/HyperBackupExplorer-3.0.1-0156-mac.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "HyperBackupExplorer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "HyperBackupExplorer.app"
+      },
+      "sha256": "0aa5b7162acf104c7644e1e0355cb2ff309837fb60dff111bbc3c213f985e826"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hyperbackupexplorer",
+    "url": "https://formulae.brew.sh/api/cask/hyperbackupexplorer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Backup data from a Synology NAS",
+  "homepage": "https://www.synology.com/en-us/dsm/feature/hyper_backup"
+}

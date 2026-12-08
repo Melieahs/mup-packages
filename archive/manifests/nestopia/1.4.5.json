@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "nestopia",
+  "name": "Nestopia",
+  "version": "1.4.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.bannister.org/software/dlh/nestopia-145.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Nestopia.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Nestopia.app"
+      },
+      "sha256": "c427cad8bbc9973e955d787faf40a7dc76610c935097beb307c2496c776a0bb7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nestopia",
+    "url": "https://formulae.brew.sh/api/cask/nestopia.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Nintendo Entertainment System (NES) emulator",
+  "homepage": "https://www.bannister.org/software/nestopia.htm"
+}

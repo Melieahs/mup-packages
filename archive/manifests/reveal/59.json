@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "reveal",
+  "name": "Reveal",
+  "version": "59",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.revealapp.com/Reveal.app-59.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Reveal.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Reveal.app"
+      },
+      "sha256": "2d9dfffe08c90dac77ab5bb44abbbfb3bb912f84556df04510606404651d3841"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "reveal",
+    "url": "https://formulae.brew.sh/api/cask/reveal.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Powerful runtime view debugging for iOS developers",
+  "homepage": "https://revealapp.com/",
+  "os": {
+    "min": "15"
+  }
+}

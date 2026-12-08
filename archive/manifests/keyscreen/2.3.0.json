@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "keyscreen",
+  "name": "KeyScreen",
+  "version": "2.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://rampatra.github.io/keyscreen-updates/KeyScreen-2.3.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "KeyScreen.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "KeyScreen.app"
+      },
+      "sha256": "cede25ea5b847b92871549db2434370a04c4e7c3441df7929a1e687fe256b5a1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "keyscreen",
+    "url": "https://formulae.brew.sh/api/cask/keyscreen.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Show key presses on screen",
+  "homepage": "https://keyscreenapp.com/",
+  "os": {
+    "min": "15"
+  }
+}

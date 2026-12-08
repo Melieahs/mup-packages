@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "fork",
+  "name": "Fork",
+  "version": "2.70.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.fork.dev/mac/Fork-2.70.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Fork.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Fork.app"
+      },
+      "sha256": "7eb22a27a11f017d5b3ffac4650ac1eb47162bf851ff43e4425e913303222571"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fork",
+    "url": "https://formulae.brew.sh/api/cask/fork.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: fork@dev (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Git client",
+  "homepage": "https://fork.dev/"
+}

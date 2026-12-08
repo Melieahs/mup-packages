@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "nvidia-geforce-now",
+  "name": "NVIDIA GeForce NOW",
+  "version": "2.0.90.141",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.nvidia.com/gfnpc/GeForceNOW-release.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "GeForceNOW.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GeForceNOW.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nvidia-geforce-now",
+    "url": "https://formulae.brew.sh/api/cask/nvidia-geforce-now.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Cloud gaming platform",
+  "homepage": "https://www.nvidia.com/en-us/geforce-now/download/",
+  "notes": "未校验（上游 no_check）"
+}

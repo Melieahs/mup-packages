@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "vernier-spectral-analysis",
+  "name": "Vernier Spectral Analysis",
+  "version": "5.1.0-2993",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://software-releases.graphicalanalysis.com/sa/mac/release/Vernier-Spectral-Analysis-5.1.0-2993.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Vernier Spectral Analysis.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Vernier Spectral Analysis.app"
+      },
+      "sha256": "afd7f5c5b62b4c989b08c0166af2f652c2843592dbd2c48386bef317872da554"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vernier-spectral-analysis",
+    "url": "https://formulae.brew.sh/api/cask/vernier-spectral-analysis.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Spectrometer data analysis tool",
+  "homepage": "https://www.vernier.com/product/spectral-analysis/",
+  "os": {
+    "min": "12"
+  }
+}

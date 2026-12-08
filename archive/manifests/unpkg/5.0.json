@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "unpkg",
+  "name": "unpkg",
+  "version": "5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.timdoug.com/unpkg/unpkg-5.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "unpkg.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "unpkg.app"
+      },
+      "sha256": "3a5936d16cf579cad9949af4673b7fc097b9aedc59d50b28c6f75c2b15a4631b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "unpkg",
+    "url": "https://formulae.brew.sh/api/cask/unpkg.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Unarchiver for .pkg and .mpkg that unpacks all the files in a package",
+  "homepage": "https://www.timdoug.com/unpkg/"
+}

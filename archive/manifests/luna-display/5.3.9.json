@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "luna-display",
+  "name": "Luna Display",
+  "version": "5.3.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.astropad.com/luna/mac/LunaDisplay-5.3.9.5015.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Luna Display.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Luna Display.app"
+      },
+      "sha256": "49b09e879ad47b8553f63d90cc16d5d2d1403fbba65d53813665ccfa0098c69d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "luna-display",
+    "url": "https://formulae.brew.sh/api/cask/luna-display.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Use your iPad as a wireless second display",
+  "homepage": "https://astropad.com/product/lunadisplay/",
+  "notes": "build: 5015"
+}

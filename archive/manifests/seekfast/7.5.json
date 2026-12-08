@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "seekfast",
+  "name": "SeekFast",
+  "version": "7.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://seekfast.org/files_933/SeekFast_7.5.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SeekFast.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SeekFast.app"
+      },
+      "sha256": "00e795d573b9ac171231780bfbd5ece9db4224762395f7da61d68e2d7b02ae87"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "seekfast",
+    "url": "https://formulae.brew.sh/api/cask/seekfast.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Search text in documents and files",
+  "homepage": "https://seekfast.org/",
+  "os": {
+    "min": "13"
+  }
+}

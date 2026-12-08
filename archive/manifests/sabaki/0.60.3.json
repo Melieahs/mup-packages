@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sabaki",
+  "name": "Sabaki",
+  "version": "0.60.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/SabakiHQ/Sabaki/releases/download/v0.60.3/sabaki-v0.60.3-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Sabaki.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sabaki.app"
+      },
+      "sha256": "80a1c16c45f1ede28a30a846e001ed35657ed0be6f1aaaedf13060beb5d2d524"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sabaki",
+    "url": "https://formulae.brew.sh/api/cask/sabaki.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Go board and SGF editor",
+  "homepage": "https://sabaki.yichuanshen.de/",
+  "os": {
+    "min": "12"
+  }
+}

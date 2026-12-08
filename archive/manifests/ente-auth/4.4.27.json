@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ente-auth",
+  "name": "Ente Auth",
+  "version": "4.4.27",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ente/ente/releases/download/auth-v4.4.27/ente-auth-v4.4.27.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Ente Auth.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ente Auth.app"
+      },
+      "sha256": "9c05d588b612d697f50d5b54cce1677cfac3c38a9aa32910279f68cd81f6c718"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ente-auth",
+    "url": "https://formulae.brew.sh/api/cask/ente-auth.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Desktop client for Ente Auth",
+  "homepage": "https://ente.com/auth/",
+  "os": {
+    "min": "12"
+  }
+}

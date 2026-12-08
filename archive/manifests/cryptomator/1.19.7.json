@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "cryptomator",
+  "name": "Cryptomator",
+  "version": "1.19.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/cryptomator/cryptomator/releases/download/1.19.7/Cryptomator-1.19.7-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Cryptomator.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Cryptomator.app"
+      },
+      "sha256": "5c575fcebf7e092e4bd7b9bdda99d4d9721128db8ab9bdbeeb21c89db1faa91b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cryptomator",
+    "url": "https://formulae.brew.sh/api/cask/cryptomator.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Multi-platform client-side cloud file encryption tool",
+  "homepage": "https://cryptomator.org/"
+}

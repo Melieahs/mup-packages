@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "nuphyio",
+  "name": "NuPhyIO",
+  "version": "2.2.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.nuphy.io/upgrade/mac/NuPhyIO-2.2.9-1793684567946.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "NuPhyIO.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "NuPhyIO.app"
+      },
+      "sha256": "b56195b883688657aa845e954a43381140d9780c7cad2a594e142310e33a5cef"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nuphyio",
+    "url": "https://formulae.brew.sh/api/cask/nuphyio.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Keyboard configurator for NuPhy devices",
+  "homepage": "https://www.nuphyio.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 1793684567946"
+}

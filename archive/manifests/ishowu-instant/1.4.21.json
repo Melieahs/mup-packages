@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ishowu-instant",
+  "name": "iShowU Instant",
+  "version": "1.4.21",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.shinywhitebox.com/downloads/instant/iShowU_Instant_1.4.21.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "iShowU Instant.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "iShowU Instant.app"
+      },
+      "sha256": "e6769386a8381aa2a90c189e555de4cbdbdb019e0785542cdb25b32ce58382f3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ishowu-instant",
+    "url": "https://formulae.brew.sh/api/cask/ishowu-instant.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Realtime screen recording",
+  "homepage": "https://www.shinywhitebox.com/ishowu-instant"
+}

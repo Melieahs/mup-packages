@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mactools",
+  "name": "MacTools",
+  "version": "2.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ggbond268/MacTools/releases/download/v2.2.0/MacTools.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MacTools.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MacTools.app"
+      },
+      "sha256": "31a00b85f889ab30e01992dbc91545ccb76f8998c5067a0b8907dffb9c83e84a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mactools",
+    "url": "https://formulae.brew.sh/api/cask/mactools.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Menu bar toolbox",
+  "homepage": "https://github.com/ggbond268/MacTools",
+  "os": {
+    "min": "14"
+  }
+}

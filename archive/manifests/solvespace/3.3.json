@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "solvespace",
+  "name": "SolveSpace",
+  "version": "3.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/solvespace/solvespace/releases/download/v3.3/solvespace.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SolveSpace.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SolveSpace.app"
+      },
+      "sha256": "9a83620fb2a34dd26961e35a8054a2ee68f36e3dfeaaefb443d3308c9cfc1f11"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "solvespace",
+    "url": "https://formulae.brew.sh/api/cask/solvespace.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Parametric 2d/3d CAD",
+  "homepage": "https://solvespace.com/index.pl/"
+}

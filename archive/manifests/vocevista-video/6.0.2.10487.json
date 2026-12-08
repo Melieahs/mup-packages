@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "vocevista-video",
+  "name": "VoceVista Video",
+  "version": "6.0.2.10487",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.sygyt.com/6.0.2/VoceVistaVideo_macOS_6.0.2.10487.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VoceVista Video.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VoceVista Video.app"
+      },
+      "sha256": "b154469fd4ec17129b126ac32e911743df432840c4069d5a753517789951dfa9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vocevista-video",
+    "url": "https://formulae.brew.sh/api/cask/vocevista-video.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Voice spectrum analyzer with resonance and vowel analysis",
+  "homepage": "https://www.sygyt.com/",
+  "os": {
+    "min": "13"
+  }
+}

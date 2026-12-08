@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "fantastical",
+  "name": "Fantastical",
+  "version": "4.2.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.flexibits.com/Fantastical_4.2.5.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Fantastical.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Fantastical.app"
+      },
+      "sha256": "8826b3c2e4cf5b4e8822a84f14605a3a477c40fa091bb60c4110ec8819f02855"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fantastical",
+    "url": "https://formulae.brew.sh/api/cask/fantastical.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Calendar software",
+  "homepage": "https://flexibits.com/fantastical",
+  "os": {
+    "min": "12"
+  }
+}

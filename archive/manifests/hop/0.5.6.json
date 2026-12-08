@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "hop",
+  "name": "HOP",
+  "version": "0.5.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/golbin/hop/releases/download/v0.5.6/HOP-macos-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "HOP.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "HOP.app"
+      },
+      "sha256": "cc82573ddcb87c990efbb408fcd9cecfeb3e6e5e2a31343ca6e63c48f8171896"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hop",
+    "url": "https://formulae.brew.sh/api/cask/hop.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "View and edit HWP documents",
+  "homepage": "https://golbin.github.io/hop/",
+  "os": {
+    "min": "12"
+  }
+}

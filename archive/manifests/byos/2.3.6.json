@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "byos",
+  "name": "Byos",
+  "version": "2.3.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://appupdate.byos.network/apps/mac/stable/updates/InstallByos2.3.6.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Byos.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Byos.app"
+      },
+      "sha256": "5e02076733d0eaa9c01c3cf32c707fadf22fc9965251b0661845e1abfc33529a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "byos",
+    "url": "https://formulae.brew.sh/api/cask/byos.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Companion app for Byos Secure Edge devices",
+  "homepage": "https://www.byos.io/",
+  "os": {
+    "min": "14"
+  }
+}

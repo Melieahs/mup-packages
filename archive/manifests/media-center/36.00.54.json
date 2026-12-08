@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "media-center",
+  "name": "JRiver Media Center",
+  "version": "36.00.54",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://files.jriver-cdn.com/mediacenter/channels/v36/stable/MediaCenter360054-Universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Media Center 36.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Media Center 36.app"
+      },
+      "sha256": "4d848526485679b72c11bc4edc49c4b7d44bc4963367e7529ba0da39794624f1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "media-center",
+    "url": "https://formulae.brew.sh/api/cask/media-center.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Media manager and player",
+  "homepage": "https://www.jriver.com/index.html"
+}

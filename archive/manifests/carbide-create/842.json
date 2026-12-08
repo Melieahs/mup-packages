@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "carbide-create",
+  "name": "Carbide Create",
+  "version": "842",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://carbide-downloads.website-us-east-1.linodeobjects.com/cc/stable/842/CarbideCreate-842.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Carbide Create.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Carbide Create.app"
+      },
+      "sha256": "97c993705a1c3ef86aca8a6ec298bf7f564dfc6d20c9336434b29409d0ce0e5d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "carbide-create",
+    "url": "https://formulae.brew.sh/api/cask/carbide-create.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "CAD/CAM software for CNC routers",
+  "homepage": "https://carbide3d.com/carbidecreate/"
+}

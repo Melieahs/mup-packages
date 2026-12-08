@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "thangs-sync",
+  "name": "Thangs Sync",
+  "version": "1.9.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://storage.googleapis.com/production-thangs-public/sync/darwin/latest/Thangs%20Sync-1.9.1-mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Thangs Sync.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Thangs Sync.app"
+      },
+      "sha256": "da4cc7959f46b07780cfbf2c97f364a2096828465e874f24df4499037672d498"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "thangs-sync",
+    "url": "https://formulae.brew.sh/api/cask/thangs-sync.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Secure, 3D-native revision control in the cloud",
+  "homepage": "https://thangs.com/sync"
+}

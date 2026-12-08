@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "tropy",
+  "name": "Tropy",
+  "version": "1.17.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/tropy/tropy/releases/download/v1.17.3/tropy-1.17.3.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Tropy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tropy.app"
+      },
+      "sha256": "21895d3d96f1037078852151b8c94a9b4b69a64ecdd966b54313d28f9b0e8286"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tropy",
+    "url": "https://formulae.brew.sh/api/cask/tropy.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Research photo management",
+  "homepage": "https://tropy.org/"
+}

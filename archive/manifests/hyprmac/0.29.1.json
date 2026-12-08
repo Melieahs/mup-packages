@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "hyprmac",
+  "name": "HyprMac",
+  "version": "0.29.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/zacharytgray/HyprMac/releases/download/v0.29.1/HyprMac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "HyprMac.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "HyprMac.app"
+      },
+      "sha256": "d76a1584519565cbcf2e37d919228fe48b6d4bceb638183b2e0a271806883133"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hyprmac",
+    "url": "https://formulae.brew.sh/api/cask/hyprmac.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tiling window manager",
+  "homepage": "https://hyprmac.app/",
+  "os": {
+    "min": "13"
+  }
+}

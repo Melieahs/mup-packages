@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "overt",
+  "name": "Overt",
+  "version": "0.6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/GetOvert/Overt/releases/download/v0.6.0/Overt-darwin-x64-0.6.0.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Overt.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Overt.app"
+      },
+      "sha256": "7d9aa67e7c314034b1307aa36a0cf701e88fa3e6c659dfced3d7740693606e21"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "overt",
+    "url": "https://formulae.brew.sh/api/cask/overt.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Open app store",
+  "homepage": "https://getovert.app/"
+}

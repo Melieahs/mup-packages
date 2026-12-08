@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "zed",
+  "name": "Zed",
+  "version": "1.31.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Zed.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Zed.app"
+      },
+      "sha256": "98abce659bd96daaa19ede1861fb99db3e6bf6c21dcb7987558375310e846350"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zed",
+    "url": "https://formulae.brew.sh/api/cask/zed.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "artifact:generate_completions_from_executable",
+      "reason": "P0 不运行程序生成补全"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Multiplayer code editor",
+  "homepage": "https://zed.dev/",
+  "os": {
+    "min": "12"
+  }
+}

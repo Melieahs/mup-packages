@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "opgg",
+  "name": "OP.GG Desktop",
+  "version": "3.4.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://desktop-patch.op.gg/update/general/OP.GG-3.4.4-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OP.GG.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OP.GG.app"
+      },
+      "sha256": "e5073cdd407dd3fd4d1093581e7c60e94fee8104f4935e3472e34c494404b3a9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "opgg",
+    "url": "https://formulae.brew.sh/api/cask/opgg.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Game records and champion analysis",
+  "homepage": "https://op.gg/desktop/",
+  "os": {
+    "min": "12"
+  }
+}

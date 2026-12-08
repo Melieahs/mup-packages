@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "scapple",
+  "name": "Scapple",
+  "version": "1.5.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://scrivener.s3.amazonaws.com/Scapple.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Scapple.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Scapple.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "scapple",
+    "url": "https://formulae.brew.sh/api/cask/scapple.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Notepad software",
+  "homepage": "https://www.literatureandlatte.com/scapple.php",
+  "notes": "未校验（上游 no_check）"
+}

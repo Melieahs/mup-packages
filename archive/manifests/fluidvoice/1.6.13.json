@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "fluidvoice",
+  "name": "FluidVoice",
+  "version": "1.6.13",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/altic-dev/FluidVoice/releases/download/v1.6.13/Fluid-oss-1.6.13.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "FluidVoice.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FluidVoice.app"
+      },
+      "sha256": "8da47aba78de572973c287ab5e33d9eefc4b8938f69bbff99249e28900ce49aa"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fluidvoice",
+    "url": "https://formulae.brew.sh/api/cask/fluidvoice.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Offline voice-to-text dictation app with AI enhancement",
+  "homepage": "https://altic.dev/fluid",
+  "os": {
+    "min": "15"
+  }
+}

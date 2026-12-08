@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "wblock",
+  "name": "wBlock",
+  "version": "4.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/0xCUB3/wBlock/releases/download/4.0.0/wBlock-4.0.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "wBlock.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "wBlock.app"
+      },
+      "sha256": "40d40cf79de86f38649c8f96e04cd9dd7e6f0344a4b86a25cee870da127302a7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wblock",
+    "url": "https://formulae.brew.sh/api/cask/wblock.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Ad blocker for Safari",
+  "homepage": "https://skula.me/project/wblock/",
+  "os": {
+    "min": "12"
+  }
+}

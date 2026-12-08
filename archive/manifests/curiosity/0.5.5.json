@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "curiosity",
+  "name": "Curiosity",
+  "version": "0.5.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/Dimillian/RedditOS/releases/download/0.5.5/Curiosity.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Curiosity.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Curiosity.app"
+      },
+      "sha256": "cee2a11755b23c55d96a2226750e80ee991ae8bff74bda4ff757717bcbdf9cad"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "curiosity",
+    "url": "https://formulae.brew.sh/api/cask/curiosity.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "SwiftUI Reddit client",
+  "homepage": "https://github.com/Dimillian/RedditOS",
+  "os": {
+    "min": "12"
+  }
+}

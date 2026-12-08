@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "warcraft-logs-uploader",
+  "name": "Warcraft Logs Uploader",
+  "version": "9.3.65",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/RPGLogs/Uploaders-warcraftlogs/releases/download/v9.3.65/warcraftlogs-v9.3.65.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Warcraft Logs Uploader.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Warcraft Logs Uploader.app"
+      },
+      "sha256": "b59a93101cf3e8bf99e651520da0da96659a007260f6756652a6ede3e7eb9ad6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "warcraft-logs-uploader",
+    "url": "https://formulae.brew.sh/api/cask/warcraft-logs-uploader.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Combat log uploader for Warcraft Logs",
+  "homepage": "https://classic.warcraftlogs.com/"
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "moonlight",
+  "name": "Moonlight",
+  "version": "6.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/moonlight-stream/moonlight-qt/releases/download/v6.2.0/Moonlight-6.2.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Moonlight.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Moonlight.app"
+      },
+      "sha256": "43617e5210d53968fcfb4a46526d1625a9056c6fe97e731673c31193dae776fc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "moonlight",
+    "url": "https://formulae.brew.sh/api/cask/moonlight.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "GameStream client",
+  "homepage": "https://moonlight-stream.org/",
+  "os": {
+    "min": "13"
+  }
+}

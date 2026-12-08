@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "protopie",
+  "name": "ProtoPie",
+  "version": "9.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://release.protopie.io/ProtoPie-9.0.0-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ProtoPie.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ProtoPie.app"
+      },
+      "sha256": "f0324271712b257563b45c45f5cd7f4b2dfae30721f330c75a5f5c697f78c902"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "protopie",
+    "url": "https://formulae.brew.sh/api/cask/protopie.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Create interactive prototypes",
+  "homepage": "https://www.protopie.io/"
+}

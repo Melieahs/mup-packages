@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "browseros",
+  "name": "BrowserOS",
+  "version": "0.51.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/browseros-ai/BrowserOS/releases/download/v0.51.0/BrowserOS_v0.51.0_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "BrowserOS.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BrowserOS.app"
+      },
+      "sha256": "c6b9ef84077ef078512552d10604f1ebd831baf3f22dc35d4932f8c9fe38fbd2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "browseros",
+    "url": "https://formulae.brew.sh/api/cask/browseros.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Open-source agentic browser",
+  "homepage": "https://www.browseros.com/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "tmpdisk",
+  "name": "TmpDisk",
+  "version": "2.3.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/imothee/tmpdisk/releases/download/v2.3.3/TmpDisk.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TmpDisk.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TmpDisk.app"
+      },
+      "sha256": "4b211b1f8f89e375a1e2173829803a36d83c86537f0424827112ab68f1a6859f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tmpdisk",
+    "url": "https://formulae.brew.sh/api/cask/tmpdisk.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Ram disk management",
+  "homepage": "https://github.com/imothee/tmpdisk"
+}

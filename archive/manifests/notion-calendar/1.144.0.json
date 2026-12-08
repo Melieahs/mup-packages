@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "notion-calendar",
+  "name": "Notion Calendar",
+  "version": "1.144.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://calendar-desktop-release.notion-static.com/Notion%20Calendar-darwin-x64-1.144.0.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Notion Calendar.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Notion Calendar.app"
+      },
+      "sha256": "eb85d7ef8ff3b86003c67ec4c8fd5a0750cf731a3df109acae12683877f180c7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "notion-calendar",
+    "url": "https://formulae.brew.sh/api/cask/notion-calendar.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Calendar for professionals and teams",
+  "homepage": "https://www.notion.com/product/calendar",
+  "os": {
+    "min": "13"
+  }
+}

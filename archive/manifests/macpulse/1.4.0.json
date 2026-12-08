@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "macpulse",
+  "name": "MacPulse",
+  "version": "1.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://macpulse.app/downloads/MacPulse-1.4.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MacPulse.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MacPulse.app"
+      },
+      "sha256": "7bbc755f09144923342b664c668dd85bfd3db347baaded624cb4c1e894b72bad"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macpulse",
+    "url": "https://formulae.brew.sh/api/cask/macpulse.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "System monitoring dashboard with historical analytics",
+  "homepage": "https://macpulse.app/",
+  "os": {
+    "min": "14"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "moneymoney",
+  "name": "MoneyMoney",
+  "version": "3.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://service.moneymoney-app.com/1/MoneyMoney.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MoneyMoney.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MoneyMoney.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "moneymoney",
+    "url": "https://formulae.brew.sh/api/cask/moneymoney.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "German banking and financial management software",
+  "homepage": "https://moneymoney-app.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

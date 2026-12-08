@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "xcasca",
+  "name": "Xcasca",
+  "version": "1.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.netsarang.net/1bd8fb31/Xcasca-1.1.2-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Xcasca.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Xcasca.app"
+      },
+      "sha256": "7703cf9557d180b193556ddedc494d867c03ae98746cc9c4d2e7363c83af99b5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "xcasca",
+    "url": "https://formulae.brew.sh/api/cask/xcasca.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "SSH terminal and SFTP file transfer client",
+  "homepage": "https://www.xcasca.com/",
+  "os": {
+    "min": "12"
+  }
+}

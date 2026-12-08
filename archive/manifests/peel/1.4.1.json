@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "peel",
+  "name": "Peel",
+  "version": "1.4.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/TuguiDragos/Peel/releases/download/v1.4.1/Peel-1.4.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Peel.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Peel.app"
+      },
+      "sha256": "f8ad43ac407dd0e7c69543ada4047aaef1b34268c83f4011f31d1d70c9f28191"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "peel",
+    "url": "https://formulae.brew.sh/api/cask/peel.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:bash_completion",
+      "reason": "P0 不安装 shell 补全"
+    },
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "artifact:fish_completion",
+      "reason": "P0 不安装 shell 补全"
+    },
+    {
+      "feature": "artifact:manpage",
+      "reason": "P0 不安装 man 手册"
+    },
+    {
+      "feature": "artifact:zsh_completion",
+      "reason": "P0 不安装 shell 补全"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "App uninstaller and disk space cleaner",
+  "homepage": "https://peel.tuguidragos.com/",
+  "os": {
+    "min": "26"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "espresso",
+  "name": "Espresso",
+  "version": "27",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.ixian.au/espresso/Espresso_27.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Espresso.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Espresso.app"
+      },
+      "sha256": "1ef859f4d600a91919e007894d9f38e56b7ae6bc06be75b1c458f934734371a4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "espresso",
+    "url": "https://formulae.brew.sh/api/cask/espresso.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Website editor focusing on flair and efficiency",
+  "homepage": "https://ixian.au/espresso/",
+  "os": {
+    "min": "27"
+  }
+}

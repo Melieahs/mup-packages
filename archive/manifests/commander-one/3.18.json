@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "commander-one",
+  "name": "Commander One",
+  "version": "3.18",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.electronic.us/products/commander/mac/download/commander.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Commander One.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Commander One.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "commander-one",
+    "url": "https://formulae.brew.sh/api/cask/commander-one.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Two-panel file manager",
+  "homepage": "https://mac.eltima.com/file-manager.html",
+  "notes": "未校验（上游 no_check）"
+}

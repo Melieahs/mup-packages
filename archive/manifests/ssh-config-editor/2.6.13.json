@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "ssh-config-editor",
+  "name": "SSH Config Editor",
+  "version": "2.6.13",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://hejki.org/download/ssheditor/SSHConfigEditor-114.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SSH Config Editor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SSH Config Editor.app"
+      },
+      "sha256": "f5a6f2b96570842029ace90fd7c1171a7167f9cac4021ce666a71b1c98f0aec8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ssh-config-editor",
+    "url": "https://formulae.brew.sh/api/cask/ssh-config-editor.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool for managing the OpenSSH ssh client configuration file",
+  "homepage": "https://www.hejki.org/ssheditor/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 114"
+}

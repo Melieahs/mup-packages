@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "calibre",
+  "name": "calibre",
+  "version": "9.6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.calibre-ebook.com/9.6.0/calibre-9.6.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "calibre.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "calibre.app"
+      },
+      "sha256": "1e20b1a9859eae7411f4ff4fd7f7c64524ca16339d969aeb828b791673d03d4c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "calibre",
+    "url": "https://formulae.brew.sh/api/cask/calibre.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "E-books management software",
+  "homepage": "https://calibre-ebook.com/"
+}

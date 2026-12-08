@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "stellarium",
+  "name": "Stellarium",
+  "version": "26.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/Stellarium/stellarium/releases/download/v26.3/Stellarium-26.3-qt5-x86_64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Stellarium.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Stellarium.app"
+      },
+      "sha256": "f6d08ed9bc7c7272f237b78dd91eb299aac4ed9ef9c4b25a5e89f65eef2495e0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "stellarium",
+    "url": "https://formulae.brew.sh/api/cask/stellarium.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to render realistic skies in real time on the screen",
+  "homepage": "https://stellarium.org/"
+}

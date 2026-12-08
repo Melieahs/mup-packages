@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "air-video-server-hd",
+  "name": "Air Video Server HD",
+  "version": "2.3.0-beta1u1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://s3.amazonaws.com/AirVideoHD/Download/Air+Video+Server+HD+2.3.0-beta1u1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Air Video Server HD.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Air Video Server HD.app"
+      },
+      "sha256": "1e45abf868349f1ad43b6f3a1234a254d31e943ef5c7d72b84eff9f955a15a33"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "air-video-server-hd",
+    "url": "https://formulae.brew.sh/api/cask/air-video-server-hd.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to stream videos to Apple devices",
+  "homepage": "https://airvideo.app/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sip-app",
+  "name": "Sip",
+  "version": "5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://sipapp.fra1.digitaloceanspaces.com/updates/v5/sip-5.1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Sip.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sip.app"
+      },
+      "sha256": "349ebb7e9bcf26a883287fd28053f532a6804fab39e229f7c27dc5180791e8b0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sip-app",
+    "url": "https://formulae.brew.sh/api/cask/sip-app.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Collect, organise & share colours",
+  "homepage": "https://sipapp.io/"
+}

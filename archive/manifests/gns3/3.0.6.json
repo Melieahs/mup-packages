@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "gns3",
+  "name": "GNS3",
+  "version": "3.0.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/GNS3/gns3-gui/releases/download/v3.0.6/GNS3-3.0.6.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "GNS3.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GNS3.app"
+      },
+      "sha256": "0b557edb15127ac942f422ff9bff57640bb7c10e4c0e1db331653a2a05dd12ea"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gns3",
+    "url": "https://formulae.brew.sh/api/cask/gns3.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "GUI for the Dynamips Cisco router emulator",
+  "homepage": "https://www.gns3.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "aliases: Graphical Network Simulator 3"
+}

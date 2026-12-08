@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mongodb-compass",
+  "name": "MongoDB Compass",
+  "version": "1.53.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.mongodb.com/compass/mongodb-compass-1.53.4-darwin-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "MongoDB Compass.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MongoDB Compass.app"
+      },
+      "sha256": "b766ed9a3d5f5d7e86bc5eb5e67cdb93d24c6cc9671a4594e1b6b5e6014fa5c6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mongodb-compass",
+    "url": "https://formulae.brew.sh/api/cask/mongodb-compass.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Interactive tool for analyzing MongoDB data",
+  "homepage": "https://www.mongodb.com/products/compass",
+  "os": {
+    "min": "13"
+  }
+}

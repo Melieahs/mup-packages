@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "gama-jdk",
+  "name": "GAMA Platform with embedded JDK",
+  "version": "2025.09.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/gama-platform/gama/releases/download/2025.09.0/GAMA_2025.09.0_MacOS_with_JDK_17.09.25_860732f.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Gama.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Gama.app"
+      },
+      "sha256": "060f2832a9f56db6b8313bc3920058bbce9dcbba338233f4f9df5bb36bc0c81e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gama-jdk",
+    "url": "https://formulae.brew.sh/api/cask/gama-jdk.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: gama-platform (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "IDE for building spatially explicit agent-based simulations",
+  "homepage": "https://gama-platform.org/",
+  "notes": "build: 17.09.25_860732f"
+}

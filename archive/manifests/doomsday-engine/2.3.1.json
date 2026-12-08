@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "doomsday-engine",
+  "name": "Doomsday Engine",
+  "version": "2.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://files.dengine.net/archive/doomsday_2.3.1_x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Doomsday.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Doomsday.app"
+      },
+      "sha256": "2966e93058969177005d6acf233c434fee9b82e6e92b34dfdda8ea0a7fcaa136"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "doomsday-engine",
+    "url": "https://formulae.brew.sh/api/cask/doomsday-engine.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Doomsday Shell.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Enhanced source port of Doom, Heretic, and Hexen",
+  "homepage": "https://dengine.net/"
+}

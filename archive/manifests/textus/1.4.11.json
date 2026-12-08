@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "textus",
+  "name": "Textus",
+  "version": "1.4.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/CatVinci-Studio/Textus/releases/download/v1.4.11/Textus_1.4.11_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Textus.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Textus.app"
+      },
+      "sha256": "ff3a20462176ba3533121ddcf8c7657b07431484e953a7253f187d901b54966c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "textus",
+    "url": "https://formulae.brew.sh/api/cask/textus.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Writing environment for Markdown with AI writing tools",
+  "homepage": "https://textus.md/"
+}

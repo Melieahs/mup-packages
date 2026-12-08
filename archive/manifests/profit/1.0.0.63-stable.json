@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "profit",
+  "name": "Profit",
+  "version": "1.0.0.63-stable",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloadserver-cdn.nelogica.com.br/content/mac/stable/x64/profit.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Profit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Profit.app"
+      },
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "profit",
+    "url": "https://formulae.brew.sh/api/cask/profit.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Financial trading software from Nelogica",
+  "homepage": "https://www.nelogica.com.br/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

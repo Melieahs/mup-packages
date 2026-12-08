@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "shellrs",
+  "name": "ShellRS",
+  "version": "0.1.22",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/since2006/shell-rs/releases/download/v0.1.22/ShellRS-0.1.22-macos-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "ShellRS.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ShellRS.app"
+      },
+      "sha256": "72100eff67e3240e9ea361ca50ef3e49a753d7d259206917e70bbbfef9d47246"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "shellrs",
+    "url": "https://formulae.brew.sh/api/cask/shellrs.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "SSH and SFTP client",
+  "homepage": "https://shellrs.com/"
+}

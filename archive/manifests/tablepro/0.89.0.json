@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tablepro",
+  "name": "TablePro",
+  "version": "0.89.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/TableProApp/TablePro/releases/download/v0.89.0/TablePro-0.89.0-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "TablePro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TablePro.app"
+      },
+      "sha256": "ae3970f791e5167d1beb981a950375c484604b8357c3690c8c61eae98ad14c89"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tablepro",
+    "url": "https://formulae.brew.sh/api/cask/tablepro.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Native database client for many database types",
+  "homepage": "https://tablepro.app/",
+  "os": {
+    "min": "13"
+  }
+}

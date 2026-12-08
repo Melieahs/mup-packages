@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "goland",
+  "name": "Goland",
+  "version": "2026.3.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.jetbrains.com/go/goland-2026.3.0.1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "GoLand.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GoLand.app"
+      },
+      "sha256": "36bfb7313079fa3a7aaefd4a19aff73947d0f813f1ad2fe428794245821d85e1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "goland",
+    "url": "https://formulae.brew.sh/api/cask/goland.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Go (golang) IDE",
+  "homepage": "https://www.jetbrains.com/go/",
+  "notes": "build: 263.7307.354"
+}

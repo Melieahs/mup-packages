@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "expressions",
+  "name": "Expressions",
+  "version": "1.3.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.apptorium.com/public/products/expressions/releases/Expressions-1.3.10.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Expressions.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Expressions.app"
+      },
+      "sha256": "bb6f033ca5eadb3fd60105c6c2bf2709cb987d78311e7cecdbb0ca14ee24e23a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "expressions",
+    "url": "https://formulae.brew.sh/api/cask/expressions.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Regular expressions manager app",
+  "homepage": "https://www.apptorium.com/expressions",
+  "os": {
+    "min": "12"
+  }
+}

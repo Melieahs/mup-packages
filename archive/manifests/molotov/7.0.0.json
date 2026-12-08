@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "molotov",
+  "name": "Molotov",
+  "version": "7.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://desktop-auto-upgrade.molotov.tv/mac/Molotov-7.0.0-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Molotov.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Molotov.app"
+      },
+      "sha256": "6fca747796d63342b0135721473934cc1874c39c579ed4e977108f32e9a39b26"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "molotov",
+    "url": "https://formulae.brew.sh/api/cask/molotov.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "French TV streaming service",
+  "homepage": "https://www.molotov.tv/"
+}

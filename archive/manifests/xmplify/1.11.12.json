@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "xmplify",
+  "name": "Xmplify",
+  "version": "1.11.12",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://xmplifyapp.com/releases/Xmplify-1.11.12.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Xmplify.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Xmplify.app"
+      },
+      "sha256": "eab7ffdf4b7841a93b451c70c27b6963573cb64d38fcd31a1316ba4db0893b82"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "xmplify",
+    "url": "https://formulae.brew.sh/api/cask/xmplify.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "XML editor",
+  "homepage": "https://xmplifyapp.com/",
+  "os": {
+    "min": "12"
+  }
+}

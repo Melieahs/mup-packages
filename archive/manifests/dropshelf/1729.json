@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "dropshelf",
+  "name": "Dropshelf",
+  "version": "1729",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://pilotmoon.com/downloads/beta/Dropshelf-build-1729.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Dropshelf.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dropshelf.app"
+      },
+      "sha256": "452ed83a900eb989a0a5e114fa31bc0eee32da8b71b55eb6ba4ad420c72f6ca9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dropshelf",
+    "url": "https://formulae.brew.sh/api/cask/dropshelf.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Drag and drop helper app",
+  "homepage": "https://pilotmoon.com/dropshelf/"
+}

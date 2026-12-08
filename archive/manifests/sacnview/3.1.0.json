@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sacnview",
+  "name": "sACNView",
+  "version": "3.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/docsteer/sacnview/releases/download/v3.1.0/sACNView.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "sACNView.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "sACNView.app"
+      },
+      "sha256": "1f6e1ba203876214a147618fb5c93376d13c02090c4bfe17cbb6a7cffbc21d45"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sacnview",
+    "url": "https://formulae.brew.sh/api/cask/sacnview.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool for monitoring and sending the Streaming ACN lighting control protocol",
+  "homepage": "https://sacnview.org/"
+}

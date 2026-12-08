@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "stoplight-studio",
+  "name": "Stoplight Studio",
+  "version": "2.10.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/stoplightio/studio/releases/download/v2.10.0-stable.9587.git-0533c10/stoplight-studio-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Stoplight Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Stoplight Studio.app"
+      },
+      "sha256": "a9c66e62b966cdcfe7e383c68fefef71f220bd7466014a24b5a1918fd2650475"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "stoplight-studio",
+    "url": "https://formulae.brew.sh/api/cask/stoplight-studio.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Editor for designing and documenting APIs",
+  "homepage": "https://stoplight.io/studio/",
+  "notes": "build: 9587.git-0533c10"
+}

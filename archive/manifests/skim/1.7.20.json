@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "skim",
+  "name": "Skim",
+  "version": "1.7.20",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.sourceforge.net/skim-app/Skim/Skim-1.7.20/Skim-1.7.20.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Skim.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Skim.app"
+      },
+      "sha256": "52f38dd90f975dfa20c77f7e09f6deb9a85db02d8271cd7c792ccd376ad3da4b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "skim",
+    "url": "https://formulae.brew.sh/api/cask/skim.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "PDF reader and note-taking application",
+  "homepage": "https://skim-app.sourceforge.io/"
+}

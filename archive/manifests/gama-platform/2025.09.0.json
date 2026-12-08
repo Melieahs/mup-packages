@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "gama-platform",
+  "name": "GAMA Platform",
+  "version": "2025.09.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/gama-platform/gama/releases/download/2025.09.0/GAMA_2025.09.0_MacOS_17.09.25_860732f.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Gama.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Gama.app"
+      },
+      "sha256": "9740ae814009e6d0ecb1bb560395bd083c9498916b5a54787b24aad962f3167e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gama-platform",
+    "url": "https://formulae.brew.sh/api/cask/gama-platform.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: gama-jdk (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "IDE for building spatially explicit agent-based simulations",
+  "homepage": "https://gama-platform.org/",
+  "notes": "build: 17.09.25_860732f; gama-platform requires Java 21. You can install it with:\n  brew install --cask temurin@21"
+}

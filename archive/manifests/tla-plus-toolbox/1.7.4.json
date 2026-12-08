@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "tla-plus-toolbox",
+  "name": "TLA+ Toolbox",
+  "version": "1.7.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/tlaplus/tlaplus/releases/download/v1.7.4/TLAToolbox-1.7.4-macosx.cocoa.x86_64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "TLA+ Toolbox.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TLA+ Toolbox.app"
+      },
+      "sha256": "258677703e28a65d2d85c75388756a51198041a2555923e52ad5d6925f5c5bd7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tla+-toolbox",
+    "url": "https://formulae.brew.sh/api/cask/tla%2B-toolbox.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "IDE for TLA+",
+  "homepage": "https://lamport.azurewebsites.net/tla/toolbox.html",
+  "notes": "token: tla+-toolbox"
+}

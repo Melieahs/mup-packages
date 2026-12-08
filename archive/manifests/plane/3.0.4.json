@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "plane",
+  "name": "Plane",
+  "version": "3.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.todesktop.com/260130r75i625/Plane%203.0.4%20-%20Build%20261118mx4cwkker-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Plane.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Plane.app"
+      },
+      "sha256": "250ea93580ffc42a6c92e5c95ac0796b9e868d8e5695c2d97bce476dffe61ca6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "plane",
+    "url": "https://formulae.brew.sh/api/cask/plane.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Project management tool for tasks, sprints and docs",
+  "homepage": "https://plane.so/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 261118mx4cwkker"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tinycast",
+  "name": "Tinycast",
+  "version": "0.19.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/abue-ammar/tinycast/releases/download/v0.19.1/Tinycast-0.19.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Tinycast.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tinycast.app"
+      },
+      "sha256": "50f7c2aebf694f812835c1f5d365c7ba4bf834661214e6b8dca4698be4e62dcc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tinycast",
+    "url": "https://formulae.brew.sh/api/cask/tinycast.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Application launcher and productivity tool",
+  "homepage": "https://tinycast.dev/",
+  "os": {
+    "min": "26"
+  }
+}

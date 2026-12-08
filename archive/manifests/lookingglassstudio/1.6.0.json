@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "lookingglassstudio",
+  "name": "Looking Glass Studio",
+  "version": "1.6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dhtk4bwj5r21z.cloudfront.net/HoloPlayStudio/PublicLinks/LookingGlassStudio-1.6.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "LookingGlassStudio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LookingGlassStudio.app"
+      },
+      "sha256": "02551ba289a65fca766f4dbcf794410d3763a0a737e4d819415245055748147b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lookingglassstudio",
+    "url": "https://formulae.brew.sh/api/cask/lookingglassstudio.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "View and edit 3D image and video formats on the Looking Glass",
+  "homepage": "https://look.glass/"
+}

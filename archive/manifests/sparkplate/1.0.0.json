@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sparkplate",
+  "name": "Sparkplate",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/GreenfireInc/homebrew-sparkplate/releases/download/v1.0.0/Sparkplate.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sparkplate.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sparkplate.app"
+      },
+      "sha256": "f9bff9256c4c95bf1a53b9c074e6a3f44d35e75043a404f306c1bd09121e93e7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sparkplate",
+    "url": "https://formulae.brew.sh/api/cask/sparkplate.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Features a test page for resolving human readable domains to crypto addresses",
+  "homepage": "https://github.com/GreenfireInc/Sparkplate.Vue"
+}

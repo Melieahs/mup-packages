@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "wwdc",
+  "name": "WWDC",
+  "version": "7.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/insidegui/WWDC/releases/download/7.5/WWDC_v7.5-1044.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WWDC.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WWDC.app"
+      },
+      "sha256": "539aead52153a6decde115ba75f5a60848cbbdbd7bca3472347e5fc9d449d20c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wwdc",
+    "url": "https://formulae.brew.sh/api/cask/wwdc.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Allows access to WWDC livestreams, videos and sessions",
+  "homepage": "https://wwdc.io/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 1044"
+}

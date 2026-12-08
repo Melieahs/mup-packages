@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ausweisapp",
+  "name": "AusweisApp",
+  "version": "2.6.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Governikus/AusweisApp/releases/download/2.6.3/AusweisApp-2.6.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AusweisApp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AusweisApp.app"
+      },
+      "sha256": "696e56a3541f0ccf4dfc34b340f32457125a24bc5981f49310836bdcb75b4e70"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ausweisapp",
+    "url": "https://formulae.brew.sh/api/cask/ausweisapp.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Official eID-Client of the Federal Government of Germany",
+  "homepage": "https://www.ausweisapp.bund.de/",
+  "os": {
+    "min": "14"
+  }
+}

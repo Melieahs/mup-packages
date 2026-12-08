@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "jottacloud",
+  "name": "Jottacloud",
+  "version": "26.11.12.190350",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://sw.jotta.cloud/desktop/download/data/355c63fc36ac78ac9c436880c1f3e18f22e916342593dbd2fd9750d103533e91/Jottacloud.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Jottacloud.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Jottacloud.app"
+      },
+      "sha256": "355c63fc36ac78ac9c436880c1f3e18f22e916342593dbd2fd9750d103533e91"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jottacloud",
+    "url": "https://formulae.brew.sh/api/cask/jottacloud.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Client for the Jottacloud cloud storage service",
+  "homepage": "https://jottacloud.com/",
+  "notes": "build: 355c63fc36ac78ac9c436880c1f3e18f22e916342593dbd2fd9750d103533e91"
+}

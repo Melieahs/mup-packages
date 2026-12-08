@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "flycut",
+  "name": "Flycut",
+  "version": "1.9.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/TermiT/Flycut/releases/download/1.9.6/Flycut.1.9.6.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Flycut.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Flycut.app"
+      },
+      "sha256": "bc1a73b9cb4b4d316fa11572f43383f0f02fc7e6ba88bbed046cc1b074336862"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "flycut",
+    "url": "https://formulae.brew.sh/api/cask/flycut.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Clipboard manager for developers",
+  "homepage": "https://github.com/TermiT/Flycut"
+}

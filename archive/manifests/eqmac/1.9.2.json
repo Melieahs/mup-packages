@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "eqmac",
+  "name": "eqMac",
+  "version": "1.9.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/bitgapp/eqMac/releases/download/v1.9.2/eqMac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "eqMac.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "eqMac.app"
+      },
+      "sha256": "b70af007a66efb5e25d368ae51f8510a23e1fc0e016a0891f3d1692caed226c2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "eqmac",
+    "url": "https://formulae.brew.sh/api/cask/eqmac.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "System-wide audio equaliser",
+  "homepage": "https://eqmac.app/"
+}

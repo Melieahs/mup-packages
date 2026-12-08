@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "novation-components",
+  "name": "Novation Components",
+  "version": "1.72.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://components-updates.novationmusic.com/download/version/1.72.5/osx_64?filetype=zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Components.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Components.app"
+      },
+      "sha256": "0d40af81a3cd573d46ab847893eb242839d86016bb08614d8ac634802ee52977"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "novation-components",
+    "url": "https://formulae.brew.sh/api/cask/novation-components.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Manager and updater for Novation hardware",
+  "homepage": "https://novationmusic.com/components/",
+  "os": {
+    "min": "12"
+  }
+}

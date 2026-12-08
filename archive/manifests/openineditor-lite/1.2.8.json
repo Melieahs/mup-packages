@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "openineditor-lite",
+  "name": "OpenInEditor-Lite",
+  "version": "1.2.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/Ji4n1ng/OpenInTerminal/releases/download/v1.2.8/OpenInEditor-Lite.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OpenInEditor-Lite.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenInEditor-Lite.app"
+      },
+      "sha256": "40db3a781bee2da0f24cc17a9da5a59162ec4ca1d6f17e0504874f41c326106f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "openineditor-lite",
+    "url": "https://formulae.brew.sh/api/cask/openineditor-lite.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Finder Toolbar app to open the current directory in Editor",
+  "homepage": "https://github.com/Ji4n1ng/OpenInTerminal"
+}

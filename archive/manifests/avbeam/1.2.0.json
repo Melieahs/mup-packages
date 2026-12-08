@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "avbeam",
+  "name": "AVbeam",
+  "version": "1.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://speechpulse.com/download/avbeam.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "avbeam.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "avbeam.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "avbeam",
+    "url": "https://formulae.brew.sh/api/cask/avbeam.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Audio file similarity viewer",
+  "homepage": "https://speechpulse.com/avbeam-software-store/avbeam/",
+  "notes": "未校验（上游 no_check）"
+}

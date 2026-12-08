@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "moose",
+  "name": "moose",
+  "version": "0.6.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/ritz078/moose/releases/download/v0.6.2/moose-0.6.2-mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "moose.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "moose.app"
+      },
+      "sha256": "79c5eaee0187fc0b131ffabe9d6abd04c39d936c3b096919390aaf12abaecac3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "moose",
+    "url": "https://formulae.brew.sh/api/cask/moose.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Torrent client to download, stream and cast torrents",
+  "homepage": "https://moose.riteshkr.com/"
+}

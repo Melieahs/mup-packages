@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "plezy",
+  "name": "Plezy",
+  "version": "2.26.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/edde746/plezy/releases/download/2.26.0/plezy-macos.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Plezy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Plezy.app"
+      },
+      "sha256": "0f58e9ff2d1025e35a6373655b91ec4429c1ff8faec28edf8b3934b51db04f0c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "plezy",
+    "url": "https://formulae.brew.sh/api/cask/plezy.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Client for Plex, Jellyfin and Emby media servers",
+  "homepage": "https://plezy.app/",
+  "os": {
+    "min": "14"
+  }
+}

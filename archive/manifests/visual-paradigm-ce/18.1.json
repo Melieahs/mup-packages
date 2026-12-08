@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "visual-paradigm-ce",
+  "name": "Visual Paradigm Community Edition",
+  "version": "18.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://eu8.dl.visual-paradigm.com/visual-paradigm/vpce18.1/20261101/Visual_Paradigm_CE_18_1_20261101_OSX_WithJRE.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Visual Paradigm.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Visual Paradigm.app"
+      },
+      "sha256": "de327a8b3b18ee94d17f7f8111e36bac4df1fa7c4524b963663a7439c87334b1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "visual-paradigm-ce",
+    "url": "https://formulae.brew.sh/api/cask/visual-paradigm-ce.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Visual Paradigm CE.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "UML, SysML, BPMN modelling platform",
+  "homepage": "https://www.visual-paradigm.com/",
+  "notes": "build: 20261101"
+}

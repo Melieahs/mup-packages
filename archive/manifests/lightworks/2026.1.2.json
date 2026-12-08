@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "lightworks",
+  "name": "Lightworks",
+  "version": "2026.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.lwks.com/releases/2026.1.2/Lightworks-2026.1.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Lightworks.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Lightworks.app"
+      },
+      "sha256": "33b61e3b802351c52af5b83a151ac56feb0957b1f4ed031f7b84f31b5e5ae116"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lightworks",
+    "url": "https://formulae.brew.sh/api/cask/lightworks.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Complete video creation package",
+  "homepage": "https://www.lwks.com/",
+  "os": {
+    "min": "12"
+  }
+}

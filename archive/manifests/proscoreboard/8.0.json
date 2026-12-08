@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "proscoreboard",
+  "name": "ProScoreboard",
+  "version": "8.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://renewedvision.com/downloads/ProScoreboard_8.0_134217732.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ProScoreboard.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ProScoreboard.app"
+      },
+      "sha256": "46a9c37b38242910b71207cfd7e57557525594fbdb0295422049fd91a918847a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "proscoreboard",
+    "url": "https://formulae.brew.sh/api/cask/proscoreboard.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Scoreboard software",
+  "homepage": "https://renewedvision.com/proscoreboard/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 134217732"
+}

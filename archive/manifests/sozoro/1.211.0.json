@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "sozoro",
+  "name": "Sozoro",
+  "version": "1.211.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/K9i-0/sozoro/releases/download/macos/v1.211.0%2B381/Sozoro-macos-v1.211.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sozoro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sozoro.app"
+      },
+      "sha256": "87d878b4721c182b2263eb524ad6921b8084c392da0ccf4bda5e6bf3f9c60376"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sozoro",
+    "url": "https://formulae.brew.sh/api/cask/sozoro.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Remote client for Codex and Claude coding agents",
+  "homepage": "https://sozoro.k9i.app/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 381"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mockoon",
+  "name": "Mockoon",
+  "version": "9.11.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/mockoon/mockoon/releases/download/v9.11.0/mockoon.setup.9.11.0.x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Mockoon.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mockoon.app"
+      },
+      "sha256": "affa5fa2ff309d499d0ef684ca404d81fe64dca07afda597dec1ae3a3c392312"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mockoon",
+    "url": "https://formulae.brew.sh/api/cask/mockoon.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Create mock APIs in seconds",
+  "homepage": "https://mockoon.com/",
+  "os": {
+    "min": "13"
+  }
+}

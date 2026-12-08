@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "maintenance",
+  "name": "Maintenance",
+  "version": "3.5.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.titanium-software.fr/download/26/Maintenance.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Maintenance.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Maintenance.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "maintenance",
+    "url": "https://formulae.brew.sh/api/cask/maintenance.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Operating system maintenance and cleaning utility",
+  "homepage": "https://www.titanium-software.fr/en/maintenance.html",
+  "os": {
+    "min": "11"
+  },
+  "notes": "未校验（上游 no_check）; 上游要求精确 macOS 27"
+}

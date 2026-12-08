@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "jumpcloud-password-manager",
+  "name": "JumpCloud Password Manager",
+  "version": "3.3.55",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.pwm.jumpcloud.com/DA/release/JumpCloud-Password-Manager-3.3.55.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "JumpCloud Password Manager.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "JumpCloud Password Manager.app"
+      },
+      "sha256": "ab565578ca80e8ad6c7bf30c826f169f8d92e2f66fbeea4d9c0bcba6466cd9a3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jumpcloud-password-manager",
+    "url": "https://formulae.brew.sh/api/cask/jumpcloud-password-manager.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Password management tool that provides authentication, sharing and credentials",
+  "homepage": "https://cdn.pwm.jumpcloud.com/web/download.html#desktop"
+}

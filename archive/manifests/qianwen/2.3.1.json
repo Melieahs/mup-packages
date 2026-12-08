@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "qianwen",
+  "name": "qianwen",
+  "version": "2.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://qianwen-portal-cdn.tongyi.com/native/app/2.3.1/darwin/universal/qwenclient_setup_2.3.1.2602272247.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Qianwen.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Qianwen.app"
+      },
+      "sha256": "85e5ac5742c4bc4ae296ae6a3d87b72a59a4e5b2570dec74592fc847aacdad65"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qianwen",
+    "url": "https://formulae.brew.sh/api/cask/qianwen.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "AI assistant and chatbot powered by Alibaba's Qwen model",
+  "homepage": "https://www.qianwen.com/qianwen",
+  "notes": "build: 2602272247; aliases: 千问"
+}

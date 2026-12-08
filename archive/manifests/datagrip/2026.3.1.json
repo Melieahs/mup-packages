@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "datagrip",
+  "name": "DataGrip",
+  "version": "2026.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.jetbrains.com/datagrip/datagrip-2026.3.1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "DataGrip.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DataGrip.app"
+      },
+      "sha256": "082f2558f831ec18af5f9eb7d9c0eb9aca04312402df5dc84fe14207e423e95d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "datagrip",
+    "url": "https://formulae.brew.sh/api/cask/datagrip.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Databases and SQL IDE",
+  "homepage": "https://www.jetbrains.com/datagrip/",
+  "notes": "build: 263.8311.197"
+}

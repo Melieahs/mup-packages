@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "istat-server",
+  "name": "iStat Server",
+  "version": "3.03",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://files.bjango.com/istatserver3/istatserver3.03.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "iStat Server.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "iStat Server.app"
+      },
+      "sha256": "0d6df9abe88aa7b29f53abb63413ede2853823cf6fd75b75818ef0190a07e8c7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "istat-server",
+    "url": "https://formulae.brew.sh/api/cask/istat-server.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Transmits computer or server’s vital statistics",
+  "homepage": "https://bjango.com/istatserver/"
+}

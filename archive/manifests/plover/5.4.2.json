@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "plover",
+  "name": "Plover",
+  "version": "5.4.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/openstenoproject/plover/releases/download/v5.4.2/plover-5.4.2-macosx_26_0_universal2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Plover.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Plover.app"
+      },
+      "sha256": "541e161657808dd9d0290fea3088404a6c39f5450502e1c1ee326102dd171d68"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "plover",
+    "url": "https://formulae.brew.sh/api/cask/plover.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Stenotype engine",
+  "homepage": "https://opensteno.org/plover/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "linearmouse",
+  "name": "LinearMouse",
+  "version": "0.13.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.linearmouse.org/v0.13.0/LinearMouse.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "LinearMouse.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LinearMouse.app"
+      },
+      "sha256": "609276d5db79874034c9469a4eb56ccde6ed6fd01c52404f41fd4b493042789b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "linearmouse",
+    "url": "https://formulae.brew.sh/api/cask/linearmouse.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: linearmouse@beta (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Customise mouse behavior",
+  "homepage": "https://linearmouse.org/"
+}

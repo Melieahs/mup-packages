@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "keyclu",
+  "name": "KeyClu",
+  "version": "0.33",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/Anze/KeyCluCask/releases/download/v0.33/KeyClu.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "KeyClu.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "KeyClu.app"
+      },
+      "sha256": "ce92c33b3416b4f840ba2ae1d408dd774b7f1d758455c54bd8a6069fe4263244"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "keyclu",
+    "url": "https://formulae.brew.sh/api/cask/keyclu.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Find shortcuts for any installed application",
+  "homepage": "https://sergii.tatarenkov.name/apps/keyclu/"
+}

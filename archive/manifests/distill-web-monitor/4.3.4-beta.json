@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "distill-web-monitor",
+  "name": "Distill Web Monitor",
+  "version": "4.3.4-beta",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dev-distill-releases.s3.us-east-2.amazonaws.com/web-monitor/beta/4.3.4/Distill%20Web%20Monitor-darwin-x64-4.3.4-beta.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Distill Web Monitor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Distill Web Monitor.app"
+      },
+      "sha256": "2c56b3217454a16d3853f2c23c84a28c48f7b86f6be68259d341bb139d7f25a3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "distill-web-monitor",
+    "url": "https://formulae.brew.sh/api/cask/distill-web-monitor.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Monitor webpages for changes",
+  "homepage": "https://distill.io/",
+  "os": {
+    "min": "13"
+  }
+}

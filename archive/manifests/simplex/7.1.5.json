@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "simplex",
+  "name": "SimpleX Chat",
+  "version": "7.1.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/simplex-chat/simplex-chat/releases/download/v7.1.5/simplex-desktop-macos-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "SimpleX.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SimpleX.app"
+      },
+      "sha256": "0abc8fa73530780d5bcfbf3835997c7703c79a81a001d7471c5e48056a14f9dc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "simplex",
+    "url": "https://formulae.brew.sh/api/cask/simplex.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Messenger for SimpleX protocol",
+  "homepage": "https://simplex.chat/"
+}

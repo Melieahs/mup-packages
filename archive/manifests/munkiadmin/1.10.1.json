@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "munkiadmin",
+  "name": "MunkiAdmin",
+  "version": "1.10.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/hjuutilainen/munkiadmin/releases/download/v1.10.1/MunkiAdmin-1.10.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MunkiAdmin.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MunkiAdmin.app"
+      },
+      "sha256": "29a4c5ba0ba9cddde9045a78098d7426d1972ff516707af77cd43c3b82b2222f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "munkiadmin",
+    "url": "https://formulae.brew.sh/api/cask/munkiadmin.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to manage Munki repositories",
+  "homepage": "https://hjuutilainen.github.io/munkiadmin/"
+}

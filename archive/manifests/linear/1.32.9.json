@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "linear",
+  "name": "Linear",
+  "version": "1.32.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://releases.linear.app/Linear-1.32.9-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Linear.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Linear.app"
+      },
+      "sha256": "e68d7a425f298d69112a10f6ad64bea79b917befc0a365799065bd26aea20351"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "linear",
+    "url": "https://formulae.brew.sh/api/cask/linear.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "App to manage software development and track bugs",
+  "homepage": "https://linear.app/",
+  "os": {
+    "min": "13"
+  }
+}

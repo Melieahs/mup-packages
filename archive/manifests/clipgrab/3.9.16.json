@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "clipgrab",
+  "name": "ClipGrab",
+  "version": "3.9.16",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.clipgrab.org/ClipGrab-3.9.16.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ClipGrab.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ClipGrab.app"
+      },
+      "sha256": "cb0b5b47ac8c3de64487994bd03519cd5f99a63221100ac97370138802e5dd2c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "clipgrab",
+    "url": "https://formulae.brew.sh/api/cask/clipgrab.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Downloads videos and audio from websites",
+  "homepage": "https://clipgrab.org/"
+}

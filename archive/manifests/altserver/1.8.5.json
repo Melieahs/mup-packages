@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "altserver",
+  "name": "AltServer",
+  "version": "1.8.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.altstore.io/file/altstore/altserver/1_8_5.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AltServer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AltServer.app"
+      },
+      "sha256": "da514466f004dc38ca5723fe7ba21ca7f7bbc369269d6dc0dc6fc84769ab7309"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "altserver",
+    "url": "https://formulae.brew.sh/api/cask/altserver.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "iOS App Store alternative",
+  "homepage": "https://altstore.io/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "burn",
+  "name": "Burn",
+  "version": "3.1.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://downloads.sourceforge.net/burn-osx/Burn/3.1.10/burn-3.1.10.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Burn.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Burn.app"
+      },
+      "sha256": "7278e5f48d939fc9959ba3581053b8880b0a6924254c261127396421e054ae59"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "burn",
+    "url": "https://formulae.brew.sh/api/cask/burn.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "CD burning application",
+  "homepage": "https://burn-osx.sourceforge.io/"
+}

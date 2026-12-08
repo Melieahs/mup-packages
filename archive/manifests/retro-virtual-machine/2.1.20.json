@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "retro-virtual-machine",
+  "name": "Retro Virtual Machine",
+  "version": "2.1.20",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://static.retrovm.org/release/2.1.20/RetroVirtualMachine.2.1.20.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Retro Virtual Machine 2.1.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Retro Virtual Machine 2.1.app"
+      },
+      "sha256": "01d3d60e419c1dcbaf7185aa465ea60dd072c0d3205792f0ea6adb97d4d78301"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "retro-virtual-machine",
+    "url": "https://formulae.brew.sh/api/cask/retro-virtual-machine.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "ZX Spectrum and Amstrad CPC emulator",
+  "homepage": "https://www.retrovirtualmachine.org/"
+}

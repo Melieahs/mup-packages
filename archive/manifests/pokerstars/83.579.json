@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "pokerstars",
+  "name": "PokerStars",
+  "version": "83.579",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.pokerstars.net/PokerStars.net.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PokerStars.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PokerStars.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pokerstars",
+    "url": "https://formulae.brew.sh/api/cask/pokerstars.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Free-to-play online poker",
+  "homepage": "https://www.pokerstars.net/",
+  "notes": "未校验（上游 no_check）"
+}

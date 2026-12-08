@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "multiviewer",
+  "name": "MultiViewer",
+  "version": "2.18.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://releases.multiviewer.app/v/2.18.0/1/CTX3nyoZC94H6mumSm5oxJrlVyEctUcw/MultiViewer-2.18.0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "MultiViewer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MultiViewer.app"
+      },
+      "sha256": "42595d40fc79a33d26506004e348fc796b3a70fca303dff04ec0a8b55b27ff12"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "multiviewer",
+    "url": "https://formulae.brew.sh/api/cask/multiviewer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Unofficial desktop client for F1 TV",
+  "homepage": "https://multiviewer.app/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: CTX3nyoZC94H6mumSm5oxJrlVyEctUcw"
+}

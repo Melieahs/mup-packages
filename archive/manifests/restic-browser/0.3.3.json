@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "restic-browser",
+  "name": "Restic Browser",
+  "version": "0.3.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/emuell/restic-browser/releases/download/v0.3.3/Restic-Browser-v0.3.3-macOS.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Restic-Browser.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Restic-Browser.app"
+      },
+      "sha256": "d2e772dd19912f0eed3053ba654cdd14ca44ea5039164be548362a8b0ab57e18"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "restic-browser",
+    "url": "https://formulae.brew.sh/api/cask/restic-browser.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "depends:formula",
+      "reason": "mup 不处理 formula 依赖: restic"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "GUI to browse and restore restic backup repositories",
+  "homepage": "https://github.com/emuell/restic-browser"
+}

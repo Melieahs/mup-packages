@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "a-better-finder-rename",
+  "name": "A Better Finder Rename",
+  "version": "12.36",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.publicspace.net/download/ABFRX12.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "A Better Finder Rename 12.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "A Better Finder Rename 12.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "a-better-finder-rename",
+    "url": "https://formulae.brew.sh/api/cask/a-better-finder-rename.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Renamer for files, music and photos",
+  "homepage": "https://www.publicspace.net/ABetterFinderRename/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "未校验（上游 no_check）"
+}

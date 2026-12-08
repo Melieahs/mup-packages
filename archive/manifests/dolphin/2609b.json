@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "dolphin",
+  "name": "Dolphin",
+  "version": "2609b",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.dolphin-emu.org/releases/2609b/dolphin-2609b-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Dolphin.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dolphin.app"
+      },
+      "sha256": "d7a3464ae2b71106e9bce9f53dfdbf5a6a3df2637ee8f3f78234f77653eb0a64"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dolphin",
+    "url": "https://formulae.brew.sh/api/cask/dolphin.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: dolphin@dev (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Emulator to play GameCube and Wii games",
+  "homepage": "https://dolphin-emu.org/"
+}

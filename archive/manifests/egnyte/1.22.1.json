@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "egnyte",
+  "name": "Egnyte",
+  "version": "1.22.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://egnyte-cdn.egnyte.com/desktopapp/mac/en-us/1.22.1/Egnyte_1.22.1_2415.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Egnyte.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Egnyte.app"
+      },
+      "sha256": "f795accb56efb56ffdd201e1873bf4237a3ce869cb2351ff5eac7b406e6ac8aa"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "egnyte",
+    "url": "https://formulae.brew.sh/api/cask/egnyte.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Client for the Egnyte cloud storage service",
+  "homepage": "https://www.egnyte.com/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 2415"
+}

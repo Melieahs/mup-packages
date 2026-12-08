@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "krita",
+  "name": "Krita",
+  "version": "5.3.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.kde.org/stable/krita/5.3.5/krita-5.3.5-signed.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "krita.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "krita.app"
+      },
+      "sha256": "273f61d6b6a0bfacb21084336cc6522b66c1d74b9f92a59e641b69cd66988175"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "krita",
+    "url": "https://formulae.brew.sh/api/cask/krita.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Krita.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Free and open-source painting and sketching program",
+  "homepage": "https://krita.org/"
+}

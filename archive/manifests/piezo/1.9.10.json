@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "piezo",
+  "name": "Piezo",
+  "version": "1.9.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.rogueamoeba.com/piezo/download/Piezo.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Piezo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Piezo.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "piezo",
+    "url": "https://formulae.brew.sh/api/cask/piezo.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Audio recording application",
+  "homepage": "https://rogueamoeba.com/piezo/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "未校验（上游 no_check）; Piezo 1.9.10 requires macOS 14.4 or higher.\nOlder versions of macOS will download a compatible version after opening the app.\nSee https://www.rogueamoeba.com/support/knowledgebase/?showCategory=Piezo for more details."
+}

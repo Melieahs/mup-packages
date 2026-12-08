@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "openrocket",
+  "name": "OpenRocket",
+  "version": "24.12",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/openrocket/openrocket/releases/download/release-24.12/OpenRocket-24.12-installer-macOS-Intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "OpenRocket.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenRocket.app"
+      },
+      "sha256": "f4aacf2e821b23dcd2dfabe46fc5c2a23ad956f16c216d96b5ee026274f82bcc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "openrocket",
+    "url": "https://formulae.brew.sh/api/cask/openrocket.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Model rocket simulator",
+  "homepage": "https://www.openrocket.info/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "hookmark",
+  "name": "Hook",
+  "version": "7.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updates.hookproductivity.com/downloads/Hookmark-app-7.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Hookmark.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Hookmark.app"
+      },
+      "sha256": "5b4fe85f8a74f458a83453deb8412c7274e37dc22f9140b9c00faecf722fc041",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hookmark",
+    "url": "https://formulae.brew.sh/api/cask/hookmark.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Link and retrieve key information",
+  "homepage": "https://hookproductivity.com/"
+}

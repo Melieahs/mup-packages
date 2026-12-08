@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "optimus-player",
+  "name": "Optimus Player",
+  "version": "1.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.optimusplayer.com/Optimus%20Player%201.5.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Optimus Player.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Optimus Player.app"
+      },
+      "sha256": "7f9e9ca3ec2a7dde8beeb5a34238449cc94aa9e1d7041260ef0b78526b60b112"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "optimus-player",
+    "url": "https://formulae.brew.sh/api/cask/optimus-player.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Media player",
+  "homepage": "https://www.optimusplayer.com/",
+  "notes": "Installing optimus-player means you have AGREED to the license at:\n  https://www.optimusplayer.com/eula/"
+}

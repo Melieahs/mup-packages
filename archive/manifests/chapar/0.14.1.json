@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "chapar",
+  "name": "Chapar",
+  "version": "0.14.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/chapar-rest/chapar/releases/download/v0.14.1/chapar-macos-v0.14.1-amd64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Chapar.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Chapar.app"
+      },
+      "sha256": "662da058c13e6ff288f55bad672dff28fe25bdd62309d714f2a4bd9c8a605a52"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "chapar",
+    "url": "https://formulae.brew.sh/api/cask/chapar.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Native API client",
+  "homepage": "https://chapar.rest/"
+}

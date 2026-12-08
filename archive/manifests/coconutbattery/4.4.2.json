@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "coconutbattery",
+  "name": "coconutBattery",
+  "version": "4.4.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.coconut-flavour.com/downloads/coconutBattery_442_277.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "coconutBattery.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "coconutBattery.app"
+      },
+      "sha256": "01e9a05f5e6ccf46c71627e659c75e9023cfcff68891814c9099c8f44b06372e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "coconutbattery",
+    "url": "https://formulae.brew.sh/api/cask/coconutbattery.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to show live information about the batteries in various devices",
+  "homepage": "https://www.coconut-flavour.com/coconutbattery/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 277"
+}

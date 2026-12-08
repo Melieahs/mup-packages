@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "llama-app",
+  "name": "Llama",
+  "version": "0.51.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ggml-org/Llama-macOS/releases/download/0.51.1/Llama.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Llama.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Llama.app"
+      },
+      "sha256": "1a58d49029c6ce9f35cd563c677a0dbf0fd1e13d1932c5c816d0a0765ac0bc71"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "llama-app",
+    "url": "https://formulae.brew.sh/api/cask/llama-app.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Menu bar app for running local LLMs",
+  "homepage": "https://github.com/ggml-org/Llama-macOS",
+  "os": {
+    "min": "15"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "pichon",
+  "name": "Pichon",
+  "version": "1.12.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://desktop.icons8.com/updates/pichon/Pichon.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Pichon.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pichon.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pichon",
+    "url": "https://formulae.brew.sh/api/cask/pichon.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Search utility for icons8",
+  "homepage": "https://icons8.com/",
+  "notes": "未校验（上游 no_check）"
+}

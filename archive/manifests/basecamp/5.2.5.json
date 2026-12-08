@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "basecamp",
+  "name": "Basecamp",
+  "version": "5.2.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://basecamp.com/desktop/Basecamp-5.2.5-mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Basecamp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Basecamp.app"
+      },
+      "sha256": "b9cb6b22d23327b9c866059383030effee261866c8918f64ead2d3c3029303fd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "basecamp",
+    "url": "https://formulae.brew.sh/api/cask/basecamp.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "All-In-One Toolkit for Working Remotely",
+  "homepage": "https://basecamp.com/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sqlpro-for-mysql",
+  "name": "SQLPro for MySQL",
+  "version": "2026.337",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://d3fwkemdw8spx3.cloudfront.net/mysql/SQLProMySQL.2026.337.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SQLPro for MySQL.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SQLPro for MySQL.app"
+      },
+      "sha256": "82386f59ef9e41a84f4ed2d6336b9b86c2e120d06a3668031dfa6c10712d4b0e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sqlpro-for-mysql",
+    "url": "https://formulae.brew.sh/api/cask/sqlpro-for-mysql.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "MySQL & MariaDB database client",
+  "homepage": "https://www.mysqlui.com/",
+  "os": {
+    "min": "14"
+  }
+}

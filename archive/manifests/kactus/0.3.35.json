@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "kactus",
+  "name": "Kactus",
+  "version": "0.3.35",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/kactus-io/kactus/releases/download/v0.3.35/Kactus-macos.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Kactus.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Kactus.app"
+      },
+      "sha256": "e264d004747c21e5332202c1f1337dddeb1f42d6a6c7fe00c3753031ea87b745"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kactus",
+    "url": "https://formulae.brew.sh/api/cask/kactus.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "depends:cask",
+      "reason": "mup 不处理 cask 依赖: sketch"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "True version control tool for designers",
+  "homepage": "https://kactus.io/"
+}

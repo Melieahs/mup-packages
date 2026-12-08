@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "airdroid",
+  "name": "AirDroid",
+  "version": "3.7.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.airdroid.com/AirDroid_Desktop_Client_3.7.3.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AirDroid.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AirDroid.app"
+      },
+      "sha256": "f0d8199dedc6daa3a93ca672d5e1c8d33554b07bc7371ba4538802926ea1acba"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "airdroid",
+    "url": "https://formulae.brew.sh/api/cask/airdroid.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Mobile device management suite",
+  "homepage": "https://www.airdroid.com/"
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "redot",
+  "name": "Redot Engine",
+  "version": "26.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/Redot-Engine/redot-engine/releases/download/redot-26.3-stable/Redot_v26.3-stable_macos_universal.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Redot.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Redot.app"
+      },
+      "sha256": "bf781ae53dfaa4bbc6aadd21ebf2c69da3681ed85894d3ab2a816f0b03755a34"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "redot",
+    "url": "https://formulae.brew.sh/api/cask/redot.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Multi-platform 2D and 3D game engine",
+  "homepage": "https://redotengine.org/"
+}

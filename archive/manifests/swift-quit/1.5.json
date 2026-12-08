@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "swift-quit",
+  "name": "Swift Quit",
+  "version": "1.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/onebadidea/swiftquit/releases/download/v1.5/Swift.Quit.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Swift Quit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Swift Quit.app"
+      },
+      "sha256": "a4e467cb13a14dcff3ca4047179ba3b16119f458cd6ae2467810f3f5b9c74efb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "swift-quit",
+    "url": "https://formulae.brew.sh/api/cask/swift-quit.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Enable Windows-like program quitting when all windows are closed",
+  "homepage": "https://github.com/onebadidea/swiftquit"
+}

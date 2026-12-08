@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "miaoyan",
+  "name": "MiaoYan",
+  "version": "4.13.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/tw93/MiaoYan/releases/download/V4.13.0/MiaoYan_V4.13.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MiaoYan.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MiaoYan.app"
+      },
+      "sha256": "ec0b29ee48e49b3f22e6e17e7db8320b251eb869fb5648fa0b06dd449ba9cbb5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "miaoyan",
+    "url": "https://formulae.brew.sh/api/cask/miaoyan.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Markdown editor",
+  "homepage": "https://miaoyan.app/",
+  "os": {
+    "min": "12"
+  }
+}

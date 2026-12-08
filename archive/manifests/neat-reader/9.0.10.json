@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "neat-reader",
+  "name": "Neat Reader",
+  "version": "9.0.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://neat-reader-release.oss-cn-hongkong.aliyuncs.com/NeatReader-9.0.10.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "NeatReader.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "NeatReader.app"
+      },
+      "sha256": "940df0fc73b38b87fbcf177024f1744d3048123c6a6d5a4e8bf6cda81f7315ed"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "neat-reader",
+    "url": "https://formulae.brew.sh/api/cask/neat-reader.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Read, annotate and manage ePub books",
+  "homepage": "https://www.neat-reader.com/"
+}

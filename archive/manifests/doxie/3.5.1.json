@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "doxie",
+  "name": "Doxie",
+  "version": "3.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.getdoxie.com/Doxie-3.5.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Doxie.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Doxie.app"
+      },
+      "sha256": "f461a68ef142991d4f02db81992e3e9e8fe2896583d4d35c035df708190f2b78"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "doxie",
+    "url": "https://formulae.brew.sh/api/cask/doxie.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Companion app for scanner hardware",
+  "homepage": "https://www.getdoxie.com/"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "screenmemory",
+  "name": "ScreenMemory",
+  "version": "2.6.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://f005.backblazeb2.com/file/screenmemory/ScreenMemory.2.6.6.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ScreenMemory.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ScreenMemory.app"
+      },
+      "sha256": "216b87f5568be7aac3b71f5676641d707ccbea3f4a72988088a3a7ca7691aefd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "screenmemory",
+    "url": "https://formulae.brew.sh/api/cask/screenmemory.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Record your screen and go back in time to see what you worked on",
+  "homepage": "https://screenmemory.app/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "timing",
+  "name": "Timing",
+  "version": "2026.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updates.timingapp.com/download/Timing-2026.7.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Timing.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Timing.app"
+      },
+      "sha256": "951fade2150fe3ac38f370e36caa4e33f14accdeb42405d3ce77c3a0b3b39897"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "timing",
+    "url": "https://formulae.brew.sh/api/cask/timing.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Automatic time and productivity tracking app",
+  "homepage": "https://timingapp.com/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "aliases: Timing 2"
+}

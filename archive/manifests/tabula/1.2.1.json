@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "tabula",
+  "name": "Tabula",
+  "version": "1.2.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/tabulapdf/tabula/releases/download/v1.2.1/tabula-mac-1.2.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Tabula.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tabula.app"
+      },
+      "sha256": "7f0270ce3db17cfa14a8a111de9fbf39fbdd330d9784796daf13019d08cac140"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tabula",
+    "url": "https://formulae.brew.sh/api/cask/tabula.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool for liberating data tables trapped inside PDF files",
+  "homepage": "https://tabula.technology/"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "precize",
+  "name": "Precize",
+  "version": "1.16",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://eclecticlight.co/wp-content/uploads/2025/06/precize116.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Precize.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Precize.app"
+      },
+      "sha256": "e798832aa867e017a7be4d0dd53ed9c9785155820264c851e2ee552ab767e049"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "precize",
+    "url": "https://formulae.brew.sh/api/cask/precize.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Detailed information for files, bundles and folders",
+  "homepage": "https://eclecticlight.co/taccy-signet-precize-alifix-utiutility-alisma/",
+  "notes": "build: 2025.06"
+}

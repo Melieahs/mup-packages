@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "understand",
+  "name": "SciTools Understand",
+  "version": "8.1.1269",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://latest.scitools.com/Understand/Understand-8.1.1269-macOS-Universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Understand.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Understand.app"
+      },
+      "sha256": "a62fccdaa25044d609fc23bb0fa13724b7b73d8e478cc2bfa767eb78e39b81ef"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "understand",
+    "url": "https://formulae.brew.sh/api/cask/understand.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Code visualization and exploration tool",
+  "homepage": "https://scitools.com/features",
+  "os": {
+    "min": "13"
+  }
+}

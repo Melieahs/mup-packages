@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "to-audio-converter",
+  "name": "To Audio Converter",
+  "version": "2.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://amvidia.com/downloads/to-audio-converter-mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "To Audio Converter.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "To Audio Converter.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "to-audio-converter",
+    "url": "https://formulae.brew.sh/api/cask/to-audio-converter.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [
+    {
+      "feature": "rename",
+      "reason": "P0 不支持安装时重命名"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Audio converter",
+  "homepage": "https://amvidia.com/to-audio-converter",
+  "notes": "build: 1375; 未校验（上游 no_check）"
+}

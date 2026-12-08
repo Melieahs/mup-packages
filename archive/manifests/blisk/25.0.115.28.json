@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "blisk",
+  "name": "Blisk Browser",
+  "version": "25.0.115.28",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://bliskcloudstorage.blob.core.windows.net/mac-installers/BliskInstaller_25.0.115.28.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Blisk.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Blisk.app"
+      },
+      "sha256": "c14c9397999ac2058b216168bbb5613f7aa5ef75be71c3658a0fe344bcf07c22"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "blisk",
+    "url": "https://formulae.brew.sh/api/cask/blisk.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Developer-oriented browser",
+  "homepage": "https://blisk.io/"
+}

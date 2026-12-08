@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "backblaze-restore",
+  "name": "Backblaze Restore",
+  "version": "10.0.4.1082",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://f000.backblazeb2.com/file/b2-computer-backup-public/macos/standalone-restore/backblaze_restore.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "BackblazeRestore.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BackblazeRestore.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "backblaze-restore",
+    "url": "https://formulae.brew.sh/api/cask/backblaze-restore.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Backblaze Restore.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Computer backup restore client",
+  "homepage": "https://backblaze.com/",
+  "notes": "未校验（上游 no_check）"
+}

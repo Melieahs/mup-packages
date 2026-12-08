@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "irbis-zen",
+  "name": "Zen",
+  "version": "0.31.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "tar",
+      "url": "https://github.com/irbis-sh/zen-desktop/releases/download/v0.31.2/Zen_darwin_amd64_noselfupdate.tar.gz",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Zen.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Zen.app"
+      },
+      "sha256": "6c1709492834e5e4e8c947ff685598fdf5917e79648f75f8f712256cfbfa64f3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "irbis-zen",
+    "url": "https://formulae.brew.sh/api/cask/irbis-zen.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: zen (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "System-wide ad-blocker and privacy guard",
+  "homepage": "https://irbis.sh/zen/",
+  "os": {
+    "min": "13"
+  }
+}

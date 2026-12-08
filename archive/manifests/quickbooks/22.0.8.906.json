@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "quickbooks",
+  "name": "QuickBooks Desktop",
+  "version": "22.0.8.906",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://http-download.intuit.com/http.intuit/Downloads/2023/Latest/QuickBooksMac2023.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "QuickBooks 2023.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "QuickBooks 2023.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "quickbooks",
+    "url": "https://formulae.brew.sh/api/cask/quickbooks.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Accounting software",
+  "homepage": "https://quickbooks.intuit.com/desktop/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 2023; 未校验（上游 no_check）"
+}

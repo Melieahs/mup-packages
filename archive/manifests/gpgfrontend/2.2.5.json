@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "gpgfrontend",
+  "name": "GpgFrontend",
+  "version": "2.2.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/saturneric/GpgFrontend/releases/download/v2.2.5/GpgFrontend-2.2.5-macos-26-intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "GpgFrontend.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GpgFrontend.app"
+      },
+      "sha256": "88f27ab5528d72762d660be7699d62e878702bf59554840c20775c1cc4cfd955"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gpgfrontend",
+    "url": "https://formulae.brew.sh/api/cask/gpgfrontend.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "depends:formula",
+      "reason": "mup 不处理 formula 依赖: gnupg"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "OpenPGP/GnuPG crypto, sign and key management tool",
+  "homepage": "https://gpgfrontend.bktus.com/",
+  "os": {
+    "min": "13"
+  }
+}

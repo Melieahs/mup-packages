@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "json-viewer",
+  "name": "JSON Viewer",
+  "version": "2.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://jsonviewer.app/releases/JSON-Viewer-2.0.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "JSON Viewer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "JSON Viewer.app"
+      },
+      "sha256": "0c642692c6a9aebc1b750a00302c93a3508c1000f21d0be56f621f380c16d506"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "json-viewer",
+    "url": "https://formulae.brew.sh/api/cask/json-viewer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "App to visualise, validate and format JSON datasets",
+  "homepage": "https://jsonviewer.app/",
+  "os": {
+    "min": "26"
+  }
+}

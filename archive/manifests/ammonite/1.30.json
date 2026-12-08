@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ammonite",
+  "name": "Ammonite",
+  "version": "1.30",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "tar",
+      "url": "https://www.soma-zone.com/download/files/Ammonite-1.30.tar.xz",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Ammonite.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ammonite.app"
+      },
+      "sha256": "0d5bc4d5042b240640331047a24dfeeb139adc4b89ba0e8f7601cd95ffaf65f7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ammonite",
+    "url": "https://formulae.brew.sh/api/cask/ammonite.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tag visualiser and search utility",
+  "homepage": "https://www.soma-zone.com/Ammonite/"
+}

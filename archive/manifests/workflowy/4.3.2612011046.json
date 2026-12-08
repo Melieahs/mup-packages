@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "workflowy",
+  "name": "WorkFlowy",
+  "version": "4.3.2612011046",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/workflowy/desktop/releases/download/v4.3.2612011046/WorkFlowy.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WorkFlowy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WorkFlowy.app"
+      },
+      "sha256": "e62a57a454cdad1d5fac1466f4ce31bb29e7805800e1b503a4d252d87e932dc6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "workflowy",
+    "url": "https://formulae.brew.sh/api/cask/workflowy.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Notetaking tool",
+  "homepage": "https://workflowy.com/download/",
+  "os": {
+    "min": "12"
+  }
+}

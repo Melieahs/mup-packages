@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "block-buzz",
+  "name": "Buzz",
+  "version": "0.5.30",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/block/buzz/releases/download/desktop-v0.5.30/Buzz_0.5.30_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Buzz.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Buzz.app"
+      },
+      "sha256": "d6237a4451a7c4824b2b3d7c4058a99ee7fd960ee729c73b3ddf8f6afabba12e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "block-buzz",
+    "url": "https://formulae.brew.sh/api/cask/block-buzz.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: buzz (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Workspace for humans and AI agents",
+  "homepage": "https://github.com/block/buzz"
+}

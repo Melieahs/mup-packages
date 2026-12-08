@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "intellidock",
+  "name": "IntelliDock",
+  "version": "1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://mightymac.app/intellidock/download/IntelliDock-1.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "IntelliDock.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "IntelliDock.app"
+      },
+      "sha256": "592ce456ddf29f3464c3dcdc530d86be92cadc72afd471d968f0f6fd07125e94"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "intellidock",
+    "url": "https://formulae.brew.sh/api/cask/intellidock.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Hides the Dock when it is overlapped by a window",
+  "homepage": "https://mightymac.app/intellidock/"
+}

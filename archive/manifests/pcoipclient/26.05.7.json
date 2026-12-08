@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "pcoipclient",
+  "name": "Teradici PCoIP Software Client for macOS",
+  "version": "26.05.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.anyware.hp.com/pcoip-client/raw/names/pcoip-client-dmg/versions/26.05.7/pcoip-client_26.05.7.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PCoIPClient.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PCoIPClient.app"
+      },
+      "sha256": "cc3818bea13d7b9de7bafa756a2497c988729f088c30523df2ee61637a32fc2a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pcoipclient",
+    "url": "https://formulae.brew.sh/api/cask/pcoipclient.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Client for VM agents and remote workstation cards",
+  "homepage": "https://anyware.hp.com/find/product/hp-anyware",
+  "os": {
+    "min": "14"
+  },
+  "notes": "Installing pcoipclient means you have AGREED to the license at:\n  https://docs.teradici.com/reference/eula/teradici-end-user-license-agreement"
+}

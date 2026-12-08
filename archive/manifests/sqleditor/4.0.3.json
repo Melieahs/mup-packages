@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sqleditor",
+  "name": "SQLEditor",
+  "version": "4.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.malcolmhardie.com/sqleditor/releases/4.0.3/SQLEditor-4-0-3.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SQLEditor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SQLEditor.app"
+      },
+      "sha256": "c737c67ad57a2c9be0168a5c7466a35e71669ed0ec908cd09cb678bc41db3fea"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sqleditor",
+    "url": "https://formulae.brew.sh/api/cask/sqleditor.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "SQL database design tool",
+  "homepage": "https://www.malcolmhardie.com/sqleditor/"
+}

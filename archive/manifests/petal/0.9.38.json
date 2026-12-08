@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "petal",
+  "name": "Petal",
+  "version": "0.9.38",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://l882xxepjgu15ol2.public.blob.vercel-storage.com/Petal_0.9.38_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Petal.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Petal.app"
+      },
+      "sha256": "89573a193040932633fb138c595b3c91cb07280d5fd4ac0a5170623312b74427"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "petal",
+    "url": "https://formulae.brew.sh/api/cask/petal.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Multi-window screen sharing where each shared window becomes a native window",
+  "homepage": "https://petal.live/",
+  "os": {
+    "min": "13"
+  }
+}

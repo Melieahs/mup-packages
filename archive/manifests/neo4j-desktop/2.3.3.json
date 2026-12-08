@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "neo4j-desktop",
+  "name": "Neo4j Desktop",
+  "version": "2.3.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dist.neo4j.org/neo4j-desktop-2/mac/neo4j-desktop-2.3.3-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Neo4j Desktop 2.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Neo4j Desktop 2.app"
+      },
+      "sha256": "f1c3370d9c41dba8d31fcac934f5e9abe5d5678d9678246d06283405d1ade77b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "neo4j-desktop",
+    "url": "https://formulae.brew.sh/api/cask/neo4j-desktop.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Developer IDE or Management Environment for Neo4j instances",
+  "homepage": "https://neo4j.com/download/",
+  "os": {
+    "min": "13"
+  }
+}

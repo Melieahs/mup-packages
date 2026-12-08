@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "pagico",
+  "name": "Pagico",
+  "version": "10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.pagico.com/downloads/Pagico_macOS_r20261122.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Pagico.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pagico.app"
+      },
+      "sha256": "922986c285593eac496ba5a27fb9aa5066974a3413f7b08ad2f522b54e69c23e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pagico",
+    "url": "https://formulae.brew.sh/api/cask/pagico.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tasks, files, and notes manager",
+  "homepage": "https://www.pagico.com/",
+  "notes": "build: 20261122"
+}

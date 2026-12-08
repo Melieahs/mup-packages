@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "batteries",
+  "name": "Batteries",
+  "version": "3.1.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ronyfadel/BatteriesReleases/releases/download/v3.1.7/Batteries.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Batteries.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Batteries.app"
+      },
+      "sha256": "adb8b05ab22e1d09ba3343bdf2e674e0e82c5ead9e71654123db56f988c4ebd5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "batteries",
+    "url": "https://formulae.brew.sh/api/cask/batteries.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Track all your devices' batteries",
+  "homepage": "https://www.fadel.io/batteries/",
+  "os": {
+    "min": "12"
+  }
+}

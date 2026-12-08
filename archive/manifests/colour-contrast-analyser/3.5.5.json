@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "colour-contrast-analyser",
+  "name": "Colour Contrast Analyser",
+  "version": "3.5.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ThePacielloGroup/CCAe/releases/download/v3.5.5/CCA-3.5.5.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Colour Contrast Analyser.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Colour Contrast Analyser.app"
+      },
+      "sha256": "d0e0922642a05149dd95f57e5b8814049149e94a0c7ea89fc9d56dfb60a813d9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "colour-contrast-analyser",
+    "url": "https://formulae.brew.sh/api/cask/colour-contrast-analyser.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Colour contrast checker",
+  "homepage": "https://www.tpgi.com/color-contrast-checker/"
+}

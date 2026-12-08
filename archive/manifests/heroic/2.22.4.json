@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "heroic",
+  "name": "Heroic Games Launcher",
+  "version": "2.22.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/releases/download/v2.22.4/Heroic-2.22.4-macOS-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Heroic.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Heroic.app"
+      },
+      "sha256": "20f99a94ae49068c9a79f3f2ee79932fcf1d0bdc903e19e9a5a09d1683733c08"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "heroic",
+    "url": "https://formulae.brew.sh/api/cask/heroic.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Game launcher",
+  "homepage": "https://github.com/Heroic-Games-Launcher/HeroicGamesLauncher/",
+  "os": {
+    "min": "12"
+  }
+}

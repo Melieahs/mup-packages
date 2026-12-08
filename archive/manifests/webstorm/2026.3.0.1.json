@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "webstorm",
+  "name": "WebStorm",
+  "version": "2026.3.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.0.1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "WebStorm.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WebStorm.app"
+      },
+      "sha256": "f1e9383d79d66dddd5e64e154c85b9fed87ad3b370b18aafd90be2e6a53a34f4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "webstorm",
+    "url": "https://formulae.brew.sh/api/cask/webstorm.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "JavaScript IDE",
+  "homepage": "https://www.jetbrains.com/webstorm/",
+  "notes": "build: 263.7307.348"
+}

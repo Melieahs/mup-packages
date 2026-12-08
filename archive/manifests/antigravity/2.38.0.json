@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "antigravity",
+  "name": "Google Antigravity",
+  "version": "2.38.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.38.0-4725664708952064/darwin-x64/Antigravity.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Antigravity.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Antigravity.app"
+      },
+      "sha256": "6f4cd42bd0fc00072863b2c22b2e4f39f4d5f91ffeab86717c7589f27f595ddb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "antigravity",
+    "url": "https://formulae.brew.sh/api/cask/antigravity.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Agent orchestration platform",
+  "homepage": "https://antigravity.google/product/antigravity-2",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 4725664708952064"
+}

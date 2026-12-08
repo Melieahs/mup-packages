@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "macvim-app",
+  "name": "MacVim",
+  "version": "184",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/macvim-dev/macvim/releases/download/release-184/MacVim.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MacVim.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MacVim.app"
+      },
+      "sha256": "9e980b758b3855deb8dca78b05335c85bfd3592a79d5d52ce104b3f20ed4f6e8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macvim-app",
+    "url": "https://formulae.brew.sh/api/cask/macvim-app.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Text editor",
+  "homepage": "https://github.com/macvim-dev/macvim",
+  "notes": "build: 9.2.1252"
+}

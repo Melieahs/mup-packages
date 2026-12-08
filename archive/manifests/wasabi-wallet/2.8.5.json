@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "wasabi-wallet",
+  "name": "Wasabi Wallet",
+  "version": "2.8.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/zkSNACKs/WalletWasabi/releases/download/v2.8.5/Wasabi-2.8.5.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Wasabi Wallet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Wasabi Wallet.app"
+      },
+      "sha256": "55f1bdb330d9c4806b17a6e4e1c1e7d717fc12cfde966ddc8c5bb1c6d4bea210"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wasabi-wallet",
+    "url": "https://formulae.brew.sh/api/cask/wasabi-wallet.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Open-source, non-custodial, privacy focused Bitcoin wallet",
+  "homepage": "https://github.com/zkSNACKs/WalletWasabi/",
+  "os": {
+    "min": "12"
+  }
+}

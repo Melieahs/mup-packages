@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "cmake-app",
+  "name": "CMake",
+  "version": "4.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cmake.org/files/v4.5/cmake-4.5.1-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CMake.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CMake.app"
+      },
+      "sha256": "df917aaebeb035966b957ee6edd30dcecf26e65617cad7f381cc846c8f553718"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cmake-app",
+    "url": "https://formulae.brew.sh/api/cask/cmake-app.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "artifact:manpage",
+      "reason": "P0 不安装 man 手册"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Family of tools to build, test and package software",
+  "homepage": "https://cmake.org/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "scidavis",
+  "name": "SciDAVis",
+  "version": "2.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.sourceforge.net/scidavis/scidavis-2.8-mac-dist.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "scidavis.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "scidavis.app"
+      },
+      "sha256": "921b597237a97b3a734cb9b50aaa233822856c4fa90e42f90a7b25e8beaa6b23"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "scidavis",
+    "url": "https://formulae.brew.sh/api/cask/scidavis.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Application for scientific data analysis and visualization",
+  "homepage": "https://scidavis.sourceforge.net/"
+}

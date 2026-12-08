@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "affine",
+  "name": "AFFiNE",
+  "version": "0.27.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/toeverything/AFFiNE/releases/download/v0.27.4/affine-0.27.4-stable-macos-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "AFFiNE.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AFFiNE.app"
+      },
+      "sha256": "0db7851f16082a35db4b990fa6fff04717d745b81c2a202eb1d30d596099c63b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "affine",
+    "url": "https://formulae.brew.sh/api/cask/affine.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Note editor and whiteboard",
+  "homepage": "https://affine.pro/",
+  "os": {
+    "min": "12"
+  }
+}

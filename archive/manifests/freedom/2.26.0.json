@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "freedom",
+  "name": "Freedom",
+  "version": "2.26.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.freedom.to/installers/updates/mac/2.26.0/Freedom.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Freedom.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Freedom.app"
+      },
+      "sha256": "1c46bb9bb19e93edc44cc886b4487c09efd97aa55c9627096eb168904a8c39f0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "freedom",
+    "url": "https://formulae.brew.sh/api/cask/freedom.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "App and website blocker",
+  "homepage": "https://freedom.to/"
+}

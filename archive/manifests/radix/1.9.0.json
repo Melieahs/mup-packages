@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "radix",
+  "name": "Radix",
+  "version": "1.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/colinvkim/Radix/releases/download/v1.9.0/Radix.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Radix.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Radix.app"
+      },
+      "sha256": "6bb66389c4da2e7f322bf91e180fc92566b4658209809a44320ad1c508db55e1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "radix",
+    "url": "https://formulae.brew.sh/api/cask/radix.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Disk space analyzer",
+  "homepage": "https://tryradix.app/",
+  "os": {
+    "min": "14"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "airflow",
+  "name": "Airflow",
+  "version": "3.3.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.downloads.iocave.net/Airflow/Airflow%203.3.10.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Airflow.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Airflow.app"
+      },
+      "sha256": "76a5da7cebebe651fc849d7510c948d960163bdcdcded0d1abb8c061da447c78"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "airflow",
+    "url": "https://formulae.brew.sh/api/cask/airflow.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Watch local content on Apple TV and Chromecast",
+  "homepage": "https://airflowapp.com/"
+}

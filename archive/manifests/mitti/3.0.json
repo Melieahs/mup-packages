@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "mitti",
+  "name": "Mitti",
+  "version": "3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.imimot.com/Mitti3.0_4632.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mitti.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mitti.app"
+      },
+      "sha256": "f3d0fb1b45443bb934bbb1b36482cb03cabdd8d06a05d959212fee7c44a569d7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mitti",
+    "url": "https://formulae.brew.sh/api/cask/mitti.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Video playback software",
+  "homepage": "https://imimot.com/mitti/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 4632"
+}

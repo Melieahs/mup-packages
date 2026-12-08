@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "gamma-control",
+  "name": "Gamma Control",
+  "version": "6.3.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://littoral.michelf.ca/apps/gamma-control/gamma-control-6.3.5.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Gamma Control.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Gamma Control.app"
+      },
+      "sha256": "dc4d44f8b74ff6f12a718356d10cd37f083c5c1b42ccb3ecfe00a0177c2953fe"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gamma-control",
+    "url": "https://formulae.brew.sh/api/cask/gamma-control.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Per-screen colour adjustments",
+  "homepage": "https://michelf.ca/projects/gamma-control/"
+}

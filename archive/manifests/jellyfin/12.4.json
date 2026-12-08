@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "jellyfin",
+  "name": "Jellyfin",
+  "version": "12.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://repo.jellyfin.org/files/server/macos/stable/v12.4/amd64/jellyfin_12.4-amd64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Jellyfin.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Jellyfin.app"
+      },
+      "sha256": "333d73eb745b5545168e05d8c79141b53c0693fd5df33add1d1afaf0d8c2a8b8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jellyfin",
+    "url": "https://formulae.brew.sh/api/cask/jellyfin.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Media system",
+  "homepage": "https://jellyfin.org/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "replacicon",
+  "name": "Replacicon",
+  "version": "2.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://replacicon.app/builds/Replacicon_54.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Replacicon.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Replacicon.app"
+      },
+      "sha256": "e1cdf6f6568bba307b85e2600ecb465ac0272c447ea979a938c5df80bc4682b6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "replacicon",
+    "url": "https://formulae.brew.sh/api/cask/replacicon.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "App icon replacement utility",
+  "homepage": "https://replacicon.app/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 54"
+}

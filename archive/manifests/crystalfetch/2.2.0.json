@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "crystalfetch",
+  "name": "Crystalfetch",
+  "version": "2.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/TuringSoftware/CrystalFetch/releases/download/v2.2.0/CrystalFetch.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CrystalFetch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CrystalFetch.app"
+      },
+      "sha256": "6e428a419bc5deded21da0c9eafae4507fd5b2fb6e2c8cf8b59f97522f01deee"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "crystalfetch",
+    "url": "https://formulae.brew.sh/api/cask/crystalfetch.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "UI for creating Windows installer ISO from UUPDump",
+  "homepage": "https://github.com/TuringSoftware/CrystalFetch",
+  "os": {
+    "min": "12"
+  }
+}

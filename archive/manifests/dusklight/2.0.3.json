@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "dusklight",
+  "name": "Dusklight",
+  "version": "2.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-macos-x86_64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Dusklight.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dusklight.app"
+      },
+      "sha256": "ab54f38637e3a0a4b50192b5ba26d9052a66426e38ebaaf583d3eff4ac12aa01"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dusklight",
+    "url": "https://formulae.brew.sh/api/cask/dusklight.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Reverse-engineered reimplementation of Twilight Princess",
+  "homepage": "https://twilitrealm.dev/",
+  "os": {
+    "min": "12"
+  }
+}

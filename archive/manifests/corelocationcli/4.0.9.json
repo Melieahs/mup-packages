@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "corelocationcli",
+  "name": "Core Location CLI",
+  "version": "4.0.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/fulldecent/corelocationcli/releases/download/4.0.9/CoreLocationCLI.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CoreLocationCLI.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CoreLocationCLI.app"
+      },
+      "sha256": "c44734b82138fb1a15d54839b7a8d0c10136317977b715987404e5d7e620b3f7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "corelocationcli",
+    "url": "https://formulae.brew.sh/api/cask/corelocationcli.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Prints location information from CoreLocation",
+  "homepage": "https://github.com/fulldecent/corelocationcli"
+}

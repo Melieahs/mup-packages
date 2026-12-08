@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "codexmonitor",
+  "name": "CodexMonitor",
+  "version": "0.7.66",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "tar",
+      "url": "https://github.com/Dimillian/CodexMonitor/releases/download/v0.7.66/CodexMonitor.app.tar.gz",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Codex Monitor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Codex Monitor.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "codexmonitor",
+    "url": "https://formulae.brew.sh/api/cask/codexmonitor.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Monitor Codex activity",
+  "homepage": "https://www.codexmonitor.app/",
+  "notes": "未校验（上游 no_check）"
+}

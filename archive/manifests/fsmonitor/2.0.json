@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "fsmonitor",
+  "name": "FSMonitor",
+  "version": "2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://tristan-software.ch/FSMonitor/Archives/FSMonitor_2.0(158).zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "FSMonitor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FSMonitor.app"
+      },
+      "sha256": "9e9b73568bfcd91ef64980782b847e1fc721b001ae38a0fa03fbf5de08bef6ef"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fsmonitor",
+    "url": "https://formulae.brew.sh/api/cask/fsmonitor.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Visualize filesystem changes in realtime",
+  "homepage": "https://fsmonitor.com/",
+  "notes": "build: 158"
+}

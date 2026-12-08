@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sky",
+  "name": "Sky",
+  "version": "0.5.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/jcsalterego/Sky.app/releases/download/0.5.3/Sky.0.5.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sky.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sky.app"
+      },
+      "sha256": "1cbf4cd430ef7ff9a6aa1d42c4bf491b02b6c84952644eada20c7ac2ddf971d5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sky",
+    "url": "https://formulae.brew.sh/api/cask/sky.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Bluesky Social client",
+  "homepage": "https://github.com/jcsalterego/Sky.app"
+}

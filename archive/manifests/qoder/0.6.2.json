@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "qoder",
+  "name": "Qoder",
+  "version": "0.6.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.qoder.com/qoder-app/releases/0.6.2/Qoder-mac-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Qoder.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Qoder.app"
+      },
+      "sha256": "d25d0452b5830c39bfca9acce06e12ceca6111d86c96257d3a0498dd2a4e582c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qoder",
+    "url": "https://formulae.brew.sh/api/cask/qoder.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Agentic coding platform",
+  "homepage": "https://qoder.com/",
+  "os": {
+    "min": "12"
+  }
+}

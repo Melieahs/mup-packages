@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "tableflip",
+  "name": "TableFlip",
+  "version": "1.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://update.christiantietze.de/tableflip/v1/TableFlip-v1.7.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TableFlip.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TableFlip.app"
+      },
+      "sha256": "63ddd81524d22477176936492a34175d65bfb18ef00d2aa069badd0afddf639c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tableflip",
+    "url": "https://formulae.brew.sh/api/cask/tableflip.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Edit plain text tables in place: Markdown, CSV, JSON. LaTeX and HTML export",
+  "homepage": "https://tableflipapp.com/"
+}

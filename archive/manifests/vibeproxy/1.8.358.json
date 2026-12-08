@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "vibeproxy",
+  "name": "VibeProxy",
+  "version": "1.8.358",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/automazeio/vibeproxy/releases/download/v1.8.358/VibeProxy-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "VibeProxy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VibeProxy.app"
+      },
+      "sha256": "021e4c4ebd25a9b0de4db6b3a54dd32b9b745c5fc8c53965ea8d5d46cde6bea6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vibeproxy",
+    "url": "https://formulae.brew.sh/api/cask/vibeproxy.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Menu bar app for using AI subscriptions with coding tools",
+  "homepage": "https://github.com/automazeio/vibeproxy",
+  "os": {
+    "min": "13"
+  }
+}

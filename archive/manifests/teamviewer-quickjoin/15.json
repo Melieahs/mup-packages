@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "teamviewer-quickjoin",
+  "name": "TeamViewer QuickJoin",
+  "version": "15",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.teamviewer.com//download/version_15x/TeamViewerQJ.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TeamViewerQJ.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TeamViewerQJ.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "teamviewer-quickjoin",
+    "url": "https://formulae.brew.sh/api/cask/teamviewer-quickjoin.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 TeamViewer QuickJoin.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Standalone TeamViewer app for joining presentations and meetings",
+  "homepage": "https://www.teamviewer.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "aliases: TeamViewer QJ; 未校验（上游 no_check）"
+}

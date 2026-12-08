@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "executor",
+  "name": "Executor",
+  "version": "1.6.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/RhysSullivan/executor/releases/download/v1.6.11/executor-desktop-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Executor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Executor.app"
+      },
+      "sha256": "f93a2b3841621712ac97e6c146b703cf9cd850be1da8462a27314fb34bdaa880"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "executor",
+    "url": "https://formulae.brew.sh/api/cask/executor.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool discovery and execution layer for AI agents",
+  "homepage": "https://executor.sh/",
+  "os": {
+    "min": "12"
+  }
+}

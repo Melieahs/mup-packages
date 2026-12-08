@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "cinderella",
+  "name": "Cinderella",
+  "version": "3.0.2140",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://beta.cinderella.de/Cinderella-3.0.2140.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Cinderella.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Cinderella.app"
+      },
+      "sha256": "e8b038e47c5c378013b2499f95c28616a1474e1216b3a52127846b4814f16b04"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cinderella",
+    "url": "https://formulae.brew.sh/api/cask/cinderella.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Interactive Geometry Software",
+  "homepage": "https://cinderella.de/"
+}

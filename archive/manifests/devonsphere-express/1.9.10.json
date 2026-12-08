@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "devonsphere-express",
+  "name": "DEVONsphere Express",
+  "version": "1.9.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.devontechnologies.com/download/devonsphere/1.9.10/DEVONsphere_Express.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DEVONsphere Express.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DEVONsphere Express.app"
+      },
+      "sha256": "9e3da18965f7543d5c07a29a54666725d2a7cda82591ada68eee9221816a53cf"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "devonsphere-express",
+    "url": "https://formulae.brew.sh/api/cask/devonsphere-express.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Find items related to the frontmost document locally or online",
+  "homepage": "https://www.devontechnologies.com/apps/devonsphere",
+  "os": {
+    "min": "13"
+  }
+}

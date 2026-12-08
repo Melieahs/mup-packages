@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ipsecuritas",
+  "name": "IPSecuritas",
+  "version": "5.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.lobotomo.com/download/ipsecuritas-5.0.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "IPSecuritas.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "IPSecuritas.app"
+      },
+      "sha256": "b58bc8f3583a34287a3b1987dec37b89fc30eabce54523aaa37f8b21e6390190"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ipsecuritas",
+    "url": "https://formulae.brew.sh/api/cask/ipsecuritas.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "IPSec client",
+  "homepage": "https://www.lobotomo.com/products/IPSecuritas/"
+}

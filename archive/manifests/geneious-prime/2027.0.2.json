@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "geneious-prime",
+  "name": "Geneious Prime",
+  "version": "2027.0.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://assets.geneious.com/installers/geneious/release/Geneious_Prime_mac64_2027_0_2_with_jre.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Geneious Prime.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Geneious Prime.app"
+      },
+      "sha256": "165850f355cd5aaa017f3567db2b796efba1950a1f920bcb958834cdb8f6ec92"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "geneious-prime",
+    "url": "https://formulae.brew.sh/api/cask/geneious-prime.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Bioinformatics software platform",
+  "homepage": "https://www.geneious.com/"
+}

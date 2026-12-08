@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "principle",
+  "name": "Principle",
+  "version": "6.43",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://principleformac.com/download/Principle_6_43.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Principle.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Principle.app"
+      },
+      "sha256": "e6a2def395492c476563e6dc99fcce1e3872166b235b072f2b963dceae13ca96"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "principle",
+    "url": "https://formulae.brew.sh/api/cask/principle.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Design animated and interactive user interfaces",
+  "homepage": "https://principleformac.com/"
+}

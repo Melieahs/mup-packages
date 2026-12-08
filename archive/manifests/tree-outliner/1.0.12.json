@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tree-outliner",
+  "name": "Tree Outliner",
+  "version": "1.0.12",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://macplus-software.com/downloads/Tree%20Outliner.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Tree Outliner.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tree Outliner.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tree-outliner",
+    "url": "https://formulae.brew.sh/api/cask/tree-outliner.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Text outliner",
+  "homepage": "https://noteifyapp.com/tree-outliner/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "未校验（上游 no_check）"
+}

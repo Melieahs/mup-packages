@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "voiden",
+  "name": "Voiden",
+  "version": "2.4.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://voiden-releases.s3.eu-west-1.amazonaws.com/voiden/darwin/x64/Voiden-darwin-x64-2.4.1.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Voiden.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Voiden.app"
+      },
+      "sha256": "1ef38d681662b8b873bc867d5246803e45eca3dbd5cd731e243aa1b4bc2e13b0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "voiden",
+    "url": "https://formulae.brew.sh/api/cask/voiden.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: voiden@beta (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "API development tool",
+  "homepage": "https://voiden.md/",
+  "os": {
+    "min": "13"
+  }
+}

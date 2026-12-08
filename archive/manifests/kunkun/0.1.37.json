@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "kunkun",
+  "name": "Kunkun",
+  "version": "0.1.37",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "tar",
+      "url": "https://download.kunkun.sh/Kunkun-v0.1.37/kunkun_x64.app.tar.gz",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "kunkun.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "kunkun.app"
+      },
+      "sha256": "54a88e04f148039f52f590f811eac189e622b496f81097c8860d722b9447302b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kunkun",
+    "url": "https://formulae.brew.sh/api/cask/kunkun.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "App launcher",
+  "homepage": "https://kunkun.sh/"
+}

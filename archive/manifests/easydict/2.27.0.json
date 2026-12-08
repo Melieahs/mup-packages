@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "easydict",
+  "name": "Easydict",
+  "version": "2.27.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/tisfeng/Easydict/releases/download/2.27.0/Easydict.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Easydict.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Easydict.app"
+      },
+      "sha256": "af770491554485dec81d66b5438c4170b36038e787105837c49abfcecc792c57"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "easydict",
+    "url": "https://formulae.brew.sh/api/cask/easydict.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Dictionary and translator app",
+  "homepage": "https://github.com/tisfeng/Easydict/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ridibooks",
+  "name": "Ridibooks",
+  "version": "0.11.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://viewer-ota.ridicdn.net/pc_electron/Ridibooks-0.11.7-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Ridibooks.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ridibooks.app"
+      },
+      "sha256": "a4a5e72fb33f8d9c47e86383717531a7c81de1f877a8a0ae9c7a0b67b60687fb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ridibooks",
+    "url": "https://formulae.brew.sh/api/cask/ridibooks.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Ebook reader",
+  "homepage": "https://ridibooks.com/support/app/download"
+}

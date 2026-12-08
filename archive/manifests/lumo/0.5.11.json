@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "lumo",
+  "name": "Lumo",
+  "version": "0.5.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://proton.me/download/lumo/darwin/0.5.11/Lumo-0.5.11.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Lumo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Lumo.app"
+      },
+      "sha256": "643b3951bebd0dfd5fff2e5d06b6ae9c2ab88023c89a12e06d5f0a0b475ce815"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lumo",
+    "url": "https://formulae.brew.sh/api/cask/lumo.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "AI assistant",
+  "homepage": "https://proton.me/lumo",
+  "os": {
+    "min": "13"
+  }
+}

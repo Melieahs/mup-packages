@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "multi",
+  "name": "Multi",
+  "version": "3.0.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/hkgumbs/multi/releases/download/v3.0.2/Multi.3.0.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Multi.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Multi.app"
+      },
+      "sha256": "b0130645123e501cfe4d02c7de3c6d8cd9e0bf263af85671244de1d150d84916"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "multi",
+    "url": "https://formulae.brew.sh/api/cask/multi.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Create apps from groups of websites",
+  "homepage": "https://github.com/hkgumbs/multi",
+  "os": {
+    "min": "13"
+  }
+}

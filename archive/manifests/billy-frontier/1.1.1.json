@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "billy-frontier",
+  "name": "Billy Frontier",
+  "version": "1.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/jorio/BillyFrontier/releases/download/v1.1.1/BillyFrontier-1.1.1-mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Billy Frontier.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Billy Frontier.app"
+      },
+      "sha256": "d8200ed658786406d0f8ef3ad56ed9eb3a0c4223a689685888e1454d1bb2de1e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "billy-frontier",
+    "url": "https://formulae.brew.sh/api/cask/billy-frontier.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Arcade style, cowboys in space themed action game from Pangea Software",
+  "homepage": "https://jorio.itch.io/billyfrontier"
+}

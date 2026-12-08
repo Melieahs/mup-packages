@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "notunes",
+  "name": "noTunes",
+  "version": "3.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/tombonez/noTunes/releases/download/v3.5/noTunes-3.5.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "noTunes.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "noTunes.app"
+      },
+      "sha256": "07835cf9f3bf314d11f2ebe528072a200ffa2d55f38de59085979c2d476ea3d5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "notunes",
+    "url": "https://formulae.brew.sh/api/cask/notunes.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Simple application that will prevent iTunes or Apple Music from launching",
+  "homepage": "https://github.com/tombonez/noTunes"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "audio-hijack",
+  "name": "Audio Hijack",
+  "version": "4.6.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.rogueamoeba.com/audiohijack/download/AudioHijack.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Audio Hijack.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Audio Hijack.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "audio-hijack",
+    "url": "https://formulae.brew.sh/api/cask/audio-hijack.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Records audio from any application",
+  "homepage": "https://rogueamoeba.com/audiohijack/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "未校验（上游 no_check）; Audio Hijack 4.6.1 requires macOS 14.4 or higher.\nOlder versions of macOS will download a compatible version after opening the app.\nSee https://www.rogueamoeba.com/support/knowledgebase/?showCategory=Audio+Hijack for more details."
+}

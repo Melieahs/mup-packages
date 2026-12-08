@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "socialstream",
+  "name": "Social Stream",
+  "version": "0.4.40",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/steveseguin/social_stream/releases/download/v0.4.40/socialstreamninja_mac_v0.4.40_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "socialstream.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "socialstream.app"
+      },
+      "sha256": "446b95fa6de9eb9c4a81c167478990dfc94a9148d2eb7c3f7adfb44494f93153"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "socialstream",
+    "url": "https://formulae.brew.sh/api/cask/socialstream.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Consolidate, control, and customise live social messaging streams",
+  "homepage": "https://socialstream.ninja/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "aliases: Social Stream Ninja"
+}

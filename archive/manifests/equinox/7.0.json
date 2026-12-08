@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "equinox",
+  "name": "Equinox",
+  "version": "7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/rlxone/Equinox/releases/download/v7.0/Equinox-Installer.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Equinox.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Equinox.app"
+      },
+      "sha256": "26b2fae0ad89cf2ffafa898e4ca5b7b7566272a6a36ccc26007e314a7f747127"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "equinox",
+    "url": "https://formulae.brew.sh/api/cask/equinox.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Create dynamic wallpapers",
+  "homepage": "https://equinoxmac.com/",
+  "os": {
+    "min": "12"
+  }
+}

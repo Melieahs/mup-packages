@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "claude-status-bar",
+  "name": "Claude Status Bar",
+  "version": "0.4.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/m1ckc3s/claude-status-bar/releases/download/v0.4.5/ClaudeStatusBar.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Claude Status Bar.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Claude Status Bar.app"
+      },
+      "sha256": "dc42a480a86288b3a5ffd65d4f905460608b3fd25600efe5704b59275cb643eb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "claude-status-bar",
+    "url": "https://formulae.brew.sh/api/cask/claude-status-bar.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Menu bar status indicator for Claude Code",
+  "homepage": "https://github.com/m1ckc3s/claude-status-bar",
+  "os": {
+    "min": "12"
+  }
+}

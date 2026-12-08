@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "veepn",
+  "name": "VeePN",
+  "version": "2.4.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.veepn.com/mac/VeePN_v2.4.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VeePN.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VeePN.app"
+      },
+      "sha256": "45997a7428a9a51c25803c9c22a0085e9b4ffb043c6035614b7fa1b980564d48"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "veepn",
+    "url": "https://formulae.brew.sh/api/cask/veepn.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "VPN client",
+  "homepage": "https://veepn.com/vpn-apps/vpn-for-mac/",
+  "os": {
+    "min": "13"
+  }
+}

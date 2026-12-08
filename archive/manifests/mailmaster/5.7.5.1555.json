@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "mailmaster",
+  "name": "NetEase Mail Master",
+  "version": "5.7.5.1555",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://res.126.net/dl/client/macmail/dashi/mail5.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MailMaster.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MailMaster.app"
+      },
+      "sha256": "ea9e2fee9eaa6a53333b487fe3ffe13549329cdb900afc3c1de84ca51413a726",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mailmaster",
+    "url": "https://formulae.brew.sh/api/cask/mailmaster.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Email client",
+  "homepage": "https://dashi.163.com/",
+  "notes": "aliases: 网易邮箱大师"
+}

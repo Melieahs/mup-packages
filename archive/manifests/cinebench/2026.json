@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cinebench",
+  "name": "Cinebench",
+  "version": "2026",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://mx-app-blob-prod.maxon.net/mx-package-production/website/macos/maxon/cinebench/Cinebench2026_macOS.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Cinebench.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Cinebench.app"
+      },
+      "headers": {
+        "referer": "https://www.maxon.net/en/downloads/cinebench-2026-downloads"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cinebench",
+    "url": "https://formulae.brew.sh/api/cask/cinebench.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Hardware benchmarking utility",
+  "homepage": "https://www.maxon.net/products/cinebench/",
+  "notes": "未校验（上游 no_check）"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "franz",
+  "name": "Franz",
+  "version": "6.12.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/meetfranz/franz-6/releases/download/v6.12.1/Franz-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Franz.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Franz.app"
+      },
+      "sha256": "6167e119f7585e429b97c3422a72dc805381f46a07e80f00af1eb56c3e98bf37"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "franz",
+    "url": "https://formulae.brew.sh/api/cask/franz.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Messaging app for WhatsApp, Facebook Messenger, Slack, Telegram and more",
+  "homepage": "https://meetfranz.com/",
+  "os": {
+    "min": "13"
+  }
+}

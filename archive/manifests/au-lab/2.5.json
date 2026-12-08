@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "au-lab",
+  "name": "AU Lab",
+  "version": "2.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.apple.com/apple-music/apple-digital-masters/docs/au_lab.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AU Lab.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AU Lab.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "au-lab",
+    "url": "https://formulae.brew.sh/api/cask/au-lab.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Digital audio mixing application",
+  "homepage": "https://www.apple.com/apple-music/apple-digital-masters/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "未校验（上游 no_check）"
+}

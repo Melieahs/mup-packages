@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "alma",
+  "name": "Alma",
+  "version": "0.4.1745",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updates.alma.now/alma-0.4.1745-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Alma.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Alma.app"
+      },
+      "sha256": "2aa6541feb025791634b48a3b923ccdd69e2e0b68c1d8910fcb9d1fabfae2c21"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "alma",
+    "url": "https://formulae.brew.sh/api/cask/alma.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "AI chat application",
+  "homepage": "https://alma.now/",
+  "os": {
+    "min": "12"
+  }
+}

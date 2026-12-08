@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "webull",
+  "name": "Webull",
+  "version": "9.19.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://u1sweb.webullfintech.com/us/Webull%20Desktop_9.19.6_90001900024_global_universalsigned.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Webull Desktop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Webull Desktop.app"
+      },
+      "sha256": "b0ddb1ab739596f82c02d341b81ad7c6a49b51c0341a53b4d6361f652e2162cf"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "webull",
+    "url": "https://formulae.brew.sh/api/cask/webull.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Desktop client for Webull Financial LLC",
+  "homepage": "https://www.webull.com/",
+  "notes": "build: 90001900024"
+}

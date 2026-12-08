@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "retrobatch",
+  "name": "Retrobatch",
+  "version": "2.4.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://flyingmeat.com/download/Retrobatch-2.4.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Retrobatch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Retrobatch.app"
+      },
+      "sha256": "36d18c815292156351a94d9a22b67c7e342156e9b7411d019e0b4c401dc82de5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "retrobatch",
+    "url": "https://formulae.brew.sh/api/cask/retrobatch.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Batch image processor",
+  "homepage": "https://flyingmeat.com/retrobatch/",
+  "os": {
+    "min": "12"
+  }
+}

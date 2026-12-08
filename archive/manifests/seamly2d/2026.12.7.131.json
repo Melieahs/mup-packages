@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "seamly2d",
+  "name": "Seamly2D",
+  "version": "2026.12.7.131",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/FashionFreedom/Seamly2D/releases/download/v2026.12.7.131/Seamly2D-macos.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Seamly2D.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Seamly2D.app"
+      },
+      "sha256": "c54d8b18518067877132c3588976a96a65454cc0ae4bec676519534bad4e7578"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "seamly2d",
+    "url": "https://formulae.brew.sh/api/cask/seamly2d.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Pattern making software",
+  "homepage": "https://seamly.io/",
+  "os": {
+    "min": "13"
+  }
+}

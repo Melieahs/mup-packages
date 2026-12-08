@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "playonmac",
+  "name": "PlayOnMac",
+  "version": "4.4.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://repository.playonmac.com/PlayOnMac/PlayOnMac_4.4.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PlayOnMac.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PlayOnMac.app"
+      },
+      "sha256": "7be6bee16d8df3e0caa5df6f647ac437a5c4d77ed7fa1b11a1db02edf9c66522"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "playonmac",
+    "url": "https://formulae.brew.sh/api/cask/playonmac.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Allows installation and use of software designed for Windows",
+  "homepage": "https://www.playonmac.com/"
+}

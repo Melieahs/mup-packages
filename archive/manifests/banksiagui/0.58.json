@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "banksiagui",
+  "name": "banksiagui",
+  "version": "0.58",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://banksiagui.com/dl/banksiagui-0.58-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "banksiagui.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "banksiagui.app"
+      },
+      "sha256": "8b31f9e747fdaf8e468a712ab431b96a7c0d8ab16a451c1dd0f790d4bc9c5e40"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "banksiagui",
+    "url": "https://formulae.brew.sh/api/cask/banksiagui.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Chess GUI",
+  "homepage": "https://banksiagui.com/"
+}

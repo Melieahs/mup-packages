@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "packetsender",
+  "name": "Packet Sender",
+  "version": "8.11.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/dannagle/PacketSender/releases/download/v8.11.3/PacketSender_v8.11.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PacketSender.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PacketSender.app"
+      },
+      "sha256": "38380df6905d452927010b968d0ba859b343c29fa621fe85041ed3a8388098db"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "packetsender",
+    "url": "https://formulae.brew.sh/api/cask/packetsender.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Network utility for sending / receiving TCP, UDP, SSL",
+  "homepage": "https://packetsender.com/",
+  "os": {
+    "min": "14"
+  }
+}

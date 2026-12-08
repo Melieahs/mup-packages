@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "mi",
+  "name": "mi",
+  "version": "3.10.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.mimikaki.net/download/mi3.10.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "mi.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "mi.app"
+      },
+      "sha256": "26ca61a698e5f94c2f28b98792029e3aba64be3f42dd5322b6209175cb942a46"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mi",
+    "url": "https://formulae.brew.sh/api/cask/mi.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: mi@beta (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Text editor",
+  "homepage": "https://www.mimikaki.net/"
+}

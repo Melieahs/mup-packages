@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mounty",
+  "name": "Mounty for NTFS",
+  "version": "2.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://mounty.app/releases/Mounty-2.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mounty.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mounty.app"
+      },
+      "sha256": "b5f0867af3ee034c61582bc40e6ebeae549cb4570381ba82d012aca8d5c72888"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mounty",
+    "url": "https://formulae.brew.sh/api/cask/mounty.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Re-mounts write-protected NTFS volumes",
+  "homepage": "https://mounty.app/"
+}

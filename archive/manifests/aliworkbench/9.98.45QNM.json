@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "aliworkbench",
+  "name": "AliWorkBench",
+  "version": "9.98.45QNM",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.alicdn.com/wangwang/AliworkbenchQN_(9.98.45QNM).dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Aliworkbench.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Aliworkbench.app"
+      },
+      "sha256": "00beb339ed985c1447cc36c0393a89158672e72c6fb16a8da284871b0bec76b4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "aliworkbench",
+    "url": "https://formulae.brew.sh/api/cask/aliworkbench.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Merchant workbench for Taobao and Tmall sellers",
+  "homepage": "https://work.taobao.com/",
+  "notes": "aliases: Qian Niu, 千牛"
+}

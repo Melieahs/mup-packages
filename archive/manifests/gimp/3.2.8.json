@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "gimp",
+  "name": "GIMP",
+  "version": "3.2.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.gimp.org/gimp/v3.2/macos/gimp-3.2.8-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "GIMP.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GIMP.app"
+      },
+      "sha256": "7746487985d7143b190692500b58d5317b6ce916a60f8139a76df5eea1e920db"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gimp",
+    "url": "https://formulae.brew.sh/api/cask/gimp.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: gimp@dev (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Free and open-source image editor",
+  "homepage": "https://www.gimp.org/",
+  "notes": "aliases: GNU Image Manipulation Program"
+}

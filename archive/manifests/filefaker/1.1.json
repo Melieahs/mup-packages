@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "filefaker",
+  "name": "FileFaker",
+  "version": "1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://filefaker.com/archive/FileFaker-v1.1.37-Installer.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "FileFaker.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FileFaker.app"
+      },
+      "sha256": "15d0a1cbb98a344b508f82fa3b7ace9c5fe6383c229a72ccc683b29a760d33e9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "filefaker",
+    "url": "https://formulae.brew.sh/api/cask/filefaker.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool for generating fake files",
+  "homepage": "https://filefaker.com/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 37"
+}

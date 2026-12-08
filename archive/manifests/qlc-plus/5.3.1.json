@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "qlc-plus",
+  "name": "Q Light Controller+",
+  "version": "5.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.qlcplus.org/downloads/5.3.1/QLC+_5.3.1_x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "QLC+.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "QLC+.app"
+      },
+      "sha256": "5246fcff53f417dbf7579069314d6779c9c7fb5c7d09a4039c67ce81a490b16f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qlc+",
+    "url": "https://formulae.brew.sh/api/cask/qlc%2B.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Control DMX or analogue lighting systems",
+  "homepage": "https://www.qlcplus.org/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "token: qlc+"
+}

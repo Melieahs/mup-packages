@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "museeks",
+  "name": "Museeks",
+  "version": "0.23.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/martpie/museeks/releases/download/0.23.4/Museeks_0.23.4_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Museeks.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Museeks.app"
+      },
+      "sha256": "ff8b3053fefdabb99c54868e74b4857087ac501bf91a026df60776bded2befb7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "museeks",
+    "url": "https://formulae.brew.sh/api/cask/museeks.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Music player",
+  "homepage": "https://museeks.io/"
+}

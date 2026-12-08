@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "commandpost",
+  "name": "CommandPost",
+  "version": "1.4.27",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/CommandPost/CommandPost/releases/download/1.4.27/CommandPost_1.4.27.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "CommandPost.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CommandPost.app"
+      },
+      "sha256": "c879eb95f6271b54cb6beb3aa04b36d670955df34f7dfe962bdaea75363b19f5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "commandpost",
+    "url": "https://formulae.brew.sh/api/cask/commandpost.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Workflow enhancements for Final Cut Pro",
+  "homepage": "https://commandpost.io/"
+}

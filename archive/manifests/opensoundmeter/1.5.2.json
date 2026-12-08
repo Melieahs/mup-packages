@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "opensoundmeter",
+  "name": "Open Sound Meter",
+  "version": "1.5.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/psmokotnin/osm/releases/download/v1.5.2/OpenSoundMeter_intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "OpenSoundMeter.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenSoundMeter.app"
+      },
+      "sha256": "9fba53e2530cca4b7c46d5ed5e576bcfff59e4a27d85d7d28b017ce71defe7d4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "opensoundmeter",
+    "url": "https://formulae.brew.sh/api/cask/opensoundmeter.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Sound measurement application for tuning audio systems in real-time",
+  "homepage": "https://opensoundmeter.com/"
+}

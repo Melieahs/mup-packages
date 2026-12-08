@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "triggerflo",
+  "name": "TriggerFlo",
+  "version": "2.12.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://triggerflo.app/downloads/TriggerFlo-2.12.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TriggerFlo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TriggerFlo.app"
+      },
+      "sha256": "bf99b8741065276e61fa6007b4067a6c3fa72f3bf661fcb5dc5535c0d1699267"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "triggerflo",
+    "url": "https://formulae.brew.sh/api/cask/triggerflo.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Focus timer and Kanban board for tracking tasks",
+  "homepage": "https://triggerflo.app/",
+  "os": {
+    "min": "12"
+  }
+}

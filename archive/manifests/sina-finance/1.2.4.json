@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "sina-finance",
+  "name": "Sina Finance",
+  "version": "1.2.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://file.finance.sina.com.cn/sinafinancedesktop/install/sinafinancedesktop-1.2.4-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "新浪财经APP.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "新浪财经APP.app"
+      },
+      "sha256": "919d80ef02335970d48b3ce87b13a856f7885d4a871f49ef2ba6b55678710cc6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sina-finance",
+    "url": "https://formulae.brew.sh/api/cask/sina-finance.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Stock market data and financial news platform",
+  "homepage": "https://finance.sina.com.cn/desktopapp/download/",
+  "notes": "aliases: 新浪财经"
+}

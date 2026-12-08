@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "effectcraft",
+  "name": "EffectCraft",
+  "version": "0.26.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "EffectCraft.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "EffectCraft.app"
+      },
+      "sha256": "0e522f524168be056d575c216f8ff0c94ecf917f3b1f806e352c82af60209179"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "effectcraft",
+    "url": "https://formulae.brew.sh/api/cask/effectcraft.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Motion graphics and visual effects compositor",
+  "homepage": "https://getartcraft.com/apps/effectcraft"
+}

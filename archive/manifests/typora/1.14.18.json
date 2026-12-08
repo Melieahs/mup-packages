@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "typora",
+  "name": "Typora",
+  "version": "1.14.18",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.typora.io/mac/Typora-1.14.18.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Typora.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Typora.app"
+      },
+      "sha256": "734b0186d671b2de087d39c1d72235c1f46022376f54d90999579e2effa963f1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "typora",
+    "url": "https://formulae.brew.sh/api/cask/typora.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: typora@dev (not enforced by mup)"
+    },
+    {
+      "feature": "language",
+      "reason": "只生成默认语言 en-US"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Configurable document editor that supports Markdown",
+  "homepage": "https://typora.io/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "language: en-US"
+}

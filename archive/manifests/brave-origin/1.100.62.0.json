@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "brave-origin",
+  "name": "Brave Origin",
+  "version": "1.100.62.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updates-cdn.bravesoftware.com/sparkle/Brave-Origin/stable/200.62/Brave-Origin-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Brave Origin.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Brave Origin.app"
+      },
+      "sha256": "534e4b975606edc19a21a52789dd10a67eb52fe359d4ab8f390d040d7e4f1130"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "brave-origin",
+    "url": "https://formulae.brew.sh/api/cask/brave-origin.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Privacy-focused web browser",
+  "homepage": "https://brave.com/origin",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 200.62"
+}

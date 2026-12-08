@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tagspaces",
+  "name": "TagSpaces",
+  "version": "6.15.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/tagspaces/tagspaces/releases/download/v6.15.1/tagspaces-mac-x64-6.15.1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "TagSpaces.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TagSpaces.app"
+      },
+      "sha256": "21df56d1e0eb2b1944ff8079b98a54d544be82209cd899e832338811690c598d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tagspaces",
+    "url": "https://formulae.brew.sh/api/cask/tagspaces.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Offline, open-source, document manager with tagging support",
+  "homepage": "https://www.tagspaces.org/",
+  "os": {
+    "min": "13"
+  }
+}

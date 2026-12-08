@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "fitbit-os-simulator",
+  "name": "Fitbit OS Simulator",
+  "version": "0.9.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://simulator-updates.fitbit.com/Fitbit%20OS%20Simulator-stable-0.9.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Fitbit OS Simulator.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Fitbit OS Simulator.app"
+      },
+      "sha256": "b948c2b0e44d69b257215233e8b7018fdaa42d8e65ede2145f2d58145fbe86f3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fitbit-os-simulator",
+    "url": "https://formulae.brew.sh/api/cask/fitbit-os-simulator.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Build apps and clock faces for Fitbit",
+  "homepage": "https://dev.fitbit.com/"
+}

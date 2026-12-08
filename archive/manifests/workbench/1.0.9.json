@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "workbench",
+  "name": "Workbench",
+  "version": "1.0.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/mxcl/Workbench/releases/download/1.0.9/Workbench-1.0.9.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Workbench.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Workbench.app"
+      },
+      "sha256": "7fec7bf1fb93854ed87cbaf4d9e21ef964adfc064d731b82a84a499f5b911e1f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "workbench",
+    "url": "https://formulae.brew.sh/api/cask/workbench.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Seamless, automatic, “dotfile” sync to iCloud",
+  "homepage": "https://github.com/mxcl/Workbench"
+}

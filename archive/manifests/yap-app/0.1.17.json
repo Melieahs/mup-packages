@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "yap-app",
+  "name": "Yap",
+  "version": "0.1.17",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/FrigadeHQ/yap/releases/download/v0.1.17/Yap.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Yap.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Yap.app"
+      },
+      "sha256": "8daf1c5f6c714d66fccfaedcc82b2a5144d8b4598c1a34eacfaae86eaef954b7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yap-app",
+    "url": "https://formulae.brew.sh/api/cask/yap-app.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "On-device voice dictation",
+  "homepage": "https://frigade.com/yap",
+  "os": {
+    "min": "26"
+  }
+}

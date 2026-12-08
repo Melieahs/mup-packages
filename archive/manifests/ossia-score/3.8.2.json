@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ossia-score",
+  "name": "ossia score",
+  "version": "3.8.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ossia/score/releases/download/v3.8.2/ossia.score-3.8.2-macOS-Intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "ossia score.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ossia score.app"
+      },
+      "sha256": "87d02b89412a1d74059aaba546978f7f4d85d57e06844cdcb89b7b1c02ef7ef4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ossia-score",
+    "url": "https://formulae.brew.sh/api/cask/ossia-score.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Interactive sequencer for intermedia art",
+  "homepage": "https://ossia.io/",
+  "os": {
+    "min": "12"
+  }
+}

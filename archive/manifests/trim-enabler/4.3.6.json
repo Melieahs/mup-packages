@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "trim-enabler",
+  "name": "Trim Enabler",
+  "version": "4.3.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dl.devmate.com/org.cindori.TrimEnabler4/26/1609590590/TrimEnabler-26.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Trim Enabler.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Trim Enabler.app"
+      },
+      "sha256": "e26f27030303c41cfcfe59fe72ad43202db666bcaaf9047ebf52cbad87896db5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "trim-enabler",
+    "url": "https://formulae.brew.sh/api/cask/trim-enabler.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Enable trim for SSD performance",
+  "homepage": "https://cindori.org/trimenabler/",
+  "notes": "build: 26,1609590590"
+}

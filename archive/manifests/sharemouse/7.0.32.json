@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sharemouse",
+  "name": "ShareMouse",
+  "version": "7.0.32",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.sharemouse.com/ShareMouseSetup.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ShareMouse.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ShareMouse.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sharemouse",
+    "url": "https://formulae.brew.sh/api/cask/sharemouse.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Share peripherals between computers",
+  "homepage": "https://www.sharemouse.com/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "未校验（上游 no_check）"
+}

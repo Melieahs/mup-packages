@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "textexpander",
+  "name": "TextExpander",
+  "version": "8.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.textexpander.com/electron-mac/908.6.999/TextExpander_8.6.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TextExpander.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TextExpander.app"
+      },
+      "sha256": "c4bf220e40b48170d272e586514535ba56f77365ec0b59addb78ea4a020c1b1e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "textexpander",
+    "url": "https://formulae.brew.sh/api/cask/textexpander.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Inserts pre-made snippets of text anywhere",
+  "homepage": "https://textexpander.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 908.6.999"
+}

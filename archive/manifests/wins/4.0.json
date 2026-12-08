@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "wins",
+  "name": "Wins",
+  "version": "4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://winswebsite.s3.us-east-005.backblazeb2.com/Wins.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Wins.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Wins.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wins",
+    "url": "https://formulae.brew.sh/api/cask/wins.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Window manager",
+  "homepage": "https://wins.cool/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 60; 未校验（上游 no_check）"
+}

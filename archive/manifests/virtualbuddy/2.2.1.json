@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "virtualbuddy",
+  "name": "VirtualBuddy",
+  "version": "2.2.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/insidegui/VirtualBuddy/releases/download/2.2.1/VirtualBuddy_v2.2.1-430.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VirtualBuddy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VirtualBuddy.app"
+      },
+      "sha256": "16fac6dddbb012548911c0a6807a882e8df5b5b4897a218923b108aaa333fc63"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "virtualbuddy",
+    "url": "https://formulae.brew.sh/api/cask/virtualbuddy.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "artifact:generate_completions_from_executable",
+      "reason": "P0 不运行程序生成补全"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: virtualbuddy@beta (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Virtualization tool",
+  "homepage": "https://github.com/insidegui/VirtualBuddy",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 430"
+}

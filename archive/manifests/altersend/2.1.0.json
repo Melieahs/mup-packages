@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "altersend",
+  "name": "AlterSend",
+  "version": "2.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/denislupookov/altersend/releases/download/v2.1.0/AlterSend-2.1.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "AlterSend.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AlterSend.app"
+      },
+      "sha256": "c49b14859642b00155ef3d01fa7b5ef447d286ec93bd0735cdad4840a933dc45"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "altersend",
+    "url": "https://formulae.brew.sh/api/cask/altersend.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Secure, peer-to-peer file transfer app",
+  "homepage": "https://altersend.com/",
+  "os": {
+    "min": "12"
+  }
+}

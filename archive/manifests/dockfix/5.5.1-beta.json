@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "dockfix",
+  "name": "DockFix",
+  "version": "5.5.1-beta",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.dockfix.app/downloads/DockFix.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DockFix.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DockFix.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dockfix",
+    "url": "https://formulae.brew.sh/api/cask/dockfix.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Dock replacement",
+  "homepage": "https://www.dockfix.app/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "未校验（上游 no_check）"
+}

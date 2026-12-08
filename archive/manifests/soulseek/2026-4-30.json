@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "soulseek",
+  "name": "Soulseek",
+  "version": "2026-4-30",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://f004.backblazeb2.com/file/SoulseekQt/SoulseekQt-2026-4-30.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SoulseekQt.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SoulseekQt.app"
+      },
+      "sha256": "72fa8c2b91c9eda39c765485c09995299a17834bf62862e37e4d6353bc18f1b7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "soulseek",
+    "url": "https://formulae.brew.sh/api/cask/soulseek.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "File sharing network",
+  "homepage": "https://www.slsknet.org/",
+  "os": {
+    "min": "13"
+  }
+}

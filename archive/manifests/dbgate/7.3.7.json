@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "dbgate",
+  "name": "DbGate",
+  "version": "7.3.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/dbgate/dbgate/releases/download/v7.3.7/dbgate-7.3.7-mac_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DbGate.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DbGate.app"
+      },
+      "sha256": "fc12d8507ac7905a57784973615f116d61f9d959941085cde9459eec19679547"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dbgate",
+    "url": "https://formulae.brew.sh/api/cask/dbgate.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Database manager for MySQL, PostgreSQL, SQL Server, MongoDB, SQLite and others",
+  "homepage": "https://dbgate.org/",
+  "os": {
+    "min": "13"
+  }
+}

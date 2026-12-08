@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "secretive",
+  "name": "Secretive",
+  "version": "3.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/maxgoedjen/secretive/releases/download/v3.0.4/Secretive.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Secretive.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Secretive.app"
+      },
+      "sha256": "696d07812e4431075234a900a0136dbad3131a91086e535fc2b07d69a1d084ba"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "secretive",
+    "url": "https://formulae.brew.sh/api/cask/secretive.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Store SSH keys in the Secure Enclave",
+  "homepage": "https://github.com/maxgoedjen/secretive"
+}

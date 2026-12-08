@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "overview",
+  "name": "Overview",
+  "version": "1.4.1-beta",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://williampierce.io/overview/releases/v1.4.1-beta/Overview.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Overview.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Overview.app"
+      },
+      "sha256": "300ff0a882d1dda924014b3bceb6b32b385711625c244df6d7c06e51ea2f58d1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "overview",
+    "url": "https://formulae.brew.sh/api/cask/overview.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Create live window previews for any application",
+  "homepage": "https://williampierce.io/overview/",
+  "os": {
+    "min": "13"
+  }
+}

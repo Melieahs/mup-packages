@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "superwhisper",
+  "name": "Superwhisper",
+  "version": "3.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://builds.superwhisper.com/v3.2.2/superwhisper.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "superwhisper.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "superwhisper.app"
+      },
+      "sha256": "d6d54e579ed3ff55c2c839fa1639897e730db3b81bdfe22d611ff006d00d9898"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "superwhisper",
+    "url": "https://formulae.brew.sh/api/cask/superwhisper.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Dictation tool including LLM reformatting",
+  "homepage": "https://superwhisper.com/",
+  "os": {
+    "min": "14"
+  }
+}

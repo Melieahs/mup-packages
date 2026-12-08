@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "juice",
+  "name": "Juice",
+  "version": "2017.06.08170217",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/brianmichel/Juice/releases/download/builds%2Fbeta%2F2017.06.08170217/Juice-Beta-2017.06.08170217.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Juice.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Juice.app"
+      },
+      "sha256": "ee308adbd3ee827c2735931844a10f0f779f8953204aeaacb0eb64705244b310"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "juice",
+    "url": "https://formulae.brew.sh/api/cask/juice.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Make your battery information a bit more interesting",
+  "homepage": "https://github.com/brianmichel/Juice"
+}

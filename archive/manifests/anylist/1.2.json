@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "anylist",
+  "name": "AnyList",
+  "version": "1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://s3.amazonaws.com/files.anylistapp.com/mac/AnyList_v1_2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AnyList.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AnyList.app"
+      },
+      "sha256": "be31f177fac4694e6f391a0231e3cb2d834d51c19129696b5191fc1d1b4601f2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "anylist",
+    "url": "https://formulae.brew.sh/api/cask/anylist.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Grocery shopping list",
+  "homepage": "https://www.anylistapp.com/",
+  "notes": "build: 3"
+}

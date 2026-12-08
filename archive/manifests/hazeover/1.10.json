@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "hazeover",
+  "name": "HazeOver",
+  "version": "1.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://hazeover.com/HazeOver.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "HazeOver.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "HazeOver.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hazeover",
+    "url": "https://formulae.brew.sh/api/cask/hazeover.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Windows manager and desktop organiser",
+  "homepage": "https://hazeover.com/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "未校验（上游 no_check）"
+}

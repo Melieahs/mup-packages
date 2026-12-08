@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "rnote",
+  "name": "Rnote",
+  "version": "0.14.2+239",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://gitlab.com/api/v4/projects/44053427/packages/generic/rnote_macos/0.14.2+239/Rnote-0.14.2+239_x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Rnote.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Rnote.app"
+      },
+      "sha256": "fe321bdaa4c065c2ea3d757210316e6c995fa132ada484ce65ebe12586b4a902"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rnote",
+    "url": "https://formulae.brew.sh/api/cask/rnote.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Sketch and take handwritten notes",
+  "homepage": "https://rnote.flxzt.net/",
+  "os": {
+    "min": "13"
+  }
+}

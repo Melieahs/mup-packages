@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "black-ink",
+  "name": "Black Ink",
+  "version": "2.4.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://redsweater.com/blackink/BlackInk2.4.8.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Black Ink.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Black Ink.app"
+      },
+      "sha256": "75a2443cc34e2a2b7241023c3545bdc48250669259d82aaaa0280ff3a7638f36"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "black-ink",
+    "url": "https://formulae.brew.sh/api/cask/black-ink.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Download, solve, and print crossword puzzles",
+  "homepage": "https://redsweater.com/blackink/"
+}

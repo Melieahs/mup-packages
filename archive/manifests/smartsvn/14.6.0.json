@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "smartsvn",
+  "name": "SmartSVN",
+  "version": "14.6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.syntevo.com/smartsvn/smartsvn-14_6_0-macos-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "SmartSVN.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SmartSVN.app"
+      },
+      "sha256": "1acdba42ed4283a6c079d5bd9d6d47d71edae2319a7bc43fef990d1a54fb867d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "smartsvn",
+    "url": "https://formulae.brew.sh/api/cask/smartsvn.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Subversion client",
+  "homepage": "https://www.smartsvn.com/"
+}

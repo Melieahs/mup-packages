@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "makeracam",
+  "name": "MakeraCAM",
+  "version": "0.2.1.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/MakeraInc/MakeraCAM/releases/download/v0.2.1.9/MakeraCAM_Mac_v0.2.1.9.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MakeraCAM.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MakeraCAM.app"
+      },
+      "sha256": "c591506cb661778a3dc08e56a86ad4e033780214ea17e9fc6a9955a1c973d2bd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "makeracam",
+    "url": "https://formulae.brew.sh/api/cask/makeracam.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "CAM software for Makera CNCs",
+  "homepage": "https://www.makera.com/pages/software"
+}

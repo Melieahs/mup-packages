@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "longplay",
+  "name": "Longplay",
+  "version": "1.1.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.longplay.app/mac/Longplay-1.1.11.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Longplay.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Longplay.app"
+      },
+      "sha256": "08568a9a26443389e7cab63918ae488135f2f010bf73adc49d7f8449d2f003d9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "longplay",
+    "url": "https://formulae.brew.sh/api/cask/longplay.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Album-focused music player",
+  "homepage": "https://longplay.rocks/",
+  "os": {
+    "min": "15"
+  }
+}

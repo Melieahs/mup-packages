@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "tm-error-logger",
+  "name": "TM Error Logger",
+  "version": "8.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://carnationsoftware.com/ftp/TM_Error_Logger_Installer.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TM Error Logger.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TM Error Logger.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tm-error-logger",
+    "url": "https://formulae.brew.sh/api/cask/tm-error-logger.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Time Machine error reporting program",
+  "homepage": "https://carnationsoftware.com/TM_Error_Log_WebPage.html",
+  "notes": "未校验（上游 no_check）"
+}

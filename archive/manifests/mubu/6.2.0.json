@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mubu",
+  "name": "Mubu",
+  "version": "6.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://assets.mubu.com/client/6.2.0/Mubu-6.2.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "幕布.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "幕布.app"
+      },
+      "sha256": "b7782893d52422bcdb1f61abccbbbdd77cffa4fb83996bccb248f607a4a5ad69"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mubu",
+    "url": "https://formulae.brew.sh/api/cask/mubu.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Outline note taking and management app",
+  "homepage": "https://mubu.com/"
+}

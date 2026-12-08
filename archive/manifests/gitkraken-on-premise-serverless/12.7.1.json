@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "gitkraken-on-premise-serverless",
+  "name": "GitKraken Serverless",
+  "version": "12.7.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://api.gitkraken.dev/releases/standalone/production/darwin/x64/12.7.1/GitKraken-v12.7.1.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "GitKraken.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GitKraken.app"
+      },
+      "sha256": "3295464b68c8304e53a44fe046f56279935da331e072058939cf256cd28fc67e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gitkraken-on-premise-serverless",
+    "url": "https://formulae.brew.sh/api/cask/gitkraken-on-premise-serverless.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: gitkraken (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Git client focusing on productivity",
+  "homepage": "https://www.gitkraken.com/git-client/on-premise"
+}

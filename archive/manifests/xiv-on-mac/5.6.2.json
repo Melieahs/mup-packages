@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "xiv-on-mac",
+  "name": "XIV on Mac",
+  "version": "5.6.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "tar",
+      "url": "https://softwareupdate.xivmac.com/sites/default/files/update_data/XIV%20on%20Mac5.6.2.tar.xz",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "XIV on Mac.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "XIV on Mac.app"
+      },
+      "sha256": "2b18cffe7738c4b1f14f13fe3fe4d2a858b77d717be6aa129c08e821a42d45a0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "xiv-on-mac",
+    "url": "https://formulae.brew.sh/api/cask/xiv-on-mac.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Wine wrapper, setup tool and launcher for FFXIV",
+  "homepage": "https://www.xivmac.com/",
+  "os": {
+    "min": "14"
+  }
+}

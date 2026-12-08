@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "wowup",
+  "name": "WowUp",
+  "version": "2.25.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/WowUp/WowUp/releases/download/v2.25.5/WowUp-2.25.5.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "WowUp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WowUp.app"
+      },
+      "sha256": "3b9f3aad90be118d5ca7046f0da2c595aef74b257fca7725198c695675283866"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wowup",
+    "url": "https://formulae.brew.sh/api/cask/wowup.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "World of Warcraft addon manager",
+  "homepage": "https://wowup.io/",
+  "os": {
+    "min": "12"
+  }
+}

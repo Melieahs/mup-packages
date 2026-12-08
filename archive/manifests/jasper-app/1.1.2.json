@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "jasper-app",
+  "name": "Jasper",
+  "version": "1.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/jasperapp/jasper/releases/download/v1.1.2/jasper_v1.1.2_mac_x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Jasper.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Jasper.app"
+      },
+      "sha256": "dbbe65c2323d11bb94ec5bf0168b39e1c4cc61f040bd62c50200b07c77942437"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jasper-app",
+    "url": "https://formulae.brew.sh/api/cask/jasper-app.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Issue reader for GitHub",
+  "homepage": "https://jasperapp.io/"
+}

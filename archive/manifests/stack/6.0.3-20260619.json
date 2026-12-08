@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "stack",
+  "name": "STACK",
+  "version": "6.0.3-20260619",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://filehosting-client.transip.nl/packages/stack/v6.0.3-20260619/macos/stack-v6.0.3-20260619.x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "stack.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "stack.app"
+      },
+      "sha256": "12363dbd10b8fd027bf6bb90ef0cfee77ea2e7ebef832af317ba66eeae148d11"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "stack",
+    "url": "https://formulae.brew.sh/api/cask/stack.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Personal online hard drive to store, view and share files",
+  "homepage": "https://www.transip.nl/stack/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "macshot",
+  "name": "macshot",
+  "version": "4.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/sw33tLie/macshot/releases/download/v4.4.0/MacShot.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "macshot.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "macshot.app"
+      },
+      "sha256": "05262f41598031db256d27e6efb3052692b77bc78670b8554f286258cb917835"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macshot",
+    "url": "https://formulae.brew.sh/api/cask/macshot.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Screenshot and screen recording tool",
+  "homepage": "https://github.com/sw33tLie/macshot",
+  "os": {
+    "min": "12"
+  }
+}

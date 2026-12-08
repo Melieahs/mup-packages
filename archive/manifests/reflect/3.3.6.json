@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "reflect",
+  "name": "Reflect Notes",
+  "version": "3.3.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/team-reflect/reflect-electron-updates/releases/download/v3.3.6/Reflect-darwin-universal-3.3.6.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Reflect.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Reflect.app"
+      },
+      "sha256": "476bbf824f6d627a2c2b7acb385e01a606994195313af48fab90afc4d3c9f9ef"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "reflect",
+    "url": "https://formulae.brew.sh/api/cask/reflect.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Note taking app for meetings, ideas, journalling, and research",
+  "homepage": "https://reflect.app/",
+  "os": {
+    "min": "12"
+  }
+}

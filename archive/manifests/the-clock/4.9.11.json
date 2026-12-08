@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "the-clock",
+  "name": "The Clock",
+  "version": "4.9.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://seense.com/the_clock/updateapp/the_clock.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "The Clock.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "The Clock.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "the-clock",
+    "url": "https://formulae.brew.sh/api/cask/the-clock.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Clock and time zone app",
+  "homepage": "https://seense.com/the_clock/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "未校验（上游 no_check）"
+}

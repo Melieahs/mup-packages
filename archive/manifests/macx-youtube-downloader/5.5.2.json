@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "macx-youtube-downloader",
+  "name": "MacX YouTube Downloader",
+  "version": "5.5.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.macxdvd.com/download/macx-youtube-downloader-free.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MacX YouTube Downloader.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MacX YouTube Downloader.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macx-youtube-downloader",
+    "url": "https://formulae.brew.sh/api/cask/macx-youtube-downloader.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to download videos from YouTube",
+  "homepage": "https://www.macxdvd.com/free-youtube-video-downloader-mac/",
+  "notes": "未校验（上游 no_check）"
+}

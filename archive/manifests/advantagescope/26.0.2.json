@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "advantagescope",
+  "name": "AdvantageScope",
+  "version": "26.0.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Mechanical-Advantage/AdvantageScope/releases/download/v26.0.2/advantagescope-mac-x64-v26.0.2.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "AdvantageScope.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AdvantageScope.app"
+      },
+      "sha256": "959aea32909509477d079741456a9aad50ea547710dc3a4d16aa8a1a02a21612"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "advantagescope",
+    "url": "https://formulae.brew.sh/api/cask/advantagescope.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "FRC log analysis tool",
+  "homepage": "https://docs.advantagescope.org/",
+  "os": {
+    "min": "12"
+  }
+}

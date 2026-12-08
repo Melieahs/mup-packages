@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "photostickies",
+  "name": "PhotoStickies",
+  "version": "7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.devontechnologies.com/download/freeware/photostickies/7.0/PhotoStickies.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PhotoStickies.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PhotoStickies.app"
+      },
+      "sha256": "0974611dd58c7f4d944a247bec81aab3ca7165ec8c2081f361b0f65ab256a253"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "photostickies",
+    "url": "https://formulae.brew.sh/api/cask/photostickies.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Show photos or camera feeds on the desktop",
+  "homepage": "https://www.devontechnologies.com/apps/freeware",
+  "os": {
+    "min": "15"
+  }
+}

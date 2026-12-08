@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "movist-pro",
+  "name": "Movist Pro",
+  "version": "2.21.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://update.cocoable.com/MovistPro_2.21.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Movist Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Movist Pro.app"
+      },
+      "sha256": "a0061c287b99fcf7efc9541308d335923b8142ee248f796998ccbf30f9e2357b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "movist-pro",
+    "url": "https://formulae.brew.sh/api/cask/movist-pro.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Media player",
+  "homepage": "https://movistprime.com/",
+  "os": {
+    "min": "12"
+  }
+}

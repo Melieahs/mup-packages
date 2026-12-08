@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "aircall",
+  "name": "Aircall",
+  "version": "3.1.66",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download-electron.aircall.io/Aircall-3.1.66.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Aircall.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Aircall.app"
+      },
+      "sha256": "d61c50d9f3466fe3751abe4945bc45d68cc9f6b71865b8ffa2a9bfd616fdb35b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "aircall",
+    "url": "https://formulae.brew.sh/api/cask/aircall.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Cloud-based call center and phone system software",
+  "homepage": "https://aircall.io/"
+}

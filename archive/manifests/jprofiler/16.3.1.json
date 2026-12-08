@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "jprofiler",
+  "name": "JProfiler",
+  "version": "16.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download-gcdn.ej-technologies.com/jprofiler/jprofiler_macos_16_3_1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "JProfiler.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "JProfiler.app"
+      },
+      "sha256": "2deb697626a32282f21039622e0c237dcf87b3a436410397714c0798db7712b0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jprofiler",
+    "url": "https://formulae.brew.sh/api/cask/jprofiler.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Java profiler",
+  "homepage": "https://www.ej-technologies.com/jprofiler"
+}

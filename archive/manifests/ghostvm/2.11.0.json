@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "ghostvm",
+  "name": "GhostVM",
+  "version": "2.11.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/groundwater/GhostVM/releases/download/v2.11.0/GhostVM-2.11.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "GhostVM.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GhostVM.app"
+      },
+      "sha256": "c974493ca79cf8c0071dbb72da39cedd5e35ab87f19cbd72de542989e619432d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ghostvm",
+    "url": "https://formulae.brew.sh/api/cask/ghostvm.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Native macOS Virtual Machines for Apple Silicon",
+  "homepage": "https://ghostvm.org/",
+  "os": {
+    "min": "15"
+  }
+}

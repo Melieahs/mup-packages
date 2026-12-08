@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "contraste",
+  "name": "Contraste",
+  "version": "1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://contrasteapp.com/contraste-1.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Contraste.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Contraste.app"
+      },
+      "sha256": "ab6ce81efcde8179f9fdf81baff46f90dae45bca580f8582d82c8d1e42aa2c4a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "contraste",
+    "url": "https://formulae.brew.sh/api/cask/contraste.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Check accessibility of text against Web Content Accessibility Guidelines",
+  "homepage": "https://contrasteapp.com/"
+}

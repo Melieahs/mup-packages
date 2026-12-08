@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "keycastr",
+  "name": "KeyCastr",
+  "version": "0.11.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/keycastr/keycastr/releases/download/v0.11.1/KeyCastr.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "KeyCastr.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "KeyCastr.app"
+      },
+      "sha256": "71fb7dd90a9bb96de2990499da280ce03e13cbd559a77477515191864977a65c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "keycastr",
+    "url": "https://formulae.brew.sh/api/cask/keycastr.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Open-source keystroke visualiser",
+  "homepage": "https://github.com/keycastr/keycastr"
+}

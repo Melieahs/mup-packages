@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "laserpecker-design-space",
+  "name": "LaserPecker Design Space",
+  "version": "2.12.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://laserpecker-prod.oss-cn-hongkong.aliyuncs.com/apply/software/pc/LaserPecker-Design-Space-Mac-2.12.1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "LaserPecker Design Space.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LaserPecker Design Space.app"
+      },
+      "sha256": "fec12d652fea335ead976c9c78da91c05b8316399a7fe1014195c66a72ef510a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "laserpecker-design-space",
+    "url": "https://formulae.brew.sh/api/cask/laserpecker-design-space.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Laser engraving and cutting software",
+  "homepage": "https://laserpecker.net/"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "alifix",
+  "name": "Alifix",
+  "version": "1.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://eclecticlight.co/wp-content/uploads/2025/07/alifix14.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Alifix.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Alifix.app"
+      },
+      "sha256": "8bce6e676c5e50aa0644c5794112ca45e14dd4f38af460417ce83f1a32f8cb34"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "alifix",
+    "url": "https://formulae.brew.sh/api/cask/alifix.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Refreshes aliases and identifies broken aliases",
+  "homepage": "https://eclecticlight.co/taccy-signet-precize-alifix-utiutility-alisma/",
+  "notes": "build: 2025.07"
+}

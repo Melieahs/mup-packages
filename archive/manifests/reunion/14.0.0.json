@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "reunion",
+  "name": "Reunion",
+  "version": "14.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://store.leisterpro.com/updates/reunion14/Reunion-14-0-0-260412unr.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Reunion 14.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Reunion 14.app"
+      },
+      "sha256": "149d0de26fa8a9e930c1663dbcaa8e0493c2f0b97f9b23bfe282ae9979ffbb71"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "reunion",
+    "url": "https://formulae.brew.sh/api/cask/reunion.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Genealogy (family tree) app",
+  "homepage": "https://www.leisterpro.com/",
+  "notes": "build: 260412unr"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "trilium-notes",
+  "name": "TriliumNext Notes",
+  "version": "0.108.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.0/TriliumNotes-v0.108.0-macos-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Trilium Notes.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Trilium Notes.app"
+      },
+      "sha256": "31ff5e1215049e169eca9eaaab22331cdb28813565ad42d29cf09085eea81c34"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "trilium-notes",
+    "url": "https://formulae.brew.sh/api/cask/trilium-notes.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Hierarchical note taking application",
+  "homepage": "https://triliumnext.github.io/Docs/",
+  "os": {
+    "min": "13"
+  }
+}

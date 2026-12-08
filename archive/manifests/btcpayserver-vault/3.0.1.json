@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "btcpayserver-vault",
+  "name": "BTCPayServer Vault",
+  "version": "3.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/btcpayserver/BTCPayServer.Vault/releases/download/Vault%2Fv3.0.1/BTCPayServerVault-osx-x64-3.0.1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "BTCPayServer Vault.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BTCPayServer Vault.app"
+      },
+      "sha256": "5176aae4ece6ca93d51cdcc092c43b9f809e40696dffedeb07e3ef4d6972a189"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "btcpayserver-vault",
+    "url": "https://formulae.brew.sh/api/cask/btcpayserver-vault.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "App that allows web applications to access a hardware wallet",
+  "homepage": "https://github.com/btcpayserver/BTCPayServer.Vault"
+}

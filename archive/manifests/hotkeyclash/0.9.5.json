@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "hotkeyclash",
+  "name": "HotkeyClash",
+  "version": "0.9.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Wunderlandmedia/HotkeyClash/releases/download/v0.9.5/HotkeyClash-0.9.5.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "HotkeyClash.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "HotkeyClash.app"
+      },
+      "sha256": "a1f92f2d8afbe2ba08c096e1a06c55e7dc1153a49eabe0a55070764cf4c20a32"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hotkeyclash",
+    "url": "https://formulae.brew.sh/api/cask/hotkeyclash.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Keyboard shortcut conflict detector",
+  "homepage": "https://hotkeyclash.com/",
+  "os": {
+    "min": "14"
+  }
+}

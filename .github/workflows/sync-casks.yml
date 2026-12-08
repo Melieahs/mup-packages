@@ -42,6 +42,11 @@ jobs:
           npm ci
           npm run build
 
+      - name: Archive current source
+        # Freeze the outgoing source set into archive/ before it is regenerated;
+        # each version is copied once and never overwritten.
+        run: node /tmp/mup/scripts/archive-manifests.mjs --source source --archive archive
+
       - name: Generate official source
         # Any non-zero exit (network failure, empty source, batch failure)
         # fails the job; nothing is committed on failure.
@@ -52,11 +57,16 @@ jobs:
         # invalid manual manifest fails the job so nothing partial is published.
         run: node /tmp/mup/scripts/merge-manual.mjs --source source --manual manual --report /tmp/manual-report.json
 
+      - name: Archive generated source
+        # Also archive the freshly generated set so every published version is
+        # present in archive/ (idempotent when nothing is new).
+        run: node /tmp/mup/scripts/archive-manifests.mjs --source source --archive archive
+
       - name: Commit and push changed source files only
         run: |
-          CHANGED=$(git status --porcelain source)
+          CHANGED=$(git status --porcelain source archive)
           if [ -z "$CHANGED" ]; then
-            echo "No changes in source/ - nothing to commit." >> "$GITHUB_STEP_SUMMARY"
+            echo "No changes in source/ or archive/ - nothing to commit." >> "$GITHUB_STEP_SUMMARY"
             exit 0
           fi
           UPSTREAM="$PWD/source/upstream.json"
@@ -72,7 +82,7 @@ jobs:
           } > /tmp/commit-msg.txt
           git config user.name "mup-sync-bot"
           git config user.email "mup-sync-bot@users.noreply.github.com"
-          git add source
+          git add source archive
           git commit -F /tmp/commit-msg.txt
           git push
 

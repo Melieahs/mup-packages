@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "bambusuite",
+  "name": "Bambu Suite",
+  "version": "01.06.01.00",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://public-cdn.bblmw.com/general_pkg/prod/setup/20261124_170530_749/Bambu_Suite_Public_Mac_01.06.01.00.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "BambuSuite.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BambuSuite.app"
+      },
+      "sha256": "6997fc2763ac4c5d9df1790e8cc55f44611c974287ed109e627a6e1971e43b4b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bambusuite",
+    "url": "https://formulae.brew.sh/api/cask/bambusuite.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Software for laser cutting, blade cutting and pen drawing",
+  "homepage": "https://bambulab.com/en/download/suite",
+  "notes": "build: 20261124_170530_749"
+}

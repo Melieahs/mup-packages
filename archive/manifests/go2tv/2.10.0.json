@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "go2tv",
+  "name": "Go2TV",
+  "version": "2.10.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/alexballas/go2tv/releases/download/v2.10.0/go2tv_v2.10.0_macOS_amd64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "go2tv.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "go2tv.app"
+      },
+      "sha256": "d65c432820dff4772b46a7d37bffd6ebc5f51888bc4a1c17f11960b5c44ba433"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "go2tv",
+    "url": "https://formulae.brew.sh/api/cask/go2tv.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Cast media files to Smart TVs and Chromecast devices",
+  "homepage": "https://github.com/alexballas/go2tv"
+}

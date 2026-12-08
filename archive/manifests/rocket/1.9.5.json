@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "rocket",
+  "name": "Rocket",
+  "version": "1.9.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://macrelease.matthewpalmer.net/distribution/appcasts/Rocket-88.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Rocket.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Rocket.app"
+      },
+      "sha256": "a6050156f5cf583fdd8d7f2714967d0d06f9547f91ef9d3ba094f076e0a58c34"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rocket",
+    "url": "https://formulae.brew.sh/api/cask/rocket.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Emoji picker optimised for blind people",
+  "homepage": "https://matthewpalmer.net/rocket/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 88"
+}

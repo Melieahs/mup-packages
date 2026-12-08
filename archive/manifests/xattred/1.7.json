@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "xattred",
+  "name": "xattred",
+  "version": "1.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://eclecticlight.co/wp-content/uploads/2025/12/xattred17.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "xattred.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "xattred.app"
+      },
+      "sha256": "74ef7894a18bd6ea828a300fb8b3ca583826ce99e3b54939ec87a3d56a5ba803"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "xattred",
+    "url": "https://formulae.brew.sh/api/cask/xattred.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Extended attribute editor",
+  "homepage": "https://eclecticlight.co/xattred-sandstrip-xattr-tools/",
+  "notes": "build: 2025.12"
+}

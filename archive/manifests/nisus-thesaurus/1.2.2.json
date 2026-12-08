@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "nisus-thesaurus",
+  "name": "Nisus Thesaurus",
+  "version": "1.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://nisus.com/files/public/NisusThesaurus-v122.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Nisus Thesaurus.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Nisus Thesaurus.app"
+      },
+      "sha256": "cef58bf8e2c2e165a3a8e5e7771fe8dd46a0ffb68baecc6220058faa756ab675"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nisus-thesaurus",
+    "url": "https://formulae.brew.sh/api/cask/nisus-thesaurus.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Electronic thesaurus for the 'Service' menu",
+  "homepage": "https://nisus.com/Thesaurus/"
+}

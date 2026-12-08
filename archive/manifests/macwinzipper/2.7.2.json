@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "macwinzipper",
+  "name": "MacWinZipper",
+  "version": "2.7.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://tida.co.jp/files/MacWinZipper-2.7.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MacWinZipper.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MacWinZipper.app"
+      },
+      "sha256": "c033ac0ccc79babfada6ea2902e5181d339c3bb793bc98e3203f90e626b62d38"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macwinzipper",
+    "url": "https://formulae.brew.sh/api/cask/macwinzipper.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Zip archiver",
+  "homepage": "https://tida.co.jp/macwinzipper"
+}

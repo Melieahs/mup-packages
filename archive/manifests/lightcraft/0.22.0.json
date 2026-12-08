@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "lightcraft",
+  "name": "LightCraft",
+  "version": "0.22.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "LightCraft.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LightCraft.app"
+      },
+      "sha256": "296583a9771d5c14525d32a43f70275699303a6910774f49f14e4dcaf31a8c24"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lightcraft",
+    "url": "https://formulae.brew.sh/api/cask/lightcraft.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Photo library manager and raw image developer",
+  "homepage": "https://getartcraft.com/apps/lightcraft"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "network-share-mounter",
+  "name": "Network Share Mounter",
+  "version": "4.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://gitlab.rrze.fau.de/api/v4/projects/506/packages/generic/networksharemounter/release-4.2.2/NetworkShareMounter-4.2.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Network Share Mounter.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Network Share Mounter.app"
+      },
+      "sha256": "43fe3dd2e8581277f06c0f9831209c3dc30124328ebc6cbab3a27679facd9a7a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "network-share-mounter",
+    "url": "https://formulae.brew.sh/api/cask/network-share-mounter.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Automatically mounts SMB, AFP, and WebDAV network shares",
+  "homepage": "https://www.nsm.faumac.rrze.de/",
+  "os": {
+    "min": "14"
+  }
+}

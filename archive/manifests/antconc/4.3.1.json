@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "antconc",
+  "name": "AntConc",
+  "version": "4.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.laurenceanthony.net/software/antconc/releases/AntConc431/apple-intel/AntConc.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "AntConc.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AntConc.app"
+      },
+      "sha256": "e6be15d1a53d49ab90ae8cbbb9b674257cd26eec2fd0a1dd592f20a0c5f153c4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "antconc",
+    "url": "https://formulae.brew.sh/api/cask/antconc.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Corpus analysis toolkit for concordancing and text analysis",
+  "homepage": "https://www.laurenceanthony.net/software/antconc/"
+}

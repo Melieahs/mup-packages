@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "electerm",
+  "name": "electerm",
+  "version": "6.3.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://mirror.electerm.org/https://github.com/electerm/electerm/releases/download/v6.3.6/electerm-6.3.6-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "electerm.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "electerm.app"
+      },
+      "sha256": "45d5a8fb5a4c35569f42432cd86662baa2c8b49477d57eef99db765d46445b06"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "electerm",
+    "url": "https://formulae.brew.sh/api/cask/electerm.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Terminal/ssh/sftp/telnet/serialport/RDP/VNC/Spice/ftp client",
+  "homepage": "https://electerm.org/",
+  "os": {
+    "min": "13"
+  }
+}

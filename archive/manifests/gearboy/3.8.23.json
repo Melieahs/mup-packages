@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "gearboy",
+  "name": "Gearboy",
+  "version": "3.8.23",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/drhelius/Gearboy/releases/download/3.8.23/Gearboy-3.8.23-desktop-macos-intel.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Gearboy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Gearboy.app"
+      },
+      "sha256": "fe12fc0582ea1b8c32d9d3a95c3964ac5b255e6cfbe990e83e78308dd7dc7fa1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gearboy",
+    "url": "https://formulae.brew.sh/api/cask/gearboy.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Game Boy and Game Boy Color emulator",
+  "homepage": "https://github.com/drhelius/Gearboy"
+}

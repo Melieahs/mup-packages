@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "vcmi",
+  "name": "VCMI",
+  "version": "1.7.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/vcmi/vcmi/releases/download/1.7.5/VCMI-macOS-intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "VCMI.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VCMI.app"
+      },
+      "sha256": "613f7e9c2d515e10ff1eae77bab236308cf5bd08b68ff3d1b65cb7a16cde0ef6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vcmi",
+    "url": "https://formulae.brew.sh/api/cask/vcmi.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Open-source engine for Heroes of Might & Magic III",
+  "homepage": "https://vcmi.eu/"
+}

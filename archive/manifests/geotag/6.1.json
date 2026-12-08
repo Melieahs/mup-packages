@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "geotag",
+  "name": "GeoTag",
+  "version": "6.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.snafu.org/GeoTag/GeoTag-6.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "GeoTag.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GeoTag.app"
+      },
+      "sha256": "fe8a0d4bb3ee5e3dae87e6d3d7e7c990d15dec6d4ccd71c6ff74fbf6e905071a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "geotag",
+    "url": "https://formulae.brew.sh/api/cask/geotag.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "depends:formula",
+      "reason": "mup 不处理 formula 依赖: exiftool"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Geo location editor for images",
+  "homepage": "https://www.snafu.org/GeoTag/",
+  "os": {
+    "min": "26"
+  }
+}

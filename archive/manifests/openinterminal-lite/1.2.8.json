@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "openinterminal-lite",
+  "name": "OpenInTerminal-Lite",
+  "version": "1.2.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/Ji4n1ng/OpenInTerminal/releases/download/v1.2.8/OpenInTerminal-Lite.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OpenInTerminal-Lite.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenInTerminal-Lite.app"
+      },
+      "sha256": "189842433aed140307a17f25e93cbbe496fc0d745b6e7c2e879cb5dab23250af"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "openinterminal-lite",
+    "url": "https://formulae.brew.sh/api/cask/openinterminal-lite.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Finder Toolbar app to open the current directory in Terminal",
+  "homepage": "https://github.com/Ji4n1ng/OpenInTerminal"
+}

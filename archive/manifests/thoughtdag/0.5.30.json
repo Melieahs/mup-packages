@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "thoughtdag",
+  "name": "ThoughtDAG",
+  "version": "0.5.30",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/chenxiachan/thoughtdag/releases/download/v0.5.30/ThoughtDAG-0.5.30.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "ThoughtDAG.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ThoughtDAG.app"
+      },
+      "sha256": "c9be742092a1f82ddde7c3a0724d8bfe47765ef4f10d6bccfb60f0e84a324234"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "thoughtdag",
+    "url": "https://formulae.brew.sh/api/cask/thoughtdag.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Visual workspace for editable LLM context graphs",
+  "homepage": "https://chenxiachan.github.io/thoughtdag/",
+  "os": {
+    "min": "12"
+  }
+}

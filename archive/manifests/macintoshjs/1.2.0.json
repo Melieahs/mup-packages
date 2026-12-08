@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "macintoshjs",
+  "name": "macintosh.js",
+  "version": "1.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/felixrieseberg/macintosh.js/releases/download/v1.2.0/macintosh.js-darwin-x64-1.2.0.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "macintosh.js.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "macintosh.js.app"
+      },
+      "sha256": "1da79360d3c86665657692c4476343ad07b7cf3a9b2588f70833cf0f7caa4a82"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macintoshjs",
+    "url": "https://formulae.brew.sh/api/cask/macintoshjs.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Virtual Apple Macintosh with System 8, running in Electron",
+  "homepage": "https://github.com/felixrieseberg/macintosh.js"
+}

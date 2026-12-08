@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "id": "nova",
+  "name": "Panic Nova",
+  "version": "14.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://panic.com/download/nova/Nova%2014.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Nova.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Nova.app"
+      },
+      "sha256": "80d090495a4b43b78e8558ddc161fd30adafdac287b7a8cafdd9c7fd9cc9940f",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nova",
+    "url": "https://formulae.brew.sh/api/cask/nova.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "artifact:zsh_completion",
+      "reason": "P0 不安装 shell 补全"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Native code editor",
+  "homepage": "https://nova.app/",
+  "os": {
+    "min": "15"
+  }
+}

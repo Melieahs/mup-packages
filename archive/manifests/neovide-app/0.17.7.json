@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "neovide-app",
+  "name": "Neovide",
+  "version": "0.17.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/neovide/neovide/releases/download/0.17.7/Neovide-x86_64-apple-darwin.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Neovide.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Neovide.app"
+      },
+      "sha256": "10a2b79461e3f28fa8deffbfa11c9eb5a001c7843921f516156eb6364945f0a4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "neovide-app",
+    "url": "https://formulae.brew.sh/api/cask/neovide-app.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "depends:formula",
+      "reason": "mup 不处理 formula 依赖: neovim"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Neovim Client",
+  "homepage": "https://github.com/neovide/neovide",
+  "os": {
+    "min": "12"
+  }
+}

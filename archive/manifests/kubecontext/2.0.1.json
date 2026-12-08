@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "kubecontext",
+  "name": "KubeContext",
+  "version": "2.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/turkenh/KubeContext/releases/download/v2.0.1/KubeContext.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "KubeContext.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "KubeContext.app"
+      },
+      "sha256": "9b815995123dcf8a6e90c65600db68fdb38d1e9e362695922b2ec2aad7d74fc2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kubecontext",
+    "url": "https://formulae.brew.sh/api/cask/kubecontext.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Menu bar app for managing Kubernetes contexts",
+  "homepage": "https://github.com/turkenh/KubeContext"
+}

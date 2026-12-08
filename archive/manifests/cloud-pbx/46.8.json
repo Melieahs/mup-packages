@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cloud-pbx",
+  "name": "Cloud PBX",
+  "version": "46.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cpbx-hilfe.deutschland-lan.de/de/direkthilfe/hilfe-downloads/desktop-clients/cloud-pbx-2.0-intel_v46.8",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Cloud PBX 2.0.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Cloud PBX 2.0.app"
+      },
+      "sha256": "a800d65eff4232fbe43a93366e346dbccc179aee27ff2ae9382055406249bc49"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cloud-pbx",
+    "url": "https://formulae.brew.sh/api/cask/cloud-pbx.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Cloud-based telephone system",
+  "homepage": "https://geschaeftskunden.telekom.de/internet-dsl/tarife/festnetz-internet-dsl/companyflex/cloud-pbx",
+  "os": {
+    "min": "13"
+  }
+}

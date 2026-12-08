@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "ddnet",
+  "name": "DDNet",
+  "version": "20.2.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://ddnet.org/downloads/DDNet-20.2.1-macos.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DDNet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DDNet.app"
+      },
+      "sha256": "7a6d1a4c7926b3aa403c71a1cfbee47b4bca0e9ac07a1c0f905260881ca6e78a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ddnet",
+    "url": "https://formulae.brew.sh/api/cask/ddnet.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 DDNet-Server.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Cooperative online platform game based on Teeworlds",
+  "homepage": "https://ddnet.org/"
+}

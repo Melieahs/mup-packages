@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "pinta",
+  "name": "Pinta",
+  "version": "3.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/PintaProject/Pinta/releases/download/3.1.2/Pinta-macos-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Pinta.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pinta.app"
+      },
+      "sha256": "2f386c0d77008b1beab5153d877d5dd750f52e866621ef1ee734143f052b9f83"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pinta",
+    "url": "https://formulae.brew.sh/api/cask/pinta.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Simple Gtk# Paint Program",
+  "homepage": "https://www.pinta-project.com/"
+}

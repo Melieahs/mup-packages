@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mactoy",
+  "name": "Mactoy",
+  "version": "0.8.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/cashcon57/mactoy/releases/download/v0.8.2/Mactoy-0.8.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mactoy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mactoy.app"
+      },
+      "sha256": "6f4585dc75d4bbb47d05935b475ca342d4dc0c0caa3f2bca6c007e37596c1b5c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mactoy",
+    "url": "https://formulae.brew.sh/api/cask/mactoy.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Ventoy installer and disk image flasher",
+  "homepage": "https://github.com/cashcon57/mactoy",
+  "os": {
+    "min": "13"
+  }
+}

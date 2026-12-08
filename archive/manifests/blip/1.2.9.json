@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "blip",
+  "name": "blip",
+  "version": "1.2.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://f000.backblazeb2.com/file/push-mac/Blip-20261203141723.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Blip.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Blip.app"
+      },
+      "sha256": "da9ea995a621f0aeec38c99e388eeb87f4177e335ed4c014d5ab49dbf987a6d3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "blip",
+    "url": "https://formulae.brew.sh/api/cask/blip.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Send any size file between devices",
+  "homepage": "https://blip.net/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 20261203141723"
+}

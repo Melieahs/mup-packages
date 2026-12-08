@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "turbo-boost-switcher",
+  "name": "Turbo Boost Switcher",
+  "version": "2.13.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://turbo-boost-switcher.s3.amazonaws.com/Turbo_Boost_Switcher_v2.13.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Turbo Boost Switcher.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Turbo Boost Switcher.app"
+      },
+      "sha256": "0f0e0e5edd8ceec49b9b744cdce72578775e2124e1c5f930c49e05ee522d98f9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "turbo-boost-switcher",
+    "url": "https://formulae.brew.sh/api/cask/turbo-boost-switcher.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:suite",
+      "reason": "P0 不安装多应用套件"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Enable and disable the Intel CPU Turbo Boost feature",
+  "homepage": "https://www.rugarciap.com/turbo-boost-switcher-for-os-x/",
+  "notes": "turbo-boost-switcher requires a kernel extension to work.\nIf the installation fails, retry after you enable it in:\n  System Settings → Privacy & Security\n\nFor more information, refer to vendor documentation or this Apple Technical Note:\n  https://developer.apple.com/library/content/technotes/tn2459/_index.html"
+}

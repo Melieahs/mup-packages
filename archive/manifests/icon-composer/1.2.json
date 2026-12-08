@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "icon-composer",
+  "name": "Icon Composer",
+  "version": "1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://devimages-cdn.apple.com/design/resources/download/Icon-Composer-1.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Icon Composer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Icon Composer.app"
+      },
+      "sha256": "dce4d78a615e543832fb2cdca3b28a31355cf21d57b6b4ab96f5b278ed7d5af6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "icon-composer",
+    "url": "https://formulae.brew.sh/api/cask/icon-composer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Apple tool to create multi-platform icons",
+  "homepage": "https://developer.apple.com/icon-composer/",
+  "os": {
+    "min": "15"
+  }
+}

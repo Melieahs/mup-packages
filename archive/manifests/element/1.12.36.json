@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "element",
+  "name": "Element",
+  "version": "1.12.36",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://packages.element.io/desktop/update/macos/Element-1.12.36-universal-mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Element.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Element.app"
+      },
+      "sha256": "d68e617407a4237c11c9a209a929fc8ba7030bfa46e734e464f2926228e568ad"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "element",
+    "url": "https://formulae.brew.sh/api/cask/element.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Matrix collaboration client",
+  "homepage": "https://element.io/get-started",
+  "os": {
+    "min": "13"
+  }
+}

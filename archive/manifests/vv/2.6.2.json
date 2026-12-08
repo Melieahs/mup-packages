@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "vv",
+  "name": "VV",
+  "version": "2.6.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/vv-vim/vv/releases/download/v2.6.2/VV-2.6.2-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VV.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VV.app"
+      },
+      "sha256": "87fcc6b32ba68675974dc5771c99d73f71be23db20b5e47ea830d6e414edbd91"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vv",
+    "url": "https://formulae.brew.sh/api/cask/vv.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "depends:formula",
+      "reason": "mup 不处理 formula 依赖: neovim"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Neovim client",
+  "homepage": "https://github.com/vv-vim/vv"
+}

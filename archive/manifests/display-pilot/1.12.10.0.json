@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "display-pilot",
+  "name": "Display Pilot 2",
+  "version": "1.12.10.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://esupportdownload.benq.com/esupport/VERTICAL%20&%20PROFESSIONAL%20DISPLAY/Software/Display%20Pilot%202/Display%20Pilot%202%20for%20Mac_v1.12.10.0_Mac_261013144420.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Display Pilot 2.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Display Pilot 2.app"
+      },
+      "sha256": "03d52c97012a28f1a6ffb8d3545024849dd2bb3a31b0d2d244c758a5a6163164"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "display-pilot",
+    "url": "https://formulae.brew.sh/api/cask/display-pilot.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Display control utility",
+  "homepage": "https://www.benq.com/en-ap/monitor/software/display-pilot-2.html",
+  "notes": "build: 261013144420"
+}

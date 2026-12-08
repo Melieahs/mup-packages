@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "langflow",
+  "name": "Langflow Desktop",
+  "version": "1.13.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/langflow-ai/langflow/releases/download/v1.13.1/Langflow_1.13.1_universal.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Langflow .app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Langflow .app"
+      },
+      "sha256": "852c927f1801ed3abe6ac4527ceb944e020c25803eaf31fe84769236d9c3abac"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "langflow",
+    "url": "https://formulae.brew.sh/api/cask/langflow.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Low-code AI-workflow building tool",
+  "homepage": "https://www.langflow.org/desktop",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: v1.13.1"
+}

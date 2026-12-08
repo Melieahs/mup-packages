@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sim-daltonism",
+  "name": "Sim Daltonism",
+  "version": "2.0.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://littoral.michelf.ca/apps/sim-daltonism/sim-daltonism-2.0.5.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sim Daltonism.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sim Daltonism.app"
+      },
+      "sha256": "f094aa0fbcd7b9b29c4a0af34f1e6b4789467946d3b1eadcacb1085fccb6da72"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sim-daltonism",
+    "url": "https://formulae.brew.sh/api/cask/sim-daltonism.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Colour blindness simulator for videos and images",
+  "homepage": "https://michelf.ca/projects/mac/sim-daltonism/"
+}

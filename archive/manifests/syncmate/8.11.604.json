@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "syncmate",
+  "name": "SyncMate",
+  "version": "8.11.604",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://cdn.electronic.us/products/syncmate/mac/update/SyncMate_8.11.604.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SyncMate.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SyncMate.app"
+      },
+      "sha256": "4ac24541b8c87cef6001b0c9c7063408d2c00b2299f9d112af8fa911772e8e14"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "syncmate",
+    "url": "https://formulae.brew.sh/api/cask/syncmate.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "All-in-one sync tool",
+  "homepage": "https://mac.eltima.com/sync-mac.html",
+  "os": {
+    "min": "12"
+  }
+}

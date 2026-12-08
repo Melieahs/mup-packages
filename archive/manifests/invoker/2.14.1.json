@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "invoker",
+  "name": "Invoker",
+  "version": "2.14.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://invokerdev.fra1.digitaloceanspaces.com/invoker/Invoker-2.14.1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Invoker.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Invoker.app"
+      },
+      "sha256": "2b400cdfc1c238fcbcf7318d08997d3af333a69fef344312e8358000d9d140bc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "invoker",
+    "url": "https://formulae.brew.sh/api/cask/invoker.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Utility for managing Laravel applications",
+  "homepage": "https://invoker.dev/"
+}

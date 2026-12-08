@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "volumehud",
+  "name": "volumeHUD",
+  "version": "4.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/dannystewart/volumeHUD/releases/download/v4.0.1/volumeHUD-4.0.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "volumeHUD.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "volumeHUD.app"
+      },
+      "sha256": "3195e903aeecd1c1c32e8a61ac01ce819613cca854d2056dc14ede97a86cb038"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "volumehud",
+    "url": "https://formulae.brew.sh/api/cask/volumehud.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Bring back the pre-Tahoe volume and brightness HUDs",
+  "homepage": "https://github.com/dannystewart/volumeHUD",
+  "os": {
+    "min": "26"
+  }
+}

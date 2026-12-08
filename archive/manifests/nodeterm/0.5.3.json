@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "nodeterm",
+  "name": "nodeterm",
+  "version": "0.5.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/eneskirca/nodeterm/releases/download/v0.5.3/nodeterm-0.5.3.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "nodeterm.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "nodeterm.app"
+      },
+      "sha256": "dbd6aecedf2b77af0949083804fd5d6f189525aa4cfa8b9cb00abd8e013d19d7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nodeterm",
+    "url": "https://formulae.brew.sh/api/cask/nodeterm.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Node-based terminal manager for terminals and coding agents on a canvas",
+  "homepage": "https://nodeterm.dev/",
+  "os": {
+    "min": "12"
+  }
+}

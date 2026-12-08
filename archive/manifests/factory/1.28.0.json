@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "factory",
+  "name": "Factory",
+  "version": "1.28.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.factory.ai/factory-desktop/releases/1.28.0/darwin/x64/Factory-1.28.0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Factory.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Factory.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "factory",
+    "url": "https://formulae.brew.sh/api/cask/factory.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Native AI agent interface to build, manage, and ship software by Factory",
+  "homepage": "https://www.factory.ai/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "未校验（上游 no_check）"
+}

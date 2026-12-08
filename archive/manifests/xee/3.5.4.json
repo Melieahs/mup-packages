@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "xee",
+  "name": "Xee³",
+  "version": "3.5.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dl.devmate.com/cx.c3.Xee3/69/1640101604/Xee-69.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Xee³.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Xee³.app"
+      },
+      "sha256": "12db74f58ee04f28193e18df964b6a8a8715dfe3f47c7dadc9fea44ead39be0c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "xee",
+    "url": "https://formulae.brew.sh/api/cask/xee.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Image viewer and file browser",
+  "homepage": "https://theunarchiver.com/xee",
+  "notes": "build: 69,1640101604"
+}

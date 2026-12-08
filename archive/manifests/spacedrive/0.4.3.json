@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "spacedrive",
+  "name": "Spacedrive",
+  "version": "0.4.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/spacedriveapp/spacedrive/releases/download/0.4.3/Spacedrive-darwin-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Spacedrive.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Spacedrive.app"
+      },
+      "sha256": "1355c219e5817bfa071c4de2cccca44fcc05ac81a134cbe6c4489e32b9d27d9f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "spacedrive",
+    "url": "https://formulae.brew.sh/api/cask/spacedrive.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Open source cross-platform file explorer",
+  "homepage": "https://github.com/spacedriveapp/spacedrive"
+}

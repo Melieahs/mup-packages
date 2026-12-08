@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "fluor",
+  "name": "Fluor",
+  "version": "2.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Pyroh/Fluor/releases/download/2.5.1/Fluor.2.5.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Fluor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Fluor.app"
+      },
+      "sha256": "adcb2651ab81bc10e4682ef264724b27137444f10f1bbb867e7d0bd7b6063d46"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fluor",
+    "url": "https://formulae.brew.sh/api/cask/fluor.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Change the behavior of the fn keys depending on the active application",
+  "homepage": "https://github.com/Pyroh/Fluor"
+}

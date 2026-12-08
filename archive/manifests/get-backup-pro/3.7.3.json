@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "get-backup-pro",
+  "name": "Get Backup Pro 3",
+  "version": "3.7.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://belightsoft.s3.amazonaws.com/updates/Get+Backup+Pro+3.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Get Backup Pro 3.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Get Backup Pro 3.app"
+      },
+      "sha256": "248f6eae946f266318f687c02de7265089380b8e763701f8f0ff3f212829bdd6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "get-backup-pro",
+    "url": "https://formulae.brew.sh/api/cask/get-backup-pro.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Backup software with folder synchronisation",
+  "homepage": "https://www.belightsoft.com/products/getbackup/"
+}

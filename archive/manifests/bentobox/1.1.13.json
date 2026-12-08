@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "bentobox",
+  "name": "BentoBox",
+  "version": "1.1.13",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://releases.bentobox.friendlyventures.org/1.1.13/bentobox-macos-universal.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "BentoBox.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BentoBox.app"
+      },
+      "sha256": "5b20a9de002709184a711b691eb7258c12d694486fa675655d4a24f7d32f3858"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bentobox",
+    "url": "https://formulae.brew.sh/api/cask/bentobox.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Window manager that organizes desktop applications into predefined zones",
+  "homepage": "https://bentoboxapp.com/",
+  "os": {
+    "min": "15"
+  }
+}

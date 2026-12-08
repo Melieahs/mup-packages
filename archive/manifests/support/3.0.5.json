@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "support",
+  "name": "Support App",
+  "version": "3.0.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/root3nl/SupportApp/releases/download/v3.0.5/Support.3.0.5.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Support.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Support.app"
+      },
+      "sha256": "b19fde9f2e86d84a335d6f550dae2cc9b662b4311f9ef0f31eb7ff40610460cf"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "support",
+    "url": "https://formulae.brew.sh/api/cask/support.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Menu bar app for user and help desk support",
+  "homepage": "https://github.com/root3nl/SupportApp",
+  "os": {
+    "min": "14"
+  }
+}

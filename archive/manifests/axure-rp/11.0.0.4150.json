@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "axure-rp",
+  "name": "Axure RP",
+  "version": "11.0.0.4150",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://axure.cachefly.net/versions/11-0/AxureRP-Setup-4150.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Axure RP 11.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Axure RP 11.app"
+      },
+      "sha256": "5a9e2a9f9c782dcdd6836ff5a1a379a84f9d63e87f14b75d31bb03f148722357"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "axure-rp",
+    "url": "https://formulae.brew.sh/api/cask/axure-rp.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Planning and prototyping tool for developers",
+  "homepage": "https://www.axure.com/"
+}

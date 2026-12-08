@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sxitch",
+  "name": "Sxitch",
+  "version": "1.6.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://pub-de38f9dc4d154d119d16caaa9a29824b.r2.dev/v1.6.2/Sxitch.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sxitch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sxitch.app"
+      },
+      "sha256": "06ec985de2aa6c8788829d3447cdbcc1381581f56cc2fd7f093e3d2a6351919d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sxitch",
+    "url": "https://formulae.brew.sh/api/cask/sxitch.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tree-based app switcher",
+  "homepage": "https://sxitch.app/",
+  "os": {
+    "min": "15"
+  }
+}

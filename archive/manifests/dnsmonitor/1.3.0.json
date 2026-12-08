@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "dnsmonitor",
+  "name": "DNSMonitor",
+  "version": "1.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/objective-see/DNSMonitor/releases/download/v1.3.0/DNSMonitor_1.3.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DNSMonitor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DNSMonitor.app"
+      },
+      "sha256": "2d70c45f55e67d4e71823acd7232e7ad1aa41ca7a2223f8d0263a1474c647e8d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dnsmonitor",
+    "url": "https://formulae.brew.sh/api/cask/dnsmonitor.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:postflight_steps",
+      "reason": "P0 不执行安装后步骤"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Monitor DNS activity",
+  "homepage": "https://objective-see.org/products/utilities.html#DNSMonitor"
+}

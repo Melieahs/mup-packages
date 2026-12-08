@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "shift",
+  "name": "Shift",
+  "version": "9.6.9.1283",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updates.tryshift.com/v9.6.9/stable/shift-v9.6.9.1283-stable-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Shift.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Shift.app"
+      },
+      "sha256": "d08eaee10e9e89971efedb83b7b78586768e55a65306fca237cc64e8bff93cd3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "shift",
+    "url": "https://formulae.brew.sh/api/cask/shift.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Workstation to streamline your accounts, apps, and workflows",
+  "homepage": "https://shift.com/"
+}

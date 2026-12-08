@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "find-my-ports",
+  "name": "find-my-ports",
+  "version": "1.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://12tlni7vrjp0srft.public.blob.vercel-storage.com/find-my-ports/Find%20My%20Ports%201.4.0-KmCUblOLkztgxfVd3uaPti8c5i6BnM.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Find My Ports.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Find My Ports.app"
+      },
+      "sha256": "da35357bc51cc776854b60606f36258b70fb4d350ae7330f17f602beed285753"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "find-my-ports",
+    "url": "https://formulae.brew.sh/api/cask/find-my-ports.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Manager for open development ports and remote Vercel deployments",
+  "homepage": "https://www.findmyports.com/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: KmCUblOLkztgxfVd3uaPti8c5i6BnM"
+}

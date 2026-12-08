@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "curseforge",
+  "name": "CurseForge",
+  "version": "1.328.0-43478",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://curseforge.overwolf.com/electron/mac/CurseForge-1.328.0-43478-universal-mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CurseForge.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CurseForge.app"
+      },
+      "sha256": "f325c86a473a4733039be1af1c4edb5a7c8f41fdda5448ebc3adcc31c3ada20c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "curseforge",
+    "url": "https://formulae.brew.sh/api/cask/curseforge.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Download and manage your addons and mods",
+  "homepage": "https://curseforge.overwolf.com/",
+  "os": {
+    "min": "13"
+  }
+}

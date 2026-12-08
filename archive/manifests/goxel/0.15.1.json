@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "goxel",
+  "name": "Goxel",
+  "version": "0.15.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/guillaumechereau/goxel/releases/download/v0.15.1/goxel-0.15.1-mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Goxel.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Goxel.app"
+      },
+      "sha256": "5a9213166e77bbb80f839499943af37524f5866f37d1948bcaddf9a3fec8f27a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "goxel",
+    "url": "https://formulae.brew.sh/api/cask/goxel.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Open Source Voxel Editor",
+  "homepage": "https://goxel.xyz/"
+}

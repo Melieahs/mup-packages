@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "malus",
+  "name": "Malus",
+  "version": "5.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.getmalus.com/uploads/Malus5_0_1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Malus.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Malus.app"
+      },
+      "sha256": "44214970721df28f482a0ccde1d325addde7a1065a4e371c7694a7803e9a26d1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "malus",
+    "url": "https://formulae.brew.sh/api/cask/malus.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Proxy to help accessing various online media resources/services",
+  "homepage": "https://getmalus.com/"
+}

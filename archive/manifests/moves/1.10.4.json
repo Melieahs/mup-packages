@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "moves",
+  "name": "Moves",
+  "version": "1.10.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/mikker/Moves.app/releases/download/v1.10.4/Moves.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Moves.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Moves.app"
+      },
+      "sha256": "0ed11e8d424b1df88ae3238f33678c05ecabd86cdbb054220fdcab8c28b49f31"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "moves",
+    "url": "https://formulae.brew.sh/api/cask/moves.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Window manager",
+  "homepage": "https://github.com/mikker/Moves.app/",
+  "os": {
+    "min": "13"
+  }
+}

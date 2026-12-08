@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "utools",
+  "name": "uTools",
+  "version": "8.0.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://open.u-tools.cn/download/uTools-8.0.2.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "uTools.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "uTools.app"
+      },
+      "sha256": "44d2b9201d3766774b64d77ddfd4ff40f1b76a359c2f2ef979063f77afd0fa77"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "utools",
+    "url": "https://formulae.brew.sh/api/cask/utools.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Plug-in productivity tool set",
+  "homepage": "https://www.u-tools.cn/"
+}

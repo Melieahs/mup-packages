@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "midiview",
+  "name": "Midi View",
+  "version": "1.2.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://hautetechnique.com/apps/backend/v1/installers/vD6vXdrn",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MidiView.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MidiView.app"
+      },
+      "sha256": "b19a694f3ee6fc839760b7293df47eed87657bb463cafed6313971cd758d64a6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "midiview",
+    "url": "https://formulae.brew.sh/api/cask/midiview.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Monitor MIDI inputs and outputs",
+  "homepage": "https://hautetechnique.com/midi/midiview/",
+  "notes": "build: vD6vXdrn"
+}

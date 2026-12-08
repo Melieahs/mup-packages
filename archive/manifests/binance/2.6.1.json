@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "binance",
+  "name": "Binance",
+  "version": "2.6.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://ftp.binance.com/electron-desktop/mac/production/binance-2.6.1-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Binance.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Binance.app"
+      },
+      "sha256": "e2bb78d93e06e41b9b93bcae735c062692476b83fed5315c541eb9c36595d167"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "binance",
+    "url": "https://formulae.brew.sh/api/cask/binance.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Cryptocurrency exchange",
+  "homepage": "https://binance.com/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "live-home-3d",
+  "name": "Live Home 3D",
+  "version": "5.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://belightsoft.s3.amazonaws.com/updates/LiveHome3D.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Live Home 3D.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Live Home 3D.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "live-home-3d",
+    "url": "https://formulae.brew.sh/api/cask/live-home-3d.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Home & floorplan designer & renderer",
+  "homepage": "https://www.livehome3d.com/mac/live-home-3d",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

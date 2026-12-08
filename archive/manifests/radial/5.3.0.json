@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "radial",
+  "name": "Radial",
+  "version": "5.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://radial.appverge.net/downloads/Radial.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Radial.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Radial.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "radial",
+    "url": "https://formulae.brew.sh/api/cask/radial.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Gesture-based launcher for apps, text snippets, and scripts",
+  "homepage": "https://radial.appverge.net/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "未校验（上游 no_check）"
+}

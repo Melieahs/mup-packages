@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "macdirstat",
+  "name": "MacDirStat",
+  "version": "0.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/phalladar/MacDirStat/releases/download/v0.5.1/MacDirStat.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MacDirStat.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MacDirStat.app"
+      },
+      "sha256": "f2bce53b63615bf89a9c646d91915b058d54c7f60a7e7e9fa6f02b9aa9f7cae3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macdirstat",
+    "url": "https://formulae.brew.sh/api/cask/macdirstat.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Disk space analyser",
+  "homepage": "https://github.com/phalladar/MacDirStat",
+  "os": {
+    "min": "15"
+  }
+}

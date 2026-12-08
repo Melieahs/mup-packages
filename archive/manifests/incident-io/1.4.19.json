@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "incident-io",
+  "name": "incident.io",
+  "version": "1.4.19",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://storage.googleapis.com/incident-io-production-downloads/incident.io-1.4.19.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "incident.io.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "incident.io.app"
+      },
+      "sha256": "a5e1db0122a4742f2287fd881a668754b24304a07038c962f36159fd9a5769c8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "incident-io",
+    "url": "https://formulae.brew.sh/api/cask/incident-io.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Incident management platform",
+  "homepage": "https://incident.io/",
+  "os": {
+    "min": "15"
+  }
+}

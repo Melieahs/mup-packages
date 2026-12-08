@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "pocket-bard",
+  "name": "Pocket Bard",
+  "version": "3.2.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://downloads.pocketbard.app/desktop/channels/stable/pocketbard-3.2.4-245-mac-amd64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Pocket Bard.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pocket Bard.app"
+      },
+      "sha256": "a1695f640d83afe18acf250f0420c9a367638ed0ca12b9cd0099ac156ca54ba8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pocket-bard",
+    "url": "https://formulae.brew.sh/api/cask/pocket-bard.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "TTRPG ambient audio and sound effects",
+  "homepage": "https://www.pocketbard.app/",
+  "notes": "build: 245"
+}

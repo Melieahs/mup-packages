@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "yealink-meeting",
+  "name": "Yealink Meeting",
+  "version": "4.7.42",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.ylyun.com/yealink-meeting/mac-X86/latest/Yealink-Meeting-X86.dmg?v=b655b57e9b9b15c70dca10ad4085a2f0",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Yealink Meeting.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Yealink Meeting.app"
+      },
+      "sha256": "347edf084f8f22e4d96c5785bb1e924328ead2f376be366338c05f69c97566ce"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yealink-meeting",
+    "url": "https://formulae.brew.sh/api/cask/yealink-meeting.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Video communication and virtual meeting platform",
+  "homepage": "https://www.ylyun.com/portal/pc/Download",
+  "notes": "build: b655b57e9b9b15c70dca10ad4085a2f0"
+}

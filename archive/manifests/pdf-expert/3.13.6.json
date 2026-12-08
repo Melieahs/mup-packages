@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "pdf-expert",
+  "name": "PDF Expert",
+  "version": "3.13.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://downloads.pdfexpert.com/pem3/versions/1187/PDFExpert.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PDF Expert.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PDF Expert.app"
+      },
+      "sha256": "1e3f14f1d62d0e508d35acebfec9b0e8cf5a176fd2b8caf3da911d80441f3c20"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pdf-expert",
+    "url": "https://formulae.brew.sh/api/cask/pdf-expert.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: pdf-expert@beta (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "PDF reader, editor and annotator",
+  "homepage": "https://pdfexpert.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 1187"
+}

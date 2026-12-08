@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "psychopy",
+  "name": "PsychoPy",
+  "version": "2026.2.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/psychopy/psychopy/releases/download/2026.2.5/StandalonePsychoPy-2026.2.5post1-macOS-x86_64-3.11.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "PsychoPy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PsychoPy.app"
+      },
+      "sha256": "bc7cec41bc80d90c44d98199e636736a4bc4c7a279ccfefced6b27a863c4478f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "psychopy",
+    "url": "https://formulae.brew.sh/api/cask/psychopy.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Create experiments in behavioral science",
+  "homepage": "https://www.psychopy.org/",
+  "notes": "build: 2026.2.5post1"
+}

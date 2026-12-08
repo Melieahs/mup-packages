@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "diskcatalogmaker",
+  "name": "DiskCatalogMaker",
+  "version": "9.3.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://diskcatalogmaker.com/download/zip/DiskCatalogMaker932.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DiskCatalogMaker.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DiskCatalogMaker.app"
+      },
+      "sha256": "296812ec0df35a3866baf3878adec176de141918ed5c9b0a897b612b4036590e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "diskcatalogmaker",
+    "url": "https://formulae.brew.sh/api/cask/diskcatalogmaker.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Disk management tool",
+  "homepage": "https://diskcatalogmaker.com/",
+  "os": {
+    "min": "12"
+  }
+}

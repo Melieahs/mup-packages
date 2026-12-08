@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "search-browser",
+  "name": "Search",
+  "version": "1.0.26",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/driceroland/Search/releases/download/v1.0.26/Search-Intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Search.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Search.app"
+      },
+      "sha256": "552ae2acb1295e147eada5dee613a1a7a0c138c98cb56141ecbc995ba7a6d634"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "search-browser",
+    "url": "https://formulae.brew.sh/api/cask/search-browser.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "WebKit-based web browser",
+  "homepage": "https://officecommun.com/search",
+  "os": {
+    "min": "14"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "screaming-frog-seo-spider",
+  "name": "Screaming Frog SEO Spider",
+  "version": "25.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.screamingfrog.co.uk/products/seo-spider/ScreamingFrogSEOSpider-25.2-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Screaming Frog SEO Spider.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Screaming Frog SEO Spider.app"
+      },
+      "sha256": "a28ceb8f46b9931d4182c965220769ffceab02504608dc220b75eb03f3323580"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "screaming-frog-seo-spider",
+    "url": "https://formulae.brew.sh/api/cask/screaming-frog-seo-spider.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "SEO site audit tool",
+  "homepage": "https://www.screamingfrog.co.uk/seo-spider/"
+}

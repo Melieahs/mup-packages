@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "stillcolor",
+  "name": "Stillcolor",
+  "version": "1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/aiaf/Stillcolor/releases/download/v1.1/Stillcolor-v1.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Stillcolor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Stillcolor.app"
+      },
+      "sha256": "dfa8c046540764df4bc462479190aafc60ecc6b25d43c54feeab65b2c29ee0f6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "stillcolor",
+    "url": "https://formulae.brew.sh/api/cask/stillcolor.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to disable temporal dithering on Apple Silicon Macs",
+  "homepage": "https://github.com/aiaf/Stillcolor",
+  "os": {
+    "min": "13"
+  }
+}

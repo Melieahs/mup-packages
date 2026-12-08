@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "thumbhost3mf",
+  "name": "ThumbHost3mf",
+  "version": "1.7.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/DavidPhillipOster/ThumbHost3mf/releases/download/1.7.1/ThumbHost3mf1.7.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ThumbHost3mf.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ThumbHost3mf.app"
+      },
+      "sha256": "76c6ad0cb2cefb2ef88efd96949afe0b8f03573871d0192146a6083df5d6e19e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "thumbhost3mf",
+    "url": "https://formulae.brew.sh/api/cask/thumbhost3mf.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Finder thumbnail provider for some .gcode, .bgcode and .3mf files",
+  "homepage": "https://github.com/DavidPhillipOster/ThumbHost3mf/"
+}

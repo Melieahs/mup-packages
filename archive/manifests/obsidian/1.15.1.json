@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "obsidian",
+  "name": "Obsidian",
+  "version": "1.15.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/Obsidian-1.15.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Obsidian.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Obsidian.app"
+      },
+      "sha256": "e05c7e3e2262b14c965bb246dcb74a30fc9098bd669e42957c4d9f788d04fdf4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "obsidian",
+    "url": "https://formulae.brew.sh/api/cask/obsidian.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Knowledge base that works on top of a local folder of plain text Markdown files",
+  "homepage": "https://obsidian.md/",
+  "os": {
+    "min": "12"
+  }
+}

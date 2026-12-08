@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "zedis",
+  "name": "Zedis",
+  "version": "0.18.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/vicanso/zedis/releases/download/v0.18.0/Zedis-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Zedis.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Zedis.app"
+      },
+      "sha256": "62590e8cc2bf41ab79231dac8f7b23b7631dc36926d3fa46ffc1feb7aa897ce5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zedis",
+    "url": "https://formulae.brew.sh/api/cask/zedis.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Redis GUI built with Rust and GPUI",
+  "homepage": "https://github.com/vicanso/zedis",
+  "os": {
+    "min": "12"
+  }
+}

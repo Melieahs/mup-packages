@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "bookends",
+  "name": "Bookends",
+  "version": "16.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.sonnysoftware.com/bookends-for-mac/downloads/Bookends.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Bookends.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Bookends.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bookends",
+    "url": "https://formulae.brew.sh/api/cask/bookends.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Reference management and bibliography software",
+  "homepage": "https://www.sonnysoftware.com/bookends-for-mac",
+  "notes": "未校验（上游 no_check）"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sidebarfavorites-manager",
+  "name": "SidebarFavorites Manager",
+  "version": "1.3.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ivg-design/SidebarFavorites/releases/download/v1.3.2/SidebarFavorites-1.3.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SidebarFavorites Manager.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SidebarFavorites Manager.app"
+      },
+      "sha256": "5f1f4c930e183410df855555085831cc722e5a09a55abe51ae84de0d03fcd9c9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sidebarfavorites-manager",
+    "url": "https://formulae.brew.sh/api/cask/sidebarfavorites-manager.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Finder sidebar icon customiser",
+  "homepage": "https://github.com/ivg-design/SidebarFavorites",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "mini-program-studio",
+  "name": "Mini Program Studio",
+  "version": "3.11.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://alipay-miniapp-public.oss-cn-hangzhou.aliyuncs.com/mfupload/MiniProgramStudio-3.11.0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "小程序开发者工具.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "小程序开发者工具.app"
+      },
+      "sha256": "160f3534b79883e445848c28c2c4a13da5d0fe7814a8a76db4025fb47cff2225"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mini-program-studio",
+    "url": "https://formulae.brew.sh/api/cask/mini-program-studio.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "IDE for the development of Alipay applets",
+  "homepage": "https://opendocs.alipay.com/mini/ide",
+  "notes": "aliases: 小程序开发者工具"
+}

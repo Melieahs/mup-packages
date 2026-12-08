@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "pxplay",
+  "name": "PXPlay",
+  "version": "3.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/streamingdv/PSPlay-Application-Hosting/releases/download/v3.2.0_v9.0.0/PXPlay_3.2.0_macOSX_amd64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "PXPlay.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PXPlay.app"
+      },
+      "sha256": "4c5e1caeb83de5ea95f79bfbe91b67807254253169452e4103a34bb3a203791f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pxplay",
+    "url": "https://formulae.brew.sh/api/cask/pxplay.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Third-party Remote Play client for PlayStation consoles",
+  "homepage": "https://streamingdv.github.io/pxplay/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 9.0.0"
+}

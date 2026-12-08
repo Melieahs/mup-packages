@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "grayjay",
+  "name": "Grayjay desktop",
+  "version": "25",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://updater.grayjay.app/Apps/Grayjay.Desktop/25/Grayjay.Desktop-osx-x64-v25.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Grayjay.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Grayjay.app"
+      },
+      "sha256": "b5400985375913f758b03b6c3d4d16e7878c79cb33c10c9b2f94653344bfacc4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "grayjay",
+    "url": "https://formulae.brew.sh/api/cask/grayjay.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Multi-platform video player",
+  "homepage": "https://grayjay.app/desktop/"
+}

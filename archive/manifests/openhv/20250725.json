@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "openhv",
+  "name": "OpenHV",
+  "version": "20250725",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/OpenHV/OpenHV/releases/download/20250725/OpenHV-20250725.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OpenHV.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenHV.app"
+      },
+      "sha256": "7ccb58351554bbabf2181c6330cfabd139ba555b7f71ee91d9880c7c8110c60f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "openhv",
+    "url": "https://formulae.brew.sh/api/cask/openhv.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Pixel art science-fiction real-time strategy game",
+  "homepage": "https://www.openhv.net/"
+}

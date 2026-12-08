@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "permute",
+  "name": "Permute",
+  "version": "3.14.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://software.charliemonroe.net/trial/permute/v3/Permute_3_4018.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Permute 3.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Permute 3.app"
+      },
+      "sha256": "eacd8883163f43d9b48ae42e0900096a0f7b323488aaf9276ce49dad017f6649"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "permute",
+    "url": "https://formulae.brew.sh/api/cask/permute.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Converts and edits video, audio or image files",
+  "homepage": "https://software.charliemonroe.net/permute/",
+  "notes": "build: 4018"
+}

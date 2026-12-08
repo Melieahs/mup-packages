@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "trae",
+  "name": "Trae",
+  "version": "2.3.106769",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://lf-cdn.trae.ai/obj/trae-ai-us/pkg/app/releases/stable/2.3.106769/darwin/TRAE-darwin-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Trae.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Trae.app"
+      },
+      "sha256": "bf80707312ba96d4d3ddc841b2329745d0c61d86dd667b6685ff5558cbc8107e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "trae",
+    "url": "https://formulae.brew.sh/api/cask/trae.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Adaptive AI IDE",
+  "homepage": "https://www.trae.ai/",
+  "os": {
+    "min": "12"
+  }
+}

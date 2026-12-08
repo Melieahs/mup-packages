@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "splice",
+  "name": "Splice",
+  "version": "5.4.15",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://desktop.splice.com/conveyor/stable/splice-5.4.15-mac-amd64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Splice.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Splice.app"
+      },
+      "sha256": "0748f28de51b1f930d1506c20fd949eeeb683f2d749fcc2649326f85df78f327"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "splice",
+    "url": "https://formulae.brew.sh/api/cask/splice.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Browse and preview sounds from Splice’s entire catalog",
+  "homepage": "https://splice.com/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "daruma",
+  "name": "Daruma",
+  "version": "1.3.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://delivery.kadomaru.app/daruma/Daruma.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Daruma.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Daruma.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "daruma",
+    "url": "https://formulae.brew.sh/api/cask/daruma.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Track your goals using the Daruma Method",
+  "homepage": "https://kadomaru.app/daruma/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "未校验（上游 no_check）"
+}

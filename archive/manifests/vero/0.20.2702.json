@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "vero",
+  "name": "VERO",
+  "version": "0.20.2702",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.vero.co/vero-beta-0.20.2702.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VERO.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VERO.app"
+      },
+      "sha256": "ddc3ceee5b126d64dd49d1acf42fd6e230bc3d588bed7c44bc556944d88d4913"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vero",
+    "url": "https://formulae.brew.sh/api/cask/vero.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Ad-free, Algorithm-free Social",
+  "homepage": "https://vero.co/"
+}

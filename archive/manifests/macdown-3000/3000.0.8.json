@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "macdown-3000",
+  "name": "MacDown 3000",
+  "version": "3000.0.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/schuyler/macdown3000/releases/download/v3000.0.8/MacDown-3000.0.8.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MacDown 3000.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MacDown 3000.app"
+      },
+      "sha256": "9d24f5d9e84319893854819c8ff148a8933015fba1ab69a2e3b0480a5bff65b7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "macdown-3000",
+    "url": "https://formulae.brew.sh/api/cask/macdown-3000.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: macdown (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Markdown editor with live preview and syntax highlighting",
+  "homepage": "https://macdown.app/"
+}

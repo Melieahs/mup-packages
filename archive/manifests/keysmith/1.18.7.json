@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "keysmith",
+  "name": "Keysmith",
+  "version": "1.18.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://keysmith.app/versions/Keysmith-1.18.7.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Keysmith.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Keysmith.app"
+      },
+      "sha256": "d5be3d267ddedd38b67b04b2cc0608969e85b65b4317a32d66de2d6f9c4318eb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "keysmith",
+    "url": "https://formulae.brew.sh/api/cask/keysmith.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Create custom keyboard shortcuts for anything",
+  "homepage": "https://www.keysmith.app/"
+}

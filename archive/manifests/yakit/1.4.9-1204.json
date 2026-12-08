@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "yakit",
+  "name": "Yakit",
+  "version": "1.4.9-1204",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/yaklang/yakit/releases/download/v1.4.9-1204/Yakit-1.4.9-1204-darwin-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Yakit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Yakit.app"
+      },
+      "sha256": "cff57dbc4a118603b4e0d332e150ad47df6619c0fb773acc0be989f293352e20"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yakit",
+    "url": "https://formulae.brew.sh/api/cask/yakit.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Cybersecurity platform",
+  "homepage": "https://github.com/yaklang/yakit",
+  "os": {
+    "min": "13"
+  }
+}

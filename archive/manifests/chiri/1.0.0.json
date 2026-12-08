@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "chiri",
+  "name": "Chiri",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/chiriapp/chiri/releases/download/app-v1.0.0/Chiri_1.0.0_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Chiri.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Chiri.app"
+      },
+      "sha256": "23367f9701f16ac8a561d934288d70d55feb4a52d2b9b5669cf04fbeac64d1fd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "chiri",
+    "url": "https://formulae.brew.sh/api/cask/chiri.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "CalDAV-compatible task management app",
+  "homepage": "https://github.com/chiriapp/chiri",
+  "os": {
+    "min": "12"
+  }
+}

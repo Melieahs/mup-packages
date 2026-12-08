@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "nao",
+  "name": "nao",
+  "version": "0.17.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://storage.googleapis.com/nao-releases/nao/darwin-x64/0.17.0/nao.x64.0.17.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "nao.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "nao.app"
+      },
+      "sha256": "2bd628d3b3a5dd82b431b7daa35b75563913ea1d9378266d2aafb35fce62d95c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nao",
+    "url": "https://formulae.brew.sh/api/cask/nao.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "AI code editor for data",
+  "homepage": "https://getnao.io/"
+}

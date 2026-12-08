@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sound-studio",
+  "name": "Sound Studio",
+  "version": "4.11.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.felttip.com/sound_studio_4.11.0.t.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sound Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sound Studio.app"
+      },
+      "sha256": "3676e1fe56c4c6df3400ee00d2864b3130611e0c30cf7f9e253eab8b5938e594"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sound-studio",
+    "url": "https://formulae.brew.sh/api/cask/sound-studio.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Audio recorder and editor",
+  "homepage": "https://www.felttip.com/ss/",
+  "os": {
+    "min": "14"
+  }
+}

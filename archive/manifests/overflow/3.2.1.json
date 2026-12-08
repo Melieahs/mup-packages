@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "overflow",
+  "name": "Overflow",
+  "version": "3.2.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://stunt.s3.amazonaws.com/overflow_3.2.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Overflow 3.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Overflow 3.app"
+      },
+      "sha256": "61c40e5d497a0f0e26dfb4062fbb958cbb9a0ea7895a7fcff64edca3e265f034"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "overflow",
+    "url": "https://formulae.brew.sh/api/cask/overflow.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Visual application launcher",
+  "homepage": "https://stuntsoftware.com/overflow/"
+}

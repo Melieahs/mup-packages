@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "displaybuddy",
+  "name": "DisplayBuddy",
+  "version": "3.9.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://displaybuddy.app/public/DisplayBuddy_3.9.9.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DisplayBuddy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DisplayBuddy.app"
+      },
+      "sha256": "38a108b402f9e4de21d27a47131abe7c629e3e3b2417bc915161adf9fd38ad2a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "displaybuddy",
+    "url": "https://formulae.brew.sh/api/cask/displaybuddy.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Monitor resolution and settings manager",
+  "homepage": "https://displaybuddy.app/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "siliconscope",
+  "name": "SiliconScope",
+  "version": "4.9.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/kennss/SiliconScope/releases/download/v4.9.4/SiliconScope-4.9.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SiliconScope.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SiliconScope.app"
+      },
+      "sha256": "f49eca3af4a8721a6ac2364cbd4fe1cc6abdf5f3f56b6249a2749fa255fcba3e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "siliconscope",
+    "url": "https://formulae.brew.sh/api/cask/siliconscope.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "System monitor for Apple Silicon with ANE, Media Engine and bandwidth tracking",
+  "homepage": "https://siliconscope.calidalab.ai/",
+  "os": {
+    "min": "14"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "turbotax-2024",
+  "name": "TurboTax 2024",
+  "version": "2024.000.0197",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloadpatch.esd.intuit.com/ESD/Files/CTG/comp/CDF2923898FA2C4CBF32E40F34749D18/v1/Content/Mac_TurboTax_Download2024.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TurboTax 2024.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TurboTax 2024.app"
+      },
+      "sha256": "b2031eec5065f8a591362d33de679760f7c864e0f14e2bd16a556d5b90768fcd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "turbotax-2024",
+    "url": "https://formulae.brew.sh/api/cask/turbotax-2024.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tax declaration for the fiscal year 2024",
+  "homepage": "https://turbotax.intuit.com/personal-taxes/cd-download/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: CDF2923898FA2C4CBF32E40F34749D18"
+}

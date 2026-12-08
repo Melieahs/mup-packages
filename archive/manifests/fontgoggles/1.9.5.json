@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "fontgoggles",
+  "name": "FontGoggles",
+  "version": "1.9.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/justvanrossum/fontgoggles/releases/download/v1.9.5/FontGoggles.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "FontGoggles.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FontGoggles.app"
+      },
+      "sha256": "fc4bc45ab2520dbd1548efa37b750876bd0279a55d52c51bc0c394d06990b72e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fontgoggles",
+    "url": "https://formulae.brew.sh/api/cask/fontgoggles.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Font viewer for various font formats",
+  "homepage": "https://fontgoggles.org/"
+}

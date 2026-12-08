@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "readdle-spark",
+  "name": "Spark",
+  "version": "3.33.2.141870",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://downloads.sparkmailapp.com/Spark3/mac/dist/3.33.2.141870/Spark.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Spark Desktop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Spark Desktop.app"
+      },
+      "sha256": "66282a8c4c4ccbde70373f1240eed43a2b230ca27a8d83239a7e37e0735b6fb4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "readdle-spark",
+    "url": "https://formulae.brew.sh/api/cask/readdle-spark.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Email client",
+  "homepage": "https://sparkmailapp.com/",
+  "os": {
+    "min": "13"
+  }
+}

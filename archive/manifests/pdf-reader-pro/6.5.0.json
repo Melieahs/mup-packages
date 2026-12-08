@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "pdf-reader-pro",
+  "name": "PDF Reader Pro",
+  "version": "6.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.pdfreaderpro.com/download/mac/PDFReaderPro_v6.5.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PDF Reader Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PDF Reader Pro.app"
+      },
+      "sha256": "31399e6749333e7b9e8b48f1e3e399f6170f173352335e35706acdf1307924c7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pdf-reader-pro",
+    "url": "https://formulae.brew.sh/api/cask/pdf-reader-pro.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Read, annotate, edit, convert, create, OCR, fill forms and sign PDFs",
+  "homepage": "https://www.pdfreaderpro.com/"
+}

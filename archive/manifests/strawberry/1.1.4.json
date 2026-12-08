@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "strawberry",
+  "name": "Strawberry",
+  "version": "1.1.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://strawberrybucket.com/strawberry-1.1.4-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Strawberry.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Strawberry.app"
+      },
+      "sha256": "819968b92f5200386850ec3c08c60da05f75aade918589d38bcab788dec4c735"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "strawberry",
+    "url": "https://formulae.brew.sh/api/cask/strawberry.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "AI-powered web browser",
+  "homepage": "https://strawberrybrowser.com/",
+  "os": {
+    "min": "13"
+  }
+}

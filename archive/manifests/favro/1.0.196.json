@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "favro",
+  "name": "Favro",
+  "version": "1.0.196",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.favro.com/FavroDesktop/macOS/x64/Favro-1.0.196.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Favro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Favro.app"
+      },
+      "sha256": "66558a20fc9a924bffb1298580959d8d0ed450be04478575a6466cde47bdaf4e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "favro",
+    "url": "https://formulae.brew.sh/api/cask/favro.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Collaborative planning app",
+  "homepage": "https://www.favro.com/",
+  "os": {
+    "min": "12"
+  }
+}

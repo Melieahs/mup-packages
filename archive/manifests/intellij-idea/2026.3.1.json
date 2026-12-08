@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "intellij-idea",
+  "name": "IntelliJ IDEA Ultimate",
+  "version": "2026.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.jetbrains.com/idea/ideaIU-2026.3.1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "IntelliJ IDEA.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "IntelliJ IDEA.app"
+      },
+      "sha256": "652f448ad40200a44246ddb79f37a659858bb0d5334f161970633e0384748947"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "intellij-idea",
+    "url": "https://formulae.brew.sh/api/cask/intellij-idea.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: intellij-idea@eap (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Java IDE by JetBrains",
+  "homepage": "https://www.jetbrains.com/idea/",
+  "notes": "build: 263.8311.190"
+}

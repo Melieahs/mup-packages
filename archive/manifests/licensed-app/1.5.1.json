@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "licensed-app",
+  "name": "Licensed",
+  "version": "1.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://amarsagoo.info/licensed/Licensed.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Licensed.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Licensed.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "licensed-app",
+    "url": "https://formulae.brew.sh/api/cask/licensed-app.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Software license manager",
+  "homepage": "https://amarsagoo.info/licensed/",
+  "notes": "未校验（上游 no_check）"
+}

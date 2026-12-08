@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "exifrenamer",
+  "name": "ExifRenamer",
+  "version": "2.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.qdev.de/downloads/files/ExifRenamer.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ExifRenamer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ExifRenamer.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "exifrenamer",
+    "url": "https://formulae.brew.sh/api/cask/exifrenamer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to rename digital photos, movie- and audio-clips",
+  "homepage": "https://www.qdev.de/?location=mac/exifrenamer&forcelang=en",
+  "notes": "build: 15; 未校验（上游 no_check）"
+}

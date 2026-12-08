@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "neat",
+  "name": "Neat",
+  "version": "0.0.65",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/neat-run/activity-feed-public/releases/download/v0.0.65/Neat-0.0.65.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Neat.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Neat.app"
+      },
+      "sha256": "89bd379a383da5226da12db1bbf938b388d0b785d7caa3e78f2d4878d56bd41a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "neat",
+    "url": "https://formulae.brew.sh/api/cask/neat.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "GitHub and Linear notifications on your desktop and menu bar",
+  "homepage": "https://neat.run/",
+  "os": {
+    "min": "13"
+  }
+}

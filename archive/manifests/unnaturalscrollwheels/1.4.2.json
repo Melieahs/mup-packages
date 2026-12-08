@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "unnaturalscrollwheels",
+  "name": "UnnaturalScrollWheels",
+  "version": "1.4.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ther0n/UnnaturalScrollWheels/releases/download/1.4.2/UnnaturalScrollWheels-1.4.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "UnnaturalScrollWheels.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "UnnaturalScrollWheels.app"
+      },
+      "sha256": "b75c3e5ebb13f94053e593d33f4e1019327d7cb60342214beae65aab7843eb88"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "unnaturalscrollwheels",
+    "url": "https://formulae.brew.sh/api/cask/unnaturalscrollwheels.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to invert scroll direction for physical scroll wheels",
+  "homepage": "https://github.com/ther0n/UnnaturalScrollWheels"
+}

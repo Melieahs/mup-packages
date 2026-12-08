@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "betterdisplay",
+  "name": "BetterDisplay",
+  "version": "4.3.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/waydabber/BetterDisplay/releases/download/v4.3.7/BetterDisplay-v4.3.7.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "BetterDisplay.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BetterDisplay.app"
+      },
+      "sha256": "be3ce2d57702156e1263e320a1868e6313818a78aa1b0b9ad4aee26d6e999928"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "betterdisplay",
+    "url": "https://formulae.brew.sh/api/cask/betterdisplay.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Display management tool",
+  "homepage": "https://betterdisplay.pro/"
+}

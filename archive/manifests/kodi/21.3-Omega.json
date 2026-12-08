@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "kodi",
+  "name": "Kodi",
+  "version": "21.3-Omega",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://mirrors.kodi.tv/releases/osx/x86_64/kodi-21.3-Omega-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Kodi.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Kodi.app"
+      },
+      "sha256": "88f55cd3490f14a743fd5f2295242ff552b2491bc7ded9d5df6d30d585f8dfa4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kodi",
+    "url": "https://formulae.brew.sh/api/cask/kodi.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Free and open-source media player",
+  "homepage": "https://kodi.tv/"
+}

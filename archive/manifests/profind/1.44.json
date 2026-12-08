@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "profind",
+  "name": "ProFind",
+  "version": "1.44",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.zeroonetwenty.com/profind/downloads/ProFind144.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ProFind.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ProFind.app"
+      },
+      "sha256": "464a909edc97f754a1665552061ed0d2c8167a00e1ec98774699a87eb99fbbaa"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "profind",
+    "url": "https://formulae.brew.sh/api/cask/profind.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "File search app",
+  "homepage": "https://www.zeroonetwenty.com/profind/",
+  "os": {
+    "min": "12"
+  }
+}

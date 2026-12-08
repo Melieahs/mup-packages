@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "screen-studio",
+  "name": "Screen Studio",
+  "version": "4.2.1-5116",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://screenstudioassets.com/releases/4.2.1-5116/Screen%20Studio-4.2.1-5116-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Screen Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Screen Studio.app"
+      },
+      "sha256": "74012bdbe15b78aaf014f30dc104c83ff3bc89ef7ad380ddf4eed5576a14c722"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "screen-studio",
+    "url": "https://formulae.brew.sh/api/cask/screen-studio.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Screen recorder and editor",
+  "homepage": "https://screen.studio/",
+  "os": {
+    "min": "12"
+  }
+}

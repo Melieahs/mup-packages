@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "onit-sidekick",
+  "name": "SideKick",
+  "version": "3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/synth-inc/onit/releases/download/v3.0/SideKick-3.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "SideKick.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SideKick.app"
+      },
+      "sha256": "1aaeee17ffb4b05ca2a9168a2319dd9b4d31f485868433a858acfda86a23a4d8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "onit-sidekick",
+    "url": "https://formulae.brew.sh/api/cask/onit-sidekick.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "AI chat panel",
+  "homepage": "https://www.cloudless.so/ai-sidebar",
+  "os": {
+    "min": "14"
+  }
+}

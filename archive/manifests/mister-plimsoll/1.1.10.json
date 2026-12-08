@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mister-plimsoll",
+  "name": "Mister Plimsoll",
+  "version": "1.1.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.misterplimsoll.app/downloads/MisterPlimsoll-1.1.10.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mister Plimsoll.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mister Plimsoll.app"
+      },
+      "sha256": "c0fb09fc0eaacebcff8815f030a97e2275cbf134079e85e568cc0022dba61035"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mister-plimsoll",
+    "url": "https://formulae.brew.sh/api/cask/mister-plimsoll.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Storage volume usage monitoring and fullness notifications",
+  "homepage": "https://www.misterplimsoll.app/",
+  "os": {
+    "min": "14"
+  }
+}

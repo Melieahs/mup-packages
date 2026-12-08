@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "touchosc",
+  "name": "touchosc",
+  "version": "1.5.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://hexler.net/pub/touchosc/touchosc-1.5.5.272-macos.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TouchOSC.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TouchOSC.app"
+      },
+      "sha256": "4ae8b9f1df7f886b8f5f9972fb6b950d13db057b1af11cc9080e3e28d6d66a1b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "touchosc",
+    "url": "https://formulae.brew.sh/api/cask/touchosc.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "MIDI and OSC Controller Software",
+  "homepage": "https://hexler.net/touchosc",
+  "notes": "build: 272"
+}

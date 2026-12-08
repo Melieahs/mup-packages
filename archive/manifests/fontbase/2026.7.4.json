@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "fontbase",
+  "name": "FontBase",
+  "version": "2026.7.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://releases.fontba.se/mac/FontBase-2026.7.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "FontBase.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FontBase.app"
+      },
+      "sha256": "8d8d95086a5dd44c5263d2c87a942873b79a2ae334be530c0ab110d901b8e41f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fontbase",
+    "url": "https://formulae.brew.sh/api/cask/fontbase.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Font manager",
+  "homepage": "https://fontba.se/",
+  "os": {
+    "min": "12"
+  }
+}

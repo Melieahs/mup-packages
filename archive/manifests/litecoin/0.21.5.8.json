@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "litecoin",
+  "name": "Litecoin",
+  "version": "0.21.5.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.litecoin.org/litecoin-0.21.5.8/osx/litecoin-0.21.5.8-osx.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Litecoin-Qt.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Litecoin-Qt.app"
+      },
+      "sha256": "6ea3b94379be34239a521b410260dc92b1fed0e436c2ffb1b72a5065ed5db5c1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "litecoin",
+    "url": "https://formulae.brew.sh/api/cask/litecoin.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:postflight_steps",
+      "reason": "P0 不执行安装后步骤"
+    },
+    {
+      "feature": "artifact:preflight_steps",
+      "reason": "P0 不执行安装前步骤"
+    },
+    {
+      "feature": "artifact:uninstall_preflight_steps",
+      "reason": "P0 不执行卸载前步骤"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Cryptocurrency wallet",
+  "homepage": "https://litecoin.org/"
+}

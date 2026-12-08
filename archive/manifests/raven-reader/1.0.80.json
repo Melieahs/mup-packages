@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "raven-reader",
+  "name": "Raven Reader",
+  "version": "1.0.80",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.helloefficiency.com/ravenreader/Raven%20Reader-1.0.80.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Raven Reader.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Raven Reader.app"
+      },
+      "sha256": "4fe0c4be3bd30f91ae35c8216e99bd44f9ff127b7630e3d460cde4fea8ace406"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "raven-reader",
+    "url": "https://formulae.brew.sh/api/cask/raven-reader.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "News reader with flexible settings",
+  "homepage": "https://ravenreader.app/"
+}

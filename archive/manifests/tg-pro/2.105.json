@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "tg-pro",
+  "name": "TG Pro",
+  "version": "2.105",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.tunabellysoftware.com/resources/TG%20Pro%202.105.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TG Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TG Pro.app"
+      },
+      "sha256": "2557069c40d74943578c8d734a35628e8cfde3077335fc318f82aac5d6400d2c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tg-pro",
+    "url": "https://formulae.brew.sh/api/cask/tg-pro.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Temperature monitoring, fan control and diagnostics",
+  "homepage": "https://www.tunabellysoftware.com/tgpro/"
+}

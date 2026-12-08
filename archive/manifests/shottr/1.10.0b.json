@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "shottr",
+  "name": "Shottr",
+  "version": "1.10.0b",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://shottr.cc/dl/Shottr-1.10.0b.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Shottr.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Shottr.app"
+      },
+      "sha256": "2294be936928096f328fae2f82583c765cf5352c28b6942eabaed1cbf61369b4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "shottr",
+    "url": "https://formulae.brew.sh/api/cask/shottr.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Screenshot measurement and annotation tool",
+  "homepage": "https://shottr.cc/",
+  "os": {
+    "min": "12"
+  }
+}

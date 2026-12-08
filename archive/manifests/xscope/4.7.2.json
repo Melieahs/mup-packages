@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "xscope",
+  "name": "xScope",
+  "version": "4.7.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://downloads.iconfactory.com/xscope/xScope-4.7.2+144.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "xScope.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "xScope.app"
+      },
+      "sha256": "5f2552030ea8ff74db1b9bea05fbf3ea7328fb1b780b216eec9e47ad80c24649"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "xscope",
+    "url": "https://formulae.brew.sh/api/cask/xscope.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tools for measuring, inspecting & testing on-screen graphics and layouts",
+  "homepage": "https://xscopeapp.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 144"
+}

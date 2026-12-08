@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "visit",
+  "name": "VisIt",
+  "version": "3.4.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/visit-dav/visit/releases/download/v3.4.2/visit3_4_2.darwin22-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "VisIt.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VisIt.app"
+      },
+      "sha256": "27399911756a57817e6081d3a6e22e3d569028b9261fe04bf8ee1841fddad591"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "visit",
+    "url": "https://formulae.brew.sh/api/cask/visit.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Visualisation and data analysis for mesh-based scientific data",
+  "homepage": "https://wci.llnl.gov/simulation/computer-codes/visit"
+}

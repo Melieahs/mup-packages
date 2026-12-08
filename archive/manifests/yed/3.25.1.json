@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "yed",
+  "name": "yWorks yEd",
+  "version": "3.25.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.yworks.com/resources/yed/demo/yEd-3.25.1_with-JRE21_amd64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "yEd.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "yEd.app"
+      },
+      "sha256": "bfe6d2eeaa52e5333262256c092747191905a7736d0e218dcfcc8dc8fce48d99"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yed",
+    "url": "https://formulae.brew.sh/api/cask/yed.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Create diagrams manually, or import external data for analysis",
+  "homepage": "https://www.yworks.com/products/yed"
+}

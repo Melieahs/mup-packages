@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "intiface-central",
+  "name": "Intiface Central",
+  "version": "3.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/intiface/intiface-central/releases/download/v3.2.2%2B46/intiface-central-v3.2.2-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Intiface Central.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Intiface Central.app"
+      },
+      "sha256": "b2dc163b436cca4832f48f558ddaf7d6a5c63235da32ffc40ac57fafb54136ae"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "intiface-central",
+    "url": "https://formulae.brew.sh/api/cask/intiface-central.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Frontend application for the Buttplug sex toy control library",
+  "homepage": "https://github.com/intiface/intiface-central",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 46"
+}

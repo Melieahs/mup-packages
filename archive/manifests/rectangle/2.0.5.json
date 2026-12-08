@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "rectangle",
+  "name": "Rectangle",
+  "version": "2.0.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.5/Rectangle2.0.5.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Rectangle.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Rectangle.app"
+      },
+      "sha256": "4dec773a2f550d64147d88e07d987ce8119bdff045f1c6993a9a5eeb9f68496c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rectangle",
+    "url": "https://formulae.brew.sh/api/cask/rectangle.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Move and resize windows using keyboard shortcuts or snap areas",
+  "homepage": "https://rectangleapp.com/",
+  "os": {
+    "min": "14"
+  }
+}

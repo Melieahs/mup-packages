@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "manila",
+  "name": "Manila",
+  "version": "1.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/neilsardesai/Manila/releases/download/v1.0.1/Manila.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Manila.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Manila.app"
+      },
+      "sha256": "269e11c4f069293f3cd8b93f96f127ef3b62014983f7685efa9e50200796e43c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "manila",
+    "url": "https://formulae.brew.sh/api/cask/manila.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Finder extension for changing folder colours",
+  "homepage": "https://github.com/neilsardesai/Manila",
+  "os": {
+    "min": "12"
+  }
+}

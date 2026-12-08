@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "mumu-x",
+  "name": "Mumu X",
+  "version": "1.4.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://paddle.s3.amazonaws.com/fulfillment_downloads/116824/662730/o9MCyhdQLC9HL3r1Yfks_Mumu%20X%201.4.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mumu X.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mumu X.app"
+      },
+      "sha256": "c8840523becdb36476fde1c44aec735f0cc5c0572f4361e7b3c406691c4e561c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mumu-x",
+    "url": "https://formulae.brew.sh/api/cask/mumu-x.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Utilises GPT-3 AI powered synonyms to find emojis and symbols",
+  "homepage": "https://getmumu.com/",
+  "notes": "build: o9MCyhdQLC9HL3r1Yfks"
+}

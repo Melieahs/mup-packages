@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "pangolin",
+  "name": "Pangolin",
+  "version": "0.15.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://pangolin.net/api/downloads/proxy?url=https%3A%2F%2Fgithub.com%2Ffosrl%2Fapple%2Freleases%2Fdownload%2Fmac-0.15.0%2FPangolin_Installer_0.15.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Pangolin.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pangolin.app"
+      },
+      "sha256": "3bada2bd8a48c28ec77ce44aa99ff24a1f661a7caef4a0b7f14dc4f9eae051f4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pangolin",
+    "url": "https://formulae.brew.sh/api/cask/pangolin.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Identity-aware VPN and proxy for remote access",
+  "homepage": "https://pangolin.net/",
+  "os": {
+    "min": "14"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "dockflow",
+  "name": "DockFlow",
+  "version": "1.99",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/AppitStudio/dock-flow-updates/releases/download/v1.99/DockFlow.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DockFlow.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DockFlow.app"
+      },
+      "sha256": "5e2deab5aff1acd7f869bdb9ad081984640dcaf127f7700e817c3409cbb4f4c7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dockflow",
+    "url": "https://formulae.brew.sh/api/cask/dockflow.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Manage Dock presets and switch between them instantly",
+  "homepage": "https://dockflow.appitstudio.com/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "yojam",
+  "name": "Yojam",
+  "version": "1.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://yoj.am/releases/Yojam-1.3.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Yojam.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Yojam.app"
+      },
+      "sha256": "17836ff02c90ad9b8fbeec8b3735442ffd4d6b4c66b31111294c067bf46e3243"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yojam",
+    "url": "https://formulae.brew.sh/api/cask/yojam.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Open links in selected browser, profiles, or apps",
+  "homepage": "https://yoj.am/",
+  "os": {
+    "min": "14"
+  }
+}

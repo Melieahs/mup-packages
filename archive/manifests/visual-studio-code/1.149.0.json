@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "visual-studio-code",
+  "name": "Microsoft Visual Studio Code",
+  "version": "1.149.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://update.code.visualstudio.com/1.149.0/darwin/stable",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Visual Studio Code.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Visual Studio Code.app"
+      },
+      "sha256": "fd8ec2f18800b6674f0d8d5c59727a580d3f4b6e0f71b85917c6a594698c5461"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "visual-studio-code",
+    "url": "https://formulae.brew.sh/api/cask/visual-studio-code.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Open-source code editor",
+  "homepage": "https://code.visualstudio.com/",
+  "notes": "aliases: VS Code"
+}

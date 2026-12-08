@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "clearance",
+  "name": "Clearance",
+  "version": "1.3.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/prime-radiant-inc/clearance/releases/download/v1.3.5/Clearance-1.3.5-macOS.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Clearance.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Clearance.app"
+      },
+      "sha256": "ff6f8fdd2358e316d855cd61229e1c40dfddbe4af790cdbacab9ce1d2be42b72"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "clearance",
+    "url": "https://formulae.brew.sh/api/cask/clearance.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Markdown viewer and editor",
+  "homepage": "https://github.com/prime-radiant-inc/clearance/blob/main/apps/macos/README.md",
+  "os": {
+    "min": "14"
+  }
+}

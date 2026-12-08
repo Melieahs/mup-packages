@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "yate",
+  "name": "Yate",
+  "version": "9.2.2.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://2manyrobots.com/Updates/YateMain/Yate.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Yate.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Yate.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yate",
+    "url": "https://formulae.brew.sh/api/cask/yate.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Media file tag editor",
+  "homepage": "https://2manyrobots.com/yate/",
+  "notes": "未校验（上游 no_check）"
+}

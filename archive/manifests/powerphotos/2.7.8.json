@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "powerphotos",
+  "name": "PowerPhotos",
+  "version": "2.7.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.fatcatsoftware.com/powerphotos/downloads/PowerPhotos_278.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "PowerPhotos.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PowerPhotos.app"
+      },
+      "sha256": "3a1e2dca4adda2d976721178f5df5667fa0ada2923a74131f2f7fa5e767d4aae"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "powerphotos",
+    "url": "https://formulae.brew.sh/api/cask/powerphotos.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to organise photo libraries",
+  "homepage": "https://www.fatcatsoftware.com/powerphotos/"
+}

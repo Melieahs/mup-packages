@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "topcat",
+  "name": "TOPCAT",
+  "version": "4.10-8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.star.bristol.ac.uk/mbt/releases/topcat/v4.10-8/topcat-all.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TOPCAT.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TOPCAT.app"
+      },
+      "sha256": "bb4f2bd8447c6a09f4799f9149cfd993618e84f62de8997c85ddf131fb85b07c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "topcat",
+    "url": "https://formulae.brew.sh/api/cask/topcat.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Interactive graphical viewer and editor for tabular data",
+  "homepage": "https://www.star.bristol.ac.uk/mbt/topcat/"
+}

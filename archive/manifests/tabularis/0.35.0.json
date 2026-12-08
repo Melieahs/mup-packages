@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "tabularis",
+  "name": "Tabularis",
+  "version": "0.35.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/TabularisDB/tabularis/releases/download/v0.35.0/tabularis_0.35.0_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "tabularis.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "tabularis.app"
+      },
+      "sha256": "25f75e2a816bd1e9daed6e6887670fc3c54782f822f2d57c6bd1d25cbdce95cf"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tabularis",
+    "url": "https://formulae.brew.sh/api/cask/tabularis.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: tabularis@nightly (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Lightweight database management tool",
+  "homepage": "https://tabularis.dev/",
+  "os": {
+    "min": "12"
+  }
+}

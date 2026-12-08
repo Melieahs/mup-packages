@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "companion",
+  "name": "Bitfocus Companion",
+  "version": "5.1.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cf-pub.bitfocus.io/companion/companion/companion-mac-x64-5.1.4-10065-stable-6b1f1ee943.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Companion.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Companion.app"
+      },
+      "sha256": "e1d53bada2a9f77019354e22ff60ba6df4931c400e3413a0fc85dab7947a22e4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "companion",
+    "url": "https://formulae.brew.sh/api/cask/companion.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Streamdeck extension and emulation software",
+  "homepage": "https://bitfocus.io/companion",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 10065,6b1f1ee943"
+}

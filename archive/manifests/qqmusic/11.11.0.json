@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "qqmusic",
+  "name": "QQ音乐",
+  "version": "11.11.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://c.y.qq.com/cgi-bin/file_redirect.fcg?bid=dldir&file=ecosfile%2Fmusic_clntupate%2Fmac%2Fother%2FQQMusicMac11.11.0Build01.dmg&sign=1-97dc0b7931e0d589c76abba60534e1181cba0fbbc1b9215f2c1a7155f57fad3a-6af1327a",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "QQMusic.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "QQMusic.app"
+      },
+      "sha256": "f2d68151ff27ba1a19adfc6d9c259f2cbebf80b50854daad5419204fdb3b6e2b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qqmusic",
+    "url": "https://formulae.brew.sh/api/cask/qqmusic.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Chinese music streaming application",
+  "homepage": "https://y.qq.com/",
+  "notes": "build: 01,1-97dc0b7931e0d589c76abba60534e1181cba0fbbc1b9215f2c1a7155f57fad3a-6af1327a"
+}

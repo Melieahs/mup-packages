@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "neon-vision-editor",
+  "name": "Neon Vision Editor",
+  "version": "2.3.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/h3pdesign/Neon-Vision-Editor/releases/download/v2.3.4/Neon.Vision.Editor.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Neon Vision Editor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Neon Vision Editor.app"
+      },
+      "sha256": "af3e671e87eb7940fff8d87b5b5fe84837f9205784421ea64bc9ece20ed512d0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "neon-vision-editor",
+    "url": "https://formulae.brew.sh/api/cask/neon-vision-editor.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Native code and text editor",
+  "homepage": "https://github.com/h3pdesign/Neon-Vision-Editor",
+  "os": {
+    "min": "14"
+  }
+}

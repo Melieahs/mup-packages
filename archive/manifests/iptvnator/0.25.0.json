@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "iptvnator",
+  "name": "IPTVnator",
+  "version": "0.25.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/4gray/iptvnator/releases/download/v0.25.0/iptvnator-0.25.0-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "IPTVnator.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "IPTVnator.app"
+      },
+      "sha256": "9b3a196b47932cc11f3f5b7f811c2e3ba185d71be36bc2555c0346ac3f18d6f0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "iptvnator",
+    "url": "https://formulae.brew.sh/api/cask/iptvnator.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Open Source m3u, m3u8 player",
+  "homepage": "https://github.com/4gray/iptvnator",
+  "os": {
+    "min": "12"
+  }
+}

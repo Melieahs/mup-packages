@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "infinidesk",
+  "name": "InfiniDesk",
+  "version": "3.22",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://infinidesk.app/static/download/v3.22/InfiniDesk.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "InfiniDesk.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "InfiniDesk.app"
+      },
+      "sha256": "0c3ed452b430202d9c92f705e14f94319d84db9e7394947d9069565c0c35c685"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "infinidesk",
+    "url": "https://formulae.brew.sh/api/cask/infinidesk.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Create multiple virtual desktops, each with unique files, wallpaper and widgets",
+  "homepage": "https://infinidesk.app/"
+}

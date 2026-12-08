@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "image2icon",
+  "name": "Image2Icon",
+  "version": "2.17",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://sf-applications.s3.amazonaws.com/Image2Icon/app-releases/Image2icon2.17.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Image2Icon.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Image2Icon.app"
+      },
+      "sha256": "653db224080c06b303a187e3048b6aa4dd07b7d0a5021623f038254e12baa81a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "image2icon",
+    "url": "https://formulae.brew.sh/api/cask/image2icon.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Icon creator and file and folder customiser",
+  "homepage": "https://www.img2icnsapp.com/"
+}

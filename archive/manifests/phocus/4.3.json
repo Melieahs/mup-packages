@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "phocus",
+  "name": "Hasselblad Phocus",
+  "version": "4.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.hasselblad.com/software/Phocus_for_Mac/4.3/Phocus_4.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Phocus.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Phocus.app"
+      },
+      "sha256": "1cf8286cd35a97dd08aa0d0d8f383bb1b6ab49b47e40ac9f5dd37df981bd4bf2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "phocus",
+    "url": "https://formulae.brew.sh/api/cask/phocus.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "RAW file image processing software for Hasselblad cameras",
+  "homepage": "https://www.hasselblad.com/phocus/",
+  "os": {
+    "min": "12"
+  }
+}

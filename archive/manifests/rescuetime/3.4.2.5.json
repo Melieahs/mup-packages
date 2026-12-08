@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "rescuetime",
+  "name": "RescueTime",
+  "version": "3.4.2.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://assets.rescuetime.com/installers/RescueTimeInstaller_3.4.2.5.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "RescueTime.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RescueTime.app"
+      },
+      "sha256": "de9b3f363c56bdeedf3918d30ec3ec7b55c0f122e4d6d41144504a3345050bf1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rescuetime",
+    "url": "https://formulae.brew.sh/api/cask/rescuetime.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Time optimising application",
+  "homepage": "https://www.rescuetime.com/"
+}

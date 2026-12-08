@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "spike",
+  "name": "Lego SPIKE",
+  "version": "3.6.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://education.lego.com/_/downloads/SPIKE_APP_3_macOS__3.6.1_Global.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Spike.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Spike.app"
+      },
+      "sha256": "3ada0f885232dd5bf1255f1a7fa64d196bfbc5638fbb2b328b80fa5d82205f9e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "spike",
+    "url": "https://formulae.brew.sh/api/cask/spike.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Develop with Scratch and Python for your LEGO Spike set",
+  "homepage": "https://education.lego.com/"
+}

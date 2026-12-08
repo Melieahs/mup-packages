@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "pym-player",
+  "name": "PYM Player",
+  "version": "8.2.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://pym.uce.pl/download/pliki/PYMPlayer8C148.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PYM Player.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PYM Player.app"
+      },
+      "sha256": "9e3b380b4f3e736c9043203c7f6d99b34031aa6abadb90738519cb1200c4ffd9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pym-player",
+    "url": "https://formulae.brew.sh/api/cask/pym-player.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Media player that automatically searches for subtitles",
+  "homepage": "https://pym.uce.pl/pym-player/",
+  "notes": "build: 8C148"
+}

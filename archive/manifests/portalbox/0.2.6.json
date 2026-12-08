@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "portalbox",
+  "name": "PortalBox",
+  "version": "0.2.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://releases.portalbox.friendlyventures.org/0.2.6/portalbox-macos-universal.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PortalBox.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PortalBox.app"
+      },
+      "sha256": "65f8c3d7dd998e3465dbe4175619dce65756e1e28adac7f27a04622b3417300e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "portalbox",
+    "url": "https://formulae.brew.sh/api/cask/portalbox.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Share a region of your screen in video calls",
+  "homepage": "https://portalboxapp.com/",
+  "os": {
+    "min": "14"
+  }
+}

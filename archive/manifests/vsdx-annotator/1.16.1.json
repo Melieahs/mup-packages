@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "vsdx-annotator",
+  "name": "Nektony VSDX Annotator",
+  "version": "1.16.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.nektony.com/promo/vsdx-annotator/update/update_v1.16.1b563.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VSDX Annotator.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VSDX Annotator.app"
+      },
+      "sha256": "87c9b3428831a535a0f1ef5cdf05bed85172fea2daccc01b43d668ee121ecb87"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vsdx-annotator",
+    "url": "https://formulae.brew.sh/api/cask/vsdx-annotator.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Preview, edit and convert Visio drawings",
+  "homepage": "https://nektony.com/products/vsdx-annotator-mac",
+  "notes": "build: 563"
+}

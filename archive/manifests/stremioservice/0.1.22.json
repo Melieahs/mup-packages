@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "stremioservice",
+  "name": "Stremio Service",
+  "version": "0.1.22",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Stremio/stremio-service/releases/download/v0.1.22/StremioService.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "StremioService.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "StremioService.app"
+      },
+      "sha256": "0b2aaf882823d16132bf1d49900d377d22f57741768ffdaa2958a8b6cef9c4f8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "stremioservice",
+    "url": "https://formulae.brew.sh/api/cask/stremioservice.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Companion app for Stremio Web",
+  "homepage": "https://web.strem.io/"
+}

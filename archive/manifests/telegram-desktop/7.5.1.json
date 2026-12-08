@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "telegram-desktop",
+  "name": "Telegram Desktop",
+  "version": "7.5.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://td.telegram.org/mac/td-setup-mac-7.5.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Telegram.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Telegram.app"
+      },
+      "sha256": "ddfb805bf608aba7faa6a00de8fbfedd7502d25acc429a1e31d31462160b0b71"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "telegram-desktop",
+    "url": "https://formulae.brew.sh/api/cask/telegram-desktop.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Telegram Desktop.app，P0 只安装主应用"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: telegram-desktop@beta (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Desktop client for Telegram messenger",
+  "homepage": "https://desktop.telegram.org/"
+}

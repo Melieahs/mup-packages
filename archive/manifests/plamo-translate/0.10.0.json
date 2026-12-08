@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "plamo-translate",
+  "name": "PLaMo Translate",
+  "version": "0.10.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://storage.googleapis.com/plamo-translate-web-downloads-prd/desktop/plamo-translate-desktop-0.10.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PLaMo翻訳.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PLaMo翻訳.app"
+      },
+      "sha256": "ad69b30cd2bd04639bddcf3572324e785099989b607f41d22d3c5b1a2281974b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "plamo-translate",
+    "url": "https://formulae.brew.sh/api/cask/plamo-translate.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Translator focused on Japanese",
+  "homepage": "https://translate.preferredai.jp/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "aliases: PLaMo翻訳"
+}

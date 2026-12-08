@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "harper-desktop",
+  "name": "Harper Desktop",
+  "version": "3.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Automattic/harper/releases/download/v3.3.0/Harper_3.3.0_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Harper.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Harper.app"
+      },
+      "sha256": "bc0bde3d4d1d8d59450f1b4a6435450c3d5d0bc2fd899e9b736200e669a063e9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "harper-desktop",
+    "url": "https://formulae.brew.sh/api/cask/harper-desktop.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Grammar checker for developers",
+  "homepage": "https://writewithharper.com/",
+  "os": {
+    "min": "14"
+  }
+}

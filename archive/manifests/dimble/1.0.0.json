@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "dimble",
+  "name": "Dimble",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/fif7y/dimble/releases/download/v1.0.0/Dimble-1.0.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Dimble.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dimble.app"
+      },
+      "sha256": "1969cbb8060eb5dda3989d2d4d0dd95f5044da86884eaf67298618bf47a35f86"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dimble",
+    "url": "https://formulae.brew.sh/api/cask/dimble.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Menu bar manager",
+  "homepage": "https://dimble.fif7y.com/",
+  "os": {
+    "min": "27"
+  }
+}

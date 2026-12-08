@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "syntax-highlight",
+  "name": "Syntax Highlight",
+  "version": "2.1.32",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/sbarex/SourceCodeSyntaxHighlight/releases/download/2.1.32/Syntax.Highlight.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Syntax Highlight.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Syntax Highlight.app"
+      },
+      "sha256": "ceba72f94b089ecfcf92691824608011e8db717265422ce7bbc623911e684a47"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "syntax-highlight",
+    "url": "https://formulae.brew.sh/api/cask/syntax-highlight.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Quicklook extension for source files",
+  "homepage": "https://github.com/sbarex/SourceCodeSyntaxHighlight",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "wakatime",
+  "name": "Wakatime",
+  "version": "5.28.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/wakatime/macos-wakatime/releases/download/v5.28.5/macos-wakatime.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WakaTime.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WakaTime.app"
+      },
+      "sha256": "86a1996c6843078baea7fe5bae1060127c96f423484dcbe103ef7cf0a2d730b3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wakatime",
+    "url": "https://formulae.brew.sh/api/cask/wakatime.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "System tray app for automatic time tracking",
+  "homepage": "https://wakatime.com/mac"
+}

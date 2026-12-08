@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "heaven",
+  "name": "Heaven Benchmark",
+  "version": "4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://assets.unigine.com/d/Unigine_Heaven-4.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Heaven.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Heaven.app"
+      },
+      "sha256": "421cd620f86eb00f1d89a63e267115318c344ab51c71a8b0dd037219e4107386"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "heaven",
+    "url": "https://formulae.brew.sh/api/cask/heaven.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Performance and stability test for PC hardware",
+  "homepage": "https://benchmark.unigine.com/heaven"
+}

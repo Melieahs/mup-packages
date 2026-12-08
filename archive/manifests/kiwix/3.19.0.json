@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "kiwix",
+  "name": "Kiwix",
+  "version": "3.19.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.kiwix.org/release/kiwix-macos/kiwix-macos_3.19.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Kiwix.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Kiwix.app"
+      },
+      "sha256": "5080cf2a25f9c13e4820e2775256d16feb02221152ea5c48e31e497a525b9b67"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kiwix",
+    "url": "https://formulae.brew.sh/api/cask/kiwix.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "App providing offline access to Wikipedia and many other web sites",
+  "homepage": "https://www.kiwix.org/",
+  "os": {
+    "min": "14"
+  }
+}

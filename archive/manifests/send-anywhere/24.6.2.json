@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "send-anywhere",
+  "name": "Send Anywhere",
+  "version": "24.6.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://update.send-anywhere.com/osx_downloads/SendAnywhere_1796173552.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Send Anywhere.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Send Anywhere.app"
+      },
+      "sha256": "8ac22ae55184b3e3d9b1a68f7248ed96669023d150cc6a76590908c60fc91a8f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "send-anywhere",
+    "url": "https://formulae.brew.sh/api/cask/send-anywhere.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "File sharing app",
+  "homepage": "https://send-anywhere.com/",
+  "notes": "build: 1796173552"
+}

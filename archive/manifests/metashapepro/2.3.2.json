@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "metashapepro",
+  "name": "Agisoft Metashape Professional Edition",
+  "version": "2.3.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.agisoft.com/metashape-pro_2_3_2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MetashapePro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MetashapePro.app"
+      },
+      "sha256": "8b6829b9c49e4b34658d04c41913047b1cd9d3e16abcf70c92295c492dd4a2c0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "metashapepro",
+    "url": "https://formulae.brew.sh/api/cask/metashapepro.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Process digital images and generate 3D spatial data",
+  "homepage": "https://www.agisoft.com/"
+}

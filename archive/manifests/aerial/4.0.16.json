@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "aerial",
+  "name": "Aerial",
+  "version": "4.0.16",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/AerialScreensaver/Aerial/releases/download/v4.0.16/Aerial-4.0.16.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Aerial.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Aerial.app"
+      },
+      "sha256": "33a6b4008b9e4b6271daf0d450363fdbddb452fd3836ff81966ba5fa80ccbfe9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "aerial",
+    "url": "https://formulae.brew.sh/api/cask/aerial.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: aerial@beta (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Apple TV Aerial screensaver",
+  "homepage": "https://aerialscreensaver.github.io/",
+  "os": {
+    "min": "15"
+  }
+}

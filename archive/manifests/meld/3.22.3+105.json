@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "meld",
+  "name": "Meld for macOS",
+  "version": "3.22.3+105",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://gitlab.com/api/v4/projects/51547804/packages/generic/meld_macos/3.22.3+105/Meld-3.22.3+105_x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Meld.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Meld.app"
+      },
+      "sha256": "db6be60ccf93f173851da8912b8b5cbf4a2aa6cdf419db4970c573f7fe0f7693"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "meld",
+    "url": "https://formulae.brew.sh/api/cask/meld.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Visual diff and merge tool",
+  "homepage": "https://gitlab.com/dehesselle/meld_macos"
+}

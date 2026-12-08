@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "notesollama",
+  "name": "NotesOllama",
+  "version": "0.2.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://smallest.app/notesollama/dist/NotesOllama-0.2.6.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "NotesOllama.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "NotesOllama.app"
+      },
+      "sha256": "9b2a94e5d366686bee91942bad9967e6e00558024d78438b05efd92f3bee79b1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "notesollama",
+    "url": "https://formulae.brew.sh/api/cask/notesollama.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "LLM support for Apple Notes through Ollama",
+  "homepage": "https://smallest.app/notesollama/",
+  "os": {
+    "min": "13"
+  }
+}

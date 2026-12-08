@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "chatwork",
+  "name": "ChatWork",
+  "version": "2.25.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://desktop-app.chatwork.com/installer/ChatWork.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Chatwork.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Chatwork.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "chatwork",
+    "url": "https://formulae.brew.sh/api/cask/chatwork.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Group chat software",
+  "homepage": "https://www.chatwork.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ganttproject",
+  "name": "GanttProject",
+  "version": "3.3.3323",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/bardsoftware/ganttproject/releases/download/ganttproject-3.3.3323/ganttproject-3.3.3323-intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "GanttProject.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GanttProject.app"
+      },
+      "sha256": "573c59d43ed9206b89eae4c439b88ef9531ddb5c27585559fd0b24ac0f5c138d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ganttproject",
+    "url": "https://formulae.brew.sh/api/cask/ganttproject.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Gantt chart and project management application",
+  "homepage": "https://www.ganttproject.biz/"
+}

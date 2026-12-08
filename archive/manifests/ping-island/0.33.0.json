@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ping-island",
+  "name": "Ping Island",
+  "version": "0.33.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/erha19/ping-island/releases/download/v0.33.0/PingIsland-0.33.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Ping Island.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ping Island.app"
+      },
+      "sha256": "8064a19429d3217e960658e68aee3f1e60b5495883b5924c6035166d6b9385b6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ping-island",
+    "url": "https://formulae.brew.sh/api/cask/ping-island.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Menu bar status for coding agent sessions",
+  "homepage": "https://erha19.github.io/ping-island/",
+  "os": {
+    "min": "14"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "kdenlive",
+  "name": "Kdenlive",
+  "version": "26.08.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.download.kde.org/stable/kdenlive/26.08/macOS/kdenlive-26.08.3-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "kdenlive.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "kdenlive.app"
+      },
+      "sha256": "b684c02ab48923d6a3297f0b1f676fada53c66e04d933d5d924d350957c2b7fd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kdenlive",
+    "url": "https://formulae.brew.sh/api/cask/kdenlive.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Free and Open Source Video Editor",
+  "homepage": "https://kdenlive.org/",
+  "os": {
+    "min": "13"
+  }
+}

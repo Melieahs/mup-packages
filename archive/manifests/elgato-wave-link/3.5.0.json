@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "id": "elgato-wave-link",
+  "name": "Elgato Wave Link",
+  "version": "3.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://edge.elgato.com/egc/macos/ewlm/release/ElgatoWaveLink-3.5.0.3633.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Elgato Wave Link.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Elgato Wave Link.app"
+      },
+      "sha256": "e464493fdbdeb5a7e6cdd68f1d3c6972de3e12241caea1b6ebf1782d30001b85",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "elgato-wave-link",
+    "url": "https://formulae.brew.sh/api/cask/elgato-wave-link.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Software custom-built for content creation",
+  "homepage": "https://www.elgato.com/ww/en/s/wave-link-app",
+  "os": {
+    "min": "15"
+  },
+  "notes": "build: 3633"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "rustgis",
+  "name": "RustGIS",
+  "version": "0.10.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/opengeos/RustGIS/releases/download/v0.10.0/RustGIS-0.10.0-macos-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "RustGIS.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RustGIS.app"
+      },
+      "sha256": "bbd8299782c92a0e332923950646fea3ed8c35e29fd7aa9409792fb5e722727b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rustgis",
+    "url": "https://formulae.brew.sh/api/cask/rustgis.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "GIS platform",
+  "homepage": "https://rustgis.app/"
+}

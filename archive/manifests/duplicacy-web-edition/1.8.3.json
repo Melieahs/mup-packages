@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "duplicacy-web-edition",
+  "name": "Duplicacy Web Edition",
+  "version": "1.8.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://acrosync.com/duplicacy-web/duplicacy_web_osx_x64_1.8.3.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Duplicacy Web Edition.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Duplicacy Web Edition.app"
+      },
+      "sha256": "4c35a5c108fe2520668a1ca013003f2f99b02260492022807f9277962b8f1392"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "duplicacy-web-edition",
+    "url": "https://formulae.brew.sh/api/cask/duplicacy-web-edition.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Cloud backup tool",
+  "homepage": "https://duplicacy.com/"
+}

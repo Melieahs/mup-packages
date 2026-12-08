@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "groove-omnidialer",
+  "name": "Groove OmniDialer",
+  "version": "26.1105.1138",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://groove-dialer.s3-us-west-2.amazonaws.com/electron/Groove%20OmniDialer-26.1105.1138-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Groove OmniDialer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Groove OmniDialer.app"
+      },
+      "sha256": "a4f0a92d1c20ad025be5b7c86df2e6e562e24a6bfbb623907ce4fb04fd08a953"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "groove-omnidialer",
+    "url": "https://formulae.brew.sh/api/cask/groove-omnidialer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Outbound sales dialer for making and managing calls",
+  "homepage": "https://www.groove.co/"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "infinity",
+  "name": "Infinity",
+  "version": "1.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.startinfinity.com/desktop/production/1.2.2/infinity_1.2.2_darwin_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Infinity.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Infinity.app"
+      },
+      "sha256": "49f43d5a3dbbeb0f51b627c9d654bafcbd928b30f794721f3643559b4c2c9a41"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "infinity",
+    "url": "https://formulae.brew.sh/api/cask/infinity.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Customizable work management platform",
+  "homepage": "https://startinfinity.com/"
+}

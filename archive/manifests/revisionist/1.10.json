@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "revisionist",
+  "name": "Revisionist",
+  "version": "1.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://eclecticlight.co/wp-content/uploads/2025/06/revisionist110.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Revisionist.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Revisionist.app"
+      },
+      "sha256": "e01335c4fb1fa61b03f8d4714e758d206aa439ff260ae2cd1c0c84e307b63c0f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "revisionist",
+    "url": "https://formulae.brew.sh/api/cask/revisionist.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Opens up the full power of the versioning system",
+  "homepage": "https://eclecticlight.co/revisionist-deeptools/",
+  "notes": "build: 2025.06"
+}

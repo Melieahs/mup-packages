@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "nvidia-nsight-compute",
+  "name": "NVIDIA Nsight Compute",
+  "version": "2026.4.0.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://developer.nvidia.com/downloads/assets/tools/secure/nsight-compute/2026_4_0/nsight_compute-mac-x86_64-2026.4.0.10.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "NVIDIA Nsight Compute.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "NVIDIA Nsight Compute.app"
+      },
+      "sha256": "cb14135eedd8d8d9ecf93e3fb73439a334615eae320cd52c984a978009fd072f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nvidia-nsight-compute",
+    "url": "https://formulae.brew.sh/api/cask/nvidia-nsight-compute.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Interactive profiler for CUDA and NVIDIA OptiX",
+  "homepage": "https://developer.nvidia.com/nsight-compute"
+}

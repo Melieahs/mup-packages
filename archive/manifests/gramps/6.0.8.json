@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "gramps",
+  "name": "Gramps",
+  "version": "6.0.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/gramps-project/gramps/releases/download/v6.0.8/Gramps-Intel-6.0.8-1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Gramps.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Gramps.app"
+      },
+      "sha256": "5c2698ab9e684b6ae05fea7b27cf6edbeb05ac6d6ccaadad00365b5c4ee19254"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gramps",
+    "url": "https://formulae.brew.sh/api/cask/gramps.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Genealogy software",
+  "homepage": "https://gramps-project.org/blog/",
+  "notes": "build: 1"
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "remotehamradio",
+  "name": "RemoteHamRadio",
+  "version": "2.4.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://rhr-electron.s3.amazonaws.com/desktop-releases/RemoteHamRadio-2.4.1-universal-mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "RemoteHamRadio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RemoteHamRadio.app"
+      },
+      "sha256": "2d2da356ac92d6ef7d163a5f806db9926b7b589a8d1be0ad6d62780a21914273"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "remotehamradio",
+    "url": "https://formulae.brew.sh/api/cask/remotehamradio.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Desktop console app for RemoteHamRadio service",
+  "homepage": "https://www.remotehamradio.com/"
+}

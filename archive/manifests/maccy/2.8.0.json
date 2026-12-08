@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "maccy",
+  "name": "Maccy",
+  "version": "2.8.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/p0deje/Maccy/releases/download/2.8.0/Maccy.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Maccy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Maccy.app"
+      },
+      "sha256": "e684e1ce0c60d7cffd3a2b182dc37bd7e88c29967a64a431a2c71be65b1d27e0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "maccy",
+    "url": "https://formulae.brew.sh/api/cask/maccy.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Clipboard manager",
+  "homepage": "https://maccy.app/",
+  "os": {
+    "min": "14"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "whatsapp",
+  "name": "WhatsApp",
+  "version": "26.48.23",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://web.whatsapp.com/desktop/mac_native/release/?version=2.26.48.23&extension=zip&configuration=Release&branch=master&is_buck=true",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WhatsApp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WhatsApp.app"
+      },
+      "sha256": "5e9b9af7ee8f4bc485dbb0831599aec8f4464d4a7584f70d2df30bebcf295f75"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "whatsapp",
+    "url": "https://formulae.brew.sh/api/cask/whatsapp.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: whatsapp@beta (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Native desktop client for WhatsApp",
+  "homepage": "https://www.whatsapp.com/",
+  "os": {
+    "min": "12"
+  }
+}

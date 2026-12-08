@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "flowvision",
+  "name": "FlowVision",
+  "version": "1.7.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/netdcy/FlowVision/releases/download/1.7.6/FlowVision.1.7.6.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "FlowVision.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FlowVision.app"
+      },
+      "sha256": "be9d3f34592ee279ccb59d8b25c637ed1665c7c59699a197c3bc93bb8cd981b9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "flowvision",
+    "url": "https://formulae.brew.sh/api/cask/flowvision.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Waterfall-style image viewer",
+  "homepage": "https://flowvision.app/"
+}

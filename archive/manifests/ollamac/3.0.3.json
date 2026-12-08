@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ollamac",
+  "name": "Ollamac",
+  "version": "3.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/kevinhermawan/Ollamac/releases/download/v3.0.3/Ollamac-3.0.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Ollamac.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ollamac.app"
+      },
+      "sha256": "f93012c37e5cc9858ea9eef06d74037b08080f9e23cf129504981d3de8305e9c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ollamac",
+    "url": "https://formulae.brew.sh/api/cask/ollamac.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Interact with Ollama models",
+  "homepage": "https://github.com/kevinhermawan/Ollamac",
+  "os": {
+    "min": "14"
+  }
+}

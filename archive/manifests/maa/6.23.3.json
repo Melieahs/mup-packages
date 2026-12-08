@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "maa",
+  "name": "MAA",
+  "version": "6.23.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/MaaAssistantArknights/MaaAssistantArknights/releases/download/v6.23.3/MAA-v6.23.3-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MAA.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MAA.app"
+      },
+      "sha256": "bb4236495a0a9ac3de9590b629346b83c04d66a36f56743b8c972a089c21b688"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "maa",
+    "url": "https://formulae.brew.sh/api/cask/maa.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "One-click tool for the daily tasks of Arknights",
+  "homepage": "https://github.com/MaaAssistantArknights/MaaAssistantArknights",
+  "os": {
+    "min": "14"
+  }
+}

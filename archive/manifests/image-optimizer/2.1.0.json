@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "image-optimizer",
+  "name": "Image Optimizer",
+  "version": "2.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/antonreshetov/image-optimizer/releases/download/v2.1.0/image-optimizer-2.1.0-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Image Optimizer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Image Optimizer.app"
+      },
+      "sha256": "d2c33d9dea64ec0b46a8083912ece789ef55e1fad88efd2d480f2d7194a14383"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "image-optimizer",
+    "url": "https://formulae.brew.sh/api/cask/image-optimizer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to optimise images and vector graphics",
+  "homepage": "https://github.com/antonreshetov/image-optimizer",
+  "os": {
+    "min": "12"
+  }
+}

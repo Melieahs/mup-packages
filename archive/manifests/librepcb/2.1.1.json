@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "librepcb",
+  "name": "LibrePCB",
+  "version": "2.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.librepcb.org/releases/2.1.1/librepcb-2.1.1-mac-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "librepcb.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "librepcb.app"
+      },
+      "sha256": "c4394dafe9355acfdfa0271c4229f633d21cbcb80e0788f1a9c9e094c3a75ef5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "librepcb",
+    "url": "https://formulae.brew.sh/api/cask/librepcb.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "EDA software to develop printed circuit boards",
+  "homepage": "https://librepcb.org/"
+}

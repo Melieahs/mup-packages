@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "clipboard-remote",
+  "name": "Clipboard Remote",
+  "version": "2.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.ntwind.com/files/ClipboardRemote_2.0.3-mac.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Clipboard Remote.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Clipboard Remote.app"
+      },
+      "sha256": "039828ddef25e503c110d3eb9482045652061f6055366313c41025cce297ac34"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "clipboard-remote",
+    "url": "https://formulae.brew.sh/api/cask/clipboard-remote.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Share clipboard contents between devices over a local network",
+  "homepage": "https://www.ntwind.com/remote/clipboard.html"
+}

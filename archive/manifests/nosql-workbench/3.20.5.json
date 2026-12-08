@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "nosql-workbench",
+  "name": "NoSQL Workbench",
+  "version": "3.20.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://nosql-workbench.s3.amazonaws.com/NoSQL%20Workbench-mac-x64-3.20.5.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "NoSQL Workbench.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "NoSQL Workbench.app"
+      },
+      "sha256": "6fb356f47cb6242648c7c84d1d7c1cde04eafe9ddbe0813369b0b7ad38376e57"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nosql-workbench",
+    "url": "https://formulae.brew.sh/api/cask/nosql-workbench.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Client-side GUI application for modern database development and operations",
+  "homepage": "https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/workbench.html",
+  "os": {
+    "min": "13"
+  }
+}

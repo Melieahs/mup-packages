@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "phoenix-code",
+  "name": "Phoenix Code",
+  "version": "5.5.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/phcode-dev/phoenix-desktop/releases/download/prod-app-v5.5.11/Phoenix.Code_5.5.11_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Phoenix Code.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Phoenix Code.app"
+      },
+      "sha256": "531843aa53127001ea0e8fc2825e79342ad300e9e42bb990ae09a283aad20428"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "phoenix-code",
+    "url": "https://formulae.brew.sh/api/cask/phoenix-code.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Code editor",
+  "homepage": "https://phcode.io/"
+}

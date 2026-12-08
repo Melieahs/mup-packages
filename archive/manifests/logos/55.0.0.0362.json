@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "logos",
+  "name": "Logos",
+  "version": "55.0.0.0362",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.logoscdn.com/LBS10/Installer/55.0.0.0362/LogosMac.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Logos.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Logos.app"
+      },
+      "sha256": "91e4a6ae0a789de0078a9607a56962e7534db25d4ab9d6a5ebafbdaf55bf87e6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "logos",
+    "url": "https://formulae.brew.sh/api/cask/logos.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Bible study software",
+  "homepage": "https://www.logos.com/",
+  "os": {
+    "min": "15"
+  }
+}

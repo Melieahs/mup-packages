@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "eigent",
+  "name": "Eigent",
+  "version": "1.0.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/eigent-ai/eigent/releases/download/v1.0.9/Eigent-1.0.9.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Eigent.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Eigent.app"
+      },
+      "sha256": "ca799c8e453325e853c96e1cf6b5f6741db9bd62e1e5096cf83a6ff187a5ccfb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "eigent",
+    "url": "https://formulae.brew.sh/api/cask/eigent.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Desktop AI agent",
+  "homepage": "https://www.eigent.ai/"
+}

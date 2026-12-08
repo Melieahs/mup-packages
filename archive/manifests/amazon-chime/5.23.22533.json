@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "amazon-chime",
+  "name": "Amazon Chime",
+  "version": "5.23.22533",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://clients.chime.aws/mac-nme/AmazonChime-5.23.22533.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Amazon Chime.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Amazon Chime.app"
+      },
+      "sha256": "6db57a44e3db098f46f4ecfb5aa04e0a6e5e8f5fabd609a6fa15d3d89081f234"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "amazon-chime",
+    "url": "https://formulae.brew.sh/api/cask/amazon-chime.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Communications service",
+  "homepage": "https://chime.aws/",
+  "os": {
+    "min": "12"
+  }
+}

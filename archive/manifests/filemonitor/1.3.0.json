@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "filemonitor",
+  "name": "FileMonitor",
+  "version": "1.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://bitbucket.org/objective-see/deploy/downloads/FileMonitor_1.3.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "FileMonitor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FileMonitor.app"
+      },
+      "sha256": "0c2317ba192ec7f768a51787e7486f60a04ddee42071e9168af9b8454fe762b7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "filemonitor",
+    "url": "https://formulae.brew.sh/api/cask/filemonitor.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Monitor filesystem activity",
+  "homepage": "https://objective-see.org/products/utilities.html#FileMonitor"
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "max-messages",
+  "name": "MAX Messages",
+  "version": "1.2.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://mailarchiver.b-cdn.net/MAXMessages1.2.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MAX Messages.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MAX Messages.app"
+      },
+      "sha256": "9b7460da2fcaeb023a2369901b9f059806ab2aabbe12c4850012d2be21a1870a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "max-messages",
+    "url": "https://formulae.brew.sh/api/cask/max-messages.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 MAX Messages.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Archive and browse conversations from the Messages app",
+  "homepage": "https://www.mothsoftware.com/content/content/maxmessages.php",
+  "os": {
+    "min": "13"
+  }
+}

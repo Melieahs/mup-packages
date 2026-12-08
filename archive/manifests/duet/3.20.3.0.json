@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "duet",
+  "name": "Duet",
+  "version": "3.20.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://duetdownload.com/Mac/3_x/duet-dd-3-20-3-0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "duet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "duet.app"
+      },
+      "sha256": "2edcc20b4238f1490579595956c1e18dfd441d0e6abbb69c9cba788640e80ab9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "duet",
+    "url": "https://formulae.brew.sh/api/cask/duet.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Remote desktop and second display tool",
+  "homepage": "https://www.duetdisplay.com/",
+  "notes": "duet requires a kernel extension to work.\nIf the installation fails, retry after you enable it in:\n  System Settings → Privacy & Security\n\nFor more information, refer to vendor documentation or this Apple Technical Note:\n  https://developer.apple.com/library/content/technotes/tn2459/_index.html"
+}

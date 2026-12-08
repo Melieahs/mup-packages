@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "bambu-studio",
+  "name": "Bambu Studio",
+  "version": "02.09.02.62",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/bambulab/BambuStudio/releases/download/v02.09.02.62/Bambu_Studio_mac-v02.09.02.62-20261124164959.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "BambuStudio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BambuStudio.app"
+      },
+      "sha256": "bcd8bbec4b95e673badb156de56fe6a9d86987425a7cf7d89807771373a20213"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bambu-studio",
+    "url": "https://formulae.brew.sh/api/cask/bambu-studio.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: bambu-studio@beta (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "3D model slicing software for 3D printers, maintained by Bambu Lab",
+  "homepage": "https://bambulab.com/en/download/studio",
+  "notes": "build: 20261124164959"
+}

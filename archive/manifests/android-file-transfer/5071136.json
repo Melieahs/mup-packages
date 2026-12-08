@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "android-file-transfer",
+  "name": "Android File Transfer",
+  "version": "5071136",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.google.com/dl/androidjumper/mtp/5071136/androidfiletransfer.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Android File Transfer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Android File Transfer.app"
+      },
+      "sha256": "b9249399a351e8146358ff1ddb546c68a63134b780be795ae64e0a4c2258bc61"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "android-file-transfer",
+    "url": "https://formulae.brew.sh/api/cask/android-file-transfer.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Transfer files from and to an Android smartphone",
+  "homepage": "https://www.android.com/filetransfer/"
+}

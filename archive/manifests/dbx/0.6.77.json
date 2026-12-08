@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "dbx",
+  "name": "DBX",
+  "version": "0.6.77",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/t8y2/dbx/releases/download/v0.6.77/DBX_0.6.77_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "DBX.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DBX.app"
+      },
+      "sha256": "641c4be8f825ce7030d900ee4b19db5326596243a0e7232ec9f0c548de7f9b9c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dbx",
+    "url": "https://formulae.brew.sh/api/cask/dbx.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Database management tool",
+  "homepage": "https://dbxio.com/"
+}

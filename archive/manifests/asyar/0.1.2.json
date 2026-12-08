@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "asyar",
+  "name": "Asyar",
+  "version": "0.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Xoshbin/asyar/releases/download/v0.1.2/asyar_0.1.2_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "asyar.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "asyar.app"
+      },
+      "sha256": "354e830f5dc4a69bf21b4125026d58a0e501011a0e3cbd6fb16e57617334fa7d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "asyar",
+    "url": "https://formulae.brew.sh/api/cask/asyar.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Extensible launcher and productivity toolbox",
+  "homepage": "https://asyar.org/",
+  "os": {
+    "min": "13"
+  }
+}

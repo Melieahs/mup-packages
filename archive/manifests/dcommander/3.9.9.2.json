@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "dcommander",
+  "name": "DCommander",
+  "version": "3.9.9.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://devstorm-apps.com/apps/DCommander-3992.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DCommander.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DCommander.app"
+      },
+      "sha256": "e54cc1b5493bfee040cc74065c2b0948641526a5f46725170c2aa640a6099b00"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dcommander",
+    "url": "https://formulae.brew.sh/api/cask/dcommander.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Two-pane file manager",
+  "homepage": "https://devstorm-apps.com/dcommander/"
+}

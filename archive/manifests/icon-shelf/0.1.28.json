@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "icon-shelf",
+  "name": "Icon Shelf",
+  "version": "0.1.28",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Icon-Shelf/icon-shelf/releases/download/v0.1.28/Icon-Shelf-0.1.28.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Icon Shelf.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Icon Shelf.app"
+      },
+      "sha256": "10ae5e9ea61a9cf852dd7371a13fc1d255b86422c16b9c30aa26d6d1de999f36"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "icon-shelf",
+    "url": "https://formulae.brew.sh/api/cask/icon-shelf.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Icon manager for web developers",
+  "homepage": "https://icon-shelf.github.io/"
+}

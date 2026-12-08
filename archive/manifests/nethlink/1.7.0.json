@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "nethlink",
+  "name": "NethLink",
+  "version": "1.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/NethServer/nethlink/releases/download/v1.7.0/nethlink-1.7.0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "NethLink.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "NethLink.app"
+      },
+      "sha256": "a50f8a463c9ccdf79c4107e181a531a327cd5dfcf7a2ff816504c50fe9d52bdb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nethlink",
+    "url": "https://formulae.brew.sh/api/cask/nethlink.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Link NethServer systems and provide remote access tools",
+  "homepage": "https://github.com/NethServer/nethlink"
+}

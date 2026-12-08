@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ardia",
+  "name": "Ardia",
+  "version": "0.2.50",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ardia-browser/ardia/releases/download/v0.2.50/Ardia-0.2.50.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Ardia.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ardia.app"
+      },
+      "sha256": "189fcfa9956186091c94a0517bfae9abdac018b7657085b0d8a19d5ce20c52fa"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ardia",
+    "url": "https://formulae.brew.sh/api/cask/ardia.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Chromium-based web browser with a vertical tab sidebar",
+  "homepage": "https://ardia.dev/",
+  "os": {
+    "min": "14"
+  }
+}

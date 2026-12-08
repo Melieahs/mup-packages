@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "android-studio-preview",
+  "name": "Android Studio Preview (Beta)",
+  "version": "2026.2.3.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://edgedl.me.gvt1.com/android/studio/install/2026.2.3.5/android-studio-rabbit3-rc2-mac.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Android Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Android Studio.app"
+      },
+      "sha256": "f1a0b0852ca57eaf661770ef8dfe77ee4e514962c1ddeaa19a665916de64b8e7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "android-studio-preview@beta",
+    "url": "https://formulae.brew.sh/api/cask/android-studio-preview%40beta.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Android Studio Preview Beta.app，P0 只安装主应用"
+    },
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tools for building Android applications",
+  "homepage": "https://developer.android.com/studio/preview/",
+  "notes": "build: rabbit3-rc2; token: android-studio-preview@beta"
+}

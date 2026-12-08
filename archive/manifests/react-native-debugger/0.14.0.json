@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "react-native-debugger",
+  "name": "React Native Debugger",
+  "version": "0.14.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/jhen0409/react-native-debugger/releases/download/v0.14.0/rn-debugger-macos-universal.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "React Native Debugger.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "React Native Debugger.app"
+      },
+      "sha256": "3be2e2b0d0fdac91f77905bbdcb835316ef8995aec1de91f55838cf0a8da6625"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "react-native-debugger",
+    "url": "https://formulae.brew.sh/api/cask/react-native-debugger.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Standalone app for debugging React Native apps",
+  "homepage": "https://github.com/jhen0409/react-native-debugger"
+}

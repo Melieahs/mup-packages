@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "simple-web-server",
+  "name": "Simple Web Server",
+  "version": "1.2.17",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/terreng/simple-web-server/releases/download/v1.2.17/Simple-Web-Server-macOS-1.2.17-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Simple Web Server.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Simple Web Server.app"
+      },
+      "sha256": "c601435f983f65a261da0f7f4500fd87ce90e0bd28cba36afd50f0a30571b320"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "simple-web-server",
+    "url": "https://formulae.brew.sh/api/cask/simple-web-server.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Create local web servers",
+  "homepage": "https://simplewebserver.org/",
+  "os": {
+    "min": "12"
+  }
+}

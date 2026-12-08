@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "jslegendre-themeengine",
+  "name": "ThemeEngine",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/jslegendre/ThemeEngine/releases/download/v1.0.0(119)/ThemeEngine.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ThemeEngine.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ThemeEngine.app"
+      },
+      "sha256": "d4330aeeaa354ecd9eb13c02661836262f97a28dedc3d8820f99714995eaaf77"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jslegendre-themeengine",
+    "url": "https://formulae.brew.sh/api/cask/jslegendre-themeengine.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "App to edit compiled .car files",
+  "homepage": "https://github.com/jslegendre/ThemeEngine/",
+  "notes": "build: 119"
+}

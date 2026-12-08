@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "fs-uae-launcher",
+  "name": "FS-UAE Launcher",
+  "version": "3.2.35",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/FrodeSolheim/fs-uae-launcher/releases/download/v3.2.35/FS-UAE-Launcher_3.2.35_macOS_x86-64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "FS-UAE Launcher.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FS-UAE Launcher.app"
+      },
+      "sha256": "d7d23200cdb1f568f97336d6b48f9ef6d3cf58a9e628b7feba5c4ff38cb08d39"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "fs-uae-launcher",
+    "url": "https://formulae.brew.sh/api/cask/fs-uae-launcher.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Amiga emulator launcher",
+  "homepage": "https://fs-uae.net/"
+}

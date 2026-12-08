@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "arctic",
+  "name": "Arctic",
+  "version": "26.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://updates.hedge.video/arctic/macos/updates/production/Arctic_20261118164300_v26.2.0b76/Arctic-76.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Arctic.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Arctic.app"
+      },
+      "sha256": "286529c474b2ae5660fa5649aa00878513389100ce0b4677d98197d7ecc274f6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "arctic",
+    "url": "https://formulae.brew.sh/api/cask/arctic.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Display and manage Final Cut Pro X libraries",
+  "homepage": "https://hedge.video/arctic",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 76,20261118164300"
+}

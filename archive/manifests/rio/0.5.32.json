@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "rio",
+  "name": "Rio",
+  "version": "0.5.32",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/raphamorim/rio/releases/download/v0.5.32/rio.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "rio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "rio.app"
+      },
+      "sha256": "642c6fa13e6b709450b90e49b16938752b257e835c0bf18e0510a96acc64aea3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rio",
+    "url": "https://formulae.brew.sh/api/cask/rio.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Hardware-accelerated GPU terminal emulator",
+  "homepage": "https://github.com/raphamorim/rio/"
+}

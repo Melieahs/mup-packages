@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "scroll-reverser",
+  "name": "Scroll Reverser",
+  "version": "2.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://pilotmoon.com/downloads/ScrollReverser-2.1.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Scroll Reverser.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Scroll Reverser.app"
+      },
+      "sha256": "654a2bbb368f39cf7ca9adcb4d83c12c572f2c64886ef5012949afd81cf69691"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "scroll-reverser",
+    "url": "https://formulae.brew.sh/api/cask/scroll-reverser.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Tool to reverse the direction of scrolling",
+  "homepage": "https://pilotmoon.com/scrollreverser/",
+  "os": {
+    "min": "13"
+  }
+}

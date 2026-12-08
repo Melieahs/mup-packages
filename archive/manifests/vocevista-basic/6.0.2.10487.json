@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "vocevista-basic",
+  "name": "VoceVista Basic",
+  "version": "6.0.2.10487",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.sygyt.com/6.0.2/VoceVistaBasic_macOS_6.0.2.10487.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VoceVista Basic.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VoceVista Basic.app"
+      },
+      "sha256": "b343d79b7f46f2b556017e5691e2681fe219d1bf6226adfc3d2f65c0952fc9bf"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vocevista-basic",
+    "url": "https://formulae.brew.sh/api/cask/vocevista-basic.json",
+    "syncedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-07T13:53:46.000Z"
+  },
+  "description": "Real-time voice spectrum analyzer and audio editor",
+  "homepage": "https://www.sygyt.com/",
+  "os": {
+    "min": "13"
+  }
+}
