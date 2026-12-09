@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "reqable",
   "name": "Reqable",
-  "version": "3.3.17",
+  "version": "3.3.19",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/reqable/reqable-app/releases/download/3.3.17/reqable-app-macos-x86_64.dmg",
+      "url": "https://github.com/reqable/reqable-app/releases/download/3.3.19/reqable-app-macos-x86_64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Reqable.app"
       },
-      "sha256": "c78dffe432ed8f557499a7bf7f91fbfd924bb68b45125d1e4a3f7605dfd14748"
+      "sha256": "3ffc2787e5114cdfdc9aefc752c4cef0a6cf4910299a93486541b40a7154531f"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "reqable",
     "url": "https://formulae.brew.sh/api/cask/reqable.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Advanced API Debugging Proxy",
   "homepage": "https://reqable.com/"

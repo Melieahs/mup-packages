@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "dyad",
+  "name": "Dyad",
+  "version": "1.25.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/dyad-sh/dyad/releases/download/v1.25.0/dyad-darwin-x64-1.25.0.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "dyad.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "dyad.app"
+      },
+      "sha256": "2728401df659ec998b4d840c0b9430fc0453f0c847ae1286b30eb840d50b2d1b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dyad",
+    "url": "https://formulae.brew.sh/api/cask/dyad.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "AI-powered app builder",
+  "homepage": "https://dyad.sh/",
+  "os": {
+    "min": "12"
+  }
+}

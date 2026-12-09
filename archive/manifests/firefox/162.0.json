@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "id": "firefox",
+  "name": "Mozilla Firefox",
+  "version": "162.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0/mac/en-US/Firefox%20162.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Firefox.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Firefox.app"
+      },
+      "sha256": "5a4df3dcf430831b698bc5ba95a2bf607a05401aab25630223261e382bcdd536"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "firefox",
+    "url": "https://formulae.brew.sh/api/cask/firefox.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: firefox@beta, firefox@esr (not enforced by mup)"
+    },
+    {
+      "feature": "language",
+      "reason": "只生成默认语言 en-US"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Web browser",
+  "homepage": "https://www.mozilla.org/firefox/",
+  "notes": "bundle_version: 16126.11.18; bundle_short_version: 161.0; language: en-US"
+}

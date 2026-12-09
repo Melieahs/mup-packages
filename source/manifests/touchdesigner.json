@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "touchdesigner",
   "name": "Derivative TouchDesigner",
-  "version": "2025.33500",
+  "version": "2025.33550",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download.derivative.ca/TouchDesigner.2025.33500.intel.dmg",
+      "url": "https://download.derivative.ca/TouchDesigner.2025.33550.intel.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "TouchDesigner.app"
       },
-      "sha256": "0fb0bb9805a91571fac680f8ce3181a63bd57c227a40bb222014de56936f7bb2"
+      "sha256": "a5def6e73adb1fa22d61e6481b03f541087bfea575f4a0cc0ab12f5e95eb00b7"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "touchdesigner",
     "url": "https://formulae.brew.sh/api/cask/touchdesigner.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Tool for creating dynamic digital art",
   "homepage": "https://derivative.ca/",

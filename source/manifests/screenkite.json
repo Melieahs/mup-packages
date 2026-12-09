@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "screenkite",
   "name": "ScreenKite",
-  "version": "3.1.10",
+  "version": "3.1.11",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://downloads.screenkite.com/mac-releases/ScreenKite-751.zip",
+      "url": "https://downloads.screenkite.com/mac-releases/ScreenKite-752.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "ScreenKite.app"
       },
-      "sha256": "d9aa1e28d93128828d0930cf8abe0e056e2834a753d8bb4536808d353eb265ee"
+      "sha256": "212ce9342b1c9e4a46295e2aedda0fd133ff0627b254f057ba76bdd3e6c53d75"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "screenkite",
     "url": "https://formulae.brew.sh/api/cask/screenkite.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,12 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Screen recorder and editor",
   "homepage": "https://www.screenkite.com/",
   "os": {
     "min": "15"
   },
-  "notes": "build: 751"
+  "notes": "build: 752"
 }

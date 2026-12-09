@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "caskhub",
   "name": "CaskHub",
-  "version": "0.10.1",
+  "version": "0.10.2",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://github.com/alielsokary/CaskHub/releases/download/0.10.1/CaskHub-0.10.1.zip",
+      "url": "https://github.com/alielsokary/CaskHub/releases/download/0.10.2/CaskHub-0.10.2.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "CaskHub.app"
       },
-      "sha256": "afd5ffa5ed4b7071c1469ea612ec9239fb2def28ceae59be4d8e7b900c80a8df"
+      "sha256": "40f062cd8bffec9102f4d74ca3bc8a56491149577bc21357839f0fa3bf978798"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "caskhub",
     "url": "https://formulae.brew.sh/api/cask/caskhub.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Native GUI for Homebrew casks",
   "homepage": "https://caskhub.app/",

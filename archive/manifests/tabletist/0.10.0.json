@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "tabletist",
+  "name": "Tabletist",
+  "version": "0.10.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/igor-alexandrov/tabletist/releases/download/v0.10.0/tabletist-v0.10.0-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Tabletist.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Tabletist.app"
+      },
+      "sha256": "34ae98f482178e48ba15ae4176519b6e6fee59a75aaf8005e12d22a0a595cafc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tabletist",
+    "url": "https://formulae.brew.sh/api/cask/tabletist.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Database client for PostgreSQL, MySQL, SQLite, BigQuery and data files",
+  "homepage": "https://igor.works/tabletist/"
+}

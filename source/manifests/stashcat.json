@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "stashcat",
   "name": "Stashcat",
-  "version": "6.59.0",
+  "version": "6.60.1",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://stashcat.s3-de-central.profitbricks.com/releases/darwin/stashcat-6.59.0-darwin.zip",
+      "url": "https://stashcat.s3-de-central.profitbricks.com/releases/darwin/stashcat-6.60.1-darwin.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Stashcat.app"
       },
-      "sha256": "6338c132d34fe3238e4ffb0664fe186d6bc5aaa20df53040d58943889da7938f"
+      "sha256": "abb06df3602255338729c1ea29464c7aac397e99f4b426f736b70cd8e2fdb92c"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "stashcat",
     "url": "https://formulae.brew.sh/api/cask/stashcat.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Secure messenger for organisations",
   "homepage": "https://stashcat.com/",

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "lunar-client",
   "name": "Lunar Client",
-  "version": "3.8.5",
+  "version": "3.8.6",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://launcher-releases.lunarclientprod.com/master/6e18b5a4f4ebbd4c7ecff572f1700cedce1f248bcb157adce5ec49be9e081a23/Lunar%20Client%20v3.8.5-ow-x64.dmg",
+      "url": "https://launcher-releases.lunarclientprod.com/master/6e18b5a4f4ebbd4c7ecff572f1700cedce1f248bcb157adce5ec49be9e081a23/Lunar%20Client%20v3.8.6-ow-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Lunar Client.app"
       },
-      "sha256": "0b27a4393479754cf85660c0c1d4dc294c07e24ff188780f1e60e325b1590563"
+      "sha256": "06d1f5925599cc6bc4ca2f89c28d07f6b20e5d17592c882b8b5393a40771cefb"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "lunar-client",
     "url": "https://formulae.brew.sh/api/cask/lunar-client.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Minecraft modpack",
   "homepage": "https://www.lunarclient.com/",

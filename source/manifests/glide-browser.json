@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "glide-browser",
   "name": "Glide Browser",
-  "version": "0.1.66a",
+  "version": "0.1.67a",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/glide-browser/glide/releases/download/0.1.66a/glide.macos-x86_64.dmg",
+      "url": "https://github.com/glide-browser/glide/releases/download/0.1.67a/glide.macos-x86_64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Glide.app"
       },
-      "sha256": "d22d3c5e5097fd4836fe8a8910b035db4199b1cffae92997922dbd653648383f"
+      "sha256": "8e1b533b94c060e9c173f69e2cd6bf4345c0754de52bf1c39bb1c66c849ac89c"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "glide-browser",
     "url": "https://formulae.brew.sh/api/cask/glide-browser.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -45,7 +45,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Extensible, firefox-based web browser",
   "homepage": "https://glide-browser.app/"

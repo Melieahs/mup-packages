@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "grok-bot",
+  "name": "Grok Bot",
+  "version": "1.10.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.cursor.com/sand/stable/darwin-x64/1.10.0/Grok_Bot_1.10.0_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Grok Bot.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Grok Bot.app"
+      },
+      "sha256": "92eccdfa3e029880cd5e1e49baf44c0fad151dd1a5ead633de1fd0ab7273b40a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "grok-bot",
+    "url": "https://formulae.brew.sh/api/cask/grok-bot.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "AI teammates that work across your apps and tools",
+  "homepage": "https://x.ai/bot",
+  "os": {
+    "min": "12"
+  }
+}

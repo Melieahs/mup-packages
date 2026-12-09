@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "lyn",
+  "name": "Lyn",
+  "version": "2.4.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.lynapp.com/downloads/Lyn-2.4.11.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Lyn.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Lyn.app"
+      },
+      "sha256": "b43088a4ed02b033d02dcc4aec9c8f0774302a2bc84c99e4db574ba54b7a8e68"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lyn",
+    "url": "https://formulae.brew.sh/api/cask/lyn.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Media browser and viewer",
+  "homepage": "https://www.lynapp.com/"
+}

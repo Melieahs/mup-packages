@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "rectangle-pro",
   "name": "Rectangle Pro",
-  "version": "3.104",
+  "version": "3.106",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://rectangleapp.com/pro/downloads/Rectangle%20Pro%203.104.dmg",
+      "url": "https://rectangleapp.com/pro/downloads/Rectangle%20Pro%203.106.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Rectangle Pro.app"
       },
-      "sha256": "5a4d08bdfb2902d7d0274e46067166708e806f165f49a1faa4cb3dc9859fadc9"
+      "sha256": "21f701de397caa43749cf4b659fd4280ccd1f0a813d0575736fee02c393f986e"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "rectangle-pro",
     "url": "https://formulae.brew.sh/api/cask/rectangle-pro.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Window snapping tool",
   "homepage": "https://rectangleapp.com/pro",

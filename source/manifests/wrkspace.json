@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "wrkspace",
     "url": "https://formulae.brew.sh/api/cask/wrkspace.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "All-in-one dev bootstrapper: one-click startup Docker, scripts, editor, and URLs",
   "homepage": "https://wrkspace.co/"

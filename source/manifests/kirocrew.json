@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "kirocrew",
   "name": "Kiro Crew",
-  "version": "0.14.2",
+  "version": "0.14.3",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download.crew.kiro.dev/desktop/stable/0.14.2/KiroCrew.dmg",
+      "url": "https://download.crew.kiro.dev/desktop/stable/0.14.3/KiroCrew.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "KiroCrew.app"
       },
-      "sha256": "5cd05dec320aaa6e8e26cad89e70dd2bb01456b85f8ebcbed16538b117081fb9"
+      "sha256": "20082051ade031a6dd5f7da2e6e30fc07d1f54a3e80195922937e79cffb82902"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "kirocrew",
     "url": "https://formulae.brew.sh/api/cask/kirocrew.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Persistent AI development workspace with multi-agent support",
   "homepage": "https://kiro.dev/docs/crew/",

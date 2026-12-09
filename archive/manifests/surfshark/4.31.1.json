@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "surfshark",
+  "name": "Surfshark",
+  "version": "4.31.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.surfshark.com/macOS/stable/4.31.1/4707/Surfshark.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Surfshark.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Surfshark.app"
+      },
+      "sha256": "2e6fd121e8b791c282fd2ed99fbc328ff68d56bd50f57e02bf03b7eef377a296"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "surfshark",
+    "url": "https://formulae.brew.sh/api/cask/surfshark.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "VPN client for secure internet access and private browsing",
+  "homepage": "https://surfshark.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 4707"
+}

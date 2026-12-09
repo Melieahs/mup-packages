@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "tencent-ugit",
   "name": "UGit",
-  "version": "5.55.1",
+  "version": "5.56.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://ugit.qq.com/downloads/ugit_public/UGit-x64-5.55.1.dmg",
+      "url": "https://ugit.qq.com/downloads/ugit_public/UGit-x64-5.56.0.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "UGit.app"
       },
-      "sha256": "e047711b80de33dfa501fb7eba29c2837b97b938c6963058c183877f715753c5"
+      "sha256": "04ce04c1cacff6acaf654fcd7ff7051ac73e71e78dde6f69671606d54ce3a664"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "tencent-ugit",
     "url": "https://formulae.brew.sh/api/cask/tencent-ugit.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Tencent Git GUI Client",
   "homepage": "https://ugit.qq.com/"

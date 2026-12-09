@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "shapr3d",
   "name": "Shapr3D",
-  "version": "26.221.0.12592",
+  "version": "26.230.0.12636",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download.shapr3d.com/mac/Shapr3D-26.221.0.12592.dmg",
+      "url": "https://download.shapr3d.com/mac/Shapr3D-26.230.0.12636.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Shapr3D.app"
       },
-      "sha256": "75a5bd9b22bc207e9db8d90dcdb23231e932a5d48cb2f1ffb7622ec61fc667a8"
+      "sha256": "812dfab4877733afcd758d8897613c23932b1ad66dedd3b376b0362ca093c2dc"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "shapr3d",
     "url": "https://formulae.brew.sh/api/cask/shapr3d.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "3D CAD software",
   "homepage": "https://www.shapr3d.com/",

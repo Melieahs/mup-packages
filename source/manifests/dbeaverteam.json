@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "dbeaverteam",
   "name": "DBeaver Team Edition",
-  "version": "26.2.0",
+  "version": "26.3.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://downloads.dbeaver.net/team/26.2.0/dbeaver-te-26.2.0-macos-x86_64.dmg",
+      "url": "https://downloads.dbeaver.net/team/26.3.0/dbeaver-te-26.3.0-macos-x86_64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "DBeaverTeam.app"
       },
-      "sha256": "1f7f43217443533de1eb73a2f834ed94526f1e130dfa1b419720ad0d9d774dfe"
+      "sha256": "0fb1cf8077a167d207462739a4164ec19177b3b5875682c4b48729fd8690be6b"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "dbeaverteam",
     "url": "https://formulae.brew.sh/api/cask/dbeaverteam.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Universal database tool and SQL client",
   "homepage": "https://dbeaver.com/dbeaver-team-edition"

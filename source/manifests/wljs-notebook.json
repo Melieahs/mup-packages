@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "wljs-notebook",
   "name": "WLJS Notebook",
-  "version": "3.2.2",
+  "version": "3.3.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/JerryI/wolfram-js-frontend/releases/download/v3.2.2/wljs-notebook-3.2.2-x64-macos.dmg",
+      "url": "https://github.com/JerryI/wolfram-js-frontend/releases/download/v3.3.0/wljs-notebook-3.3.0-x64-macos.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "WLJS Notebook.app"
       },
-      "sha256": "1859e0c42b3174818974e27ff176226bed940fd3e1b3d579bda29ba404a13158"
+      "sha256": "47f83d6fa0fc61e173cf1e6926c0efec2e069e1b091bc9518ae5108bed89c70c"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "wljs-notebook",
     "url": "https://formulae.brew.sh/api/cask/wljs-notebook.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Javascript frontend for Wolfram Engine",
   "homepage": "https://jerryi.github.io/wljs-docs/",

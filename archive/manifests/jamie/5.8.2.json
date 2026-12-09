@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "jamie",
+  "name": "Jamie",
+  "version": "5.8.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "tar",
+      "url": "https://github.com/meetjamie/releases/releases/download/app-v5.8.2/Jamie_5.8.2_universal.app.tar.gz",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Jamie.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Jamie.app"
+      },
+      "sha256": "3d766bf74e3c49af45b551eb12b808049d63f93725acd0b0b8d21b25aecd2f88"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "jamie",
+    "url": "https://formulae.brew.sh/api/cask/jamie.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "AI-powered meeting notes",
+  "homepage": "https://www.meetjamie.ai/",
+  "os": {
+    "min": "14"
+  }
+}

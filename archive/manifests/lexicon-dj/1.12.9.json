@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "lexicon-dj",
+  "name": "Lexicon",
+  "version": "1.12.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://update.rekord.cloud/releases/lexicon/latest/lexicon-1.12.9-mac-amd64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Lexicon.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Lexicon.app"
+      },
+      "sha256": "e3f99ea548c55b871bd8688c940cd048da24d936b1a73da977bb347c0b873c1c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lexicon-dj",
+    "url": "https://formulae.brew.sh/api/cask/lexicon-dj.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Library management for professional DJs",
+  "homepage": "https://www.lexicondj.com/"
+}

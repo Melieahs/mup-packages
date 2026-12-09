@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "superhuman-docs",
+  "name": "Superhuman Docs",
+  "version": "1.0.31",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://docs-desktop.superhuman.com/releases/Superhuman-Docs-1.0.31-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Superhuman Docs.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Superhuman Docs.app"
+      },
+      "sha256": "63a5722a4402bd01de5dd256a5a84fa907d036e600b72957a8f0596ac1ad3ffe"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "superhuman-docs",
+    "url": "https://formulae.brew.sh/api/cask/superhuman-docs.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Desktop client for team documents",
+  "homepage": "https://superhuman.com/docs",
+  "os": {
+    "min": "12"
+  }
+}

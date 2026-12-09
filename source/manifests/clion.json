@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "clion",
   "name": "CLion",
-  "version": "2026.3.0.3",
+  "version": "2026.3.1",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download.jetbrains.com/cpp/CLion-2026.3.0.3.dmg",
+      "url": "https://download.jetbrains.com/cpp/CLion-2026.3.1.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "CLion.app"
       },
-      "sha256": "36386bb335f71c85ff7cd264bd587cf5bf136e82852657948645d0d0f0bdb737"
+      "sha256": "63e6c7f9e4454691d601771cdd4be17ffe780e74e06ee7c24b0f3940a1da72ca"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "clion",
     "url": "https://formulae.brew.sh/api/cask/clion.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,12 +41,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "C and C++ IDE",
   "homepage": "https://www.jetbrains.com/clion/",
   "os": {
     "min": "12"
   },
-  "notes": "build: 263.7307.368"
+  "notes": "build: 263.8311.200"
 }

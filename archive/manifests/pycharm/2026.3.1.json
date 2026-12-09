@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "pycharm",
+  "name": "PyCharm",
+  "version": "2026.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.jetbrains.com/python/pycharm-professional-2026.3.1.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "PyCharm.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PyCharm.app"
+      },
+      "sha256": "0603eb3c360830b81b9e801206799b3da25cbb0f95fadd1b75835252b76c8a1a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pycharm",
+    "url": "https://formulae.brew.sh/api/cask/pycharm.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:command_wrapper",
+      "reason": "Homebrew 命令包装，mup 不安装 CLI 包装"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "IDE for professional Python development",
+  "homepage": "https://www.jetbrains.com/pycharm/",
+  "notes": "build: 263.8311.194; aliases: PyCharm Professional"
+}

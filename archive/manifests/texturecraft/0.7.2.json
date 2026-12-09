@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "texturecraft",
+  "name": "TextureCraft",
+  "version": "0.7.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TextureCraft.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TextureCraft.app"
+      },
+      "sha256": "a37d9944bf464b28beabdef7d7c6652d3214632b659df93df5d219d007da0813"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "texturecraft",
+    "url": "https://formulae.brew.sh/api/cask/texturecraft.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "3D texture painting tool",
+  "homepage": "https://github.com/storytold/texturecraft"
+}

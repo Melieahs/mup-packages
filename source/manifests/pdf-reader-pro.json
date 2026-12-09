@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "pdf-reader-pro",
     "url": "https://formulae.brew.sh/api/cask/pdf-reader-pro.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Read, annotate, edit, convert, create, OCR, fill forms and sign PDFs",
   "homepage": "https://www.pdfreaderpro.com/"

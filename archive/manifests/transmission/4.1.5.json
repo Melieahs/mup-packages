@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "transmission",
+  "name": "Transmission",
+  "version": "4.1.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/transmission/transmission/releases/download/4.1.5/Transmission-4.1.5.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Transmission.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Transmission.app"
+      },
+      "sha256": "84c012b4660c33a1b511f7e8cfce45192e7131f399ff4744de348ad922e50782"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "transmission",
+    "url": "https://formulae.brew.sh/api/cask/transmission.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: transmission@beta, transmission@nightly (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Open-source BitTorrent client",
+  "homepage": "https://transmissionbt.com/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "downie",
   "name": "Downie",
-  "version": "4.13.6",
+  "version": "4.13.8",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://software.charliemonroe.net/trial/downie/v4/Downie_4_5313.dmg",
+      "url": "https://software.charliemonroe.net/trial/downie/v4/Downie_4_5320.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Downie 4.app"
       },
-      "sha256": "5e6951cf1fe8b31ba8eb102ee444b5581068905a827df22b365d34cf3cb3e1ff"
+      "sha256": "07a340f9b7027010cd4f6f629e242339d99cbf25cc50010b9c90a2b78b3bc545"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "downie",
     "url": "https://formulae.brew.sh/api/cask/downie.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,12 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Downloads videos from different websites",
   "homepage": "https://software.charliemonroe.net/downie.php",
   "os": {
     "min": "13"
   },
-  "notes": "build: 5313"
+  "notes": "build: 5320"
 }

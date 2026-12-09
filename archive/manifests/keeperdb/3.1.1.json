@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "keeperdb",
+  "name": "KeeperDB",
+  "version": "3.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://keepersecurity.com/pam/keeperdb/v3.1.1/KeeperDB_3.1.1_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "KeeperDB.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "KeeperDB.app"
+      },
+      "sha256": "70a0ca5a1674b67d863e81edc7851244c4a0ec91f2d2264e17f983126c0f3872"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "keeperdb",
+    "url": "https://formulae.brew.sh/api/cask/keeperdb.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Database management tool for Postgres, MySQL, SQLite, MSSQL, Oracle, Redshift",
+  "homepage": "https://www.keepersecurity.com/keeperdb/"
+}

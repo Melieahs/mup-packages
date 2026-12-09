@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "tor-browser",
   "name": "Tor Browser",
-  "version": "16.0.3",
+  "version": "16.0.4",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://www.torproject.org/dist/torbrowser/16.0.3/tor-browser-macos-16.0.3.dmg",
+      "url": "https://www.torproject.org/dist/torbrowser/16.0.4/tor-browser-macos-16.0.4.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Tor Browser.app"
       },
-      "sha256": "9655e0a29702e60653cbcf5c547858b0fbff95535471ef8d7aa94e6013619e05"
+      "sha256": "9c545d60f154ee33f84d293edb026af053a1ed4ef74a5d6a3d5f0b7e479c7ca1"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "tor-browser",
     "url": "https://formulae.brew.sh/api/cask/tor-browser.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Web browser focusing on security",
   "homepage": "https://www.torproject.org/"

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "rider",
   "name": "JetBrains Rider",
-  "version": "2026.3.0.2",
+  "version": "2026.3.1",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download.jetbrains.com/rider/JetBrains.Rider-2026.3.0.2.dmg",
+      "url": "https://download.jetbrains.com/rider/JetBrains.Rider-2026.3.1.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Rider.app"
       },
-      "sha256": "87dd09dcf23e884501b603e251492dd9cbf92073cd7a9921ed4017422238b6d0"
+      "sha256": "8af81ffdb5ec225f0862ab2e039a208ffa3fcd8fd39e93f4d792da6c72ae9680"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "rider",
     "url": "https://formulae.brew.sh/api/cask/rider.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,9 +41,9 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": ".NET IDE",
   "homepage": "https://www.jetbrains.com/rider/",
-  "notes": "build: 263.7307.355"
+  "notes": "build: 263.8311.205"
 }

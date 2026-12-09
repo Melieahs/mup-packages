@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "ths",
+  "name": "Straight Flush",
+  "version": "5.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://sp.thsi.cn/staticS3/mobileweb-upload-static-server.file/app_6/downloadcenter/ThsMac5.5.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "同花顺.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "同花顺.app"
+      },
+      "sha256": "8050ed554773718235be5926f946b48933503ff5c60f7c774cf04c37084a8782"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ths",
+    "url": "https://formulae.brew.sh/api/cask/ths.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Stock trading software",
+  "homepage": "https://download.10jqka.com.cn/free/mac",
+  "notes": "aliases: 同花顺"
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "roam",
+  "name": "Roam",
+  "version": "243.0.0-beta001",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.ro.am/Roam/8a86d88cfc9da3551063102e9a4e2a83/latest/darwin/x64/Roam.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Roam.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Roam.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "roam",
+    "url": "https://formulae.brew.sh/api/cask/roam.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Virtual office",
+  "homepage": "https://ro.am/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "未校验（上游 no_check）"
+}

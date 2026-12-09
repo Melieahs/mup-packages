@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "webstorm",
   "name": "WebStorm",
-  "version": "2026.3.0.1",
+  "version": "2026.3.1",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.0.1.dmg",
+      "url": "https://download.jetbrains.com/webstorm/WebStorm-2026.3.1.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "WebStorm.app"
       },
-      "sha256": "f1e9383d79d66dddd5e64e154c85b9fed87ad3b370b18aafd90be2e6a53a34f4"
+      "sha256": "6ef32f8b1c353006b69796340e283d04bea3e842163c742974e9e3a32f9bee26"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "webstorm",
     "url": "https://formulae.brew.sh/api/cask/webstorm.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,9 +41,9 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "JavaScript IDE",
   "homepage": "https://www.jetbrains.com/webstorm/",
-  "notes": "build: 263.7307.348"
+  "notes": "build: 263.8311.213"
 }

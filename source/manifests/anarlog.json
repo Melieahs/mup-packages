@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "anarlog",
   "name": "Anarlog",
-  "version": "2.0.9",
+  "version": "2.0.12",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.9/anarlog-macos-x86_64.dmg",
+      "url": "https://github.com/fastrepl/anarlog/releases/download/desktop_v2.0.12/anarlog-macos-x86_64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Anarlog.app"
       },
-      "sha256": "95333064fa9cdceeab4629d85194ec129980c3bca8d69a727645eb003a340c6c"
+      "sha256": "02728611e13c4b9950933aa6211ab6837babfa952e087597e444ebc72cfaf6d0"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "anarlog",
     "url": "https://formulae.brew.sh/api/cask/anarlog.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "AI notepad for meetings",
   "homepage": "https://anarlog.so/",

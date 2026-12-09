@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "purge",
   "name": "Purge",
-  "version": "1.20.0",
+  "version": "1.21.1",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/jithin-sabu/purge-app/releases/download/v1.20.0/Purgev1.20.0.dmg",
+      "url": "https://github.com/jithin-sabu/purge-app/releases/download/v1.21.1/Purgev1.21.1.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Purge.app"
       },
-      "sha256": "23327fc16b4db923f2bfd80b541b117e503141468c017ed20ff633bc26eaffac"
+      "sha256": "1a5b240afbb325e7966a3db8676778497f1c8b5d82397b323d6810b08d42bf1b"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "purge",
     "url": "https://formulae.brew.sh/api/cask/purge.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Clears caches and junk files by moving them to the Trash",
   "homepage": "https://purgemac.com/",

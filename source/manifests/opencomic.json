@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "opencomic",
   "name": "OpenComic",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/ollm/OpenComic/releases/download/v2.0.0/OpenComic-2.0.0.dmg",
+      "url": "https://github.com/ollm/OpenComic/releases/download/v2.0.1/OpenComic-2.0.1.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "opencomic.app"
       },
-      "sha256": "d50773af401a335637064edc0cac8a634174393b764a561aa83b8fdab837c7a8"
+      "sha256": "98ed122113d7fa6593871e9e73f29a04f997bb5a9316c4beb4bd35b509470959"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "opencomic",
     "url": "https://formulae.brew.sh/api/cask/opencomic.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Comic and Manga reader",
   "homepage": "https://opencomic.app/"

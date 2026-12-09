@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "maestri",
+  "name": "Maestri",
+  "version": "0.64.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://pub-84eb0b1f3fb3420bbe57a88de7443b71.r2.dev/downloads/Maestri-0.64.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Maestri.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Maestri.app"
+      },
+      "sha256": "25b6f37a32a87fbed6848fcea897926627e5d665dd8be2c362c062c7b92a78ab"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "maestri",
+    "url": "https://formulae.brew.sh/api/cask/maestri.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Canvas for agent orchestration",
+  "homepage": "https://www.themaestri.app/",
+  "os": {
+    "min": "15"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "emdash",
+  "name": "Emdash",
+  "version": "1.2.17",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/generalaction/emdash/releases/download/v1.2.17/emdash-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Emdash.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Emdash.app"
+      },
+      "sha256": "664e647ccdccbb19d8771cffd4f4b18bbe19243479f2a368d2c2fc72d8cf37d9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "emdash",
+    "url": "https://formulae.brew.sh/api/cask/emdash.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "UI for running multiple coding agents in parallel",
+  "homepage": "https://www.emdash.sh/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "webex",
+  "name": "Webex",
+  "version": "46.12.0.36362",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://binaries.webex.com/webex-macos-intel/Webex.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Webex.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Webex.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "webex",
+    "url": "https://formulae.brew.sh/api/cask/webex.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Video communication and virtual meeting platform",
+  "homepage": "https://www.webex.com/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "未校验（上游 no_check）"
+}

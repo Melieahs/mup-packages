@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "anomaly-spaceman",
   "name": "Spaceman",
-  "version": "0.3.10",
+  "version": "0.3.11",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://anoma.ly/release/spaceman/files/2af9876fd5feb682f9891979cf5ab2867498e35147fc1a70552586441f7b969a/Spaceman.zip",
+      "url": "https://anoma.ly/release/spaceman/files/ebeb0b8784d8b7da476fcacafd09ba4a75cb0d5dbf8c56152ce844b3d0c0c52f/Spaceman.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Spaceman.app"
       },
-      "sha256": "2af9876fd5feb682f9891979cf5ab2867498e35147fc1a70552586441f7b969a"
+      "sha256": "ebeb0b8784d8b7da476fcacafd09ba4a75cb0d5dbf8c56152ce844b3d0c0c52f"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "anomaly-spaceman",
     "url": "https://formulae.brew.sh/api/cask/anomaly-spaceman.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -45,12 +45,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Tiling window manager",
   "homepage": "https://anoma.ly/spaceman/",
   "os": {
     "min": "14"
   },
-  "notes": "build: 2af9876fd5feb682f9891979cf5ab2867498e35147fc1a70552586441f7b969a"
+  "notes": "build: ebeb0b8784d8b7da476fcacafd09ba4a75cb0d5dbf8c56152ce844b3d0c0c52f"
 }

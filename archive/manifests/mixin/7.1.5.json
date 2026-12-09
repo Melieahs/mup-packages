@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mixin",
+  "name": "Mixin Messenger Desktop",
+  "version": "7.1.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/MixinNetwork/flutter-app/releases/download/v7.1.5/mixin-7.1.5.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mixin.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mixin.app"
+      },
+      "sha256": "2cd02d6376a503a71e178ccf45dc6cf2cf841a7900b1beaa8122f8fae9f63d49"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mixin",
+    "url": "https://formulae.brew.sh/api/cask/mixin.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Cryptocurrency wallet",
+  "homepage": "https://messenger.mixin.one/",
+  "os": {
+    "min": "12"
+  }
+}

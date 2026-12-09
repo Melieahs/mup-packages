@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "solidcraft",
   "name": "SolidCraft",
-  "version": "0.57.0",
+  "version": "0.59.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.57.0/solidcraft-0.57.0-macos-universal.dmg",
+      "url": "https://github.com/tangency-labs/solidcraft/releases/download/v0.59.0/solidcraft-0.59.0-macos-universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "SolidCraft.app"
       },
-      "sha256": "f400e37fff05b6a157feab760466b6ba00c5005b24bc2e046bdca7df1fb52493"
+      "sha256": "41c7ba9328c78b6444ab2e0192b645eca320041f38f26529a09f7283b77095c7"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "solidcraft",
     "url": "https://formulae.brew.sh/api/cask/solidcraft.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Parametric 3D CAD modeller",
   "homepage": "https://solidcraft.io/"

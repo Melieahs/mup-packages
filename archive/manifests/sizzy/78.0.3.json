@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "sizzy",
+  "name": "Sizzy",
+  "version": "78.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://proxy.sizzy.co/updates/download/mac?arch=x64",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Sizzy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sizzy.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sizzy",
+    "url": "https://formulae.brew.sh/api/cask/sizzy.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Tool to simulate responsive designs on multiple devices",
+  "homepage": "https://sizzy.co/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "未校验（上游 no_check）"
+}

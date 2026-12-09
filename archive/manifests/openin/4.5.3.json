@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "openin",
+  "name": "OpenIn",
+  "version": "4.5.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://loshadki.app/openin4/releases/OpenIn-4.5.3.app.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OpenIn.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenIn.app"
+      },
+      "sha256": "4d2c2e3ed18ca256b4db505ee23496fe62275c689bf14e331bb7e6c45196ccc4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "openin",
+    "url": "https://formulae.brew.sh/api/cask/openin.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Route links, emails, and files to your preferred apps",
+  "homepage": "https://loshadki.app/openin4/",
+  "os": {
+    "min": "15"
+  }
+}

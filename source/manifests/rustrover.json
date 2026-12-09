@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "rustrover",
   "name": "RustRover",
-  "version": "2026.3.1.1",
+  "version": "2026.3.2",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download.jetbrains.com/rustrover/RustRover-2026.3.1.1.dmg",
+      "url": "https://download.jetbrains.com/rustrover/RustRover-2026.3.2.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "RustRover.app"
       },
-      "sha256": "7a4c7916bd9db7de79c572f1b03b73539a45ac694bb7332085c6616be3074196"
+      "sha256": "cefac5046ddbc66c62640d7c65bd870966a12d89df74d0427ffb54dd45451235"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "rustrover",
     "url": "https://formulae.brew.sh/api/cask/rustrover.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,9 +41,9 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Rust IDE",
   "homepage": "https://www.jetbrains.com/rust/",
-  "notes": "build: 263.7307.349"
+  "notes": "build: 263.8311.220"
 }

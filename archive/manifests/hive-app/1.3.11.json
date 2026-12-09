@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "hive-app",
+  "name": "Hive",
+  "version": "1.3.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/morapelker/hive/releases/download/v1.3.11/Hive-1.3.11.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Hive.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Hive.app"
+      },
+      "sha256": "1c891b28cd8146e548b148556578088a45c681b39bb252a326a93016bff5eccc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hive-app",
+    "url": "https://formulae.brew.sh/api/cask/hive-app.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "AI agent orchestrator for parallel coding across projects",
+  "homepage": "https://github.com/morapelker/hive",
+  "os": {
+    "min": "12"
+  }
+}

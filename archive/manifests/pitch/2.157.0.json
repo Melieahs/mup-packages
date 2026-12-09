@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "pitch",
+  "name": "Pitch",
+  "version": "2.157.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://desktop-app-builds.pitch.com/Pitch-2.157.0-stable.2-ci8745113.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Pitch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pitch.app"
+      },
+      "sha256": "9fe2cf3b1b360643953194fb435257de92a54d461746ff3ebaca16f9343791e4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pitch",
+    "url": "https://formulae.brew.sh/api/cask/pitch.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Collaborative presentation software",
+  "homepage": "https://pitch.com/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: stable.2,8745113"
+}

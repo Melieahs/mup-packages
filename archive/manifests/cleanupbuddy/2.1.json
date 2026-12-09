@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "cleanupbuddy",
+  "name": "CleanupBuddy",
+  "version": "2.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://sparkle.cleanupbuddy.app/CleanupBuddy_v2.1-32.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CleanupBuddy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CleanupBuddy.app"
+      },
+      "sha256": "3f8dae844bad6f7694667886fc5d1ef9909947a1ac2fdf7bfb9269bd40917b4c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cleanupbuddy",
+    "url": "https://formulae.brew.sh/api/cask/cleanupbuddy.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Clean keyboard and trackpad",
+  "homepage": "https://cleanupbuddy.app/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 32"
+}

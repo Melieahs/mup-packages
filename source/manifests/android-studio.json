@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "android-studio",
   "name": "Android Studio",
-  "version": "2026.2.2.11",
+  "version": "2026.2.3.6",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://edgedl.me.gvt1.com/android/studio/install/2026.2.2.11/android-studio-rabbit2-patch3-mac.dmg",
+      "url": "https://edgedl.me.gvt1.com/android/studio/install/2026.2.3.6/android-studio-rabbit3-mac.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Android Studio.app"
       },
-      "sha256": "49128aeb9b122a8a3ebbb2bb10ce5072146f3df8769a7f1a02f56ef9b1d24da0"
+      "sha256": "a96517a0ac457f81e1c9959583a19222358eebed5b68b2392f4881abf2c9996e"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "android-studio",
     "url": "https://formulae.brew.sh/api/cask/android-studio.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,9 +41,9 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Tools for building Android applications",
   "homepage": "https://developer.android.com/studio/",
-  "notes": "build: rabbit2-patch3"
+  "notes": "build: rabbit3"
 }

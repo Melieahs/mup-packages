@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "openclip",
   "name": "OpenClip",
-  "version": "1.11.0",
+  "version": "1.12.0",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://github.com/ganeshmshetty/openclip/releases/download/v1.11.0/OpenClip-v1.11.0.zip",
+      "url": "https://github.com/ganeshmshetty/openclip/releases/download/v1.12.0/OpenClip-v1.12.0.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "OpenClip.app"
       },
-      "sha256": "7f3e55ce3b4d1386aaef4a914b5b1442996cc90275c9894fc3ddedf9da83d08c"
+      "sha256": "632bb56fa73570f2d1777e7808fd81378fadf3cf7ccf37513bd59fdd3238bfff"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "openclip",
     "url": "https://formulae.brew.sh/api/cask/openclip.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Instant actions for selected text",
   "homepage": "https://www.getopenclip.app/",

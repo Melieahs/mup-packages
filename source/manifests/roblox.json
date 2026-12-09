@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "roblox",
   "name": "Roblox",
-  "version": "0.749.0.7491426",
+  "version": "0.750.0.7502041",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://setup.rbxcdn.com/mac/version-b1d67a8b6a484cff-RobloxPlayer.zip",
+      "url": "https://setup.rbxcdn.com/mac/version-9dfb6a41b3924b16-RobloxPlayer.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "RobloxPlayer.app"
       },
-      "sha256": "f184028330b8f6c3069f1845a7bb7beace251c92119fdce32a48b400421c4444"
+      "sha256": "44a7b6fa9a0c221fe113a2c4a00b00a664c3c784a28340902a583c1aacee19e4"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "roblox",
     "url": "https://formulae.brew.sh/api/cask/roblox.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,9 +41,9 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Online multiplayer game platform",
   "homepage": "https://www.roblox.com/",
-  "notes": "build: b1d67a8b6a484cff"
+  "notes": "build: 9dfb6a41b3924b16"
 }

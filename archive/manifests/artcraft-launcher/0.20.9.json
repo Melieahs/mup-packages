@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "artcraft-launcher",
+  "name": "ArtCraft Launcher",
+  "version": "0.20.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.20.9/artcraft-launcher-0.20.9-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ArtCraft Launcher.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ArtCraft Launcher.app"
+      },
+      "sha256": "22ca068a3484c049f269b15d55c5eeb8a3f1ea6816ef50e3acb318f4941b6f89"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "artcraft-launcher",
+    "url": "https://formulae.brew.sh/api/cask/artcraft-launcher.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Installer and updater for the Craft App Suite",
+  "homepage": "https://github.com/storytold/craft-launcher"
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "handy",
   "name": "Handy",
-  "version": "0.10.2",
+  "version": "0.10.3",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/cjpais/Handy/releases/download/v0.10.2/Handy_0.10.2_x64.dmg",
+      "url": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Handy.app"
       },
-      "sha256": "1a1bdfeacb93bcb91209ee4da8a68248cbc8d8b0168824075c8a02866b079db4"
+      "sha256": "db423c517001da10947bfebd3ed67e67c5ebc2a23a4f6b90f9081a3eadbb33c6"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "handy",
     "url": "https://formulae.brew.sh/api/cask/handy.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Speech to text application",
   "homepage": "https://handy.computer/",

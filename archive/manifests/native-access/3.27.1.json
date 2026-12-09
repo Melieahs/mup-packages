@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "native-access",
+  "name": "Native Access",
+  "version": "3.27.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://na-update.native-instruments.com/Native-Access-x64-mac-latest.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Native Access.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Native Access.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "native-access",
+    "url": "https://formulae.brew.sh/api/cask/native-access.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Administration tool for Native Instruments products",
+  "homepage": "https://www.native-instruments.com/en/specials/native-access-2/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "未校验（上游 no_check）"
+}

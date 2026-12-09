@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "renameclick",
+  "name": "RenameClick",
+  "version": "4.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/noemaVision/renameclick/releases/download/v4.3.1/RenameClick-4.3.1-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "RenameClick.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RenameClick.app"
+      },
+      "sha256": "a30b643451cef2bb449cfcb1a39d4999886ca4fa881974d26bc7cd4c72ac9acd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "renameclick",
+    "url": "https://formulae.brew.sh/api/cask/renameclick.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Local-first AI file renamer and organiser",
+  "homepage": "https://rename.click/",
+  "os": {
+    "min": "13"
+  }
+}

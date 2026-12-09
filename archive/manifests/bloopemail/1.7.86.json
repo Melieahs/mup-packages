@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "bloopemail",
+  "name": "Bloop.email",
+  "version": "1.7.86",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://25aickwyk13jptn2.public.blob.vercel-storage.com/releases/Bloop.email-1.7.86.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Bloop.email.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Bloop.email.app"
+      },
+      "sha256": "bb556413a21ee473c6910b2556150918ecbf117f9f73b14e748fc277d111b786"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bloopemail",
+    "url": "https://formulae.brew.sh/api/cask/bloopemail.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Email client",
+  "homepage": "https://bloop.email/",
+  "os": {
+    "min": "15"
+  }
+}

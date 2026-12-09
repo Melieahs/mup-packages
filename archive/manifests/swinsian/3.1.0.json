@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "swinsian",
+  "name": "Swinsian",
+  "version": "3.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.swinsian.com/sparkle/Swinsian_3.1.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Swinsian.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Swinsian.app"
+      },
+      "sha256": "833ff479f7d9c65382b42508f65393aa0219b198622c41a50c4d600246d68706"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "swinsian",
+    "url": "https://formulae.brew.sh/api/cask/swinsian.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Music player",
+  "homepage": "https://swinsian.com/"
+}

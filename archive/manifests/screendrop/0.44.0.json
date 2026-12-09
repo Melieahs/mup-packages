@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "screendrop",
+  "name": "Screendrop",
+  "version": "0.44.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/fayazara/Screendrop/releases/download/v0.44.0/Screendrop.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Screendrop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Screendrop.app"
+      },
+      "sha256": "5e0d710674a1df0a967a22cd3777b426e0056912fe015f4fc689f8ddf54fc004"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "screendrop",
+    "url": "https://formulae.brew.sh/api/cask/screendrop.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Screenshot and screen recording tool",
+  "homepage": "https://github.com/fayazara/Screendrop",
+  "os": {
+    "min": "26"
+  }
+}

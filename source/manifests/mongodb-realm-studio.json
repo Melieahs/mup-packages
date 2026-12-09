@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "mongodb-realm-studio",
     "url": "https://formulae.brew.sh/api/cask/mongodb-realm-studio.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Tool for the Realm Database and Realm Platform",
   "homepage": "https://realm.io/products/realm-studio/"

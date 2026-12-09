@@ -27,7 +27,7 @@
     "source": "homebrew-cask",
     "ref": "hopper-disassembler",
     "url": "https://formulae.brew.sh/api/cask/hopper-disassembler.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -39,7 +39,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Reverse engineering tool that lets you disassemble, decompile and debug your app",
   "homepage": "https://www.hopperapp.com/",

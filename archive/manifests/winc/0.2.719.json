@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "winc",
+  "name": "Winc",
+  "version": "0.2.719",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/DEEIX-AI/Winc/releases/download/v0.2.719/Winc-0.2.719-macos-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "winc.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "winc.app"
+      },
+      "sha256": "b064aab985fa06fc930feabb56b6b4acf54d8523c020948b4c98da9a164c9db8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "winc",
+    "url": "https://formulae.brew.sh/api/cask/winc.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Code editor",
+  "homepage": "https://winc.si/"
+}

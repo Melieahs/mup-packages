@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08T14:24:24.000Z",
+  "generatedAt": "2026-12-09T16:07:20.000Z",
   "target": {
     "arch": "x86_64",
     "macos": "26"
   },
   "summary": {
-    "total": 7895,
-    "ok": 3258,
-    "skipped": 4577,
-    "failed": 60
+    "total": 7902,
+    "ok": 3265,
+    "skipped": 4580,
+    "failed": 57
   },
   "packages": [
     {
@@ -23,7 +23,7 @@
       "token": "010-editor",
       "id": "010-editor",
       "status": "ok",
-      "version": "17.0.2",
+      "version": "17.0.3",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -663,7 +663,7 @@
       "token": "advanced-renamer",
       "id": "advanced-renamer",
       "status": "ok",
-      "version": "4.29",
+      "version": "4.30",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -876,7 +876,7 @@
       "token": "aigcpanel",
       "id": "aigcpanel",
       "status": "ok",
-      "version": "2.8.0",
+      "version": "2.9.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -1163,7 +1163,7 @@
       "token": "alfred",
       "id": "alfred",
       "status": "ok",
-      "version": "6.0.5",
+      "version": "6.0.6",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -1274,7 +1274,7 @@
       "token": "alma",
       "id": "alma",
       "status": "ok",
-      "version": "0.4.1745",
+      "version": "0.4.1936",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -1282,7 +1282,7 @@
       "token": "almighty",
       "id": "almighty",
       "status": "ok",
-      "version": "2.14.2",
+      "version": "2.14.4",
       "format": "zip",
       "variant": "base"
     },
@@ -1313,7 +1313,7 @@
       "token": "altair-graphql-client",
       "id": "altair-graphql-client",
       "status": "ok",
-      "version": "8.5.12",
+      "version": "8.5.13",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -1441,7 +1441,7 @@
       "token": "amical",
       "id": "amical",
       "status": "ok",
-      "version": "1.13.2",
+      "version": "1.14.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -1522,7 +1522,7 @@
       "token": "anarlog",
       "id": "anarlog",
       "status": "ok",
-      "version": "2.0.9",
+      "version": "2.0.12",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -1595,7 +1595,7 @@
       "token": "android-studio",
       "id": "android-studio",
       "status": "ok",
-      "version": "2026.2.2.11",
+      "version": "2026.2.3.6",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -1731,7 +1731,7 @@
       "token": "anomaly-spaceman",
       "id": "anomaly-spaceman",
       "status": "ok",
-      "version": "0.3.10",
+      "version": "0.3.11",
       "format": "zip",
       "variant": "base",
       "unsupported": [
@@ -1759,7 +1759,7 @@
       "token": "antigravity",
       "id": "antigravity",
       "status": "ok",
-      "version": "2.38.0",
+      "version": "2.39.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -1777,7 +1777,7 @@
       "token": "antigravity-ide",
       "id": "antigravity-ide",
       "status": "ok",
-      "version": "2.9.0",
+      "version": "2.10.0",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -1820,7 +1820,7 @@
       "token": "anydrag",
       "id": "anydrag",
       "status": "ok",
-      "version": "26.12.130",
+      "version": "26.12.131",
       "format": "dmg",
       "variant": "base"
     },
@@ -2289,7 +2289,7 @@
       "token": "argo-books",
       "id": "argo-books",
       "status": "ok",
-      "version": "2.0.25",
+      "version": "2.0.26",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -2391,7 +2391,7 @@
       "token": "artcraft-launcher",
       "id": "artcraft-launcher",
       "status": "ok",
-      "version": "0.20.7",
+      "version": "0.20.9",
       "format": "dmg",
       "variant": "base"
     },
@@ -2557,7 +2557,7 @@
       "token": "atlas-app",
       "id": "atlas-app",
       "status": "ok",
-      "version": "0.5.3",
+      "version": "0.6.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -3157,7 +3157,7 @@
       "token": "baidunetdisk",
       "id": "baidunetdisk",
       "status": "ok",
-      "version": "8.10.5",
+      "version": "8.11.2",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -3168,14 +3168,6 @@
       "version": "1.1",
       "format": "dmg",
       "variant": "base"
-    },
-    {
-      "token": "balenaetcher",
-      "id": "balenaetcher",
-      "status": "ok",
-      "version": "2.1.9",
-      "format": "dmg",
-      "variant": "tahoe"
     },
     {
       "token": "ball",
@@ -3551,7 +3543,7 @@
       "token": "beeper",
       "id": "beeper",
       "status": "ok",
-      "version": "4.3.386",
+      "version": "4.3.412",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -3696,7 +3688,7 @@
       "token": "bettermacwidgets",
       "id": "bettermacwidgets",
       "status": "ok",
-      "version": "2.25.0",
+      "version": "2.27.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -3720,7 +3712,7 @@
       "token": "bettertouchtool",
       "id": "bettertouchtool",
       "status": "ok",
-      "version": "6.1216",
+      "version": "6.1225",
       "format": "zip",
       "variant": "base",
       "unsupported": [
@@ -3864,7 +3856,7 @@
       "token": "bilibili",
       "id": "bilibili",
       "status": "ok",
-      "version": "1.21.0",
+      "version": "1.21.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -4043,7 +4035,7 @@
       "token": "bitmuse",
       "id": "bitmuse",
       "status": "ok",
-      "version": "1.6.9",
+      "version": "1.6.14",
       "format": "dmg",
       "variant": "base"
     },
@@ -4128,7 +4120,7 @@
       "token": "blave",
       "id": "blave",
       "status": "ok",
-      "version": "0.1.69",
+      "version": "0.1.74",
       "format": "dmg",
       "variant": "base"
     },
@@ -4186,7 +4178,7 @@
       "token": "blink1control",
       "id": "blink1control",
       "status": "ok",
-      "version": "2.4.1",
+      "version": "2.5.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -4210,7 +4202,7 @@
       "token": "blitz-gg",
       "id": "blitz-gg",
       "status": "ok",
-      "version": "3.0.35",
+      "version": "3.0.36",
       "format": "dmg",
       "variant": "base"
     },
@@ -4244,7 +4236,7 @@
       "token": "block-goose",
       "id": "block-goose",
       "status": "ok",
-      "version": "1.61.1",
+      "version": "1.62.0",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -4278,7 +4270,7 @@
       "token": "blocs",
       "id": "blocs",
       "status": "ok",
-      "version": "7.0.1",
+      "version": "7.0.2",
       "format": "zip",
       "variant": "base"
     },
@@ -4286,7 +4278,7 @@
       "token": "blood-on-the-clocktower-online",
       "id": "blood-on-the-clocktower-online",
       "status": "ok",
-      "version": "3.58.2",
+      "version": "3.58.3",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -4301,7 +4293,7 @@
       "token": "bloom",
       "id": "bloom",
       "status": "ok",
-      "version": "1.5.53",
+      "version": "1.5.54",
       "format": "dmg",
       "variant": "base"
     },
@@ -4316,7 +4308,7 @@
       "token": "bloopemail",
       "id": "bloopemail",
       "status": "ok",
-      "version": "1.7.80",
+      "version": "1.7.86",
       "format": "zip",
       "variant": "base",
       "unsupported": [
@@ -4551,7 +4543,7 @@
       "token": "boom-3d",
       "id": "boom-3d",
       "status": "ok",
-      "version": "2.3.2",
+      "version": "3.0.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -4582,7 +4574,7 @@
       "token": "bootstrap-studio",
       "id": "bootstrap-studio",
       "status": "ok",
-      "version": "9.0.1",
+      "version": "9.0.2",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -4962,7 +4954,7 @@
       "token": "bunch",
       "id": "bunch",
       "status": "ok",
-      "version": "1.4.19",
+      "version": "1.4.34",
       "format": "dmg",
       "variant": "base"
     },
@@ -5073,7 +5065,7 @@
       "token": "bytemail",
       "id": "bytemail",
       "status": "ok",
-      "version": "1.9.83",
+      "version": "1.9.90",
       "format": "dmg",
       "variant": "base"
     },
@@ -5286,7 +5278,7 @@
       "token": "calyx",
       "id": "calyx",
       "status": "ok",
-      "version": "0.51.0",
+      "version": "0.52.1",
       "format": "zip",
       "variant": "base",
       "unsupported": [
@@ -5412,7 +5404,7 @@
       "token": "capacities",
       "id": "capacities",
       "status": "ok",
-      "version": "1.74.3",
+      "version": "1.74.9",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -5497,6 +5489,14 @@
       "version": "2.1.6",
       "format": "dmg",
       "variant": "base"
+    },
+    {
+      "token": "capy",
+      "id": "capy",
+      "status": "ok",
+      "version": "0.11.1",
+      "format": "dmg",
+      "variant": "tahoe"
     },
     {
       "token": "carbide-create",
@@ -5586,7 +5586,7 @@
       "token": "caskhub",
       "id": "caskhub",
       "status": "ok",
-      "version": "0.10.1",
+      "version": "0.10.2",
       "format": "zip",
       "variant": "base"
     },
@@ -5646,7 +5646,7 @@
       "token": "cc-switch",
       "id": "cc-switch",
       "status": "ok",
-      "version": "4.0.49",
+      "version": "4.0.51",
       "format": "dmg",
       "variant": "base"
     },
@@ -5821,7 +5821,7 @@
       "token": "chatbox",
       "id": "chatbox",
       "status": "ok",
-      "version": "1.24.7",
+      "version": "1.24.8",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -5837,7 +5837,7 @@
       "token": "chatgpt",
       "id": "chatgpt",
       "status": "ok",
-      "version": "26.1201.41126",
+      "version": "26.1204.51411",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -5937,7 +5937,7 @@
       "token": "cherry-studio",
       "id": "cherry-studio",
       "status": "ok",
-      "version": "2.2.6",
+      "version": "2.2.7",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -6278,7 +6278,7 @@
       "token": "clamshell",
       "id": "clamshell",
       "status": "ok",
-      "version": "2.1.2",
+      "version": "2.2.1",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -6324,7 +6324,7 @@
       "token": "clash-mi",
       "id": "clash-mi",
       "status": "ok",
-      "version": "1.0.33.1905",
+      "version": "1.0.34.2003",
       "format": "dmg",
       "variant": "base"
     },
@@ -6366,7 +6366,7 @@
       "token": "claude",
       "id": "claude",
       "status": "ok",
-      "version": "18.35363.2",
+      "version": "18.57950.1",
       "format": "zip",
       "variant": "base"
     },
@@ -6408,7 +6408,7 @@
       "token": "claudebar",
       "id": "claudebar",
       "status": "ok",
-      "version": "0.5.33",
+      "version": "0.5.35",
       "format": "dmg",
       "variant": "base"
     },
@@ -6498,7 +6498,7 @@
       "token": "cleanupbuddy",
       "id": "cleanupbuddy",
       "status": "ok",
-      "version": "2.0",
+      "version": "2.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -6533,7 +6533,7 @@
       "token": "clementine",
       "id": "clementine",
       "status": "ok",
-      "version": "1.4.8",
+      "version": "1.4.9",
       "format": "dmg",
       "variant": "base"
     },
@@ -6613,7 +6613,7 @@
       "token": "clion",
       "id": "clion",
       "status": "ok",
-      "version": "2026.3.0.3",
+      "version": "2026.3.1",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -6703,7 +6703,7 @@
       "token": "clock-signal",
       "id": "clock-signal",
       "status": "ok",
-      "version": "2026-11-29",
+      "version": "2026-12-07",
       "format": "zip",
       "variant": "base"
     },
@@ -6885,6 +6885,17 @@
       "reason": "disabled"
     },
     {
+      "token": "cmdr",
+      "id": "cmdr",
+      "status": "ok",
+      "version": "0.63.0",
+      "format": "dmg",
+      "variant": "tahoe",
+      "unsupported": [
+        "artifact:binary"
+      ]
+    },
+    {
       "token": "cmpxat",
       "id": "cmpxat",
       "status": "skipped",
@@ -6939,7 +6950,7 @@
       "token": "cocoapacketanalyzer",
       "id": "cocoapacketanalyzer",
       "status": "ok",
-      "version": "4.3.0",
+      "version": "4.4.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -7115,7 +7126,7 @@
       "token": "codexbar",
       "id": "codexbar",
       "status": "ok",
-      "version": "0.85.0",
+      "version": "0.86.0",
       "format": "zip",
       "variant": "base",
       "unsupported": [
@@ -7155,7 +7166,7 @@
       "token": "cog-app",
       "id": "cog-app",
       "status": "ok",
-      "version": "4040",
+      "version": "4047",
       "format": "zip",
       "variant": "base"
     },
@@ -7171,7 +7182,7 @@
       "token": "coin-wallet",
       "id": "coin-wallet",
       "status": "ok",
-      "version": "6.33.0",
+      "version": "6.34.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -7448,7 +7459,7 @@
       "token": "connectiq",
       "id": "connectiq",
       "status": "ok",
-      "version": "9.3.0",
+      "version": "9.3.1",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -7460,7 +7471,7 @@
       "token": "connectiq-sdk-manager",
       "id": "connectiq-sdk-manager",
       "status": "ok",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "format": "dmg",
       "variant": "base"
     },
@@ -7532,7 +7543,7 @@
       "token": "cookie",
       "id": "cookie",
       "status": "ok",
-      "version": "8.8.1",
+      "version": "8.8.2",
       "format": "dmg",
       "variant": "base"
     },
@@ -7806,7 +7817,7 @@
       "token": "cra",
       "id": "cra",
       "status": "ok",
-      "version": "0.1.66",
+      "version": "0.1.69",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -7829,7 +7840,7 @@
       "token": "craft-anything",
       "id": "craft-anything",
       "status": "ok",
-      "version": "0.6.1",
+      "version": "0.7.0",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -7882,7 +7893,7 @@
       "token": "crest",
       "id": "crest",
       "status": "ok",
-      "version": "7.0.3",
+      "version": "7.0.4",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -8015,7 +8026,7 @@
       "token": "cuadriver",
       "id": "cuadriver",
       "status": "ok",
-      "version": "0.73.3",
+      "version": "0.73.7",
       "format": "tar",
       "variant": "base",
       "unsupported": [
@@ -8065,7 +8076,7 @@
       "token": "curseforge",
       "id": "curseforge",
       "status": "ok",
-      "version": "1.330.0-44587",
+      "version": "1.330.1-44697",
       "format": "zip",
       "variant": "base"
     },
@@ -8144,7 +8155,7 @@
       "token": "cycling74-max",
       "id": "cycling74-max",
       "status": "ok",
-      "version": "9.2.1",
+      "version": "9.2.2",
       "format": "dmg",
       "variant": "base"
     },
@@ -8417,7 +8428,7 @@
       "token": "db-browser-for-sqlcipher@nightly",
       "id": "db-browser-for-sqlcipher",
       "status": "ok",
-      "version": "20261207",
+      "version": "20261209",
       "format": "dmg",
       "variant": "base"
     },
@@ -8459,7 +8470,7 @@
       "token": "dbeaver-enterprise",
       "id": "dbeaver-enterprise",
       "status": "ok",
-      "version": "26.2.0",
+      "version": "26.3.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -8467,7 +8478,7 @@
       "token": "dbeaverlite",
       "id": "dbeaverlite",
       "status": "ok",
-      "version": "26.2.0",
+      "version": "26.3.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -8475,7 +8486,7 @@
       "token": "dbeaverteam",
       "id": "dbeaverteam",
       "status": "ok",
-      "version": "26.2.0",
+      "version": "26.3.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -8483,7 +8494,7 @@
       "token": "dbeaverultimate",
       "id": "dbeaverultimate",
       "status": "ok",
-      "version": "26.2.0",
+      "version": "26.3.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -8525,7 +8536,7 @@
       "token": "dbvr",
       "id": "dbvr",
       "status": "ok",
-      "version": "26.2.0",
+      "version": "26.3.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -8533,7 +8544,7 @@
       "token": "dbx",
       "id": "dbx",
       "status": "ok",
-      "version": "0.6.77",
+      "version": "0.6.78",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -9082,7 +9093,7 @@
       "token": "devtools",
       "id": "devtools",
       "status": "ok",
-      "version": "2.11.1",
+      "version": "2.12.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -9428,7 +9439,7 @@
       "token": "ditto",
       "id": "ditto",
       "status": "ok",
-      "version": "1.11.10",
+      "version": "1.11.11",
       "format": "dmg",
       "variant": "base"
     },
@@ -9641,7 +9652,7 @@
       "token": "dockside",
       "id": "dockside",
       "status": "ok",
-      "version": "2.9.41",
+      "version": "2.9.44",
       "format": "dmg",
       "variant": "base"
     },
@@ -9914,7 +9925,7 @@
       "token": "downie",
       "id": "downie",
       "status": "ok",
-      "version": "4.13.6",
+      "version": "4.13.8",
       "format": "dmg",
       "variant": "base"
     },
@@ -10030,7 +10041,7 @@
       "token": "dropbox",
       "id": "dropbox",
       "status": "ok",
-      "version": "281.4.5455",
+      "version": "282.4.9012",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -10294,7 +10305,7 @@
       "token": "dyad",
       "id": "dyad",
       "status": "ok",
-      "version": "1.24.0",
+      "version": "1.25.0",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -10412,7 +10423,7 @@
       "token": "easydict",
       "id": "easydict",
       "status": "ok",
-      "version": "2.27.0",
+      "version": "2.28.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -10469,9 +10480,13 @@
     {
       "token": "eclipse-cpp",
       "id": "eclipse-cpp",
-      "status": "failed",
+      "status": "ok",
+      "version": "4.41",
+      "format": "dmg",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
+      "unsupported": [
+        "artifact:app"
+      ]
     },
     {
       "token": "eclipse-dsl",
@@ -10483,9 +10498,10 @@
     {
       "token": "eclipse-ide",
       "id": "eclipse-ide",
-      "status": "failed",
-      "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
+      "status": "ok",
+      "version": "4.41",
+      "format": "dmg",
+      "variant": "tahoe"
     },
     {
       "token": "eclipse-installer",
@@ -10526,13 +10542,6 @@
     {
       "token": "eclipse-php",
       "id": "eclipse-php",
-      "status": "failed",
-      "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
-    },
-    {
-      "token": "eclipse-platform",
-      "id": "eclipse-platform",
       "status": "ok",
       "version": "4.41",
       "format": "dmg",
@@ -10542,11 +10551,26 @@
       ]
     },
     {
+      "token": "eclipse-platform",
+      "id": "eclipse-platform",
+      "status": "ok",
+      "version": "4.42",
+      "format": "dmg",
+      "variant": "tahoe",
+      "unsupported": [
+        "artifact:app"
+      ]
+    },
+    {
       "token": "eclipse-rcp",
       "id": "eclipse-rcp",
-      "status": "failed",
+      "status": "ok",
+      "version": "4.41",
+      "format": "dmg",
       "variant": "tahoe",
-      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
+      "unsupported": [
+        "artifact:app"
+      ]
     },
     {
       "token": "ecodms-client",
@@ -10618,7 +10642,7 @@
       "token": "egovframedev",
       "id": "egovframedev",
       "status": "ok",
-      "version": "5.0.2",
+      "version": "5.0.3",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -10927,7 +10951,7 @@
       "token": "elpass",
       "id": "elpass",
       "status": "ok",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "format": "zip",
       "variant": "base"
     },
@@ -11004,7 +11028,7 @@
       "token": "emdash",
       "id": "emdash",
       "status": "ok",
-      "version": "1.2.15",
+      "version": "1.2.17",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -11330,6 +11354,14 @@
       "variant": "base"
     },
     {
+      "token": "etcher",
+      "id": "etcher",
+      "status": "ok",
+      "version": "2.1.12",
+      "format": "dmg",
+      "variant": "tahoe"
+    },
+    {
       "token": "ethui",
       "id": "ethui",
       "status": "ok",
@@ -11544,7 +11576,7 @@
       "token": "expo-orbit",
       "id": "expo-orbit",
       "status": "ok",
-      "version": "2.9.0",
+      "version": "2.10.0",
       "format": "zip",
       "variant": "base"
     },
@@ -11777,7 +11809,7 @@
       "token": "factory",
       "id": "factory",
       "status": "ok",
-      "version": "1.28.0",
+      "version": "1.30.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -11928,7 +11960,7 @@
       "token": "feishu",
       "id": "feishu",
       "status": "ok",
-      "version": "8.9.13",
+      "version": "8.10.10",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -12307,7 +12339,7 @@
       "token": "firefox",
       "id": "firefox",
       "status": "ok",
-      "version": "161.0.1",
+      "version": "162.0",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -12474,7 +12506,7 @@
       "token": "flexoptix",
       "id": "flexoptix",
       "status": "ok",
-      "version": "5.71.0-latest",
+      "version": "5.72.0-latest",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -12556,7 +12588,7 @@
       "token": "floodtide",
       "id": "floodtide",
       "status": "ok",
-      "version": "1.6.7",
+      "version": "1.6.8",
       "format": "dmg",
       "variant": "base"
     },
@@ -12564,23 +12596,22 @@
       "token": "floorp",
       "id": "floorp",
       "status": "ok",
-      "version": "12.21.4",
+      "version": "12.21.5",
       "format": "dmg",
       "variant": "base"
     },
     {
       "token": "flow5",
       "id": "flow5",
-      "status": "ok",
-      "version": "7.58",
-      "format": "dmg",
-      "variant": "base"
+      "status": "skipped",
+      "variant": "base",
+      "reason": "arch-mismatch"
     },
     {
       "token": "flowdown",
       "id": "flowdown",
       "status": "ok",
-      "version": "5.3.1",
+      "version": "5.4.0",
       "format": "zip",
       "variant": "base"
     },
@@ -12630,7 +12661,7 @@
       "token": "fluidvoice",
       "id": "fluidvoice",
       "status": "ok",
-      "version": "1.6.13",
+      "version": "1.6.14",
       "format": "dmg",
       "variant": "base"
     },
@@ -12657,7 +12688,7 @@
       "token": "flutterflow",
       "id": "flutterflow",
       "status": "ok",
-      "version": "7.2.51",
+      "version": "7.2.62",
       "format": "zip",
       "variant": "base"
     },
@@ -12673,7 +12704,7 @@
       "token": "fluxdown",
       "id": "fluxdown",
       "status": "ok",
-      "version": "0.6.10",
+      "version": "0.6.11",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -12711,7 +12742,7 @@
       "token": "flyenv",
       "id": "flyenv",
       "status": "ok",
-      "version": "4.21.1",
+      "version": "4.21.2",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -21112,10 +21143,9 @@
       "status": "skipped",
       "variant": "base",
       "unsupported": [
-        "artifact:font",
-        "url_specs"
+        "artifact:font"
       ],
-      "reason": "url_specs-unsupported"
+      "reason": "no-app-artifact"
     },
     {
       "token": "font-google-sans-flex",
@@ -39673,7 +39703,7 @@
       "token": "fore-studio-vitals",
       "id": "fore-studio-vitals",
       "status": "ok",
-      "version": "1.15.1",
+      "version": "1.15.4",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -39962,7 +39992,7 @@
       "token": "freellmapi",
       "id": "freellmapi",
       "status": "ok",
-      "version": "0.16.67",
+      "version": "0.16.70",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -40407,7 +40437,7 @@
       "token": "gather",
       "id": "gather",
       "status": "ok",
-      "version": "1.43.3",
+      "version": "1.44.2",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -40603,7 +40633,7 @@
       "token": "genesys-cloud",
       "id": "genesys-cloud",
       "status": "ok",
-      "version": "2.57.67",
+      "version": "2.58.68",
       "format": "dmg",
       "variant": "base"
     },
@@ -40611,7 +40641,7 @@
       "token": "genoffice",
       "id": "genoffice",
       "status": "ok",
-      "version": "0.14.96",
+      "version": "0.14.559",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -40778,7 +40808,7 @@
       "token": "ghost-downloader",
       "id": "ghost-downloader",
       "status": "ok",
-      "version": "4.6.5",
+      "version": "4.6.6",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -41074,7 +41104,7 @@
       "token": "gitup-app",
       "id": "gitup-app",
       "status": "ok",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "format": "zip",
       "variant": "base",
       "unsupported": [
@@ -41134,7 +41164,7 @@
       "token": "glide-browser",
       "id": "glide-browser",
       "status": "ok",
-      "version": "0.1.66a",
+      "version": "0.1.67a",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -41244,7 +41274,7 @@
       "token": "go2tv",
       "id": "go2tv",
       "status": "ok",
-      "version": "2.10.0",
+      "version": "2.10.1",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -41319,7 +41349,7 @@
       "token": "goland",
       "id": "goland",
       "status": "ok",
-      "version": "2026.3.0.1",
+      "version": "2026.3.1",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -41356,7 +41386,7 @@
       "token": "gologin",
       "id": "gologin",
       "status": "ok",
-      "version": "4.48.20",
+      "version": "4.48.30",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -41417,7 +41447,7 @@
       "token": "google-chrome",
       "id": "google-chrome",
       "status": "ok",
-      "version": "158.0.8127.108",
+      "version": "159.0.8154.59",
       "format": "dmg",
       "variant": "base"
     },
@@ -41684,7 +41714,7 @@
       "token": "grammarly-desktop",
       "id": "grammarly-desktop",
       "status": "ok",
-      "version": "1.215.0.0",
+      "version": "1.217.0.0",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -41711,7 +41741,7 @@
       "token": "grandtotal",
       "id": "grandtotal",
       "status": "ok",
-      "version": "10.1.0.21",
+      "version": "10.1.0.27",
       "format": "dmg",
       "variant": "base"
     },
@@ -41719,7 +41749,7 @@
       "token": "granola",
       "id": "granola",
       "status": "ok",
-      "version": "7.907.0",
+      "version": "7.925.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -41842,7 +41872,7 @@
       "token": "gridtracker2",
       "id": "gridtracker2",
       "status": "ok",
-      "version": "2.261117.7",
+      "version": "2.261130.0",
       "format": "zip",
       "variant": "base"
     },
@@ -41864,7 +41894,7 @@
       "token": "grok-bot",
       "id": "grok-bot",
       "status": "ok",
-      "version": "1.7.0",
+      "version": "1.10.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -41883,7 +41913,7 @@
       "token": "grok-build-app",
       "id": "grok-build-app",
       "status": "ok",
-      "version": "3.33.23",
+      "version": "3.33.38",
       "format": "zip",
       "variant": "tahoe",
       "unsupported": [
@@ -42047,7 +42077,7 @@
       "token": "halloy",
       "id": "halloy",
       "status": "ok",
-      "version": "2026.10",
+      "version": "2026.10.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -42109,7 +42139,7 @@
       "token": "handy",
       "id": "handy",
       "status": "ok",
-      "version": "0.10.2",
+      "version": "0.10.3",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -42162,7 +42192,7 @@
       "token": "harper-desktop",
       "id": "harper-desktop",
       "status": "ok",
-      "version": "3.3.0",
+      "version": "3.4.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -42201,7 +42231,7 @@
       "token": "hbuilderx",
       "id": "hbuilderx",
       "status": "ok",
-      "version": "5.38.2026113003",
+      "version": "5.39.2026120809",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -42232,7 +42262,7 @@
       "token": "headroom",
       "id": "headroom",
       "status": "ok",
-      "version": "0.9.69",
+      "version": "0.9.71",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -42317,7 +42347,7 @@
       "token": "heptabase",
       "id": "heptabase",
       "status": "ok",
-      "version": "1.119.1",
+      "version": "1.119.2",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -42333,7 +42363,7 @@
       "token": "herdr-app",
       "id": "herdr-app",
       "status": "ok",
-      "version": "0.1.20",
+      "version": "0.1.21",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -42487,7 +42517,7 @@
       "token": "hive-app",
       "id": "hive-app",
       "status": "ok",
-      "version": "1.3.9",
+      "version": "1.3.11",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -42537,7 +42567,7 @@
       "token": "homebrew-app",
       "id": "homebrew-app",
       "status": "ok",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "format": "zip",
       "variant": "base"
     },
@@ -42615,7 +42645,7 @@
       "token": "hora-calendar",
       "id": "hora-calendar",
       "status": "ok",
-      "version": "3.0.8",
+      "version": "3.1.0",
       "format": "zip",
       "variant": "base"
     },
@@ -42701,7 +42731,7 @@
       "token": "hstracker",
       "id": "hstracker",
       "status": "ok",
-      "version": "3.7.8",
+      "version": "3.7.9",
       "format": "zip",
       "variant": "base"
     },
@@ -42837,7 +42867,7 @@
       "token": "hyperframes",
       "id": "hyperframes",
       "status": "ok",
-      "version": "1549",
+      "version": "1597",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -42845,7 +42875,7 @@
       "token": "hyperkey",
       "id": "hyperkey",
       "status": "ok",
-      "version": "1.56",
+      "version": "1.58",
       "format": "dmg",
       "variant": "base"
     },
@@ -42861,7 +42891,7 @@
       "token": "hyprmac",
       "id": "hyprmac",
       "status": "ok",
-      "version": "0.29.1",
+      "version": "0.30.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -43433,7 +43463,7 @@
       "token": "inkdrop",
       "id": "inkdrop",
       "status": "ok",
-      "version": "6.3.1",
+      "version": "6.4.0",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -43636,7 +43666,7 @@
       "id": "intellij-idea-ce",
       "status": "skipped",
       "variant": "tahoe",
-      "reason": "deprecated"
+      "reason": "disabled"
     },
     {
       "token": "intellij-idea-oss",
@@ -44211,7 +44241,7 @@
       "token": "jamie",
       "id": "jamie",
       "status": "ok",
-      "version": "5.8.0",
+      "version": "5.8.2",
       "format": "tar",
       "variant": "base"
     },
@@ -44467,7 +44497,7 @@
       "token": "jettison",
       "id": "jettison",
       "status": "ok",
-      "version": "1.9.7",
+      "version": "1.9.8",
       "format": "dmg",
       "variant": "base"
     },
@@ -45067,7 +45097,7 @@
       "token": "keeperdb",
       "id": "keeperdb",
       "status": "ok",
-      "version": "3.1.0",
+      "version": "3.1.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -45276,7 +45306,7 @@
       "token": "keyguard",
       "id": "keyguard",
       "status": "ok",
-      "version": "3.12.0",
+      "version": "3.13.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -45413,7 +45443,7 @@
       "token": "kimi",
       "id": "kimi",
       "status": "ok",
-      "version": "3.2.31",
+      "version": "3.2.32",
       "format": "dmg",
       "variant": "base"
     },
@@ -45472,7 +45502,7 @@
       "token": "kiri",
       "id": "kiri",
       "status": "ok",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -45504,7 +45534,7 @@
       "token": "kirocrew",
       "id": "kirocrew",
       "status": "ok",
-      "version": "0.14.2",
+      "version": "0.14.3",
       "format": "dmg",
       "variant": "base"
     },
@@ -45539,7 +45569,7 @@
       "token": "kiwidesk",
       "id": "kiwidesk",
       "status": "ok",
-      "version": "6.0.3",
+      "version": "6.1.0",
       "format": "zip",
       "variant": "base",
       "unsupported": [
@@ -45566,7 +45596,7 @@
       "token": "kkterm",
       "id": "kkterm",
       "status": "ok",
-      "version": "3000.0.29",
+      "version": "3000.0.31",
       "format": "dmg",
       "variant": "base"
     },
@@ -45854,7 +45884,7 @@
       "token": "kugelblitz",
       "id": "kugelblitz",
       "status": "ok",
-      "version": "1.5.3",
+      "version": "1.5.4",
       "format": "dmg",
       "variant": "base"
     },
@@ -45938,7 +45968,7 @@
       "token": "langdock",
       "id": "langdock",
       "status": "ok",
-      "version": "1.1.8",
+      "version": "1.1.9",
       "format": "dmg",
       "variant": "base"
     },
@@ -46201,7 +46231,7 @@
       "token": "ledger-wallet",
       "id": "ledger-wallet",
       "status": "ok",
-      "version": "4.30.0",
+      "version": "4.32.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -46238,7 +46268,7 @@
       "token": "lehreroffice",
       "id": "lehreroffice",
       "status": "ok",
-      "version": "2026.4",
+      "version": "2026.4.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -46321,7 +46351,7 @@
       "token": "lexicon-dj",
       "id": "lexicon-dj",
       "status": "ok",
-      "version": "1.12.8",
+      "version": "1.12.9",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -46460,7 +46490,7 @@
       "token": "librewolf",
       "id": "librewolf",
       "status": "ok",
-      "version": "161.0.1",
+      "version": "162.0",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -46615,7 +46645,7 @@
       "token": "linkandroid",
       "id": "linkandroid",
       "status": "ok",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -46739,7 +46769,7 @@
       "token": "littlebird",
       "id": "littlebird",
       "status": "ok",
-      "version": "0.87.160",
+      "version": "0.87.279",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -46755,7 +46785,7 @@
       "token": "livebook",
       "id": "livebook",
       "status": "ok",
-      "version": "0.19.11",
+      "version": "0.19.12",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -46935,7 +46965,7 @@
       "token": "locu",
       "id": "locu",
       "status": "ok",
-      "version": "0.34.0",
+      "version": "0.35.0",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -46943,7 +46973,7 @@
       "token": "lody",
       "id": "lody",
       "status": "ok",
-      "version": "0.119.0",
+      "version": "0.120.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -47038,7 +47068,7 @@
       "token": "logmein-client",
       "id": "logmein-client",
       "status": "ok",
-      "version": "4.1.8100",
+      "version": "4.1.8106",
       "format": "dmg",
       "variant": "base"
     },
@@ -47343,7 +47373,7 @@
       "token": "lunar-client",
       "id": "lunar-client",
       "status": "ok",
-      "version": "3.8.5",
+      "version": "3.8.6",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -47385,7 +47415,7 @@
       "token": "luxury-yacht",
       "id": "luxury-yacht",
       "status": "ok",
-      "version": "2.12.1",
+      "version": "2.13.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -47415,7 +47445,7 @@
       "token": "lyn",
       "id": "lyn",
       "status": "ok",
-      "version": "2.4.10",
+      "version": "2.4.11",
       "format": "dmg",
       "variant": "base"
     },
@@ -47906,7 +47936,7 @@
       "token": "mactools",
       "id": "mactools",
       "status": "ok",
-      "version": "2.2.0",
+      "version": "2.2.5",
       "format": "dmg",
       "variant": "base"
     },
@@ -47959,7 +47989,7 @@
       "token": "macwhisper",
       "id": "macwhisper",
       "status": "ok",
-      "version": "16.1",
+      "version": "16.2",
       "format": "zip",
       "variant": "base",
       "unsupported": [
@@ -48017,7 +48047,7 @@
       "token": "maestri",
       "id": "maestri",
       "status": "ok",
-      "version": "0.63.7",
+      "version": "0.64.0",
       "format": "zip",
       "variant": "base"
     },
@@ -48056,7 +48086,7 @@
       "token": "magpie",
       "id": "magpie",
       "status": "ok",
-      "version": "0.1.5875",
+      "version": "0.1.6025",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -48090,7 +48120,7 @@
       "token": "mailmaster",
       "id": "mailmaster",
       "status": "ok",
-      "version": "5.7.5.1555",
+      "version": "5.7.5.1556",
       "format": "dmg",
       "variant": "base"
     },
@@ -48148,7 +48178,7 @@
       "token": "mailx",
       "id": "mailx",
       "status": "ok",
-      "version": "0.7.1",
+      "version": "0.8.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -48257,7 +48287,7 @@
       "token": "manus",
       "id": "manus",
       "status": "ok",
-      "version": "2.1.10",
+      "version": "2.1.12",
       "format": "dmg",
       "variant": "base"
     },
@@ -48325,7 +48355,7 @@
       "token": "markdown-preview",
       "id": "markdown-preview",
       "status": "ok",
-      "version": "0.0.76",
+      "version": "0.0.77",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -48343,7 +48373,7 @@
       "token": "marked-app",
       "id": "marked-app",
       "status": "ok",
-      "version": "3.2.41",
+      "version": "3.2.42",
       "format": "zip",
       "variant": "base"
     },
@@ -48383,7 +48413,7 @@
       "token": "marsedit",
       "id": "marsedit",
       "status": "ok",
-      "version": "5.4.7",
+      "version": "5.4.8",
       "format": "zip",
       "variant": "base"
     },
@@ -48480,7 +48510,7 @@
       "token": "materialcraft",
       "id": "materialcraft",
       "status": "ok",
-      "version": "0.4.1",
+      "version": "0.5.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -48955,7 +48985,7 @@
       "token": "meru",
       "id": "meru",
       "status": "ok",
-      "version": "3.65.0",
+      "version": "3.65.1",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -48963,7 +48993,7 @@
       "token": "mesh",
       "id": "mesh",
       "status": "ok",
-      "version": "3.0.21",
+      "version": "3.0.22",
       "format": "dmg",
       "variant": "base"
     },
@@ -49008,7 +49038,7 @@
       "token": "meta-vr-developer-hub",
       "id": "meta-vr-developer-hub",
       "status": "ok",
-      "version": "6.6.0",
+      "version": "6.6.1",
       "format": "zip",
       "variant": "base"
     },
@@ -49118,7 +49148,7 @@
       "token": "miaoyan",
       "id": "miaoyan",
       "status": "ok",
-      "version": "4.13.0",
+      "version": "4.14.0",
       "format": "zip",
       "variant": "base"
     },
@@ -49437,7 +49467,7 @@
       "token": "milanote",
       "id": "milanote",
       "status": "ok",
-      "version": "3.18.154",
+      "version": "3.18.156",
       "format": "dmg",
       "variant": "base"
     },
@@ -49528,7 +49558,7 @@
       "token": "mindroom",
       "id": "mindroom",
       "status": "ok",
-      "version": "2026.12.220",
+      "version": "2026.12.320",
       "format": "dmg",
       "variant": "base"
     },
@@ -49783,7 +49813,7 @@
       "token": "mixin",
       "id": "mixin",
       "status": "ok",
-      "version": "7.1.3",
+      "version": "7.1.5",
       "format": "dmg",
       "variant": "base"
     },
@@ -49964,7 +49994,7 @@
       "token": "mole-app",
       "id": "mole-app",
       "status": "ok",
-      "version": "1.23.0",
+      "version": "1.24.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -49980,7 +50010,7 @@
       "token": "moment",
       "id": "moment",
       "status": "ok",
-      "version": "2.0",
+      "version": "2.0.1",
       "format": "zip",
       "variant": "base"
     },
@@ -50014,7 +50044,7 @@
       "token": "monero-wallet",
       "id": "monero-wallet",
       "status": "ok",
-      "version": "0.18.5.4",
+      "version": "0.18.5.5",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -50167,7 +50197,7 @@
       "token": "monologue",
       "id": "monologue",
       "status": "ok",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -50230,7 +50260,7 @@
       "token": "morgen",
       "id": "morgen",
       "status": "ok",
-      "version": "4.5.0",
+      "version": "4.6.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -50323,7 +50353,7 @@
       "token": "motty",
       "id": "motty",
       "status": "ok",
-      "version": "0.4.66",
+      "version": "0.4.70",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -50356,7 +50386,7 @@
       "token": "mountmate",
       "id": "mountmate",
       "status": "ok",
-      "version": "6.10",
+      "version": "6.11",
       "format": "dmg",
       "variant": "base"
     },
@@ -50564,7 +50594,7 @@
       "token": "mstystudio",
       "id": "mstystudio",
       "status": "ok",
-      "version": "3.0.1",
+      "version": "3.0.2",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -50611,7 +50641,7 @@
       "token": "muesli",
       "id": "muesli",
       "status": "ok",
-      "version": "0.8.6",
+      "version": "0.8.7",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -50630,7 +50660,7 @@
       "token": "mullvad-browser",
       "id": "mullvad-browser",
       "status": "ok",
-      "version": "16.0.3",
+      "version": "16.0.4",
       "format": "dmg",
       "variant": "base"
     },
@@ -50743,7 +50773,7 @@
       "token": "mumuplayer",
       "id": "mumuplayer",
       "status": "ok",
-      "version": "1.10.6",
+      "version": "1.10.7",
       "format": "tar",
       "variant": "base"
     },
@@ -50901,10 +50931,9 @@
     {
       "token": "muteme",
       "id": "muteme",
-      "status": "ok",
-      "version": "0.29.6",
-      "format": "dmg",
-      "variant": "tahoe"
+      "status": "failed",
+      "variant": "tahoe",
+      "reason": "unknown-format: cannot infer download container from url (add --format-hints or a container field)"
     },
     {
       "token": "muzzle",
@@ -50918,7 +50947,7 @@
       "token": "mweb-pro",
       "id": "mweb-pro",
       "status": "ok",
-      "version": "4.8.5",
+      "version": "4.8.6",
       "format": "dmg",
       "variant": "base"
     },
@@ -51133,7 +51162,7 @@
       "token": "nativ",
       "id": "nativ",
       "status": "ok",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "format": "dmg",
       "variant": "base"
     },
@@ -51141,7 +51170,7 @@
       "token": "native-access",
       "id": "native-access",
       "status": "ok",
-      "version": "3.27.0",
+      "version": "3.27.1",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -51290,7 +51319,7 @@
       "token": "navigraph-charts",
       "id": "navigraph-charts",
       "status": "ok",
-      "version": "8.45.0",
+      "version": "8.46.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -51298,7 +51327,7 @@
       "token": "navigraph-simlink",
       "id": "navigraph-simlink",
       "status": "ok",
-      "version": "1.1.34.2212",
+      "version": "2.0.2",
       "format": "dmg",
       "variant": "base"
     },
@@ -51389,7 +51418,7 @@
       "token": "neon-vision-editor",
       "id": "neon-vision-editor",
       "status": "ok",
-      "version": "2.3.4",
+      "version": "2.3.5",
       "format": "zip",
       "variant": "base"
     },
@@ -51409,7 +51438,7 @@
       "token": "nessie-app",
       "id": "nessie-app",
       "status": "ok",
-      "version": "1.4.6293",
+      "version": "1.4.6317",
       "format": "zip",
       "variant": "base"
     },
@@ -51692,7 +51721,7 @@
       "token": "nimbalyst",
       "id": "nimbalyst",
       "status": "ok",
-      "version": "0.84.5",
+      "version": "0.85.2",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -51757,7 +51786,7 @@
       "token": "nod",
       "id": "nod",
       "status": "ok",
-      "version": "0.10.9",
+      "version": "0.10.10",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -52245,7 +52274,7 @@
       "token": "nvidia-geforce-now",
       "id": "nvidia-geforce-now",
       "status": "ok",
-      "version": "2.0.90.141",
+      "version": "2.0.91.121",
       "format": "dmg",
       "variant": "base"
     },
@@ -52253,7 +52282,7 @@
       "token": "nvidia-nsight-compute",
       "id": "nvidia-nsight-compute",
       "status": "ok",
-      "version": "2026.4.0.10",
+      "version": "2026.4.1.3",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -52379,7 +52408,7 @@
       "token": "obscura-vpn",
       "id": "obscura-vpn",
       "status": "ok",
-      "version": "1.185",
+      "version": "1.187",
       "format": "dmg",
       "variant": "base"
     },
@@ -52473,10 +52502,18 @@
       "variant": "tahoe"
     },
     {
+      "token": "ohmyshot",
+      "id": "ohmyshot",
+      "status": "ok",
+      "version": "0.9.0",
+      "format": "dmg",
+      "variant": "base"
+    },
+    {
       "token": "ok-json",
       "id": "ok-json",
       "status": "ok",
-      "version": "3.1.2",
+      "version": "3.1.4",
       "format": "dmg",
       "variant": "base"
     },
@@ -52749,7 +52786,7 @@
       "token": "only-switch",
       "id": "only-switch",
       "status": "ok",
-      "version": "3.8.0",
+      "version": "3.8.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -52823,7 +52860,7 @@
       "token": "open-design",
       "id": "open-design",
       "status": "ok",
-      "version": "0.27.3",
+      "version": "0.27.4",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -52841,7 +52878,7 @@
       "token": "open-island",
       "id": "open-island",
       "status": "ok",
-      "version": "1.3.3",
+      "version": "1.4.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -52921,7 +52958,7 @@
       "token": "openchamber",
       "id": "openchamber",
       "status": "ok",
-      "version": "2.9.0",
+      "version": "2.9.1",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -52937,7 +52974,7 @@
       "token": "openclaw",
       "id": "openclaw",
       "status": "ok",
-      "version": "2026.12.4",
+      "version": "2026.12.5",
       "format": "dmg",
       "variant": "base"
     },
@@ -52945,7 +52982,7 @@
       "token": "openclip",
       "id": "openclip",
       "status": "ok",
-      "version": "1.11.0",
+      "version": "1.12.0",
       "format": "zip",
       "variant": "base"
     },
@@ -52963,7 +53000,7 @@
       "token": "opencode-desktop",
       "id": "opencode-desktop",
       "status": "ok",
-      "version": "2.4.5",
+      "version": "2.5.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -52971,7 +53008,7 @@
       "token": "opencodex",
       "id": "opencodex",
       "status": "ok",
-      "version": "2.100.15",
+      "version": "2.100.18",
       "format": "dmg",
       "variant": "base"
     },
@@ -52979,7 +53016,7 @@
       "token": "opencomic",
       "id": "opencomic",
       "status": "ok",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -53022,7 +53059,7 @@
       "token": "opendisplay",
       "id": "opendisplay",
       "status": "ok",
-      "version": "1.31.1",
+      "version": "1.32.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -53030,7 +53067,7 @@
       "token": "opendisplay-receiver",
       "id": "opendisplay-receiver",
       "status": "ok",
-      "version": "1.31.1",
+      "version": "1.32.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -53066,7 +53103,7 @@
       "token": "openframe-console",
       "id": "openframe-console",
       "status": "ok",
-      "version": "1.0.330",
+      "version": "1.0.338",
       "format": "dmg",
       "variant": "base"
     },
@@ -53100,7 +53137,7 @@
       "token": "openin",
       "id": "openin",
       "status": "ok",
-      "version": "4.5.2",
+      "version": "4.5.3",
       "format": "zip",
       "variant": "base"
     },
@@ -53314,7 +53351,7 @@
       "token": "openshot-video-editor",
       "id": "openshot-video-editor",
       "status": "ok",
-      "version": "4.1.1",
+      "version": "4.3.0",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -53436,7 +53473,7 @@
       "token": "openwhispr",
       "id": "openwhispr",
       "status": "ok",
-      "version": "1.12.2",
+      "version": "1.12.5",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -53444,7 +53481,7 @@
       "token": "openwork",
       "id": "openwork",
       "status": "ok",
-      "version": "0.18.76",
+      "version": "0.18.78",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -53472,7 +53509,7 @@
       "token": "opera",
       "id": "opera",
       "status": "ok",
-      "version": "141.0.6089.55",
+      "version": "142.0.6098.9",
       "format": "dmg",
       "variant": "base"
     },
@@ -53480,7 +53517,7 @@
       "token": "opera-air",
       "id": "opera-air",
       "status": "ok",
-      "version": "140.0.6074.79",
+      "version": "141.0.6089.66",
       "format": "dmg",
       "variant": "base"
     },
@@ -53734,7 +53771,7 @@
       "token": "osaurus",
       "id": "osaurus",
       "status": "ok",
-      "version": "1.0.18",
+      "version": "1.0.19",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -53756,6 +53793,17 @@
       "version": "1.1.0",
       "format": "zip",
       "variant": "base"
+    },
+    {
+      "token": "osmates",
+      "id": "osmates",
+      "status": "ok",
+      "version": "0.4.0",
+      "format": "dmg",
+      "variant": "base",
+      "unsupported": [
+        "artifact:binary"
+      ]
     },
     {
       "token": "osmc",
@@ -54082,7 +54130,7 @@
       "token": "pacifist",
       "id": "pacifist",
       "status": "ok",
-      "version": "4.1.5",
+      "version": "4.1.6",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -54173,7 +54221,7 @@
       "token": "pake-app",
       "id": "pake-app",
       "status": "ok",
-      "version": "1.16.0",
+      "version": "1.16.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -54212,7 +54260,7 @@
       "token": "palmier-pro",
       "id": "palmier-pro",
       "status": "ok",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -54326,7 +54374,7 @@
       "token": "paradev",
       "id": "paradev",
       "status": "ok",
-      "version": "2.0.15",
+      "version": "2.0.16",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -54460,7 +54508,7 @@
       "token": "pareto-security",
       "id": "pareto-security",
       "status": "ok",
-      "version": "1.51.0",
+      "version": "1.52.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -54495,7 +54543,7 @@
       "token": "paseo",
       "id": "paseo",
       "status": "ok",
-      "version": "0.19.3",
+      "version": "0.20.3",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -54506,7 +54554,7 @@
       "token": "passenger-ide",
       "id": "passenger-ide",
       "status": "ok",
-      "version": "0.5.0",
+      "version": "0.5.2",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -54517,7 +54565,7 @@
       "token": "passepartout",
       "id": "passepartout",
       "status": "ok",
-      "version": "3.12.9",
+      "version": "3.12.10",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -54974,7 +55022,7 @@
       "token": "photocraft",
       "id": "photocraft",
       "status": "ok",
-      "version": "0.24.3",
+      "version": "0.24.4",
       "format": "dmg",
       "variant": "base"
     },
@@ -55100,7 +55148,7 @@
       "token": "piclist",
       "id": "piclist",
       "status": "ok",
-      "version": "3.6.1",
+      "version": "3.7.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -55325,7 +55373,7 @@
       "token": "pitch",
       "id": "pitch",
       "status": "ok",
-      "version": "2.156.0",
+      "version": "2.157.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -55621,7 +55669,7 @@
       "token": "pluralplay-flclashx",
       "id": "pluralplay-flclashx",
       "status": "ok",
-      "version": "0.5.10",
+      "version": "0.5.11",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -55748,7 +55796,7 @@
       "token": "pokerstars",
       "id": "pokerstars",
       "status": "ok",
-      "version": "83.579",
+      "version": "83.819",
       "format": "zip",
       "variant": "base"
     },
@@ -55928,7 +55976,7 @@
       "token": "postbird",
       "id": "postbird",
       "status": "ok",
-      "version": "0.9.2",
+      "version": "0.9.3",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -55979,7 +56027,7 @@
       "token": "postman",
       "id": "postman",
       "status": "ok",
-      "version": "12.40.0",
+      "version": "12.40.2",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -56287,7 +56335,7 @@
       "token": "privacynotes",
       "id": "privacynotes",
       "status": "ok",
-      "version": "0.921.8",
+      "version": "0.974.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -56430,7 +56478,7 @@
       "token": "progressive-downloader",
       "id": "progressive-downloader",
       "status": "ok",
-      "version": "10.1",
+      "version": "10.2",
       "format": "dmg",
       "variant": "base"
     },
@@ -56837,7 +56885,7 @@
       "token": "purge",
       "id": "purge",
       "status": "ok",
-      "version": "1.20.0",
+      "version": "1.21.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -56860,7 +56908,7 @@
       "token": "pycharm",
       "id": "pycharm",
       "status": "ok",
-      "version": "2026.3.0.2",
+      "version": "2026.3.1",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -56872,7 +56920,7 @@
       "id": "pycharm-ce",
       "status": "skipped",
       "variant": "tahoe",
-      "reason": "deprecated"
+      "reason": "disabled"
     },
     {
       "token": "pycharm-edu",
@@ -56885,7 +56933,7 @@
       "token": "pycharm-oss",
       "id": "pycharm-oss",
       "status": "ok",
-      "version": "2026.3.0.1",
+      "version": "2026.3.1",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -57195,7 +57243,7 @@
       "token": "qoder",
       "id": "qoder",
       "status": "ok",
-      "version": "0.6.2",
+      "version": "0.6.6",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -57241,7 +57289,7 @@
       "token": "qqnews",
       "id": "qqnews",
       "status": "ok",
-      "version": "2.4.50",
+      "version": "2.4.60",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -57257,7 +57305,7 @@
       "token": "qspace-pro",
       "id": "qspace-pro",
       "status": "ok",
-      "version": "7.0.4",
+      "version": "7.1.2",
       "format": "dmg",
       "variant": "base"
     },
@@ -57534,7 +57582,7 @@
       "token": "quiet-md",
       "id": "quiet-md",
       "status": "ok",
-      "version": "0.2.3",
+      "version": "0.2.4",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -57697,7 +57745,7 @@
       "token": "raiderio",
       "id": "raiderio",
       "status": "ok",
-      "version": "6.0.6",
+      "version": "6.1.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -57928,7 +57976,7 @@
       "token": "readdle-spark",
       "id": "readdle-spark",
       "status": "ok",
-      "version": "3.33.2.141870",
+      "version": "3.33.3.141967",
       "format": "zip",
       "variant": "base"
     },
@@ -57936,7 +57984,7 @@
       "token": "reader",
       "id": "reader",
       "status": "ok",
-      "version": "0.1.3693",
+      "version": "0.1.3715",
       "format": "dmg",
       "variant": "base"
     },
@@ -58084,7 +58132,7 @@
       "token": "rectangle-pro",
       "id": "rectangle-pro",
       "status": "ok",
-      "version": "3.104",
+      "version": "3.106",
       "format": "dmg",
       "variant": "base"
     },
@@ -58157,7 +58205,7 @@
       "token": "refine",
       "id": "refine",
       "status": "ok",
-      "version": "1.46.1",
+      "version": "1.47",
       "format": "zip",
       "variant": "base"
     },
@@ -58248,7 +58296,7 @@
       "token": "remnote",
       "id": "remnote",
       "status": "ok",
-      "version": "1.30.9",
+      "version": "1.30.15",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -58304,7 +58352,7 @@
       "token": "renameclick",
       "id": "renameclick",
       "status": "ok",
-      "version": "4.3.0",
+      "version": "4.3.1",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -58404,7 +58452,7 @@
       "token": "reqable",
       "id": "reqable",
       "status": "ok",
-      "version": "3.3.17",
+      "version": "3.3.19",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -58510,7 +58558,7 @@
       "token": "retrace",
       "id": "retrace",
       "status": "ok",
-      "version": "0.9.5",
+      "version": "0.9.6",
       "format": "dmg",
       "variant": "base"
     },
@@ -58678,7 +58726,7 @@
       "token": "rhino-app",
       "id": "rhino-app",
       "status": "ok",
-      "version": "8.37.26307.15002",
+      "version": "8.38.26342.07002",
       "format": "dmg",
       "variant": "base"
     },
@@ -58702,7 +58750,7 @@
       "token": "rider",
       "id": "rider",
       "status": "ok",
-      "version": "2026.3.0.2",
+      "version": "2026.3.1",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -58805,7 +58853,7 @@
       "token": "rive",
       "id": "rive",
       "status": "ok",
-      "version": "0.9.1017",
+      "version": "0.9.1088",
       "format": "dmg",
       "variant": "base"
     },
@@ -58813,7 +58861,7 @@
       "token": "riverscript",
       "id": "riverscript",
       "status": "ok",
-      "version": "1.4.4",
+      "version": "1.4.5",
       "format": "dmg",
       "variant": "base"
     },
@@ -58860,7 +58908,7 @@
       "token": "roam",
       "id": "roam",
       "status": "ok",
-      "version": "242.0.0-beta001",
+      "version": "243.0.0-beta001",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -58895,7 +58943,7 @@
       "token": "roblox",
       "id": "roblox",
       "status": "ok",
-      "version": "0.749.0.7491426",
+      "version": "0.750.0.7502041",
       "format": "zip",
       "variant": "tahoe",
       "unsupported": [
@@ -59117,7 +59165,7 @@
       "token": "rowboat",
       "id": "rowboat",
       "status": "ok",
-      "version": "1.0.9",
+      "version": "1.1.4",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -59261,7 +59309,7 @@
       "token": "rustdesk",
       "id": "rustdesk",
       "status": "ok",
-      "version": "1.5.4",
+      "version": "1.5.5",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -59277,7 +59325,7 @@
       "token": "rustrover",
       "id": "rustrover",
       "status": "ok",
-      "version": "2026.3.1.1",
+      "version": "2026.3.2",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -59344,7 +59392,7 @@
       "token": "saega",
       "id": "saega",
       "status": "ok",
-      "version": "1.9.5",
+      "version": "1.9.8",
       "format": "dmg",
       "variant": "base"
     },
@@ -59446,7 +59494,7 @@
       "token": "sandisk",
       "id": "sandisk",
       "status": "ok",
-      "version": "3.4.2",
+      "version": "3.5.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -59570,7 +59618,7 @@
       "token": "scape",
       "id": "scape",
       "status": "ok",
-      "version": "0.61.1333",
+      "version": "0.61.1427",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -59706,7 +59754,7 @@
       "token": "screendrop",
       "id": "screendrop",
       "status": "ok",
-      "version": "0.43.1",
+      "version": "0.44.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -59738,7 +59786,7 @@
       "token": "screenkite",
       "id": "screenkite",
       "status": "ok",
-      "version": "3.1.10",
+      "version": "3.1.11",
       "format": "zip",
       "variant": "base"
     },
@@ -59912,7 +59960,7 @@
       "token": "seam-app",
       "id": "seam-app",
       "status": "ok",
-      "version": "1.18.29",
+      "version": "1.19.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -60120,7 +60168,7 @@
       "token": "send-anywhere",
       "id": "send-anywhere",
       "status": "ok",
-      "version": "24.6.2",
+      "version": "24.6.3",
       "format": "dmg",
       "variant": "base"
     },
@@ -60212,7 +60260,7 @@
       "token": "server-box",
       "id": "server-box",
       "status": "ok",
-      "version": "1.0.2028",
+      "version": "1.0.2072",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -60279,7 +60327,7 @@
       "token": "sessionwatcher",
       "id": "sessionwatcher",
       "status": "ok",
-      "version": "7.5.36",
+      "version": "7.5.38",
       "format": "dmg",
       "variant": "base"
     },
@@ -60360,7 +60408,10 @@
       "id": "shadowsocksx-ng",
       "status": "skipped",
       "variant": "base",
-      "reason": "disabled"
+      "unsupported": [
+        "conflicts_with"
+      ],
+      "reason": "arch-mismatch"
     },
     {
       "token": "shadowsocksx-ng-r",
@@ -60386,7 +60437,7 @@
       "token": "shapr3d",
       "id": "shapr3d",
       "status": "ok",
-      "version": "26.221.0.12592",
+      "version": "26.230.0.12636",
       "format": "dmg",
       "variant": "base"
     },
@@ -60880,7 +60931,7 @@
       "token": "singlebox",
       "id": "singlebox",
       "status": "ok",
-      "version": "70.5.0",
+      "version": "70.10.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -60934,7 +60985,7 @@
       "token": "sirimote",
       "id": "sirimote",
       "status": "ok",
-      "version": "1.4.6",
+      "version": "1.4.7",
       "format": "zip",
       "variant": "base"
     },
@@ -60987,7 +61038,7 @@
       "token": "sizzy",
       "id": "sizzy",
       "status": "ok",
-      "version": "78.0.1",
+      "version": "78.0.3",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -61109,7 +61160,7 @@
       "token": "slack",
       "id": "slack",
       "status": "ok",
-      "version": "4.53.292",
+      "version": "4.53.304",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -61261,7 +61312,7 @@
       "token": "smartgit",
       "id": "smartgit",
       "status": "ok",
-      "version": "26.2.027",
+      "version": "26.2.029",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -61327,7 +61378,7 @@
       "token": "smoothcapture",
       "id": "smoothcapture",
       "status": "ok",
-      "version": "1.4.3",
+      "version": "1.4.6",
       "format": "dmg",
       "variant": "base"
     },
@@ -61485,6 +61536,14 @@
       "reason": "no-app-artifact"
     },
     {
+      "token": "snowhush",
+      "id": "snowhush",
+      "status": "ok",
+      "version": "0.15.0",
+      "format": "dmg",
+      "variant": "base"
+    },
+    {
       "token": "soapui",
       "id": "soapui",
       "status": "skipped",
@@ -61613,7 +61672,7 @@
       "token": "solidcraft",
       "id": "solidcraft",
       "status": "ok",
-      "version": "0.57.0",
+      "version": "0.59.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -61661,7 +61720,7 @@
       "token": "songkong",
       "id": "songkong",
       "status": "ok",
-      "version": "12.11",
+      "version": "12.11.1",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -61725,7 +61784,7 @@
       "token": "sononym",
       "id": "sononym",
       "status": "ok",
-      "version": "1.6.16",
+      "version": "1.6.17",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -61832,7 +61891,7 @@
       "token": "soundanchor",
       "id": "soundanchor",
       "status": "ok",
-      "version": "1.9.3",
+      "version": "1.9.4",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -61916,7 +61975,7 @@
       "token": "sozoro",
       "id": "sozoro",
       "status": "ok",
-      "version": "1.211.0",
+      "version": "1.216.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -61924,7 +61983,7 @@
       "token": "space-capsule",
       "id": "space-capsule",
       "status": "ok",
-      "version": "1.26",
+      "version": "2.0.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -62120,7 +62179,7 @@
       "token": "spencer",
       "id": "spencer",
       "status": "ok",
-      "version": "1.8.0",
+      "version": "1.8.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -62190,7 +62249,7 @@
       "token": "splice",
       "id": "splice",
       "status": "ok",
-      "version": "5.4.15",
+      "version": "5.5.0",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -62206,7 +62265,7 @@
       "token": "spokenly",
       "id": "spokenly",
       "status": "ok",
-      "version": "2.36.7",
+      "version": "2.36.8",
       "format": "dmg",
       "variant": "base"
     },
@@ -62214,7 +62273,7 @@
       "token": "spotify",
       "id": "spotify",
       "status": "ok",
-      "version": "1.3.12.2781",
+      "version": "1.3.13.2972",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -62590,7 +62649,7 @@
       "token": "stashcat",
       "id": "stashcat",
       "status": "ok",
-      "version": "6.59.0",
+      "version": "6.60.1",
       "format": "zip",
       "variant": "base"
     },
@@ -62759,7 +62818,7 @@
       "token": "stockbit",
       "id": "stockbit",
       "status": "ok",
-      "version": "2.11.0",
+      "version": "2.12.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -63032,7 +63091,7 @@
       "token": "sunsama",
       "id": "sunsama",
       "status": "ok",
-      "version": "3.5.13",
+      "version": "3.5.14",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -63047,7 +63106,7 @@
       "token": "supacode",
       "id": "supacode",
       "status": "ok",
-      "version": "0.11.9",
+      "version": "0.11.10",
       "format": "dmg",
       "variant": "base"
     },
@@ -63113,7 +63172,7 @@
       "token": "superhuman-docs",
       "id": "superhuman-docs",
       "status": "ok",
-      "version": "1.0.29",
+      "version": "1.0.31",
       "format": "dmg",
       "variant": "base"
     },
@@ -63129,7 +63188,7 @@
       "token": "superlist",
       "id": "superlist",
       "status": "ok",
-      "version": "1.59.3",
+      "version": "1.60.0",
       "format": "zip",
       "variant": "base"
     },
@@ -63216,7 +63275,7 @@
       "token": "surfshark",
       "id": "surfshark",
       "status": "ok",
-      "version": "4.31.0",
+      "version": "4.31.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -63414,7 +63473,7 @@
       "token": "swinsian",
       "id": "swinsian",
       "status": "ok",
-      "version": "3.0.8",
+      "version": "3.1.0",
       "format": "zip",
       "variant": "base"
     },
@@ -63438,7 +63497,7 @@
       "token": "switchbar",
       "id": "switchbar",
       "status": "ok",
-      "version": "35.2.0",
+      "version": "35.3.2",
       "format": "dmg",
       "variant": "base"
     },
@@ -63689,7 +63748,7 @@
       "token": "t3-code",
       "id": "t3-code",
       "status": "ok",
-      "version": "0.1.14",
+      "version": "0.1.15",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -63818,7 +63877,7 @@
       "token": "tabletist",
       "id": "tabletist",
       "status": "ok",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -63971,7 +64030,7 @@
       "token": "tana",
       "id": "tana",
       "status": "ok",
-      "version": "1.540.6",
+      "version": "1.542.76",
       "format": "dmg",
       "variant": "base"
     },
@@ -64020,7 +64079,7 @@
       "token": "taphouse",
       "id": "taphouse",
       "status": "ok",
-      "version": "1.5.9.3",
+      "version": "1.5.9.4",
       "format": "dmg",
       "variant": "base"
     },
@@ -64310,7 +64369,7 @@
       "token": "telegram",
       "id": "telegram",
       "status": "ok",
-      "version": "13.4.0",
+      "version": "13.5.0",
       "format": "zip",
       "variant": "base",
       "unsupported": [
@@ -64329,7 +64388,7 @@
       "token": "telegram-desktop",
       "id": "telegram-desktop",
       "status": "ok",
-      "version": "7.5.1",
+      "version": "7.5.2",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -64355,7 +64414,7 @@
       "token": "teleport-connect",
       "id": "teleport-connect",
       "status": "ok",
-      "version": "19.0.2",
+      "version": "19.0.3",
       "format": "dmg",
       "variant": "base"
     },
@@ -64381,7 +64440,7 @@
       "token": "tella",
       "id": "tella",
       "status": "ok",
-      "version": "2.43",
+      "version": "2.44",
       "format": "dmg",
       "variant": "base"
     },
@@ -64488,7 +64547,7 @@
       "token": "tencent-ugit",
       "id": "tencent-ugit",
       "status": "ok",
-      "version": "5.55.1",
+      "version": "5.56.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -64504,7 +64563,7 @@
       "token": "tendedero",
       "id": "tendedero",
       "status": "ok",
-      "version": "2.1.1",
+      "version": "2.2.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -64717,7 +64776,7 @@
       "token": "texturecraft",
       "id": "texturecraft",
       "status": "ok",
-      "version": "0.7.0",
+      "version": "0.7.2",
       "format": "dmg",
       "variant": "base"
     },
@@ -64868,7 +64927,7 @@
       "token": "thelowtechguys-cling",
       "id": "thelowtechguys-cling",
       "status": "ok",
-      "version": "3.7.1",
+      "version": "3.7.2",
       "format": "dmg",
       "variant": "base"
     },
@@ -65005,7 +65064,7 @@
       "token": "ths",
       "id": "ths",
       "status": "ok",
-      "version": "5.4.0",
+      "version": "5.5.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -65037,7 +65096,7 @@
       "token": "thunderbird",
       "id": "thunderbird",
       "status": "ok",
-      "version": "161.0",
+      "version": "162.0",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -65102,7 +65161,7 @@
       "token": "tickernotch",
       "id": "tickernotch",
       "status": "ok",
-      "version": "1.10.2",
+      "version": "1.10.4",
       "format": "dmg",
       "variant": "base"
     },
@@ -65117,7 +65176,7 @@
       "token": "ticktick",
       "id": "ticktick",
       "status": "ok",
-      "version": "8.2.60",
+      "version": "8.2.70",
       "format": "dmg",
       "variant": "base"
     },
@@ -65298,7 +65357,7 @@
       "token": "timemator",
       "id": "timemator",
       "status": "ok",
-      "version": "3.4.0",
+      "version": "3.5.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -65404,7 +65463,7 @@
       "token": "tinymediamanager",
       "id": "tinymediamanager",
       "status": "ok",
-      "version": "5.3.5",
+      "version": "5.3.6",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -65428,10 +65487,9 @@
     {
       "token": "tla+-toolbox",
       "id": "tla-plus-toolbox",
-      "status": "ok",
-      "version": "1.7.4",
-      "format": "zip",
-      "variant": "base"
+      "status": "skipped",
+      "variant": "base",
+      "reason": "disabled"
     },
     {
       "token": "tldraw",
@@ -65549,7 +65607,7 @@
       "token": "token-monitor",
       "id": "token-monitor",
       "status": "ok",
-      "version": "0.107.0",
+      "version": "0.108.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -65680,7 +65738,7 @@
       "token": "topnotch",
       "id": "topnotch",
       "status": "ok",
-      "version": "1.3.2",
+      "version": "1.4",
       "format": "dmg",
       "variant": "base"
     },
@@ -65695,7 +65753,7 @@
       "token": "tor-browser",
       "id": "tor-browser",
       "status": "ok",
-      "version": "16.0.3",
+      "version": "16.0.4",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -65755,7 +65813,7 @@
       "token": "touchdesigner",
       "id": "touchdesigner",
       "status": "ok",
-      "version": "2025.33500",
+      "version": "2025.33550",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -65914,7 +65972,7 @@
       "token": "transfer",
       "id": "transfer",
       "status": "ok",
-      "version": "2.5",
+      "version": "2.5.1",
       "format": "dmg",
       "variant": "base"
     },
@@ -65922,7 +65980,7 @@
       "token": "transmission",
       "id": "transmission",
       "status": "ok",
-      "version": "4.1.4",
+      "version": "4.1.5",
       "format": "dmg",
       "variant": "base",
       "unsupported": [
@@ -66249,7 +66307,7 @@
       "token": "tuple",
       "id": "tuple",
       "status": "ok",
-      "version": "3.4.5",
+      "version": "3.4.6",
       "format": "zip",
       "variant": "base"
     },
@@ -66399,7 +66457,7 @@
       "token": "tyme",
       "id": "tyme",
       "status": "ok",
-      "version": "2026.14",
+      "version": "2026.15",
       "format": "dmg",
       "variant": "base"
     },
@@ -66431,7 +66489,7 @@
       "token": "typeless",
       "id": "typeless",
       "status": "ok",
-      "version": "2.14.0",
+      "version": "2.15.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -66474,7 +66532,7 @@
       "token": "ua-connect",
       "id": "ua-connect",
       "status": "ok",
-      "version": "1.11.1",
+      "version": "1.11.2",
       "format": "dmg",
       "variant": "base"
     },
@@ -66610,7 +66668,7 @@
       "token": "ultimaker-cura",
       "id": "ultimaker-cura",
       "status": "ok",
-      "version": "5.14.0",
+      "version": "5.14.1",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -66690,7 +66748,7 @@
       "token": "ungoogled-chromium",
       "id": "ungoogled-chromium",
       "status": "ok",
-      "version": "157.0.8103.78-1.1",
+      "version": "158.0.8127.88-1.1",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -66944,7 +67002,7 @@
       "token": "unsloth",
       "id": "unsloth",
       "status": "ok",
-      "version": "0.1.929-beta",
+      "version": "0.1.931-beta",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -67815,7 +67873,7 @@
       "token": "visual-studio-code",
       "id": "visual-studio-code",
       "status": "ok",
-      "version": "1.149.0",
+      "version": "1.150.0",
       "format": "zip",
       "variant": "tahoe",
       "unsupported": [
@@ -67880,7 +67938,7 @@
       "token": "vivaldi",
       "id": "vivaldi",
       "status": "ok",
-      "version": "8.3.4191.52",
+      "version": "8.3.4191.55",
       "format": "tar",
       "variant": "base"
     },
@@ -68025,7 +68083,7 @@
       "token": "voiceink",
       "id": "voiceink",
       "status": "ok",
-      "version": "2.27",
+      "version": "2.30",
       "format": "dmg",
       "variant": "base"
     },
@@ -68070,7 +68128,7 @@
       "token": "voiden",
       "id": "voiden",
       "status": "ok",
-      "version": "2.4.1",
+      "version": "2.5.0",
       "format": "zip",
       "variant": "tahoe",
       "unsupported": [
@@ -68209,7 +68267,7 @@
       "token": "vrew",
       "id": "vrew",
       "status": "ok",
-      "version": "5.0.2",
+      "version": "5.0.3",
       "format": "dmg",
       "variant": "base"
     },
@@ -68504,7 +68562,7 @@
       "token": "wavebox",
       "id": "wavebox",
       "status": "ok",
-      "version": "158.3.43.2",
+      "version": "159.3.49.2",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -68588,7 +68646,7 @@
       "token": "webcatalog",
       "id": "webcatalog",
       "status": "ok",
-      "version": "84.0.3",
+      "version": "85.1.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -68596,7 +68654,7 @@
       "token": "webex",
       "id": "webex",
       "status": "ok",
-      "version": "46.11.0.36194",
+      "version": "46.12.0.36362",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -68652,7 +68710,7 @@
       "token": "webstorm",
       "id": "webstorm",
       "status": "ok",
-      "version": "2026.3.0.1",
+      "version": "2026.3.1",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -68686,7 +68744,7 @@
       "token": "wechat",
       "id": "wechat",
       "status": "ok",
-      "version": "4.2.1.12",
+      "version": "4.2.1.96",
       "format": "dmg",
       "variant": "base"
     },
@@ -68815,7 +68873,7 @@
       "token": "whatsapp",
       "id": "whatsapp",
       "status": "ok",
-      "version": "26.48.23",
+      "version": "26.49.16",
       "format": "zip",
       "variant": "base",
       "unsupported": [
@@ -68974,7 +69032,7 @@
       "token": "willow-voice",
       "id": "willow-voice",
       "status": "ok",
-      "version": "2.6.19",
+      "version": "2.6.21",
       "format": "dmg",
       "variant": "base"
     },
@@ -68990,7 +69048,7 @@
       "token": "winc",
       "id": "winc",
       "status": "ok",
-      "version": "0.2.441",
+      "version": "0.2.719",
       "format": "dmg",
       "variant": "tahoe",
       "unsupported": [
@@ -69265,7 +69323,7 @@
       "token": "wispr-flow",
       "id": "wispr-flow",
       "status": "ok",
-      "version": "1.6.1710",
+      "version": "1.6.1757",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -69309,7 +69367,7 @@
       "token": "wljs-notebook",
       "id": "wljs-notebook",
       "status": "ok",
-      "version": "3.2.2",
+      "version": "3.3.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -69386,7 +69444,7 @@
       "token": "wordcraft",
       "id": "wordcraft",
       "status": "ok",
-      "version": "0.20.2",
+      "version": "0.21.0",
       "format": "dmg",
       "variant": "base"
     },
@@ -69394,7 +69452,7 @@
       "token": "wordpress-studio",
       "id": "wordpress-studio",
       "status": "ok",
-      "version": "2.5.0",
+      "version": "2.6.0",
       "format": "zip",
       "variant": "tahoe"
     },
@@ -69402,7 +69460,7 @@
       "token": "wordpresscom",
       "id": "wordpresscom",
       "status": "ok",
-      "version": "8.2.6",
+      "version": "8.2.7",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -69418,7 +69476,7 @@
       "token": "work-louder-input",
       "id": "work-louder-input",
       "status": "ok",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -69434,7 +69492,7 @@
       "token": "workbuddy-ai",
       "id": "workbuddy-ai",
       "status": "ok",
-      "version": "5.12.3.45607466-0c00400a",
+      "version": "5.12.4.46031840-59e2205b",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -70200,6 +70258,13 @@
       "reason": "disabled"
     },
     {
+      "token": "yogurt",
+      "id": "yogurt",
+      "status": "skipped",
+      "variant": "base",
+      "reason": "arch-mismatch"
+    },
+    {
       "token": "yoink",
       "id": "yoink",
       "status": "ok",
@@ -70345,10 +70410,21 @@
       "variant": "base"
     },
     {
+      "token": "yuzeguitarist-deck",
+      "id": "yuzeguitarist-deck",
+      "status": "ok",
+      "version": "1.4.7",
+      "format": "dmg",
+      "variant": "base",
+      "unsupported": [
+        "artifact:binary"
+      ]
+    },
+    {
       "token": "zalo",
       "id": "zalo",
       "status": "ok",
-      "version": "26.11.20",
+      "version": "26.12.10",
       "format": "dmg",
       "variant": "base"
     },
@@ -70379,7 +70455,7 @@
       "token": "zcode",
       "id": "zcode",
       "status": "ok",
-      "version": "4.1.2",
+      "version": "4.2.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -70561,7 +70637,7 @@
       "token": "znote",
       "id": "znote",
       "status": "ok",
-      "version": "4.11.1",
+      "version": "4.12.0",
       "format": "dmg",
       "variant": "tahoe"
     },
@@ -70569,7 +70645,7 @@
       "token": "zo",
       "id": "zo",
       "status": "ok",
-      "version": "1.5.16",
+      "version": "1.5.17",
       "format": "zip",
       "variant": "base"
     },

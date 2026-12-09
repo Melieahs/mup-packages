@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "progressive-downloader",
+  "name": "Progressive Downloader",
+  "version": "10.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.macpsd.net/update/10.2/PSD.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Progressive Downloader.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Progressive Downloader.app"
+      },
+      "sha256": "94578c64b7458864a380b96acb941944ebfc9bad91fefe82b13c916e34008025"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "progressive-downloader",
+    "url": "https://formulae.brew.sh/api/cask/progressive-downloader.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Download manager",
+  "homepage": "https://www.macpsd.net/",
+  "os": {
+    "min": "13"
+  }
+}

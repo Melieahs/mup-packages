@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "grok-build-app",
   "name": "Grok Build",
-  "version": "3.33.23",
+  "version": "3.33.38",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://downloads.cursor.com/production/2e11a4762cfadb754c867325465bb36973a214ed/darwin/x64/Cursor-darwin-x64.zip",
+      "url": "https://downloads.cursor.com/production/a8bfc87b85413db79ee7568771c0de26b85f5150/darwin/x64/Cursor-darwin-x64.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Grok Build.app"
       },
-      "sha256": "521ae371daa4cad933740e467e0e0f5eaac32db609f166be4422c54b3344ea71"
+      "sha256": "e2a5062493d6efdaadd53893c039433dc8000658d287d9a56c67e5e4b76fef8e"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "grok-build-app",
     "url": "https://formulae.brew.sh/api/cask/grok-build-app.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,12 +41,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Write, edit, and chat about your code with AI",
   "homepage": "https://www.cursor.com/",
   "os": {
     "min": "12"
   },
-  "notes": "build: 2e11a4762cfadb754c867325465bb36973a214ed; aliases: Cursor"
+  "notes": "build: a8bfc87b85413db79ee7568771c0de26b85f5150; aliases: Cursor"
 }

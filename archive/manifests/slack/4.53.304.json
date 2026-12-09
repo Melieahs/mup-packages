@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "slack",
+  "name": "Slack",
+  "version": "4.53.304",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.slack-edge.com/desktop-releases/mac/x64/4.53.304/Slack-4.53.304-macOS.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Slack.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Slack.app"
+      },
+      "sha256": "de19f84225e41153dce07ba1a1f2672c5d4936814dca2c8023d9a8c134fc8b89"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "slack",
+    "url": "https://formulae.brew.sh/api/cask/slack.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: slack@beta (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Team communication and collaboration software",
+  "homepage": "https://slack.com/"
+}

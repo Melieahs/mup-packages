@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "dropbox",
+  "name": "Dropbox",
+  "version": "282.4.9012",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20282.4.9012.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Dropbox.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dropbox.app"
+      },
+      "sha256": "7e55c1f1dc099c4bb43e24ca32d0529f642605439f7e1fbfe0c96f1cbfa2a932"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dropbox",
+    "url": "https://formulae.brew.sh/api/cask/dropbox.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: dropbox@beta (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Client for the Dropbox cloud storage service",
+  "homepage": "https://www.dropbox.com/",
+  "notes": "dropbox requires a kernel extension to work.\nIf the installation fails, retry after you enable it in:\n  System Settings → Privacy & Security\n\nFor more information, refer to vendor documentation or this Apple Technical Note:\n  https://developer.apple.com/library/content/technotes/tn2459/_index.html"
+}

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "sandisk",
   "name": "SANDISK",
-  "version": "3.4.2",
+  "version": "3.5.0",
   "artifacts": [
     {
       "type": "app",
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "sandisk",
     "url": "https://formulae.brew.sh/api/cask/sandisk.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -35,12 +35,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Managing SanDisk external drives",
   "homepage": "https://www.sandisk.com/topics/accessories/sandisk-app-for-backups",
   "os": {
     "min": "12"
   },
-  "notes": "build: 2717; 未校验（上游 no_check）"
+  "notes": "build: 2960; 未校验（上游 no_check）"
 }

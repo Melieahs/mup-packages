@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "grammarly-desktop",
   "name": "Grammarly Desktop",
-  "version": "1.215.0.0",
+  "version": "1.217.0.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download-mac.grammarly.com/versions/1.215.0.0/Grammarly.dmg",
+      "url": "https://download-mac.grammarly.com/versions/1.217.0.0/Grammarly.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Grammarly Installer.app"
       },
-      "sha256": "488ce8266b4971ae18268142acc2fe9d100c8b722b6626bd8c15b0c10e339f47"
+      "sha256": "63a1ae6cd4e76f9b64b7a2aca3983f6bddb9b9247268f6d3cb157a72c60c910f"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "grammarly-desktop",
     "url": "https://formulae.brew.sh/api/cask/grammarly-desktop.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Grammarly for desktop",
   "homepage": "https://www.grammarly.com/desktop"

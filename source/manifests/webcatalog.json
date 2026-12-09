@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "webcatalog",
   "name": "WebCatalog",
-  "version": "84.0.3",
+  "version": "85.1.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://cdn-2.webcatalog.io/webcatalog/WebCatalog-84.0.3-universal.dmg",
+      "url": "https://cdn-2.webcatalog.io/webcatalog/WebCatalog-85.1.0-universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "WebCatalog.app"
       },
-      "sha256": "99e4359752c0b00e4b341fe4cbee4afa49e38304de12a84e336e12da8954787e"
+      "sha256": "0dc86277e6dbf81f3b254f36e789fc3fac1a2abc17f23b29b924f41c00a58343"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "webcatalog",
     "url": "https://formulae.brew.sh/api/cask/webcatalog.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Tool to run web apps like desktop apps",
   "homepage": "https://webcatalog.io/",

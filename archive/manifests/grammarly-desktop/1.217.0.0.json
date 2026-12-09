@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "grammarly-desktop",
+  "name": "Grammarly Desktop",
+  "version": "1.217.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download-mac.grammarly.com/versions/1.217.0.0/Grammarly.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Grammarly Installer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Grammarly Installer.app"
+      },
+      "sha256": "63a1ae6cd4e76f9b64b7a2aca3983f6bddb9b9247268f6d3cb157a72c60c910f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "grammarly-desktop",
+    "url": "https://formulae.brew.sh/api/cask/grammarly-desktop.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Grammarly Desktop.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Grammarly for desktop",
+  "homepage": "https://www.grammarly.com/desktop"
+}

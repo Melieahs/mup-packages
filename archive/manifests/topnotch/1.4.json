@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "topnotch",
+  "name": "TopNotch",
+  "version": "1.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updates.topnotch.app/TopNotch-1.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TopNotch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TopNotch.app"
+      },
+      "sha256": "593333b790adf01f45fd514d9a699ba5bac68766748be1722abe758159553dcf"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "topnotch",
+    "url": "https://formulae.brew.sh/api/cask/topnotch.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Utility to hide the notch",
+  "homepage": "https://topnotch.app/",
+  "os": {
+    "min": "12"
+  }
+}

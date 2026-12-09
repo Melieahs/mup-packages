@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "singlebox",
   "name": "Singlebox",
-  "version": "70.5.0",
+  "version": "70.10.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://cdn-2.webcatalog.io/singlebox2/Singlebox-70.5.0-universal.dmg",
+      "url": "https://cdn-2.webcatalog.io/singlebox2/Singlebox-70.10.0-universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Singlebox.app"
       },
-      "sha256": "ac3dcf7b1425f3c87d12dc0ca72c55a089a1e9eb5913a8e1d3188bee9d32024c"
+      "sha256": "d59cf631853e324b048518bb8fac69fd037ee2e875d9304ac18dba39783ed794"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "singlebox",
     "url": "https://formulae.brew.sh/api/cask/singlebox.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Multi-account web browser",
   "homepage": "https://singlebox.app/en/",

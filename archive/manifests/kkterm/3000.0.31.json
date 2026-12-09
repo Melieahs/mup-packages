@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "kkterm",
+  "name": "KKTerm",
+  "version": "3000.0.31",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ryantsai/KKTerm/releases/download/v3000.0.31/kkterm-3000.0.31-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "KKTerm.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "KKTerm.app"
+      },
+      "sha256": "8fe97fbfdc14e0aee2851c67a59269fb2e021ff092d4ae940d91eabdbc52ba5b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kkterm",
+    "url": "https://formulae.brew.sh/api/cask/kkterm.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Local-first administration workspace for terminals, SSH, and SFTP",
+  "homepage": "https://github.com/ryantsai/KKTerm"
+}

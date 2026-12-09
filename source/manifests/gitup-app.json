@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "gitup-app",
   "name": "GitUp",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://github.com/git-up/GitUp/releases/download/v1.5.0/GitUp.zip",
+      "url": "https://github.com/git-up/GitUp/releases/download/v1.6.0/GitUp.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "GitUp.app"
       },
-      "sha256": "5e1d915ed533334e1691f9c01eb3cb9d2e5f459fb7aa2631b71120ff59ad585b"
+      "sha256": "1cec2949a1944d97cfc6aef6b5b5996f2fd3d0ffda556da1b6c8989f629bff22"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "gitup-app",
     "url": "https://formulae.brew.sh/api/cask/gitup-app.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Git interface focused on visual interaction",
   "homepage": "https://gitup.co/",

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "reader",
+  "name": "Readwise Reader",
+  "version": "0.1.3715",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/readwiseio/reader-desktop-releases/releases/download/reader-desktop-v0.1.3715/Reader_0.1.3715_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Reader.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Reader.app"
+      },
+      "sha256": "a6d2e0d9de65ec44f48b9161d6b2e580e2275b5dc534d0fee6c5c0ac28aa6229"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "reader",
+    "url": "https://formulae.brew.sh/api/cask/reader.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Save articles to read, highlight key content, and organise notes for review",
+  "homepage": "https://readwise.io/read/"
+}

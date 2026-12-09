@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "connectiq",
+  "name": "Garmin Connect IQ SDK",
+  "version": "9.3.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://developer.garmin.com/downloads/connect-iq/sdks/connectiq-sdk-mac-9.3.1-2026-12-07-7ab200325.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MonkeyMotion.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MonkeyMotion.app"
+      },
+      "sha256": "dd6c5a110b696c92c4bba0645fa227cf0c6810839c7d563d4f4dedc8c64d726a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "connectiq",
+    "url": "https://formulae.brew.sh/api/cask/connectiq.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 ConnectIQ.app，P0 只安装主应用"
+    },
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Build wearable experiences for Garmin devices and sensors with ConnectIQ SDK",
+  "homepage": "https://developer.garmin.com/connect-iq/",
+  "notes": "build: 2026-12-07,7ab200325"
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "chatgpt",
   "name": "ChatGPT",
-  "version": "26.1201.41126",
+  "version": "26.1204.51411",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1201.41126.zip",
+      "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1204.51411.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "ChatGPT.app"
       },
-      "sha256": "c4e7b681e8b4ac58e07f5c17df3ade6b99bb0391c24110d1069721e872bd6aa6"
+      "sha256": "199c4de424932332698a1d48e6a2536b32311a11815f11420857c2f044c40337"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "chatgpt",
     "url": "https://formulae.brew.sh/api/cask/chatgpt.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "OpenAI's official ChatGPT desktop app",
   "homepage": "https://chatgpt.com/",

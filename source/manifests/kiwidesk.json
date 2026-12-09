@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "kiwidesk",
   "name": "KiwiDesk",
-  "version": "6.0.3",
+  "version": "6.1.0",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://github.com/KiwiCanopy/KiwiDesk/releases/download/v6.0.3/KiwiDesk-6.0.3.zip",
+      "url": "https://github.com/KiwiCanopy/KiwiDesk/releases/download/v6.1.0/KiwiDesk-6.1.0.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "KiwiDesk.app"
       },
-      "sha256": "92d85660cb2268381594b1d518aaf00d3f3d58037fec9c9bcc04aeb052939bab"
+      "sha256": "15c7f750d03066eaef9749478182cce3d67e608add2b57aaf49328a510398db7"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "kiwidesk",
     "url": "https://formulae.brew.sh/api/cask/kiwidesk.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Tiling window manager",
   "homepage": "https://kiwidesk.kiwicanopy.com/",

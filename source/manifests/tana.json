@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "tana",
   "name": "Tana",
-  "version": "1.540.6",
+  "version": "1.542.76",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/tanainc/tana-desktop-releases/releases/download/v1.540.6/Tana.Outliner-1.540.6-universal.dmg",
+      "url": "https://github.com/tanainc/tana-desktop-releases/releases/download/v1.542.76/Tana.Outliner-1.542.76-universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Tana Outliner.app"
       },
-      "sha256": "ca9d1083758edc834328c13676c676118336661fd6ff030625e3caecc7b5898d"
+      "sha256": "e9b2029f6deea9cdbb988592f8a7a8c9564a1d872d0ed3d527bfb26039a483ce"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "tana",
     "url": "https://formulae.brew.sh/api/cask/tana.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Knowledge management workspace with AI-powered outlining",
   "homepage": "https://tana.inc/",

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "tinymediamanager",
   "name": "tinyMediaManager",
-  "version": "5.3.5",
+  "version": "5.3.6",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://release.tinymediamanager.org/v5/dist/tinyMediaManager-5.3.5-macos-x86_64.dmg",
+      "url": "https://release.tinymediamanager.org/v5/dist/tinyMediaManager-5.3.6-macos-x86_64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "tinyMediaManager.app"
       },
-      "sha256": "bdd52fcacb5eadbf33ca550533d5cdb17c99bce7d87ad3a141e890a6af1cf7c5"
+      "sha256": "d009dd72f6cd0baced0ec4afcc858e2798e2d22b6c922a2963111ea1f202e840"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "tinymediamanager",
     "url": "https://formulae.brew.sh/api/cask/tinymediamanager.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Media management tool",
   "homepage": "https://www.tinymediamanager.org/"

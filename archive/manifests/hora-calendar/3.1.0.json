@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hora-calendar",
+  "name": "hora Calendar",
+  "version": "3.1.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://downloads.horacal.app/direct/stable/releases/3.1.0/689/hora-calendar-3.1.0-689.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "hora Calendar.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "hora Calendar.app"
+      },
+      "sha256": "741bb8374ddc2ef7dad0cc00b1f34464703f8ca9103d744b70df094568f87400"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hora-calendar",
+    "url": "https://formulae.brew.sh/api/cask/hora-calendar.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Google Calendar client",
+  "homepage": "https://horacal.app/",
+  "os": {
+    "min": "15"
+  },
+  "notes": "build: 689"
+}

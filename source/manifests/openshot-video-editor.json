@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "openshot-video-editor",
   "name": "OpenShot Video Editor",
-  "version": "4.1.1",
+  "version": "4.3.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/OpenShot/openshot-qt/releases/download/v4.1.1/OpenShot-v4.1.1-x86_64.dmg",
+      "url": "https://github.com/OpenShot/openshot-qt/releases/download/v4.3.0/OpenShot-v4.3.0-x86_64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "OpenShot Video Editor.app"
       },
-      "sha256": "ba2a8e333b743f7b4e5195fe66961b1708cd1b94bc1c0f9d6485343f2ab1d471"
+      "sha256": "8d250eec15ce39630e3e01734ebc221604437ce8752bd54af5affeb47f42ba67"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "openshot-video-editor",
     "url": "https://formulae.brew.sh/api/cask/openshot-video-editor.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Cross-platform video editor",
   "homepage": "https://openshot.org/"

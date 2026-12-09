@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "feishu",
+  "name": "Feishu",
+  "version": "8.10.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://sf3-cn.feishucdn.com/obj/ee-appcenter/17f9d8ea/Feishu-darwin_x64-8.10.10-signed.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Lark.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Lark.app"
+      },
+      "sha256": "5f825b4f1302e66dea944784c30a59545db78ecb1dea3a63ceff7c767902d10f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "feishu",
+    "url": "https://formulae.brew.sh/api/cask/feishu.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Feishu.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Project management software",
+  "homepage": "https://www.feishu.cn/",
+  "notes": "build: 17f9d8ea"
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "tuple",
   "name": "Tuple",
-  "version": "3.4.5",
+  "version": "3.4.6",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://d32ifkf9k9ezcg.cloudfront.net/production/sparkle/tuple-3.4.5-2026-12-02-97677fd1e0.zip",
+      "url": "https://d32ifkf9k9ezcg.cloudfront.net/production/sparkle/tuple-3.4.6-2026-12-07-41410d85f7.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Tuple.app"
       },
-      "sha256": "f34dd81190a143280d871b4602a048271b25179c6b3ff63c34055e0282855ceb"
+      "sha256": "4620f480c14a38e84e1669038cb0898f2a822eb639677a4ca6deda0c9ab13313"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "tuple",
     "url": "https://formulae.brew.sh/api/cask/tuple.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,12 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Remote pair programming app",
   "homepage": "https://tuple.app/",
   "os": {
     "min": "15"
   },
-  "notes": "build: 2026-12-02,97677fd1e0"
+  "notes": "build: 2026-12-07,41410d85f7"
 }

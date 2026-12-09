@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "timemator",
   "name": "Timemator",
-  "version": "3.4.0",
+  "version": "3.5.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://timemator.s3.amazonaws.com/releases/Timemator_3.4.0.dmg",
+      "url": "https://timemator.s3.amazonaws.com/releases/Timemator_3.5.0.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Timemator.app"
       },
-      "sha256": "b4c098122d549acac3a5690a3f6c03e88e056e1f41b3116e668b87b88c95b453"
+      "sha256": "e5a1b2a13134cb788399eca10303ab30e92dac3bb84ef6477a4bb6ae32b66ce5"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "timemator",
     "url": "https://formulae.brew.sh/api/cask/timemator.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Automatic time-tracking application",
   "homepage": "https://timemator.com/",

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "homebrew-app",
+  "name": "Homebrew",
+  "version": "0.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/Homebrew/BrewUI/releases/download/v0.7.0/Homebrew-0.7.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Homebrew.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Homebrew.app"
+      },
+      "sha256": "ec69d617632697feb490b01ac5ca5961fdee7b44b84c771a669ad49d9b79dd10"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "homebrew-app",
+    "url": "https://formulae.brew.sh/api/cask/homebrew-app.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Homebrew's official GUI",
+  "homepage": "https://github.com/Homebrew/BrewUI",
+  "os": {
+    "min": "26"
+  }
+}

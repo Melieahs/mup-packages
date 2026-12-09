@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "craft-anything",
+  "name": "Craft Anything",
+  "version": "0.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-macos-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Craft Anything.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Craft Anything.app"
+      },
+      "sha256": "4a0dcc3b03639fc0d35533f17b4d8277f7bb1559eba5aa99966f7a651c20759a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "craft-anything",
+    "url": "https://formulae.brew.sh/api/cask/craft-anything.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Reverse-engineering and app rebuilding tool",
+  "homepage": "https://getartcraft.com/apps/craft-anything"
+}

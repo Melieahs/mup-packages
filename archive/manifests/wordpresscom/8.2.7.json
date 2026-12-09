@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "wordpresscom",
+  "name": "WordPress.com",
+  "version": "8.2.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/Automattic/wp-desktop/releases/download/v8.2.7/wordpress.com-macOS-dmg-8.2.7-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "WordPress.com.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WordPress.com.app"
+      },
+      "sha256": "51d6c45bc87728b8531729bf7a01ec6a7be731c187d4e4eeeb97f8d0ddfaedad"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wordpresscom",
+    "url": "https://formulae.brew.sh/api/cask/wordpresscom.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "WordPress client",
+  "homepage": "https://apps.wordpress.com/desktop/",
+  "os": {
+    "min": "12"
+  }
+}

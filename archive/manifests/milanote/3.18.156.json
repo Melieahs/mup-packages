@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "milanote",
+  "name": "Milanote",
+  "version": "3.18.156",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://milanote-app-releases.s3.amazonaws.com/Milanote-3.18.156.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Milanote.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Milanote.app"
+      },
+      "sha256": "4358b6a6c7f38f2814001adef7af8353afa45c2986a1fd7dc39416b1f275c666"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "milanote",
+    "url": "https://formulae.brew.sh/api/cask/milanote.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Organise your ideas and projects into visual boards",
+  "homepage": "https://www.milanote.com/",
+  "os": {
+    "min": "12"
+  }
+}

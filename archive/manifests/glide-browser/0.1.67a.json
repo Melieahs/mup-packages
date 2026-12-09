@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "glide-browser",
+  "name": "Glide Browser",
+  "version": "0.1.67a",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/glide-browser/glide/releases/download/0.1.67a/glide.macos-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Glide.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Glide.app"
+      },
+      "sha256": "8e1b533b94c060e9c173f69e2cd6bf4345c0754de52bf1c39bb1c66c849ac89c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "glide-browser",
+    "url": "https://formulae.brew.sh/api/cask/glide-browser.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: glide (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Extensible, firefox-based web browser",
+  "homepage": "https://glide-browser.app/"
+}

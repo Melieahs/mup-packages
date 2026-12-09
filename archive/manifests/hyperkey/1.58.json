@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "hyperkey",
+  "name": "Hyperkey",
+  "version": "1.58",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://hyperkey.app/downloads/Hyperkey1.58.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Hyperkey.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Hyperkey.app"
+      },
+      "sha256": "b90d7fa8b7f3aeab44ae4b57f26e501dda5e64b7ec12a3abc23bf7cfb92c538e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hyperkey",
+    "url": "https://formulae.brew.sh/api/cask/hyperkey.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Convert your caps lock key or any of your modifier keys to the hyper key",
+  "homepage": "https://hyperkey.app/",
+  "os": {
+    "min": "14"
+  }
+}

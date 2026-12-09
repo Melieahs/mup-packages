@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "hiddenbar",
     "url": "https://formulae.brew.sh/api/cask/hiddenbar.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Utility to hide menu bar items",
   "homepage": "https://github.com/consolelabs/hidden/",

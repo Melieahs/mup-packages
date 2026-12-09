@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "ungoogled-chromium",
   "name": "Ungoogled Chromium",
-  "version": "157.0.8103.78-1.1",
+  "version": "158.0.8127.88-1.1",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/ungoogled-software/ungoogled-chromium-macos/releases/download/157.0.8103.78-1.1/ungoogled-chromium_157.0.8103.78-1.1_x86_64-macos.dmg",
+      "url": "https://github.com/ungoogled-software/ungoogled-chromium-macos/releases/download/158.0.8127.88-1.1/ungoogled-chromium_158.0.8127.88-1.1_x86_64-macos.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Chromium.app"
       },
-      "sha256": "8a7306ac6218f8b0f3c38b570922115b9545749ae4c0b2c29bbd1ebb5c00459f"
+      "sha256": "49b601c75ac2869c48a2cb0591fdc03f7589b21fb9fcdcbad2b7f24b3b850e70"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "ungoogled-chromium",
     "url": "https://formulae.brew.sh/api/cask/ungoogled-chromium.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Google Chromium, sans integration with Google",
   "homepage": "https://ungoogled-software.github.io/",

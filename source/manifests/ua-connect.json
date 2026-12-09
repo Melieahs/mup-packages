@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "ua-connect",
   "name": "UA Connect",
-  "version": "1.11.1",
+  "version": "1.11.2",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://builds.uaudio.com/apps/UA_Connect/UA_Connect_1_11_1_3924_Mac.dmg",
+      "url": "https://builds.uaudio.com/apps/UA_Connect/UA_Connect_1_11_2_3961_Mac.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "UA Connect.app"
       },
-      "sha256": "04798fd3386dd02e6419aaa5c5936bfb7002e33a01f320810e766612afd335c0"
+      "sha256": "2e0b1721efbaac421c308610abd5bdf9056ccadf788e7912a85afc35094dd7a0"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "ua-connect",
     "url": "https://formulae.brew.sh/api/cask/ua-connect.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,9 +36,9 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Software installer and device manager for Universal Audio products",
   "homepage": "https://www.uaudio.com/pages/download-ua-connect",
-  "notes": "build: 3924"
+  "notes": "build: 3961"
 }

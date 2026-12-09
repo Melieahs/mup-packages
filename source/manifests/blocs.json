@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "blocs",
   "name": "Blocs",
-  "version": "7.0.1",
+  "version": "7.0.2",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://blocsapp.com/download/archives/blocs-7/Blocs-7.0.1.zip",
+      "url": "https://blocsapp.com/download/archives/blocs-7/Blocs-7.0.2.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Blocs.app"
       },
-      "sha256": "60c60f257da49e5ef0e147ba9b69e8d9acb3fba3586d102c1503cab59ba6d53c"
+      "sha256": "a5c74a1d0c725e6192a1332a5f7cf063e6085cba7bba30227968ee1a538909c2"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "blocs",
     "url": "https://formulae.brew.sh/api/cask/blocs.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Visual web design software",
   "homepage": "https://blocsapp.com/",

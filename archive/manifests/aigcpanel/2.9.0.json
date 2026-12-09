@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "aigcpanel",
+  "name": "AigcPanel",
+  "version": "2.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/modstart-lib/aigcpanel/releases/download/v2.9.0/AigcPanel-2.9.0-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "AigcPanel.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AigcPanel.app"
+      },
+      "sha256": "9919ded2418d70de8c978227af6d92ef96bef63c187dc6849205419bc0165822"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "aigcpanel",
+    "url": "https://formulae.brew.sh/api/cask/aigcpanel.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "AI video, audio and broadcast generator",
+  "homepage": "https://aigcpanel.com/",
+  "os": {
+    "min": "13"
+  }
+}

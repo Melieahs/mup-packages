@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "grandtotal",
+  "name": "GrandTotal",
+  "version": "10.1.0.27",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.mediaatelier.com/GrandTotal10/GrandTotal_10.1.0.27.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "GrandTotal.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GrandTotal.app"
+      },
+      "sha256": "a201d406fc50947246929aa1ce6c935d01b0764cf984343cb8e20544bb892751"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "grandtotal",
+    "url": "https://formulae.brew.sh/api/cask/grandtotal.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Create invoices and estimates",
+  "homepage": "https://www.mediaatelier.com/GrandTotal/"
+}

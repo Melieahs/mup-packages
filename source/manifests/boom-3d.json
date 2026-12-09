@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "boom-3d",
   "name": "Boom 3D",
-  "version": "2.3.2",
+  "version": "3.0.0",
   "artifacts": [
     {
       "type": "app",
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "boom-3d",
     "url": "https://formulae.brew.sh/api/cask/boom-3d.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -35,9 +35,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Volume booster and equaliser software",
   "homepage": "https://www.globaldelight.com/boom/",
+  "os": {
+    "min": "12"
+  },
   "notes": "未校验（上游 no_check）"
 }

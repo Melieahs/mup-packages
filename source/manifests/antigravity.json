@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "antigravity",
   "name": "Google Antigravity",
-  "version": "2.38.0",
+  "version": "2.39.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.38.0-4725664708952064/darwin-x64/Antigravity.dmg",
+      "url": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.39.0-6460267027103744/darwin-x64/Antigravity.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Antigravity.app"
       },
-      "sha256": "6f4cd42bd0fc00072863b2c22b2e4f39f4d5f91ffeab86717c7589f27f595ddb"
+      "sha256": "3c43c4f975fdd5c4848495fa11e0a97a36a994064b2def3a6564502f14ab2443"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "antigravity",
     "url": "https://formulae.brew.sh/api/cask/antigravity.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,12 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Agent orchestration platform",
   "homepage": "https://antigravity.google/product/antigravity-2",
   "os": {
     "min": "13"
   },
-  "notes": "build: 4725664708952064"
+  "notes": "build: 6460267027103744"
 }

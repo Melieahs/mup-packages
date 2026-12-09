@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "mullvad-browser",
   "name": "Mullvad Browser",
-  "version": "16.0.3",
+  "version": "16.0.4",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://cdn.mullvad.net/browser/16.0.3/mullvad-browser-macos-16.0.3.dmg",
+      "url": "https://cdn.mullvad.net/browser/16.0.4/mullvad-browser-macos-16.0.4.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Mullvad Browser.app"
       },
-      "sha256": "28d7053a27eead62a8e551d2dbf460745508571c561f6226d00c867ef1e6c9b4"
+      "sha256": "1134f4f0ee5054a92355414014d07f662d45cca9c3e676a9219ea219dd038a08"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "mullvad-browser",
     "url": "https://formulae.brew.sh/api/cask/mullvad-browser.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Web browser focused on privacy and on minimizing tracking and fingerprinting",
   "homepage": "https://mullvad.net/browser"

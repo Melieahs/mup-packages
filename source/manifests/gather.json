@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "gather",
   "name": "Gather Town",
-  "version": "1.43.3",
+  "version": "1.44.2",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.43.3/Gather-1.43.3-mac.zip",
+      "url": "https://github.com/gathertown/gather-town-desktop-releases/releases/download/v1.44.2/Gather-1.44.2-mac.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Gather.app"
       },
-      "sha256": "d67d2c566f6d8f45d5ac6658a77bcfe342ff3785be26e3dae0ed1500f5ed6bc6"
+      "sha256": "4a0508a548f47d63e5d0b1a5698e6517603d50d1f75ee9eec6cdaa38320cefa0"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "gather",
     "url": "https://formulae.brew.sh/api/cask/gather.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Virtual video-calling space",
   "homepage": "https://gather.town/",

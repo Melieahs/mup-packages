@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "eclipse-php",
+  "name": "Eclipse IDE for PHP Developers",
+  "version": "4.41",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2026-09/R/eclipse-php-2026-09-R-macosx-cocoa-x86_64.dmg&r=1",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Eclipse.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Eclipse.app"
+      },
+      "sha256": "7e14b1989284679874abcf4c45cbab3332deed3442e901c106d63a6458e21f8b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "eclipse-php",
+    "url": "https://formulae.brew.sh/api/cask/eclipse-php.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Eclipse PHP.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Eclipse IDE for PHP developers",
+  "homepage": "https://eclipse.org/",
+  "notes": "build: 2026-09"
+}

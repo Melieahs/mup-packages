@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "rive",
   "name": "Rive",
-  "version": "0.9.1017",
+  "version": "0.9.1088",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://releases.rive.app/macos/0.9.1017/Rive.dmg",
+      "url": "https://releases.rive.app/macos/0.9.1088/Rive.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Rive.app"
       },
-      "sha256": "3695bae91b97f459de2bd4f4b3ef99ec70a29a16bee68237950e189324b0a561"
+      "sha256": "2b765236e9e7f2f532c394600d00b07097737a381bc19f7094448d077a8b881e"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "rive",
     "url": "https://formulae.brew.sh/api/cask/rive.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Design tool that creates functional graphics",
   "homepage": "https://rive.app/",

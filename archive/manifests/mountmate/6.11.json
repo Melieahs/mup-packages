@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mountmate",
+  "name": "MountMate",
+  "version": "6.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/homielab/mountmate/releases/download/v6.11/MountMate_6.11.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MountMate.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MountMate.app"
+      },
+      "sha256": "9293e0ab4233d8b6af8e5f9b2f57cc05d3dd1eab67aff3bcd4e410f8406f1265"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mountmate",
+    "url": "https://formulae.brew.sh/api/cask/mountmate.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Menubar app to easily manage external drives",
+  "homepage": "https://homielab.com/en/page/mountmate",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "capy",
+  "name": "Capy",
+  "version": "0.11.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.capy.ai/stable/Capy-0.11.1-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Capy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Capy.app"
+      },
+      "sha256": "76ad0d8906090b5287af2c412554ef71ab52ba1c87a5af42066d0f74297ace0d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "capy",
+    "url": "https://formulae.brew.sh/api/cask/capy.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Desktop app for coding agents",
+  "homepage": "https://capy.ai/",
+  "os": {
+    "min": "13"
+  }
+}

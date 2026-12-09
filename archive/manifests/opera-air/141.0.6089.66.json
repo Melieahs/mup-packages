@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "opera-air",
+  "name": "Opera Air",
+  "version": "141.0.6089.66",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://get.geo.opera.com/pub/opera_air/141.0.6089.66/mac/Opera_Air_141.0.6089.66_Setup.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Opera Air.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Opera Air.app"
+      },
+      "sha256": "92304ee9af8cb94c4e9cb5a60caceca88e6d55029e17f3f2933655bc1d6743a8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "opera-air",
+    "url": "https://formulae.brew.sh/api/cask/opera-air.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Web browser",
+  "homepage": "https://www.opera.com/air",
+  "os": {
+    "min": "13"
+  }
+}

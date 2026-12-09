@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "taphouse",
   "name": "Taphouse",
-  "version": "1.5.9.3",
+  "version": "1.5.9.4",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://taphouse.multimodalsolutions.gr/downloads/Taphouse-1.5.9.3.dmg",
+      "url": "https://taphouse.multimodalsolutions.gr/downloads/Taphouse-1.5.9.4.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Taphouse.app"
       },
-      "sha256": "bb4083c0b018c18bd466ee46372d9d2a0b2835d2fa11f8d6f50868b6742a8a72"
+      "sha256": "99acb1e26a9eb80f761d9676a24c5f005e7aa7b9a9d9ef47b39fada2ee4f08a4"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "taphouse",
     "url": "https://formulae.brew.sh/api/cask/taphouse.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Native GUI for Homebrew package management",
   "homepage": "https://taphouse.multimodalsolutions.gr/",

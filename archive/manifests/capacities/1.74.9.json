@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "capacities",
+  "name": "Capacities",
+  "version": "1.74.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://2vks4.upcloudobjects.com/capacities-desktop-app/Capacities-1.74.9.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Capacities.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Capacities.app"
+      },
+      "sha256": "62883a49c8bc5e66c910af8a0242d034e8314c0b3961eb0a03275339956726fa"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "capacities",
+    "url": "https://formulae.brew.sh/api/cask/capacities.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "App to write and organise your ideas",
+  "homepage": "https://capacities.io/",
+  "os": {
+    "min": "12"
+  }
+}

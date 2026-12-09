@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "transmission",
   "name": "Transmission",
-  "version": "4.1.4",
+  "version": "4.1.5",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/transmission/transmission/releases/download/4.1.4/Transmission-4.1.4.dmg",
+      "url": "https://github.com/transmission/transmission/releases/download/4.1.5/Transmission-4.1.5.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Transmission.app"
       },
-      "sha256": "495c5d21d515c8deb859b0db6692fd5606644a1613c2cac87c1d3e7672755a59"
+      "sha256": "84c012b4660c33a1b511f7e8cfce45192e7131f399ff4744de348ad922e50782"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "transmission",
     "url": "https://formulae.brew.sh/api/cask/transmission.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Open-source BitTorrent client",
   "homepage": "https://transmissionbt.com/",

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "dbeaverlite",
+  "name": "DBeaver Lite Edition",
+  "version": "26.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.dbeaver.net/lite/26.3.0/dbeaver-le-26.3.0-macos-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "DBeaverLite.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DBeaverLite.app"
+      },
+      "sha256": "3098a3e09734853f96bbb1d976ae1850aeb7798c81d3a3df619952993693835c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dbeaverlite",
+    "url": "https://formulae.brew.sh/api/cask/dbeaverlite.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Universal database tool and SQL client",
+  "homepage": "https://dbeaver.com/dbeaver-lite/"
+}

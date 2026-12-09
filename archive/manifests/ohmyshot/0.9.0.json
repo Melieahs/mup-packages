@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ohmyshot",
+  "name": "OhMyShot",
+  "version": "0.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/MMFoundation/OhMyShot/releases/download/v0.9.0/OhMyShot-0.9.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OhMyShot.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OhMyShot.app"
+      },
+      "sha256": "63a39ae4797ebc120e2f63ede33258c380ad530a4ef055fdbb123bf172d6b8d9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ohmyshot",
+    "url": "https://formulae.brew.sh/api/cask/ohmyshot.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Screen capture and recording tool",
+  "homepage": "https://www.ohmyshot.org/",
+  "os": {
+    "min": "15"
+  }
+}

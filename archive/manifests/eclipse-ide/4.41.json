@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "eclipse-ide",
+  "name": "Eclipse IDE for Eclipse Committers",
+  "version": "4.41",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2026-09/R/eclipse-committers-2026-09-R-macosx-cocoa-x86_64.dmg&r=1",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Eclipse.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Eclipse.app"
+      },
+      "sha256": "f23deb3cf27c1d636c2fc656c7addc4458c695be7d0dea5ab0c9c08369457f06"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "eclipse-ide",
+    "url": "https://formulae.brew.sh/api/cask/eclipse-ide.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Eclipse integrated development environment",
+  "homepage": "https://eclipse.org/",
+  "notes": "build: 2026-09"
+}

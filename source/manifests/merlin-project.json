@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "merlin-project",
     "url": "https://formulae.brew.sh/api/cask/merlin-project.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -35,7 +35,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Project management application",
   "homepage": "https://www.projectwizards.net/en/products/merlin-project/what-is",

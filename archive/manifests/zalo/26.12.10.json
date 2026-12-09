@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "zalo",
+  "name": "Zalo",
+  "version": "26.12.10",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://res-download-pc.zadn.vn/mac/ZaloSetup-universal-26.12.10.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Zalo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Zalo.app"
+      },
+      "sha256": "6ab12a334cbfd57830aad367343e4f066bfa0c35bebd20f0f853e7c54bb07112"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zalo",
+    "url": "https://formulae.brew.sh/api/cask/zalo.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Messaging and calling application",
+  "homepage": "https://zalo.me/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "open-design",
   "name": "Open Design",
-  "version": "0.27.3",
+  "version": "0.27.4",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.3/open-design-0.27.3-mac-x64.dmg",
+      "url": "https://github.com/nexu-io/open-design/releases/download/open-design-v0.27.4/open-design-0.27.4-mac-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Open Design.app"
       },
-      "sha256": "c6fe9db8e86a45985c9333ba9d39b5b07d0f9c7945ce7d3ba90939101d2c7cff"
+      "sha256": "4c30cba0f61d1d4f9f3d8c440bfe97a85640ac416f541d9b543e7f056595f01d"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "open-design",
     "url": "https://formulae.brew.sh/api/cask/open-design.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Local-first, agent-native design tool",
   "homepage": "https://open-design.ai/",

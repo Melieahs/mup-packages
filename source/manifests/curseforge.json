@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "curseforge",
   "name": "CurseForge",
-  "version": "1.330.0-44587",
+  "version": "1.330.1-44697",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://curseforge.overwolf.com/electron/mac/CurseForge-1.330.0-44587-universal-mac.zip",
+      "url": "https://curseforge.overwolf.com/electron/mac/CurseForge-1.330.1-44697-universal-mac.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "CurseForge.app"
       },
-      "sha256": "f58e260b6f004d2f6072eb500a87df3e7d89dcb59d50fd53de38e42615776773"
+      "sha256": "17eedb9d13cb12624d6e7afc489e6eff9375c6b18631b68f531b7b2d1a1700ec"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "curseforge",
     "url": "https://formulae.brew.sh/api/cask/curseforge.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Download and manage your addons and mods",
   "homepage": "https://curseforge.overwolf.com/",

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "thelowtechguys-cling",
   "name": "The low-tech guys Cling",
-  "version": "3.7.1",
+  "version": "3.7.2",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://files.lowtechguys.com/releases/Cling-3.7.1.dmg",
+      "url": "https://files.lowtechguys.com/releases/Cling-3.7.2.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Cling.app"
       },
-      "sha256": "aa1608e6f25c8f47b3344d4f689b293588c74852ed44dd37f2d4470de9142b5b"
+      "sha256": "238b1cd8fc12f26ceb2bef30fe68344b430ff985bf598cbe1eb23fb130e15b1e"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "thelowtechguys-cling",
     "url": "https://formulae.brew.sh/api/cask/thelowtechguys-cling.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Instant fuzzy finder for files including system and hidden files",
   "homepage": "https://lowtechguys.com/cling",

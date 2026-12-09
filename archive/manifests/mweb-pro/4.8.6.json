@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "mweb-pro",
+  "name": "MWeb Pro",
+  "version": "4.8.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.mwebapp.cn/MWebPro486.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MWeb Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MWeb Pro.app"
+      },
+      "sha256": "c8c2caea81059174b26eac9d70a728bb987ba53eff2c1517213949ca1bd3dc51"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mweb-pro",
+    "url": "https://formulae.brew.sh/api/cask/mweb-pro.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Markdown writing, note taking, and static blog generator app",
+  "homepage": "https://www.mweb.im/"
+}

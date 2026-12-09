@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "herdr-app",
   "name": "Herdr",
-  "version": "0.1.20",
+  "version": "0.1.21",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://releases.herdr.dev/app/0.1.20/Herdr.dmg",
+      "url": "https://releases.herdr.dev/app/0.1.21/Herdr.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Herdr.app"
       },
-      "sha256": "893d07e55a58edb78fd2bb398ad19f64361acf9c10a4f55438f536802d376fb0"
+      "sha256": "17e78cceb526a57f7f29292fe08fd6479d716ae81e46cd4022c59cafd4045c41"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "herdr-app",
     "url": "https://formulae.brew.sh/api/cask/herdr-app.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Desktop app for terminals and coding agents",
   "homepage": "https://herdr.dev/"

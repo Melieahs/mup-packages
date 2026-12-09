@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "nessie-app",
   "name": "Nessie",
-  "version": "1.4.6293",
+  "version": "1.4.6317",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://nessie-notes-app-auto-updates.s3.us-west-2.amazonaws.com/Nessie_1.4.6293.zip",
+      "url": "https://nessie-notes-app-auto-updates.s3.us-west-2.amazonaws.com/Nessie_1.4.6317.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Nessie.app"
       },
-      "sha256": "bbd275cff645b5eb602bfb8bb5ae448e5d1267525addcfe1dbc6485ff9e0044a"
+      "sha256": "dafc6c1112bcf00a3bc6044d0017ef905aedc4fdf9037d4e8ce02c16f71137f2"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "nessie-app",
     "url": "https://formulae.brew.sh/api/cask/nessie-app.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Knowledge base from AI chats",
   "homepage": "https://nessielabs.com/",

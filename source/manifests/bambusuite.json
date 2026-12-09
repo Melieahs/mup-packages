@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "bambusuite",
     "url": "https://formulae.brew.sh/api/cask/bambusuite.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Software for laser cutting, blade cutting and pen drawing",
   "homepage": "https://bambulab.com/en/download/suite",

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "space-capsule",
   "name": "Space Capsule",
-  "version": "1.26",
+  "version": "2.0.1",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://spacecapsule.app/downloads/Space%20Capsule%201.26.dmg",
+      "url": "https://spacecapsule.app/downloads/Space%20Capsule%202.0.1.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Space Capsule.app"
       },
-      "sha256": "5b760e7728f2b3228c851f3858276b0200a8f0f27f2f6bd9ccbd06ffcd6d8fc4"
+      "sha256": "41385a4de5649da7e80df6ac0c900f4e4c3591f935e8cee03ab094e9f9bcb3e1"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "space-capsule",
     "url": "https://formulae.brew.sh/api/cask/space-capsule.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,11 +36,11 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Spaces management tool",
   "homepage": "https://spacecapsule.app/",
   "os": {
-    "min": "12"
+    "min": "14"
   }
 }

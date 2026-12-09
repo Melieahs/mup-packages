@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "snowhush",
+  "name": "Snowhush",
+  "version": "0.15.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/mbezruchko/Snowhush/releases/download/v0.15.0/Snowhush.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Snowhush.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Snowhush.app"
+      },
+      "sha256": "5bbdfd43fa1ac75d52091922b0e4616f86f67cc125859485c7eb6419a48a1062"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "snowhush",
+    "url": "https://formulae.brew.sh/api/cask/snowhush.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Animated weather effects on the desktop",
+  "homepage": "https://snowhush.app/",
+  "os": {
+    "min": "14"
+  }
+}

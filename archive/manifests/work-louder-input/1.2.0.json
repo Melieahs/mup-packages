@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "work-louder-input",
+  "name": "Input",
+  "version": "1.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/worklouder/input-releases/releases/download/v1.2.0/input-1.2.0.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "input.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "input.app"
+      },
+      "sha256": "620a569b922eda1e641d8bf1c9c9631d9f59c7a36fa5eb15a30b3f2b050e00db"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "work-louder-input",
+    "url": "https://formulae.brew.sh/api/cask/work-louder-input.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Keyboard configurator for Work Louder devices",
+  "homepage": "https://worklouder.cc/input",
+  "os": {
+    "min": "12"
+  }
+}

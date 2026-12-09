@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "nativ",
   "name": "Nativ",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/Neywa-Labs/nativ/releases/download/v1.0.1/Nativ-1.0.1.dmg",
+      "url": "https://github.com/Neywa-Labs/nativ/releases/download/v1.0.2/Nativ-1.0.2.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Nativ.app"
       },
-      "sha256": "f9f275494810cf30d3230486dadae47b7f5b739e7acb272d368dab1145b3ebb8"
+      "sha256": "d09ba7225051c682c0511b1ab0b636dca5569a746bc66c2b23d57b9a3e51a3c9"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "nativ",
     "url": "https://formulae.brew.sh/api/cask/nativ.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Run AI models locally",
   "homepage": "https://blaizzy.github.io/nativ/",

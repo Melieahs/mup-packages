@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "wordcraft",
   "name": "WordCraft",
-  "version": "0.20.2",
+  "version": "0.21.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-macos-universal.dmg",
+      "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-macos-universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "WordCraft.app"
       },
-      "sha256": "51e4acf47bb1bf7e52dddb92daab16624b34a36ffbd474a85c43243f9a907362"
+      "sha256": "e08639baa1e45eed3341e4a91bab37e76b5cfbc259dd856bf2881a0264823cfa"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "wordcraft",
     "url": "https://formulae.brew.sh/api/cask/wordcraft.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Word processor",
   "homepage": "https://github.com/storytold/wordcraft"

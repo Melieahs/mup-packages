@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "thunderbird",
   "name": "Mozilla Thunderbird",
-  "version": "161.0",
+  "version": "162.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/161.0/mac/en-US/Thunderbird%20161.0.dmg",
+      "url": "https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/162.0/mac/en-US/Thunderbird%20162.0.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Thunderbird.app"
       },
-      "sha256": "bbeb4b6682efcc8164c1f5d6795e9793839e106bdfd0a8d13ab4e8d8af9f98f4"
+      "sha256": "99a10e67ac44332e05f3a199965e1fc05e07b9584a251bc75b55b1c2b2a38832"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "thunderbird",
     "url": "https://formulae.brew.sh/api/cask/thunderbird.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -45,7 +45,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Customizable email client",
   "homepage": "https://www.thunderbird.net/en-US/",

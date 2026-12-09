@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "coin-wallet",
+  "name": "Coin Wallet",
+  "version": "6.34.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/CoinSpace/CoinSpace/releases/download/v6.34.0/Coin.Wallet.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Coin Wallet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Coin Wallet.app"
+      },
+      "sha256": "b11c4417ee27bd9d3dcefc31697b96e2f847091ebe441468d8680e9b64f19c1f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "coin-wallet",
+    "url": "https://formulae.brew.sh/api/cask/coin-wallet.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Digital currency wallet",
+  "homepage": "https://coin.space/"
+}

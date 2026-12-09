@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "openwhispr",
   "name": "OpenWhispr",
-  "version": "1.12.2",
+  "version": "1.12.5",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/OpenWhispr/openwhispr/releases/download/v1.12.2/OpenWhispr-1.12.2.dmg",
+      "url": "https://github.com/OpenWhispr/openwhispr/releases/download/v1.12.5/OpenWhispr-1.12.5.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "OpenWhispr.app"
       },
-      "sha256": "3ec428b4fb0c2a588d4a9f3ea3c115f384742ce7aa29707eb21cd62cf6515255"
+      "sha256": "1b7a8b0da3ca766a7e41f52973913827324e25eedfd0b22dc2975d8154ea6014"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "openwhispr",
     "url": "https://formulae.brew.sh/api/cask/openwhispr.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Privacy-first voice-to-text dictation with AI agents",
   "homepage": "https://github.com/OpenWhispr/openwhispr",

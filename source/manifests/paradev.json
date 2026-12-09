@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "paradev",
   "name": "Paradev",
-  "version": "2.0.15",
+  "version": "2.0.16",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/ParadevAI/Paradev/releases/download/desktop-v2.0.15/Paradev-x64.dmg",
+      "url": "https://github.com/ParadevAI/Paradev/releases/download/desktop-v2.0.16/Paradev-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Paradev.app"
       },
-      "sha256": "15ca7c1786c7b6e53c9952028b0b966126fc41cad6be56d1263e1bb54faba70d"
+      "sha256": "a5146b0d60f2e1eb6730b9dcdb216df84954502225b4e6926781d517de255abb"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "paradev",
     "url": "https://formulae.brew.sh/api/cask/paradev.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Workspace for running coding agents in parallel",
   "homepage": "https://paradev.com/",

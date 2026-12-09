@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "floodtide",
   "name": "Floodtide",
-  "version": "1.6.7",
+  "version": "1.6.8",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://bhopstudio.com/floodtide/downloads/Floodtide-1.6.7.dmg",
+      "url": "https://bhopstudio.com/floodtide/downloads/Floodtide-1.6.8.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Floodtide.app"
       },
-      "sha256": "bc2d82ab224456f079ae027e5ba5f41626149f443554b111406f94dca95fb2dc"
+      "sha256": "4287fd504afce40aeaad607135010753d835de266443dd27fcb71228a1b32557"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "floodtide",
     "url": "https://formulae.brew.sh/api/cask/floodtide.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Find and install updates for installed applications",
   "homepage": "https://bhopstudio.com/floodtide",

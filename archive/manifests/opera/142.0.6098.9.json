@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "opera",
+  "name": "Opera",
+  "version": "142.0.6098.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://get.geo.opera.com/pub/opera/desktop/142.0.6098.9/mac/Opera_142.0.6098.9_Setup.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Opera.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Opera.app"
+      },
+      "sha256": "9a4b1427b32aa5d35631be07730deab1e11337fd86d10aa02b503a9b14e7f130"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "opera",
+    "url": "https://formulae.brew.sh/api/cask/opera.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Web browser",
+  "homepage": "https://www.opera.com/",
+  "os": {
+    "min": "13"
+  }
+}

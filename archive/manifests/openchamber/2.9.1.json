@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "openchamber",
+  "name": "OpenChamber",
+  "version": "2.9.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/openchamber/openchamber/releases/download/v2.9.1/OpenChamber-2.9.1-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "OpenChamber.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenChamber.app"
+      },
+      "sha256": "adc3a9d846167c3fc456f433fbb3c2993c7c78048ea2a4fd8f502c1af5a1de32"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "openchamber",
+    "url": "https://formulae.brew.sh/api/cask/openchamber.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Desktop and web interface for OpenCode AI agent",
+  "homepage": "https://openchamber.dev/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "boom-3d",
+  "name": "Boom 3D",
+  "version": "3.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dfvk972795zr9.cloudfront.net/Boom3Dmac/webstore/Boom3D.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Boom 3D.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Boom 3D.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "boom-3d",
+    "url": "https://formulae.brew.sh/api/cask/boom-3d.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Volume booster and equaliser software",
+  "homepage": "https://www.globaldelight.com/boom/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

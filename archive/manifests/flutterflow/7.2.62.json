@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "flutterflow",
+  "name": "FlutterFlow",
+  "version": "7.2.62",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://storage.googleapis.com/flutterflow-downloads/macos/flutterflow-7.2.62-macos.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "FlutterFlow Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FlutterFlow Studio.app"
+      },
+      "sha256": "49cc9b2c3c5e3a98dd27753aa9aaef3e72e6112e3b5112a04e4df324018ab3bb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "flutterflow",
+    "url": "https://formulae.brew.sh/api/cask/flutterflow.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Visual development platform",
+  "homepage": "https://flutterflow.io/",
+  "os": {
+    "min": "12"
+  }
+}

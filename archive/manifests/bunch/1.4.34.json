@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "bunch",
+  "name": "Bunch",
+  "version": "1.4.34",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn3.brettterpstra.com/updates/bunch/Bunch1.4.34205.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Bunch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Bunch.app"
+      },
+      "sha256": "84bb7163e4ebcfb64828b870e2be20ad743999f3993520f78358af6104679abd"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bunch",
+    "url": "https://formulae.brew.sh/api/cask/bunch.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Automation tool",
+  "homepage": "https://bunchapp.co/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 205"
+}

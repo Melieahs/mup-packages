@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "kiri",
+  "name": "Kiri",
+  "version": "0.3.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/libracoder/kiri/releases/download/v0.3.2/Kiri-0.3.2-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Kiri.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Kiri.app"
+      },
+      "sha256": "637fbe519ace873b9c36baaae4c52cd570216be0a8adaa400024a41e85837aed"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kiri",
+    "url": "https://formulae.brew.sh/api/cask/kiri.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Container runtime that runs Docker images in a Linux VM",
+  "homepage": "https://runkiri.com/",
+  "os": {
+    "min": "14"
+  }
+}

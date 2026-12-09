@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "rowboat",
   "name": "Rowboat",
-  "version": "1.0.9",
+  "version": "1.1.4",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://github.com/rowboatlabs/rowboat/releases/download/v1.0.9/Rowboat-darwin-x64-1.0.9.zip",
+      "url": "https://github.com/rowboatlabs/rowboat/releases/download/v1.1.4/Rowboat-darwin-x64-1.1.4.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Rowboat.app"
       },
-      "sha256": "f3af8497056cfcade39038472b9fbab7ed377b81bf33b159adbed81836c3c5e5"
+      "sha256": "f8acd2822d315bd627afbf43124aa21efd40cb4fc9fdd6e4e71492a33ec3ce0c"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "rowboat",
     "url": "https://formulae.brew.sh/api/cask/rowboat.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Open-source AI coworker, with memory",
   "homepage": "https://www.rowboatlabs.com/",

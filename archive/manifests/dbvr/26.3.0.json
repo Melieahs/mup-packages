@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "dbvr",
+  "name": "dbvr",
+  "version": "26.3.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.dbeaver.net/dbvr/pro/26.3.0/dbvr-pro-26.3.0-macos-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "dbvr.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "dbvr.app"
+      },
+      "sha256": "bb20e8672b0237943d5d838ace7bb3aa733c5cccaf07912c60e6123042c1141c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dbvr",
+    "url": "https://formulae.brew.sh/api/cask/dbvr.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Lightweight CLI tool for running database operations",
+  "homepage": "https://dbeaver.com/dbvr/"
+}

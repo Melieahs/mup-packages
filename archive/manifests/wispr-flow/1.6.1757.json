@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "wispr-flow",
+  "name": "Wispr Flow",
+  "version": "1.6.1757",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dl.wisprflow.com/wispr-flow/darwin/x64/dmgs/Flow-v1.6.1757.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Wispr Flow.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Wispr Flow.app"
+      },
+      "sha256": "a00bf6c53b84d873967aa8b113094b61b3c99a101d929aab23d1c75099fec274"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wispr-flow",
+    "url": "https://formulae.brew.sh/api/cask/wispr-flow.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Voice-to-text dictation with AI-powered auto-editing",
+  "homepage": "https://wisprflow.ai/",
+  "os": {
+    "min": "12"
+  }
+}

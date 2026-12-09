@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "blitz-gg",
   "name": "Blitz",
-  "version": "3.0.35",
+  "version": "3.0.36",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://blitz-main.blitz.gg/Blitz-universal-3.0.35.dmg",
+      "url": "https://blitz-main.blitz.gg/Blitz-universal-3.0.36.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Blitz.app"
       },
-      "sha256": "854bf3e9c732f7ade184aeaff6886ed41f41197e845dda6e27adf4ff24f70a8f"
+      "sha256": "59edc2d4726cb8ec9a13714f128416022c698686e5de2cd99754b2eb33eb2adb"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "blitz-gg",
     "url": "https://formulae.brew.sh/api/cask/blitz-gg.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Performance analysis software",
   "homepage": "https://blitz.gg/"

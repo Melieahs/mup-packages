@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "openwork",
+  "name": "OpenWork",
+  "version": "0.18.78",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/different-ai/openwork/releases/download/v0.18.78/openwork-mac-x64-0.18.78.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "OpenWork.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenWork.app"
+      },
+      "sha256": "ccaee1d93f6bd1febfb0ebf0be93dfeda6ba84b54a14f1b7fe1eed268cbe6b99"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "openwork",
+    "url": "https://formulae.brew.sh/api/cask/openwork.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Unofficial desktop GUI for OpenCode",
+  "homepage": "https://openworklabs.com/",
+  "os": {
+    "min": "13"
+  }
+}

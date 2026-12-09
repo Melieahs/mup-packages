@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "riverscript",
   "name": "RiverScript",
-  "version": "1.4.4",
+  "version": "1.4.5",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://downloads.riverscript.com/releases/v1.4.4/riverscript_1.4.4_universal.dmg",
+      "url": "https://downloads.riverscript.com/releases/v1.4.5/riverscript_1.4.5_universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "RiverScript client.app"
       },
-      "sha256": "d656c2ec60ead8dfc1efc4f6af8063dfec49576f7aba619d44613fdf843f897d"
+      "sha256": "94c76596cd070680e67dd4f3f03b768401ca0a4221030a1e3a391d3bfac67378"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "riverscript",
     "url": "https://formulae.brew.sh/api/cask/riverscript.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "AI platform for recording and transcribing system audio from any app",
   "homepage": "https://riverscript.com/",

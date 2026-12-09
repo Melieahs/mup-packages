@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "pacifist",
+  "name": "Pacifist",
+  "version": "4.1.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.charlessoft.com/pacifist_download/Pacifist_4.1.6.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Pacifist.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pacifist.app"
+      },
+      "sha256": "4d929772eb822b2e994e0876d6a0a0aa0067088f3cfadc595021dd79ddec1304"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pacifist",
+    "url": "https://formulae.brew.sh/api/cask/pacifist.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Extract files and folders from package files, disk images, and archives",
+  "homepage": "https://www.charlessoft.com/",
+  "os": {
+    "min": "12"
+  }
+}

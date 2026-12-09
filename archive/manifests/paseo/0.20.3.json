@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "paseo",
+  "name": "Paseo",
+  "version": "0.20.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/getpaseo/paseo/releases/download/v0.20.3/Paseo-0.20.3-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Paseo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Paseo.app"
+      },
+      "sha256": "0d5523978c30c0ebc0ca15e18e830f94097ae479c4175ea28859f77a0e40b3e3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "paseo",
+    "url": "https://formulae.brew.sh/api/cask/paseo.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Self-hosted daemon for AI coding agents",
+  "homepage": "https://paseo.sh/",
+  "os": {
+    "min": "13"
+  }
+}

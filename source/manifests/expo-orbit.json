@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "expo-orbit",
   "name": "Expo Orbit",
-  "version": "2.9.0",
+  "version": "2.10.0",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://github.com/expo/orbit/releases/download/expo-orbit-v2.9.0/expo-orbit.v2.9.0-macos.zip",
+      "url": "https://github.com/expo/orbit/releases/download/expo-orbit-v2.10.0/expo-orbit.v2.10.0-macos.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Expo Orbit.app"
       },
-      "sha256": "1c0d035cbf3a139304407a03fdb14211ca747ae5844ac333111ae39b7712ed4d"
+      "sha256": "305b67e611981a0e8befc8d3fca0588ac18f7c7c4911e492b65b44fcddcd3986"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "expo-orbit",
     "url": "https://formulae.brew.sh/api/cask/expo-orbit.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Launch builds and start simulators from your menu bar",
   "homepage": "https://github.com/expo/orbit/",

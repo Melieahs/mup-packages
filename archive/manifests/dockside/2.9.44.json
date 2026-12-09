@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "dockside",
+  "name": "Dockside",
+  "version": "2.9.44",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/PrajwalSD/Dockside/releases/download/v2.9.44/Dockside.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Dockside.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dockside.app"
+      },
+      "sha256": "bbe2e0d5e7cfb3709652adc47bfdb08591b507efc76d2967c83d506b80f32053"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dockside",
+    "url": "https://formulae.brew.sh/api/cask/dockside.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Dock utility",
+  "homepage": "https://hachipoo.com/dockside-app",
+  "os": {
+    "min": "13"
+  }
+}

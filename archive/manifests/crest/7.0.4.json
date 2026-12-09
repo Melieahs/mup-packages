@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "crest",
+  "name": "Crest",
+  "version": "7.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://crestnotch.app/downloads/Crest-7.0.4.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Crest.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Crest.app"
+      },
+      "sha256": "5a8d117bae3a144986b9e89a3ee1ebb6220a66172b121dc07558da3e715e1cd7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "crest",
+    "url": "https://formulae.brew.sh/api/cask/crest.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: crest-browser (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Notch utility with widgets",
+  "homepage": "https://crestnotch.app/",
+  "os": {
+    "min": "14"
+  }
+}

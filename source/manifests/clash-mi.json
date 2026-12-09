@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "clash-mi",
   "name": "Clash Mi",
-  "version": "1.0.33.1905",
+  "version": "1.0.34.2003",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/KaringX/clashmi/releases/download/v1.0.33.1905/clashmi_1.0.33.1905_macos_universal.dmg",
+      "url": "https://github.com/KaringX/clashmi/releases/download/v1.0.34.2003/clashmi_1.0.34.2003_macos_universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Clash Mi.app"
       },
-      "sha256": "ce582b557fc954e51e4c9e8612f0075b0fb13dcd250c5c63cc30fef2ca3525f7"
+      "sha256": "1930497f0d5cffcd1cf87396f94e14adeeb658fe652d97ef76f5bcba2c540224"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "clash-mi",
     "url": "https://formulae.brew.sh/api/cask/clash-mi.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Another Mihomo GUI based on Flutter",
   "homepage": "https://github.com/KaringX/clashmi",

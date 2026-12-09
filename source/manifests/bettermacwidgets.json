@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "bettermacwidgets",
   "name": "BetterMacWidgets",
-  "version": "2.25.0",
+  "version": "2.27.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://bettermacwidgets.de/BetterMacWidgets-2.25.0.dmg",
+      "url": "https://bettermacwidgets.de/BetterMacWidgets-2.27.0.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "BetterMacWidgets.app"
       },
-      "sha256": "f51057b63070a04966e087e5c47a781f43161604e5e7c1fe3fc8339346bc43f3"
+      "sha256": "d01a550f5e47626c7844e4a73086f74b73e9e496aec02e7b060bbaf6e4e687cd"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "bettermacwidgets",
     "url": "https://formulae.brew.sh/api/cask/bettermacwidgets.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Live-animated widgets that sit on the desktop",
   "homepage": "https://bettermacwidgets.de/",

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "moment",
+  "name": "Moment",
+  "version": "2.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://fireball.studio/api/release_manager/downloads/studio.fireball.moment/162.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Moment.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Moment.app"
+      },
+      "sha256": "9207980df7151828f6ff50336507dae72d98e18676191a503423948d065fe4ba"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "moment",
+    "url": "https://formulae.brew.sh/api/cask/moment.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Countdown app",
+  "homepage": "https://fireball.studio/moment",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 162"
+}

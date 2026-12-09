@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "thunderbird",
+  "name": "Mozilla Thunderbird",
+  "version": "162.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/162.0/mac/en-US/Thunderbird%20162.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Thunderbird.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Thunderbird.app"
+      },
+      "sha256": "99a10e67ac44332e05f3a199965e1fc05e07b9584a251bc75b55b1c2b2a38832"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "thunderbird",
+    "url": "https://formulae.brew.sh/api/cask/thunderbird.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: thunderbird@esr (not enforced by mup)"
+    },
+    {
+      "feature": "language",
+      "reason": "只生成默认语言 en-US"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Customizable email client",
+  "homepage": "https://www.thunderbird.net/en-US/",
+  "notes": "language: en-US"
+}

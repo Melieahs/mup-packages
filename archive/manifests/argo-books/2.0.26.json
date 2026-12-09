@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "argo-books",
+  "name": "Argo Books",
+  "version": "2.0.26",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://argorobots.com/resources/downloads/2.0.26/ArgoBooks-2.0.26-osx-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Argo Books.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Argo Books.app"
+      },
+      "sha256": "439740c88baea841a196c2a876ca1a9db23eb8dbe7eabc17c90586e8e7b3df52"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "argo-books",
+    "url": "https://formulae.brew.sh/api/cask/argo-books.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Accounting software for small businesses",
+  "homepage": "https://argorobots.com/",
+  "os": {
+    "min": "14"
+  }
+}

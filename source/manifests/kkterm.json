@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "kkterm",
   "name": "KKTerm",
-  "version": "3000.0.29",
+  "version": "3000.0.31",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/ryantsai/KKTerm/releases/download/v3000.0.29/kkterm-3000.0.29-macos-universal.dmg",
+      "url": "https://github.com/ryantsai/KKTerm/releases/download/v3000.0.31/kkterm-3000.0.31-macos-universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "KKTerm.app"
       },
-      "sha256": "6d06295be809be61779049604077b9be691492aba49976f3e6c5815a0815e12e"
+      "sha256": "8fe97fbfdc14e0aee2851c67a59269fb2e021ff092d4ae940d91eabdbc52ba5b"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "kkterm",
     "url": "https://formulae.brew.sh/api/cask/kkterm.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Local-first administration workspace for terminals, SSH, and SFTP",
   "homepage": "https://github.com/ryantsai/KKTerm"

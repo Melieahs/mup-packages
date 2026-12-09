@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "sunsama",
+  "name": "Sunsama",
+  "version": "3.5.14",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://download.todesktop.com/2003096gmmnl0g1/Sunsama%203.5.14%20-%20Build%20261208ydgepsaqc-x64-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Sunsama.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sunsama.app"
+      },
+      "sha256": "dd4322f88fd623076b6b0dc6ead1af9e07d964e7f952ee39738665522155f3aa"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sunsama",
+    "url": "https://formulae.brew.sh/api/cask/sunsama.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Daily planner and calendar",
+  "homepage": "https://www.sunsama.com/desktop",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 261208ydgepsaqc"
+}

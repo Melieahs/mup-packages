@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "meta-vr-developer-hub",
   "name": "Meta VR Developer Hub",
-  "version": "6.6.0",
+  "version": "6.6.1",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://www.oculus.com/x2asset/electron-apps/odh/16711ddde7b0cf840af1e69ed05ebac5/Meta%20Quest%20Developer%20Hub-6.6.0.zip",
+      "url": "https://www.oculus.com/x2asset/electron-apps/odh/68d67b1934628ef414d21ae43056456a/Meta%20Quest%20Developer%20Hub-6.6.1.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Meta VR Developer Hub.app"
       },
-      "sha256": "c900979255d0ebc325190f690fe5feba254f82e6ae1586dd47cdeb644855deb0"
+      "sha256": "b561179fb2919304c5466786b3b4f3d18bd09283343b48bc2b11042427f367d3"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "meta-vr-developer-hub",
     "url": "https://formulae.brew.sh/api/cask/meta-vr-developer-hub.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,9 +36,9 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "VR development tool",
   "homepage": "https://developer.oculus.com/meta-quest-developer-hub/",
-  "notes": "build: 16711ddde7b0cf840af1e69ed05ebac5; aliases: Meta Quest Developer Hub; Installing meta-vr-developer-hub means you have AGREED to the license at:\n  https://developer.oculus.com/licenses/oculussdk"
+  "notes": "build: 68d67b1934628ef414d21ae43056456a; aliases: Meta Quest Developer Hub; Installing meta-vr-developer-hub means you have AGREED to the license at:\n  https://developer.oculus.com/licenses/oculussdk"
 }

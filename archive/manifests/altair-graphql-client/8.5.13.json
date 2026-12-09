@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "altair-graphql-client",
+  "name": "Altair GraphQL Client",
+  "version": "8.5.13",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/imolorhe/altair/releases/download/v8.5.13/altair_8.5.13_x64_mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Altair GraphQL Client.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Altair GraphQL Client.app"
+      },
+      "sha256": "229460e941356eb6feeb6f83cf0c743ef250e67443bea511f34c668719e461a6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "altair-graphql-client",
+    "url": "https://formulae.brew.sh/api/cask/altair-graphql-client.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "GraphQL client",
+  "homepage": "https://altairgraphql.dev/",
+  "os": {
+    "min": "12"
+  }
+}

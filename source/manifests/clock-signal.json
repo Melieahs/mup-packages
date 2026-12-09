@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "clock-signal",
   "name": "Clock Signal",
-  "version": "2026-11-29",
+  "version": "2026-12-07",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://github.com/TomHarte/CLK/releases/download/2026-11-29/Clock.Signal.MacOS.2026-11-29.zip",
+      "url": "https://github.com/TomHarte/CLK/releases/download/2026-12-07/Clock.Signal.MacOS.2026-12-07.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Clock Signal.app"
       },
-      "sha256": "cef2d391662049c7e6eb90b27fb57b699d794064ba3a7868d82411edab9628b7"
+      "sha256": "0b3425363ca0af110bc3177096fe209fcc145f3d0ee08211c41ce66e51dc441b"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "clock-signal",
     "url": "https://formulae.brew.sh/api/cask/clock-signal.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Latency-hating emulator of 8- and 16-bit platforms",
   "homepage": "https://github.com/TomHarte/CLK",

@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "monologue",
   "name": "Monologue",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "artifacts": [
     {
       "type": "app",
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "monologue",
     "url": "https://formulae.brew.sh/api/cask/monologue.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -35,7 +35,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "AI voice dictation that adapts to your writing style",
   "homepage": "https://www.monologue.to/",

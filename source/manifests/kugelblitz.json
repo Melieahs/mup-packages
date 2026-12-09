@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "kugelblitz",
   "name": "Kugelblitz",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://apps.metaebene.me/dl/kugelblitz/1.5.3/Kugelblitz-1.5.3.dmg",
+      "url": "https://apps.metaebene.me/dl/kugelblitz/1.5.4/Kugelblitz-1.5.4.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Kugelblitz.app"
       },
-      "sha256": "46c3deb0ee75019fcd6a60c3e6ace94029e8d661529dd6c76a819cec9f482c72"
+      "sha256": "5b84d29585e5306423e12c25286fd3ce597c14b4922fc8c88048665d40daa81f"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "kugelblitz",
     "url": "https://formulae.brew.sh/api/cask/kugelblitz.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "3D globe and atlas for exploring geodata",
   "homepage": "https://apps.metaebene.me/en/kugelblitz",

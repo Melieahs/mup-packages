@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "goland",
   "name": "Goland",
-  "version": "2026.3.0.1",
+  "version": "2026.3.1",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download.jetbrains.com/go/goland-2026.3.0.1.dmg",
+      "url": "https://download.jetbrains.com/go/goland-2026.3.1.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "GoLand.app"
       },
-      "sha256": "36bfb7313079fa3a7aaefd4a19aff73947d0f813f1ad2fe428794245821d85e1"
+      "sha256": "154c4d186e7b145d10888fa59c7fbe6938877a08f9804efe8e6c617003900ef8"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "goland",
     "url": "https://formulae.brew.sh/api/cask/goland.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,9 +41,9 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Go (golang) IDE",
   "homepage": "https://www.jetbrains.com/go/",
-  "notes": "build: 263.7307.354"
+  "notes": "build: 263.8311.214"
 }

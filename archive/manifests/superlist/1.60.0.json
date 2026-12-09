@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "superlist",
+  "name": "Superlist",
+  "version": "1.60.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://storage.googleapis.com/superlist-appcast/beta/updates/Superlist-1.60.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Superlist.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Superlist.app"
+      },
+      "sha256": "d8fc9302eaae7b65fc1bb8fc4a9f4dcb0baad94b979f45c2267ab82936003fc2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "superlist",
+    "url": "https://formulae.brew.sh/api/cask/superlist.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Collaborative to-do list app",
+  "homepage": "https://www.superlist.com/",
+  "os": {
+    "min": "12"
+  }
+}

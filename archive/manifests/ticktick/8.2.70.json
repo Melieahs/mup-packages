@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "ticktick",
+  "name": "TickTick",
+  "version": "8.2.70",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.ticktick.app/download/mac/TickTick_8.2.70_929.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TickTick.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TickTick.app"
+      },
+      "sha256": "b7f2328f3755b6a19feab249fff1d26da0bf97306850ea1c524e98004ed7ecde"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ticktick",
+    "url": "https://formulae.brew.sh/api/cask/ticktick.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "To-do & task list manager",
+  "homepage": "https://www.ticktick.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 929"
+}

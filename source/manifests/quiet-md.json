@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "quiet-md",
   "name": "Quiet",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/s1dashu/quiet-md/releases/download/v0.2.3/quiet-md-0.2.3-macos-x86_64.dmg",
+      "url": "https://github.com/s1dashu/quiet-md/releases/download/v0.2.4/quiet-md-0.2.4-macos-x86_64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Quiet.app"
       },
-      "sha256": "27130c042f3e4c6c960cc28ff2711578e9894c2f4566c2719b679fde14affecf"
+      "sha256": "6e8d69d90aff6fbeea0cf4a09e03279d233d2fb699abd191905eefbc008c0292"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "quiet-md",
     "url": "https://formulae.brew.sh/api/cask/quiet-md.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -45,7 +45,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Markdown editor",
   "homepage": "https://quiet.md/",

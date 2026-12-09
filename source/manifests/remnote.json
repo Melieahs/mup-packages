@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "remnote",
   "name": "RemNote",
-  "version": "1.30.9",
+  "version": "1.30.15",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://download2.remnote.io/remnote-desktop2/RemNote-1.30.9-mac.zip",
+      "url": "https://download2.remnote.io/remnote-desktop2/RemNote-1.30.15-mac.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "RemNote.app"
       },
-      "sha256": "45b9eebde4c990cf1d69bbb23a3c594c8ab5ad2bc1ddb342b649432dbf4fa557"
+      "sha256": "cf07f8199992654d2c123a4120601e65888f18dff41cd3488410dd584f91f84f"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "remnote",
     "url": "https://formulae.brew.sh/api/cask/remnote.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Spaced-repetition powered note-taking tool",
   "homepage": "https://www.remnote.com/",

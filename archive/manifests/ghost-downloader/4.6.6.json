@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ghost-downloader",
+  "name": "Ghost Downloader",
+  "version": "4.6.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.6.6/Ghost-Downloader-v4.6.6-macOS-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Ghost Downloader.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ghost Downloader.app"
+      },
+      "sha256": "c8fbf859ad434f01d5b6b28367de6f2cff4e4fd4f394241b71ac6da7a72d3779"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ghost-downloader",
+    "url": "https://formulae.brew.sh/api/cask/ghost-downloader.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Cross-platform multithreaded download manager",
+  "homepage": "https://gd.xychr.com/",
+  "os": {
+    "min": "13"
+  }
+}

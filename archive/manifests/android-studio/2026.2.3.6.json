@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "android-studio",
+  "name": "Android Studio",
+  "version": "2026.2.3.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://edgedl.me.gvt1.com/android/studio/install/2026.2.3.6/android-studio-rabbit3-mac.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Android Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Android Studio.app"
+      },
+      "sha256": "a96517a0ac457f81e1c9959583a19222358eebed5b68b2392f4881abf2c9996e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "android-studio",
+    "url": "https://formulae.brew.sh/api/cask/android-studio.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Tools for building Android applications",
+  "homepage": "https://developer.android.com/studio/",
+  "notes": "build: rabbit3"
+}

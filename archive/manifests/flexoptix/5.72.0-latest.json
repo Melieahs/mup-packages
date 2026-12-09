@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "flexoptix",
+  "name": "FLEXOPTIX App",
+  "version": "5.72.0-latest",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://flexbox.reconfigure.me/download/electron/mac/x64/FLEXOPTIX%20App-5.72.0-latest.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "FLEXOPTIX App.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FLEXOPTIX App.app"
+      },
+      "sha256": "b02c210d75bfccddfe3b3cd64733136645215d1e8ed77a2d4956c2cd3ac788fc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "flexoptix",
+    "url": "https://formulae.brew.sh/api/cask/flexoptix.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Connect to your FLEXBOX without cables and configure transceivers",
+  "homepage": "https://www.flexoptix.net/en/flexoptix-app/#",
+  "os": {
+    "min": "13"
+  }
+}

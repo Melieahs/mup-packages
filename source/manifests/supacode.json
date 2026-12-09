@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "supacode",
   "name": "supacode",
-  "version": "0.11.9",
+  "version": "0.11.10",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://supacode.sh/download/v0.11.9/supacode.dmg",
+      "url": "https://supacode.sh/download/v0.11.10/supacode.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "supacode.app"
       },
-      "sha256": "be5dbe5335ad4a0e8bbd411ba5212d2a95a003a930c87ba9739786743186547d"
+      "sha256": "6689520863af125551069fafef9a01dd210f4c1157bf7410903a21e80a7631c1"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "supacode",
     "url": "https://formulae.brew.sh/api/cask/supacode.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Native terminal coding agents command center",
   "homepage": "https://supacode.sh/",

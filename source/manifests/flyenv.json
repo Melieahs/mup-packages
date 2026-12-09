@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "flyenv",
   "name": "FlyEnv",
-  "version": "4.21.1",
+  "version": "4.21.2",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://github.com/xpf0000/FlyEnv/releases/download/v4.21.1/FlyEnv-4.21.1-mac.zip",
+      "url": "https://github.com/xpf0000/FlyEnv/releases/download/v4.21.2/FlyEnv-4.21.2-mac.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "FlyEnv.app"
       },
-      "sha256": "6b9feac4f6a3231e48325c1fd1e3e92a737908b2d5b0f7160c8fdacb683ec2f6"
+      "sha256": "b74a85649ccd651de0b555870aa04c207a411ab78c1a79eebade10045b65e4cd"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "flyenv",
     "url": "https://formulae.brew.sh/api/cask/flyenv.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "PHP and Web development environment manager",
   "homepage": "https://www.macphpstudy.com/",

@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "DEVONthink 3.app"
       },
-      "sha256": "986cf1b1caf2b1bd1052da18891e6b44eb91bceb5346f3d907e5560c11dca88d"
+      "sha256": "b7c6990ce7cad9e69071a8c7e0c2f9d6c18348cc11b839049163d73adcc3add7"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "devonthink",
     "url": "https://formulae.brew.sh/api/cask/devonthink.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Collect, organise, edit and annotate documents",
   "homepage": "https://www.devontechnologies.com/apps/devonthink"

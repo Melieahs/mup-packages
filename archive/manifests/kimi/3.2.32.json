@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "kimi",
+  "name": "kimi",
+  "version": "3.2.32",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://kimi-img.moonshot.cn/app/download/mac/kimi_3.2.32.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Kimi.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Kimi.app"
+      },
+      "sha256": "0f27bf00b8365e37ec61b164d356a9e494689193ec0c6450ac0e14072c138b1c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kimi",
+    "url": "https://formulae.brew.sh/api/cask/kimi.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "AI chat assistant from Moonshot",
+  "homepage": "https://www.moonshot.ai/",
+  "os": {
+    "min": "12"
+  }
+}

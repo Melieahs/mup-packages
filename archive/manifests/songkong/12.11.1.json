@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "songkong",
+  "name": "SongKong",
+  "version": "12.11.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.jthink.net/songkong/downloads/current/songkong-osx.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "SongKong.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SongKong.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "songkong",
+    "url": "https://formulae.brew.sh/api/cask/songkong.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Automated audio tag editor",
+  "homepage": "https://www.jthink.net/songkong/",
+  "notes": "未校验（上游 no_check）"
+}

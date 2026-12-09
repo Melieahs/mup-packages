@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "egovframedev",
+  "name": "eGovFrameDev",
+  "version": "5.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://maven.egovframe.go.kr/publist/HDD1/public/egovframework_v5.0/2_DevelopmentEnvironment/eGovFrame-Dev/5.0.3/eGovFrameDev-5.0.3-macOS-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "eGovFrameDev-5.0.3-macOS-x86_64.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "eGovFrameDev-5.0.3-macOS-x86_64.app"
+      },
+      "sha256": "51f49145c3143abd8a8f81e6769dfb1d5bfec0807d99c6650742bb64d177ebed",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "egovframedev",
+    "url": "https://formulae.brew.sh/api/cask/egovframedev.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Open-source framework by South Korea for web-based public service development",
+  "homepage": "https://www.egovframe.go.kr/"
+}

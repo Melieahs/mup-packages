@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "pycharm-oss",
   "name": "PyCharm OSS",
-  "version": "2026.3.0.1",
+  "version": "2026.3.1",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/JetBrains/intellij-community/releases/download/pycharm%2F2026.3.0.1/pycharm-2026.3.0.1.dmg",
+      "url": "https://github.com/JetBrains/intellij-community/releases/download/pycharm%2F2026.3.1/pycharm-2026.3.1.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "PyCharm OSS.app"
       },
-      "sha256": "da9e08eb36ce9f99064359e88907c12d3739bcd4cdb5bfcd2d75757862da1031"
+      "sha256": "e191ec8983646eaa2f6dff66440b6d26e19504b971f19eb10c9734b8adce972a"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "pycharm-oss",
     "url": "https://formulae.brew.sh/api/cask/pycharm-oss.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Open-source edition of PyCharm",
   "homepage": "https://github.com/JetBrains/intellij-community"

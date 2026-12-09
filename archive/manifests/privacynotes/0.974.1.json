@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "privacynotes",
+  "name": "PrivacyNotes",
+  "version": "0.974.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://releases.privacynotes.app/0.974.1/PrivacyNotes_0.974.1_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PrivacyNotes.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PrivacyNotes.app"
+      },
+      "sha256": "f84e984ba60b85933f7b95d5ce13b1648edf1351a3dd5afcd3cc2e44945e2bee"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "privacynotes",
+    "url": "https://formulae.brew.sh/api/cask/privacynotes.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "End-to-end encrypted notes, tasks, files, journal, passwords and bookmark sync",
+  "homepage": "https://privacynotes.app/",
+  "os": {
+    "min": "13"
+  }
+}

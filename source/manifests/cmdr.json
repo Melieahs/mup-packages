@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "cmdr",
+  "name": "Cmdr",
+  "version": "0.63.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://license.getcmdr.com/download/0.63.0/x86_64",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Cmdr.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Cmdr.app"
+      },
+      "sha256": "79e3690628cdb2b6663be749dd8a591edf4541ade7b35623f0fbe5eaac7ac5e0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cmdr",
+    "url": "https://formulae.brew.sh/api/cask/cmdr.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Two-pane file manager",
+  "homepage": "https://getcmdr.com/"
+}

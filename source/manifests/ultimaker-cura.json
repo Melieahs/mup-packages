@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "ultimaker-cura",
   "name": "UltiMaker Cura",
-  "version": "5.14.0",
+  "version": "5.14.1",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/Ultimaker/Cura/releases/download/5.14.0/UltiMaker-Cura-5.14.0-macos-X64.dmg",
+      "url": "https://github.com/Ultimaker/Cura/releases/download/5.14.1/UltiMaker-Cura-5.14.1-macos-X64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "UltiMaker Cura.app"
       },
-      "sha256": "83164f8295453933e240f876f91e96f92357a5dba4018060c010fe5fe7f6071d"
+      "sha256": "dc9c0dbde7a7d84f59a0fa042d34503e2cbf858933fcd2d0fdbdacc39afe6aa3"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "ultimaker-cura",
     "url": "https://formulae.brew.sh/api/cask/ultimaker-cura.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "3D printer and slicing GUI",
   "homepage": "https://ultimaker.com/software/ultimaker-cura",

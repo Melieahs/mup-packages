@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "qspace-pro",
+  "name": "QSpace Pro",
+  "version": "7.1.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.awehunt.com/qs/rel/QSpace%20Pro_V7.1.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "QSpace Pro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "QSpace Pro.app"
+      },
+      "sha256": "b448ddf64f2cab9d7211d92e211b439899c221f905c1014b9862eb8d87f20490"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "qspace-pro",
+    "url": "https://formulae.brew.sh/api/cask/qspace-pro.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Better Finder alternative",
+  "homepage": "https://qspace.awehunt.com/"
+}

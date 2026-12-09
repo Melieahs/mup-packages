@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "pake-app",
+  "name": "Pake",
+  "version": "1.16.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://pake.run/updates/mac/Pake-1.16.1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Pake.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pake.app"
+      },
+      "sha256": "148f591c4955c37133e7aae6827b4249e3d15efb148eb40f5e725b0ca504d04a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pake-app",
+    "url": "https://formulae.brew.sh/api/cask/pake-app.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Turn websites into desktop apps without a toolchain",
+  "homepage": "https://pake.run/",
+  "os": {
+    "min": "14"
+  }
+}

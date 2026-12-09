@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "yuzeguitarist-deck",
+  "name": "Deck",
+  "version": "1.4.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/yuzeguitarist/Deck/releases/download/v1.4.7/Deck.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Deck.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Deck.app"
+      },
+      "sha256": "a86ed9c1177fa246ba8d6e29cb982f3144b770501904efc78bb97ac1c730625b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "yuzeguitarist-deck",
+    "url": "https://formulae.brew.sh/api/cask/yuzeguitarist-deck.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Clipboard manager",
+  "homepage": "https://deckclip.app/",
+  "os": {
+    "min": "14"
+  }
+}

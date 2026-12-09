@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "wordpress-studio",
+  "name": "WordPress Studio",
+  "version": "2.6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://appscdn.wordpress.com/downloads/wordpress-com-studio/mac-intel/v2.6.0/28482/update/studio-x64-v2.6.0.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Studio.app"
+      },
+      "sha256": "e2a967f985eed5d698f02e257cb16640eeaac4a2929f4723c524ea9a543a11e1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wordpress-studio",
+    "url": "https://formulae.brew.sh/api/cask/wordpress-studio.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "WordPress local development environment",
+  "homepage": "https://wordpress.studio/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 28482"
+}

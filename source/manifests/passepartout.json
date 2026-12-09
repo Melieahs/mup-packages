@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "passepartout",
   "name": "Passepartout",
-  "version": "3.12.9",
+  "version": "3.12.10",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/partout-io/passepartout/releases/download/v3.12.9/Passepartout.x86_64.dmg",
+      "url": "https://github.com/partout-io/passepartout/releases/download/v3.12.10/Passepartout.x86_64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Passepartout.app"
       },
-      "sha256": "8462e16cdd855fa7c2d6a55828af91493ce1a987cccdbb84345f63aa46f16388"
+      "sha256": "c1f3e98e1d76e5d6fcf398ea3c8963ee337f0778d214cae011620dbb6e822ca9"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "passepartout",
     "url": "https://formulae.brew.sh/api/cask/passepartout.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "OpenVPN and WireGuard client",
   "homepage": "https://partout.io/passepartout/",

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "meru",
   "name": "Meru",
-  "version": "3.65.0",
+  "version": "3.65.1",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/zoidsh/meru/releases/download/v3.65.0/Meru-3.65.0.dmg",
+      "url": "https://github.com/zoidsh/meru/releases/download/v3.65.1/Meru-3.65.1.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Meru.app"
       },
-      "sha256": "dc584518a2e49745e54d2450977c1722b6d7ade678eda274ee217c5db1105d88"
+      "sha256": "601842b80004fecdefd58f8a23e76fd874f3cfa4636ccde88def79db2d9fc353"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "meru",
     "url": "https://formulae.brew.sh/api/cask/meru.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Gmail desktop app",
   "homepage": "https://meru.so/",

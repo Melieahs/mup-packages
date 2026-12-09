@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "piclist",
   "name": "PicList",
-  "version": "3.6.1",
+  "version": "3.7.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/Kuingsmile/PicList/releases/download/v3.6.1/PicList-3.6.1-x64.dmg",
+      "url": "https://github.com/Kuingsmile/PicList/releases/download/v3.7.0/PicList-3.7.0-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "PicList.app"
       },
-      "sha256": "91485fd9c97ce0da1ef212f7f744aa7aa2726339b32b30f17ed4fece636eadd6"
+      "sha256": "4845e0af4e10f9e9879158f7a54c19a8b7c5c0fbf8cb5295de80ce0b09ce2ce1"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "piclist",
     "url": "https://formulae.brew.sh/api/cask/piclist.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,11 +36,11 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Cloud storage manager tool",
   "homepage": "https://piclist.cn/",
   "os": {
-    "min": "12"
+    "min": "13"
   }
 }

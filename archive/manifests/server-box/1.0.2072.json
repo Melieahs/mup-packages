@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "server-box",
+  "name": "ServerBox",
+  "version": "1.0.2072",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.2072/ServerBox-1.0.2072-amd64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Server Box.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Server Box.app"
+      },
+      "sha256": "91eef01c040f66d401e39098504c3ec2c36891ed56c281913e21c02194f79563"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "server-box",
+    "url": "https://formulae.brew.sh/api/cask/server-box.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "App for monitoring server status with SSH terminal, SFTP, Container management",
+  "homepage": "https://github.com/lollipopkit/flutter_server_box",
+  "os": {
+    "min": "13"
+  }
+}

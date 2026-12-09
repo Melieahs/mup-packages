@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "token-monitor",
   "name": "Token Monitor",
-  "version": "0.107.0",
+  "version": "0.108.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/Javis603/token-monitor/releases/download/v0.107.0/Token-Monitor-0.107.0-x64.dmg",
+      "url": "https://github.com/Javis603/token-monitor/releases/download/v0.108.0/Token-Monitor-0.108.0-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Token Monitor.app"
       },
-      "sha256": "2bf7c0a3eab1fb3bdd117f252e36854ae04e5d403e5f4586f70dd9a86896d030"
+      "sha256": "46b470f6513682779d7203cc23f3eea61a65f4881ccbfc89db6fb8488f8dd435"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "token-monitor",
     "url": "https://formulae.brew.sh/api/cask/token-monitor.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Monitor token usage, costs, and limits across AI coding tools",
   "homepage": "https://javis-ai.com/token-monitor/",

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "cra",
   "name": "Cra",
-  "version": "0.1.66",
+  "version": "0.1.69",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/VictorKildahl/cra/releases/download/v0.1.66/Cra-Intel.dmg",
+      "url": "https://github.com/VictorKildahl/cra/releases/download/v0.1.69/Cra-Intel.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Cra.app"
       },
-      "sha256": "6942e491bea71a30ed299bfc53fb02250027bdbd44c8955cf2ac369eeafa437f"
+      "sha256": "70b5205d755ac64a94c9af174a720eb74745932104cf8687da23152e9364a05f"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "cra",
     "url": "https://formulae.brew.sh/api/cask/cra.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Chromium-based web browser",
   "homepage": "https://crabrowser.app/",

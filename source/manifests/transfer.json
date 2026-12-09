@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "transfer",
   "name": "Transfer",
-  "version": "2.5",
+  "version": "2.5.1",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://www.intuitibits.com/downloads/Transfer_2.5.dmg",
+      "url": "https://www.intuitibits.com/downloads/Transfer_2.5.1.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Transfer.app"
       },
-      "sha256": "d7f913d72bf7d0fe4f0e2855fc53ca9ccc4aa2bd6133d6cd42eafc5b9ebbbe0e"
+      "sha256": "42853921d26c90419d2f34fefe7a20e9932e59baf3a2775bdfdecd334dc10471"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "transfer",
     "url": "https://formulae.brew.sh/api/cask/transfer.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Standalone TFTP, FTP, and SFTP server",
   "homepage": "https://www.intuitibits.com/products/transfer/",

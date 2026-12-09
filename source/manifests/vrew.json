@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "vrew",
   "name": "Vrew",
-  "version": "5.0.2",
+  "version": "5.0.3",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://vrew-files.voyagerx.com/Vrew-5.0.2.dmg",
+      "url": "https://vrew-files.voyagerx.com/Vrew-5.0.3.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Vrew.app"
       },
-      "sha256": "c70404ef69e42a5c1ed75b5e7b1eb7afe803dc3902fd3c9f110ae69599e3f99e"
+      "sha256": "ab841b3ab62be99c254e291e7309f648fcf23dc136bc1b44923739e3a630a0b9"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "vrew",
     "url": "https://formulae.brew.sh/api/cask/vrew.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Video editor",
   "homepage": "https://vrew.voyagerx.com/",

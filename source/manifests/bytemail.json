@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "bytemail",
   "name": "ByteMail",
-  "version": "1.9.83",
+  "version": "1.9.90",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://bytemailapp.com/downloads/ByteMail-1.9.83.dmg",
+      "url": "https://bytemailapp.com/downloads/ByteMail-1.9.90.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "ByteMail.app"
       },
-      "sha256": "baa60f5f2b2a5416bce26666f2af29d239fbcde9996f27b81f7e8a727276e2c4"
+      "sha256": "9b60beec1c12ea9df4075cbb228a25c1eb941078f8acaf7492bd264874460229"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "bytemail",
     "url": "https://formulae.brew.sh/api/cask/bytemail.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Email client with an AI assistant",
   "homepage": "https://bytemailapp.com/",

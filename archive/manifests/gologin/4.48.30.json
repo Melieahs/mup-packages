@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "gologin",
+  "name": "Gologin",
+  "version": "4.48.30",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://releases.gologin.com/Gologin-4.48.30.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Gologin.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Gologin.app"
+      },
+      "sha256": "c8cf2d13a11eb388323277a6aa7481c36a6e4c1b5edfad4293187ecdc1f0682d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gologin",
+    "url": "https://formulae.brew.sh/api/cask/gologin.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Antidetect browser",
+  "homepage": "https://gologin.com/",
+  "os": {
+    "min": "12"
+  }
+}

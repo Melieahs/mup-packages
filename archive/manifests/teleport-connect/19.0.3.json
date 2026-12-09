@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "teleport-connect",
+  "name": "Teleport Connect",
+  "version": "19.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.teleport.dev/Teleport%20Connect-19.0.3.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Teleport Connect.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Teleport Connect.app"
+      },
+      "sha256": "238f013f981be7b562638d73ff4ccb0989b90c4706b9f841000e8c00b519c3d1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "teleport-connect",
+    "url": "https://formulae.brew.sh/api/cask/teleport-connect.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Developer-friendly browser for cloud infrastructure",
+  "homepage": "https://goteleport.com/",
+  "os": {
+    "min": "13"
+  }
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "blink1control",
   "name": "Blink1Control",
-  "version": "2.4.1",
+  "version": "2.5.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/todbot/Blink1Control2/releases/download/v2.4.1/Blink1Control2-2.4.1-mac-x64.dmg",
+      "url": "https://github.com/todbot/Blink1Control2/releases/download/v2.5.0/Blink1Control2-2.5.0-mac-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Blink1Control2.app"
       },
-      "sha256": "019a81f577c7ff8e3d55529af926740201ab29845b099b16eb6610785c66feef"
+      "sha256": "f81ae1c5836ab63fca0f1328537cd6093291fcd785e5015a7dfd259e4aadf76d"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "blink1control",
     "url": "https://formulae.brew.sh/api/cask/blink1control.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Utility to control blink(1) USB RGB LED devices",
   "homepage": "https://blink1.thingm.com/",

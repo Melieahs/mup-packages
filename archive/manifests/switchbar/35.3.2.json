@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "switchbar",
+  "name": "Switchbar",
+  "version": "35.3.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn-2.webcatalog.io/switchbar/Switchbar-35.3.2-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Switchbar.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Switchbar.app"
+      },
+      "sha256": "9c1dbee1351138090a527f2740dc1cf68ff1002ddfe1424d404f9992ec139b33"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "switchbar",
+    "url": "https://formulae.brew.sh/api/cask/switchbar.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Browser and email client picker",
+  "homepage": "https://switchbar.com/en",
+  "os": {
+    "min": "13"
+  }
+}

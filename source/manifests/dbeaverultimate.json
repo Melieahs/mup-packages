@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "dbeaverultimate",
   "name": "DBeaver Ultimate Edition",
-  "version": "26.2.0",
+  "version": "26.3.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://downloads.dbeaver.net/ultimate/26.2.0/dbeaver-ue-26.2.0-macos-x86_64.dmg",
+      "url": "https://downloads.dbeaver.net/ultimate/26.3.0/dbeaver-ue-26.3.0-macos-x86_64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "DBeaverUltimate.app"
       },
-      "sha256": "00a749f07d61ec2d3957f03dcbb8fff149ba5cc8fbd74843c3a2ff82e52430b2"
+      "sha256": "a77ce3bc8acc92994ea93c67562ddc247d610543834c59f67e56b4b30a4a3ce2"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "dbeaverultimate",
     "url": "https://formulae.brew.sh/api/cask/dbeaverultimate.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Universal database tool and SQL client",
   "homepage": "https://dbeaver.com/dbeaver-ultimate/"

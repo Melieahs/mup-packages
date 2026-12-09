@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "advanced-renamer",
   "name": "Advanced Renamer",
-  "version": "4.29",
+  "version": "4.30",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://www.advancedrenamer.com/down/macos/intel/AdvancedRenamer_4_29.dmg",
+      "url": "https://www.advancedrenamer.com/down/macos/intel/AdvancedRenamer_4_30.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Advanced Renamer.app"
       },
-      "sha256": "3aca7d44ec3b83487e36cb36382751325936cb14a41c037f8d24aeca7ebc2752"
+      "sha256": "3638f4e1233d391b241a8d9e494399be86f02111c2576d768700e00b43bd4bd8"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "advanced-renamer",
     "url": "https://formulae.brew.sh/api/cask/advanced-renamer.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Batch file renaming utility",
   "homepage": "https://www.advancedrenamer.com/"

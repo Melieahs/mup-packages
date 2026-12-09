@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "blood-on-the-clocktower-online",
+  "name": "Blood on the Clocktower Online",
+  "version": "3.58.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ThePandemoniumInstitute/botc-release/releases/download/v3.58.3/Blood.on.the.Clocktower.Online_3.58.3_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Blood on the Clocktower Online.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Blood on the Clocktower Online.app"
+      },
+      "sha256": "396225c62da7457fddebd71ba466aeb393502b2705b3562403ff93234f475a37"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "blood-on-the-clocktower-online",
+    "url": "https://formulae.brew.sh/api/cask/blood-on-the-clocktower-online.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Client for the game Blood on the Clocktower",
+  "homepage": "https://bloodontheclocktower.com/"
+}

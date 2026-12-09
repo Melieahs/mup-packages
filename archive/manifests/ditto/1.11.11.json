@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ditto",
+  "name": "Ditto",
+  "version": "1.11.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.airsquirrels.com/Ditto/App/Mac/Ditto-1.11.11.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Ditto.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ditto.app"
+      },
+      "sha256": "f16ad061a2b005eaa4d6ce2d0d1c8f3fed9e421e3e5fc3b12cd4ca86a7bb0904"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ditto",
+    "url": "https://formulae.brew.sh/api/cask/ditto.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Screen mirroring and digital signage",
+  "homepage": "https://www.airsquirrels.com/ditto",
+  "os": {
+    "min": "12"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "elpass",
+  "name": "Elpass",
+  "version": "2.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://elpass.app/macos/Elpass-2.0.1-536.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Elpass.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Elpass.app"
+      },
+      "sha256": "1c2be5da087f50193e59e0fab5842d188d5c6c9b6468a62d1c3981f5314f56ee"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "elpass",
+    "url": "https://formulae.brew.sh/api/cask/elpass.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Password manager",
+  "homepage": "https://elpass.app/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 536"
+}

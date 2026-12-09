@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "amical",
+  "name": "Amical",
+  "version": "1.14.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/amicalhq/amical/releases/download/v1.14.0/Amical-macos-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Amical.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Amical.app"
+      },
+      "sha256": "eb4d78f2f417336218559434b2f6bde4ee772f1d7f4994da9d5ebe734642eba4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "amical",
+    "url": "https://formulae.brew.sh/api/cask/amical.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "AI dictation app",
+  "homepage": "https://amical.ai/",
+  "os": {
+    "min": "13"
+  }
+}

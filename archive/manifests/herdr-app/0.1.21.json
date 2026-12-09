@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "herdr-app",
+  "name": "Herdr",
+  "version": "0.1.21",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://releases.herdr.dev/app/0.1.21/Herdr.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Herdr.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Herdr.app"
+      },
+      "sha256": "17e78cceb526a57f7f29292fe08fd6479d716ae81e46cd4022c59cafd4045c41"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "herdr-app",
+    "url": "https://formulae.brew.sh/api/cask/herdr-app.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Desktop app for terminals and coding agents",
+  "homepage": "https://herdr.dev/"
+}

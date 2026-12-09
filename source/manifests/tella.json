@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "tella",
   "name": "Tella",
-  "version": "2.43",
+  "version": "2.44",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://mac.tella.tv/Tella-2.43-264.dmg",
+      "url": "https://mac.tella.tv/Tella-2.44-265.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Tella.app"
       },
-      "sha256": "974d75ab196e22e115fe65d2d26317781b6f2433228f76077f5b320e4792b197"
+      "sha256": "a19856b6f2dc4aacab671e354acf087d43a725fd181e95391a3a65b42dbd88b2"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "tella",
     "url": "https://formulae.brew.sh/api/cask/tella.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,12 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Screen recorder",
   "homepage": "https://www.tella.tv/",
   "os": {
     "min": "13"
   },
-  "notes": "build: 264"
+  "notes": "build: 265"
 }

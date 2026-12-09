@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "genoffice",
   "name": "GenOffice",
-  "version": "0.14.96",
+  "version": "0.14.559",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.96/GenOffice-0.14.96.dmg",
+      "url": "https://github.com/genspark-ai/genoffice/releases/download/v0.14.559/GenOffice-0.14.559.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "GenOffice.app"
       },
-      "sha256": "ec4dda6d0fa6e3acb039069d12400bc7cc990d69151041a9a4f0e5f27dc3f1ad"
+      "sha256": "689c60ff862ff49e6b8426040eb2b9a40bb7b40414f38ab424cadeec690f4d2b"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "genoffice",
     "url": "https://formulae.brew.sh/api/cask/genoffice.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Open-source AI office suite",
   "homepage": "https://genoffice.ai/",

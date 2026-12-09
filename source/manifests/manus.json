@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "manus",
   "name": "Manus",
-  "version": "2.1.10",
+  "version": "2.1.12",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download.manus.im/Manus-Setup-2.1.10.dmg",
+      "url": "https://download.manus.im/Manus-Setup-2.1.12.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Manus Studio.app"
       },
-      "sha256": "3e5cbcf3a83dc3690d3fbf66ccc8361a4a5d768172d2550c8e42d9b56790ac79"
+      "sha256": "c9a1368f27506c747e3a49d0a2ba9c2b9377175da6391890a19cd6aad4c53a0c"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "manus",
     "url": "https://formulae.brew.sh/api/cask/manus.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "AI agent for automating local computer workflows",
   "homepage": "https://manus.im/desktop",

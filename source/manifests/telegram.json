@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "telegram",
   "name": "Telegram for macOS",
-  "version": "13.4.0",
+  "version": "13.5.0",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://osx.telegram.org/updates/Telegram-13.4.0.283679.app.zip",
+      "url": "https://osx.telegram.org/updates/Telegram-13.5.0.283726.app.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Telegram.app"
       },
-      "sha256": "44d28f33e1130f18dbf7d6b95c7b8d1eb698ddbe3f09db09b60496d37b902a3d"
+      "sha256": "22d3f1f6af7a04841829d4dc6ee3b05731d20d7d6d2bb412c9e58c4ba650e75a"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "telegram",
     "url": "https://formulae.brew.sh/api/cask/telegram.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,9 +41,9 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Messaging app with a focus on speed and security",
   "homepage": "https://macos.telegram.org/",
-  "notes": "build: 283679"
+  "notes": "build: 283726"
 }

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "craft-anything",
   "name": "Craft Anything",
-  "version": "0.6.1",
+  "version": "0.7.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-macos-universal.dmg",
+      "url": "https://github.com/storytold/craft-anything/releases/download/v0.7.0/craft-anything-0.7.0-macos-universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Craft Anything.app"
       },
-      "sha256": "bbb777d221a4ffe693323c1b6e625f02e71bfa04d74d32a5d50c4542655ed664"
+      "sha256": "4a0dcc3b03639fc0d35533f17b4d8277f7bb1559eba5aa99966f7a651c20759a"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "craft-anything",
     "url": "https://formulae.brew.sh/api/cask/craft-anything.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Reverse-engineering and app rebuilding tool",
   "homepage": "https://getartcraft.com/apps/craft-anything"

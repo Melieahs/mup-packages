@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "ok-json",
   "name": "OK JSON",
-  "version": "3.1.2",
+  "version": "3.1.4",
   "artifacts": [
     {
       "type": "app",
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "ok-json",
     "url": "https://formulae.brew.sh/api/cask/ok-json.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -35,7 +35,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "Scriptable JSON formatter and editor",
   "homepage": "https://okjson.app/",

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "morgen",
   "name": "Morgen",
-  "version": "4.5.0",
+  "version": "4.6.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download.todesktop.com/210203cqcj00tw1/Morgen%204.5.0%20-%20Build%20261125vlh0s0saz-x64.dmg",
+      "url": "https://download.todesktop.com/210203cqcj00tw1/Morgen%204.6.0%20-%20Build%202612079c7y46c3m-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Morgen.app"
       },
-      "sha256": "847f82acf7ac1dab4489e2e2772ec06abb1a63facbee1ead43fa227f04730390"
+      "sha256": "db7d6f7346613b0d058fe7b3c5a5d4a0ac563688d24375ede45b318dba1453c3"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "morgen",
     "url": "https://formulae.brew.sh/api/cask/morgen.json",
-    "syncedAt": "2026-12-08T14:24:24.000Z"
+    "syncedAt": "2026-12-09T16:07:20.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,12 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-08T14:24:24.000Z"
+    "convertedAt": "2026-12-09T16:07:20.000Z"
   },
   "description": "All-in-one calendars, tasks and scheduler",
   "homepage": "https://morgen.so/",
   "os": {
     "min": "12"
   },
-  "notes": "build: 261125vlh0s0saz"
+  "notes": "build: 2612079c7y46c3m"
 }

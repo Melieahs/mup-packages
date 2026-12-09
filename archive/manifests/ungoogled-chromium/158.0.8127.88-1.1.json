@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "ungoogled-chromium",
+  "name": "Ungoogled Chromium",
+  "version": "158.0.8127.88-1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ungoogled-software/ungoogled-chromium-macos/releases/download/158.0.8127.88-1.1/ungoogled-chromium_158.0.8127.88-1.1_x86_64-macos.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Chromium.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Chromium.app"
+      },
+      "sha256": "49b601c75ac2869c48a2cb0591fdc03f7589b21fb9fcdcbad2b7f24b3b850e70"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ungoogled-chromium",
+    "url": "https://formulae.brew.sh/api/cask/ungoogled-chromium.json",
+    "syncedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: chromium (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-09T16:07:20.000Z"
+  },
+  "description": "Google Chromium, sans integration with Google",
+  "homepage": "https://ungoogled-software.github.io/",
+  "os": {
+    "min": "13"
+  }
+}
