@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mathcha-notebook",
+  "name": "Mathcha Notebook",
+  "version": "1.0.477",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://notebook-downloads.mathcha.io/public/Mathcha%20Notebook-1.0.477-mac.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Mathcha Notebook.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mathcha Notebook.app"
+      },
+      "sha256": "149249ec034383d35847cf7ade29c28ebcc145e9056fe1dffebba081d8bef3ad"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mathcha-notebook",
+    "url": "https://formulae.brew.sh/api/cask/mathcha-notebook.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Mathematics editor",
+  "homepage": "https://www.mathcha.io/",
+  "os": {
+    "min": "12"
+  }
+}

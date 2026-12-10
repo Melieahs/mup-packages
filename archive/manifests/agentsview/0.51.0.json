@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "agentsview",
+  "name": "AgentsView",
+  "version": "0.51.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/kenn-io/agentsview/releases/download/v0.51.0/AgentsView_0.51.0_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "AgentsView.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AgentsView.app"
+      },
+      "sha256": "b3d6950a4e4f638882d951f7c52a32f197f2d601d7e3e302bba624b4011b1fb6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "agentsview",
+    "url": "https://formulae.brew.sh/api/cask/agentsview.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Browse, search and analyse your past AI coding sessions",
+  "homepage": "https://www.agentsview.io/"
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "agentsview",
   "name": "AgentsView",
-  "version": "0.50.0",
+  "version": "0.51.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/kenn-io/agentsview/releases/download/v0.50.0/AgentsView_0.50.0_x64.dmg",
+      "url": "https://github.com/kenn-io/agentsview/releases/download/v0.51.0/AgentsView_0.51.0_x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "AgentsView.app"
       },
-      "sha256": "7f3b7c01d1c767615cab6e247710e14e66fd4ef24f79f68a81d31fc8a3e01ea2"
+      "sha256": "b3d6950a4e4f638882d951f7c52a32f197f2d601d7e3e302bba624b4011b1fb6"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "agentsview",
     "url": "https://formulae.brew.sh/api/cask/agentsview.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Browse, search and analyse your past AI coding sessions",
   "homepage": "https://www.agentsview.io/"

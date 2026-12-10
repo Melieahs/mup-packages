@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "claudebar",
+  "name": "ClaudeBar",
+  "version": "0.5.36",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/tddworks/ClaudeBar/releases/download/v0.5.36/ClaudeBar-0.5.36.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ClaudeBar.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ClaudeBar.app"
+      },
+      "sha256": "608df9b5d29511d83e89f8cb1a731ddb420c8cc21cfcb8fa2d1b8546a0dd466d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "claudebar",
+    "url": "https://formulae.brew.sh/api/cask/claudebar.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Menu bar app for monitoring AI coding assistant usage quotas",
+  "homepage": "https://github.com/tddworks/ClaudeBar",
+  "os": {
+    "min": "15"
+  }
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "zed-delta",
   "name": "Delta",
-  "version": "0.31.2",
+  "version": "0.32.0",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://releases.delta.dev/releases/stable/0.31.2/macos/aarch64/Delta.app.zip",
+      "url": "https://releases.delta.dev/releases/stable/0.32.0/macos/aarch64/Delta.app.zip",
       "arch": [
         "x86_64"
       ],
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "zed-delta",
     "url": "https://formulae.brew.sh/api/cask/zed-delta.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -40,7 +40,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Multiplayer environment for coding with agents",
   "homepage": "https://delta.dev/",

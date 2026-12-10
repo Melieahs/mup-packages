@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "diversion-app",
   "name": "Diversion Desktop",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download.todesktop.com/240506tnendbebc/Diversion%20Desktop%200.11.0-x64.dmg",
+      "url": "https://download.todesktop.com/240506tnendbebc/Diversion%20Desktop%200.12.0-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Diversion Desktop.app"
       },
-      "sha256": "587a1f02c2997c7411bbf98b38996d5b51e6de6238a02381e188f7d58a658903"
+      "sha256": "b3d5caaafe88d6ab216c5c708baef2120a0d721215ffd5ef749a22cd9f5722ce"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "diversion-app",
     "url": "https://formulae.brew.sh/api/cask/diversion-app.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Desktop app for Diversion version control",
   "homepage": "https://www.diversion.dev/",

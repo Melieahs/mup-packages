@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "springtoolsforeclipse",
   "name": "Spring Tools for Eclipse",
-  "version": "5.4.0",
+  "version": "5.5.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://cdn.spring.io/spring-tools/release/dist/5.4.0.RELEASE/e4.41/spring-tools-for-eclipse-5.4.0.RELEASE-e4.41.0-macosx.cocoa.x86_64.dmg",
+      "url": "https://cdn.spring.io/spring-tools/release/dist/5.5.0.RELEASE/e4.42/spring-tools-for-eclipse-5.5.0.RELEASE-e4.42.0-macosx.cocoa.x86_64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "SpringToolsForEclipse.app"
       },
-      "sha256": "d5e38267445cfd02d6f52aaa2239fd90be46450983a48b55bc19a8653b3afa5b"
+      "sha256": "3b1a57aa592c744e42579612c63c8a92c993abaa4cd5213486b224b18403b12f"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "springtoolsforeclipse",
     "url": "https://formulae.brew.sh/api/cask/springtoolsforeclipse.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,9 +36,9 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Next generation tooling for Spring Boot",
   "homepage": "https://spring.io/tools/",
-  "notes": "build: 4.41.0"
+  "notes": "build: 4.42.0"
 }

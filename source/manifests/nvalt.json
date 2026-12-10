@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "nvalt",
   "name": "nvALT",
-  "version": "3.0.55",
+  "version": "3.0.57",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://updates.designheresy.com/nvalt/nvALT3.0.55184.zip",
+      "url": "https://updates.designheresy.com/nvalt/nvALT3.0.57186.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "nvALT.app"
       },
-      "sha256": "abead6f0457522bad08a775ee80af5349f3312126146eb3406bae2aacd66a958"
+      "sha256": "e9a375a57d0ad76869b1925e1d51e42edd362b9f44a5ee1a5004f2c9e7898096"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "nvalt",
     "url": "https://formulae.brew.sh/api/cask/nvalt.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,12 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Note taking app, fork of Notational Velocity",
   "homepage": "https://brettterpstra.com/projects/nvalt/",
   "os": {
     "min": "12"
   },
-  "notes": "build: 184"
+  "notes": "build: 186"
 }

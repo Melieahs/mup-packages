@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "markedit",
+  "name": "MarkEdit",
+  "version": "1.38.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/MarkEdit-app/MarkEdit/releases/download/v1.38.0/MarkEdit-1.38.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MarkEdit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MarkEdit.app"
+      },
+      "sha256": "71719c97dcc4e8642721e74c84004918f76d4b1b318bb97638006cca47c81ada"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "markedit",
+    "url": "https://formulae.brew.sh/api/cask/markedit.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Markdown editor",
+  "homepage": "https://github.com/MarkEdit-app/MarkEdit",
+  "os": {
+    "min": "26"
+  }
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "dockdoor-pro",
   "name": "DockDoor Pro",
-  "version": "1.9.4",
+  "version": "1.9.5",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://downloads.dockdoor.net/v/1.9.4/DockDoorPro.dmg",
+      "url": "https://downloads.dockdoor.net/v/1.9.5/DockDoorPro.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "DockDoor Pro.app"
       },
-      "sha256": "d2bf36935db9c84b04b0a17823efc2bd6e922efc9219de6f9df394cab4e5f9fb"
+      "sha256": "501e718325a71edc9c66ab3ccf38bc546aaf4f47883523c12a5753224fd27720"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "dockdoor-pro",
     "url": "https://formulae.brew.sh/api/cask/dockdoor-pro.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Dock replacement with widgets, profiles and window previews",
   "homepage": "https://pro.dockdoor.net/",

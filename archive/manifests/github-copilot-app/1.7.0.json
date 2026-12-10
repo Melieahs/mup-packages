@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "github-copilot-app",
+  "name": "GitHub Copilot",
+  "version": "1.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/github/app/releases/download/v1.7.0/GitHub-Copilot-darwin-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "GitHub Copilot.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GitHub Copilot.app"
+      },
+      "sha256": "721e86bc3b84a7409a9bb0208b053800cde557599b85caac76143f8008ce174a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "github-copilot-app",
+    "url": "https://formulae.brew.sh/api/cask/github-copilot-app.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Native client for GitHub Copilot",
+  "homepage": "https://github.com/github/app"
+}

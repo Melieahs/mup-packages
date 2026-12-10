@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "lark",
   "name": "Lark",
-  "version": "8.9.13",
+  "version": "8.10.11",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://sf16-sg.larksuitecdn.com/obj/lark-version-sg/76a22df8/Lark-darwin_x64-8.9.13-signed.dmg",
+      "url": "https://sf16-sg.larksuitecdn.com/obj/lark-version-sg/447312bc/Lark-darwin_x64-8.10.11-signed.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "LarkSuite.app"
       },
-      "sha256": "34cc0a8d0dc7cebb2ff9f5efe30c9891ce1790ced9db693864f2af0f808ac725"
+      "sha256": "477e72d2914b75284c97076ab5c75aba12956fdfb62e4b5a123dbc9dc0c50565"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "lark",
     "url": "https://formulae.brew.sh/api/cask/lark.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,9 +36,9 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Project management software",
   "homepage": "https://www.larksuite.com/",
-  "notes": "build: 76a22df8"
+  "notes": "build: 447312bc"
 }

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "athas",
   "name": "Athas",
-  "version": "0.20.0",
+  "version": "0.21.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/athasdev/athas/releases/download/v0.20.0/Athas_0.20.0_x64.dmg",
+      "url": "https://github.com/athasdev/athas/releases/download/v0.21.0/Athas_0.21.0_x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Athas.app"
       },
-      "sha256": "d8196dae57faeaa8b1f8227756a91352aee8b46563a56807b8bbedb12f5678ff"
+      "sha256": "45294b462d51ad45b0060ecb8f5bd2edcf5850ea67a7ad4ef6c9de6e77bc3fad"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "athas",
     "url": "https://formulae.brew.sh/api/cask/athas.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Lightweight code editor",
   "homepage": "https://athas.dev/"

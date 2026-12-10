@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "unity-hub",
   "name": "Unity Hub",
-  "version": "4.0.2",
+  "version": "4.0.3",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://public-cdn.cloud.unity3d.com/hub/prod/4.0.2/UnityHubSetup-4.0.2-x64.dmg",
+      "url": "https://public-cdn.cloud.unity3d.com/hub/prod/4.0.3/UnityHubSetup-4.0.3-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Unity Hub.app"
       },
-      "sha256": "3ca2b1d4744decf7bff034778783a1a7e398eeecd3345f2505fe87c5ac308ae0"
+      "sha256": "3b44a0f31403e7d608b267b5cd5b16efed970a08a89cf99ae185a110df381efe"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "unity-hub",
     "url": "https://formulae.brew.sh/api/cask/unity-hub.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Management tool for Unity",
   "homepage": "https://docs.unity.com/en-us/hub",

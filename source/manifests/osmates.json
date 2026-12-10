@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "osmates",
   "name": "OSMates",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/osmates/osmates/releases/download/v0.4.0-beta.1/OSMates-0.4.0.dmg",
+      "url": "https://github.com/osmates/osmates/releases/download/v0.5.0-beta.1/OSMates-0.5.0.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "OSMates.app"
       },
-      "sha256": "784b9557459794905c262ffae1752b17f6351178a0835d8e57949f3e7fa706c0"
+      "sha256": "1d40f0d3976156b75827a9ed00cb7b24f448d3edffeef0e450600138a53a1459"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "osmates",
     "url": "https://formulae.brew.sh/api/cask/osmates.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Virtual machine manager that AI agents can control",
   "homepage": "https://osmates.com/",

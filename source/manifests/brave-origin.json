@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "brave-origin",
   "name": "Brave Origin",
-  "version": "1.100.62.0",
+  "version": "1.101.63.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://updates-cdn.bravesoftware.com/sparkle/Brave-Origin/stable/200.62/Brave-Origin-x64.dmg",
+      "url": "https://updates-cdn.bravesoftware.com/sparkle/Brave-Origin/stable/201.63/Brave-Origin-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Brave Origin.app"
       },
-      "sha256": "534e4b975606edc19a21a52789dd10a67eb52fe359d4ab8f390d040d7e4f1130"
+      "sha256": "f4028cc411daed2cc9819fd8c4f7412429a6bd6b63b7d0b9ff39a1dcc63b0f8e"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "brave-origin",
     "url": "https://formulae.brew.sh/api/cask/brave-origin.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,12 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Privacy-focused web browser",
   "homepage": "https://brave.com/origin",
   "os": {
     "min": "13"
   },
-  "notes": "build: 200.62"
+  "notes": "build: 201.63"
 }

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "status-trio",
   "name": "Status Trio",
-  "version": "1.11.1",
+  "version": "1.12.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/lingyired/status-trio/releases/download/v1.11.1/StatusTrio-1.11.1.dmg",
+      "url": "https://github.com/lingyired/status-trio/releases/download/v1.12.0/StatusTrio-1.12.0.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Status Trio.app"
       },
-      "sha256": "4ae0f1cb191c51a5d67ba47010e4479312ee50f4f72cc111de240c2fbf3fe5f0"
+      "sha256": "521a6554a6aa7e2b5fd66218d7dfc306841dbbe3e2fe3d7688e9ea47632cd60e"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "status-trio",
     "url": "https://formulae.brew.sh/api/cask/status-trio.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Menu bar and Dock monitor for Wi-Fi, battery, and volume",
   "homepage": "https://github.com/lingyired/status-trio",

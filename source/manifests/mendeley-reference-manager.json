@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "mendeley-reference-manager",
   "name": "Mendeley Reference Manager",
-  "version": "2.153.0",
+  "version": "2.154.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://static.mendeley.com/bin/desktop/mendeley-reference-manager-2.153.0-universal.dmg",
+      "url": "https://static.mendeley.com/bin/desktop/mendeley-reference-manager-2.154.0-universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Mendeley Reference Manager.app"
       },
-      "sha256": "0e678a5e1e937a9641c59e8eaa2656bae1dbb84acf223c2463b9315ae7a4213c"
+      "sha256": "708e576693b774269930ea55dd1ca85d81aec2a150d1dde8a6b439fc149a19ae"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "mendeley-reference-manager",
     "url": "https://formulae.brew.sh/api/cask/mendeley-reference-manager.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Research management tool",
   "homepage": "https://www.mendeley.com/download-reference-manager/macOS/",

@@ -2,29 +2,29 @@
   "schemaVersion": 1,
   "id": "butterkit",
   "name": "ButterKit",
-  "version": "3.3.11",
+  "version": "3.4.01",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://download.butterkit.app/updates/ButterKit-Direct-3.3.11-macOS.zip",
+      "url": "https://download.butterkit.app/updates/ButterKit-Direct-3.4.01-macOS.zip",
       "arch": [
         "universal"
       ],
-      "bundleName": "ButterKit-Direct-3.3.11-macOS.app",
+      "bundleName": "ButterKit-Direct-3.4.01-macOS.app",
       "install": {
         "scope": "user",
         "dir": "~/Applications",
-        "target": "ButterKit-Direct-3.3.11-macOS.app"
+        "target": "ButterKit-Direct-3.4.01-macOS.app"
       },
-      "sha256": "2ad925022a6a488554c956ac0e79c008e97fc11686e4633e57d1c91033071d9f"
+      "sha256": "141f7d847f454c771cd483306b9f975573d2a007d456016a53604f2ad247f95c"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "butterkit",
     "url": "https://formulae.brew.sh/api/cask/butterkit.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "App Store screenshots editor",
   "homepage": "https://butterkit.app/",

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "deutschlandgpt",
+  "name": "DeutschlandGPT",
+  "version": "0.17.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dgpt-assets-prod.nbg1.your-objectstorage.com/releases/desktop/macos/deutschlandgpt-desktop-macos-v0.17.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DeutschlandGPT.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DeutschlandGPT.app"
+      },
+      "sha256": "44e480b9e593814d8edb0be49fec25e3a6001303de1f2e9438cec4f66ddd8fde"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "deutschlandgpt",
+    "url": "https://formulae.brew.sh/api/cask/deutschlandgpt.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Desktop client for the DeutschlandGPT AI assistant",
+  "homepage": "https://www.deutschlandgpt.de/",
+  "os": {
+    "min": "13"
+  }
+}

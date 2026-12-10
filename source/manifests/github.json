@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "github",
   "name": "GitHub Desktop",
-  "version": "3.7.2-c8f8c5f2",
+  "version": "4.0.0-0f104a18",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://desktop.githubusercontent.com/releases/3.7.2-c8f8c5f2/GitHubDesktop-x64.zip",
+      "url": "https://desktop.githubusercontent.com/releases/4.0.0-0f104a18/GitHubDesktop-x64.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "GitHub Desktop.app"
       },
-      "sha256": "ffb3b5b2077a1ae1d3abb8a2db1a0442986b7f4e7319cccec957a1f4f3d9eb04"
+      "sha256": "b5341498fe6da0ecaed274bd8d4aae8e344893b9777e7f91dbc45e810458d31e"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "github",
     "url": "https://formulae.brew.sh/api/cask/github.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -45,7 +45,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Desktop client for GitHub repositories",
   "homepage": "https://desktop.github.com/",

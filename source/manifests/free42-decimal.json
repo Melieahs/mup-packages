@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "free42-decimal",
   "name": "Free42 Decimal",
-  "version": "3.5.5",
+  "version": "3.5.5a",
   "artifacts": [
     {
       "type": "app",
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "free42-decimal",
     "url": "https://formulae.brew.sh/api/cask/free42-decimal.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -35,9 +35,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "HP-42S calculator simulator",
   "homepage": "https://thomasokken.com/free42/",
+  "os": {
+    "min": "12"
+  },
   "notes": "未校验（上游 no_check）"
 }

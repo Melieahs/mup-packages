@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "plus42-decimal",
+  "name": "Plus42 Decimal",
+  "version": "1.5.5a",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://thomasokken.com/plus42/download/Plus42Mac.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Plus42 Decimal.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Plus42 Decimal.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "plus42-decimal",
+    "url": "https://formulae.brew.sh/api/cask/plus42-decimal.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "manual"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "RPN calculator based on HP-42S",
+  "homepage": "https://thomasokken.com/plus42/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

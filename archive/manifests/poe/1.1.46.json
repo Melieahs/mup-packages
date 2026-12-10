@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "poe",
+  "name": "Poe",
+  "version": "1.1.46",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://desktop-app.poecdn.net/updates/darwin_x64/1.1.46.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Poe.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Poe.app"
+      },
+      "sha256": "0b42608834db2e33c2c0df2580b72d402052a4d4869d3a2ad9b97ca27b14fbab"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "poe",
+    "url": "https://formulae.brew.sh/api/cask/poe.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "AI chat client",
+  "homepage": "https://poe.com/"
+}

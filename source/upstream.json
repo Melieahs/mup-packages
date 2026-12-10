@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T16:07:20.000Z",
+  "fetchedAt": "2026-12-10T11:56:31.000Z",
   "source": "https://formulae.brew.sh/api/cask.json",
   "tap_git_head": null,
   "converterVersion": "1.0.0",
@@ -8,10 +8,10 @@
   "macos": "26",
   "counts": {
     "total": 7902,
-    "ok": 3265,
+    "ok": 3263,
     "skipped": 4580,
-    "failed": 57,
-    "unsupported": 4668
+    "failed": 59,
+    "unsupported": 4665
   },
   "unsupportedByFeature": {
     "conflicts_with": 215,
@@ -22,7 +22,7 @@
     "depends:cask": 25,
     "url_specs": 543,
     "artifact:installer": 82,
-    "artifact:app": 53,
+    "artifact:app": 50,
     "artifact:uninstall_preflight_steps": 17,
     "artifact:command_wrapper": 48,
     "rename": 21,
@@ -46,6 +46,6 @@
     "artifact:qlplugin": 1,
     "artifact:service": 2
   },
-  "etag": "W/\"6b197cb8-12e2d05\"",
-  "lastModified": "Wed, 09 Dec 2026 16:07:20 GMT"
+  "etag": "W/\"6b1a936f-12e357b\"",
+  "lastModified": "Thu, 10 Dec 2026 11:56:31 GMT"
 }

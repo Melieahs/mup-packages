@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "bootstrap-studio",
   "name": "Bootstrap Studio",
-  "version": "9.0.2",
+  "version": "9.0.3",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://releases.bootstrapstudio.io/9.0.2/Bootstrap%20Studio%20(x64).dmg",
+      "url": "https://releases.bootstrapstudio.io/9.0.3/Bootstrap%20Studio%20(x64).dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Bootstrap Studio.app"
       },
-      "sha256": "a51ad8fc10a40b681b3cf6a7379a4aae59f6bffb5439e670132623b1bbc2ce32"
+      "sha256": "1ded16129143ad9c1c0c86a1bf0402a1e6003dee4e401c1a2dca7daa4207d5b5"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "bootstrap-studio",
     "url": "https://formulae.brew.sh/api/cask/bootstrap-studio.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Design and prototype websites using the Bootstrap framework",
   "homepage": "https://bootstrapstudio.io/"

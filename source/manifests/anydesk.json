@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "anydesk",
   "name": "AnyDesk",
-  "version": "9.8.1",
+  "version": "9.8.2",
   "artifacts": [
     {
       "type": "app",
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "anydesk",
     "url": "https://formulae.brew.sh/api/cask/anydesk.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -35,7 +35,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Allows connection to a computer remotely",
   "homepage": "https://anydesk.com/",

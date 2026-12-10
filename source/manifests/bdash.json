@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "bdash",
   "name": "Bdash",
-  "version": "1.35.4",
+  "version": "1.36.0",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://github.com/bdash-app/bdash/releases/download/v1.35.4/Bdash-1.35.4-universal-mac.zip",
+      "url": "https://github.com/bdash-app/bdash/releases/download/v1.36.0/Bdash-1.36.0-universal-mac.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Bdash.app"
       },
-      "sha256": "45db49d7029c8919ff150335823a60a2dca84699904029a5c6071a564109c614"
+      "sha256": "e93e926dcbef09c50df8a99eb3b19b739ab003b8f6586836641e7ce6cd1a6f80"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "bdash",
     "url": "https://formulae.brew.sh/api/cask/bdash.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Simple SQL Client for lightweight data analysis",
   "homepage": "https://github.com/bdash-app/bdash",

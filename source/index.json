@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T16:07:20.000Z",
+  "generatedAt": "2026-12-10T11:56:31.000Z",
   "arch": "x86_64",
   "packages": [
     {
@@ -177,7 +177,7 @@
     {
       "id": "a-better-finder-attributes",
       "name": "A Better Finder Attributes",
-      "version": "7.56",
+      "version": "7.57",
       "manifest": "manifests/a-better-finder-attributes.json",
       "download": {
         "format": "zip"
@@ -483,7 +483,7 @@
     {
       "id": "agentsview",
       "name": "AgentsView",
-      "version": "0.50.0",
+      "version": "0.51.0",
       "manifest": "manifests/agentsview.json",
       "download": {
         "format": "dmg"
@@ -555,7 +555,7 @@
     {
       "id": "airbuild",
       "name": "AirBuild",
-      "version": "1.7.195",
+      "version": "1.8.3.5",
       "manifest": "manifests/airbuild.json",
       "download": {
         "format": "zip"
@@ -807,7 +807,7 @@
     {
       "id": "alma",
       "name": "Alma",
-      "version": "0.4.1936",
+      "version": "0.4.2212",
       "manifest": "manifests/alma.json",
       "download": {
         "format": "dmg"
@@ -897,7 +897,7 @@
     {
       "id": "amadine",
       "name": "Amadine",
-      "version": "1.8.5",
+      "version": "1.8.6",
       "manifest": "manifests/amadine.json",
       "download": {
         "format": "dmg"
@@ -1077,7 +1077,7 @@
     {
       "id": "anki",
       "name": "Anki",
-      "version": "26.09.5",
+      "version": "26.11",
       "manifest": "manifests/anki.json",
       "download": {
         "format": "dmg"
@@ -1158,7 +1158,7 @@
     {
       "id": "anydesk",
       "name": "AnyDesk",
-      "version": "9.8.1",
+      "version": "9.8.2",
       "manifest": "manifests/anydesk.json",
       "download": {
         "format": "dmg"
@@ -1239,7 +1239,7 @@
     {
       "id": "aphera",
       "name": "Aphera",
-      "version": "1.10.0",
+      "version": "1.11.0",
       "manifest": "manifests/aphera.json",
       "download": {
         "format": "dmg"
@@ -1392,7 +1392,7 @@
     {
       "id": "aptakube",
       "name": "Aptakube",
-      "version": "1.23.1",
+      "version": "1.23.2",
       "manifest": "manifests/aptakube.json",
       "download": {
         "format": "dmg"
@@ -1653,7 +1653,7 @@
     {
       "id": "athas",
       "name": "Athas",
-      "version": "0.20.0",
+      "version": "0.21.0",
       "manifest": "manifests/athas.json",
       "download": {
         "format": "dmg"
@@ -2175,7 +2175,7 @@
     {
       "id": "bdash",
       "name": "Bdash",
-      "version": "1.35.4",
+      "version": "1.36.0",
       "manifest": "manifests/bdash.json",
       "download": {
         "format": "zip"
@@ -2247,7 +2247,7 @@
     {
       "id": "beeper",
       "name": "Beeper",
-      "version": "4.3.412",
+      "version": "4.3.418",
       "manifest": "manifests/beeper.json",
       "download": {
         "format": "zip"
@@ -2337,7 +2337,7 @@
     {
       "id": "bettermacwidgets",
       "name": "BetterMacWidgets",
-      "version": "2.27.0",
+      "version": "2.28.0",
       "manifest": "manifests/bettermacwidgets.json",
       "download": {
         "format": "dmg"
@@ -2364,7 +2364,7 @@
     {
       "id": "bettertouchtool",
       "name": "BetterTouchTool",
-      "version": "6.1225",
+      "version": "6.1230",
       "manifest": "manifests/bettertouchtool.json",
       "download": {
         "format": "zip"
@@ -2751,7 +2751,7 @@
     {
       "id": "bloom",
       "name": "Bloom",
-      "version": "1.5.54",
+      "version": "1.6.0",
       "manifest": "manifests/bloom.json",
       "download": {
         "format": "dmg"
@@ -2760,7 +2760,7 @@
     {
       "id": "bloopemail",
       "name": "Bloop.email",
-      "version": "1.7.86",
+      "version": "1.7.87",
       "manifest": "manifests/bloopemail.json",
       "download": {
         "format": "zip"
@@ -2931,7 +2931,7 @@
     {
       "id": "bootstrap-studio",
       "name": "Bootstrap Studio",
-      "version": "9.0.2",
+      "version": "9.0.3",
       "manifest": "manifests/bootstrap-studio.json",
       "download": {
         "format": "dmg"
@@ -2976,7 +2976,7 @@
     {
       "id": "brave-browser",
       "name": "Brave",
-      "version": "1.100.62.0",
+      "version": "1.101.63.0",
       "manifest": "manifests/brave-browser.json",
       "download": {
         "format": "dmg"
@@ -2985,7 +2985,7 @@
     {
       "id": "brave-origin",
       "name": "Brave Origin",
-      "version": "1.100.62.0",
+      "version": "1.101.63.0",
       "manifest": "manifests/brave-origin.json",
       "download": {
         "format": "dmg"
@@ -3201,7 +3201,7 @@
     {
       "id": "butterkit",
       "name": "ButterKit",
-      "version": "3.3.11",
+      "version": "3.4.01",
       "manifest": "manifests/butterkit.json",
       "download": {
         "format": "zip"
@@ -3300,7 +3300,7 @@
     {
       "id": "cadreader",
       "name": "CADReader",
-      "version": "5.2.4.16",
+      "version": "5.2.5.17",
       "manifest": "manifests/cadreader.json",
       "download": {
         "format": "dmg"
@@ -3687,7 +3687,7 @@
     {
       "id": "cc-switch",
       "name": "CC Switch",
-      "version": "4.0.51",
+      "version": "4.0.52",
       "manifest": "manifests/cc-switch.json",
       "download": {
         "format": "dmg"
@@ -3858,7 +3858,7 @@
     {
       "id": "cherry-studio",
       "name": "Cherry Studio",
-      "version": "2.2.7",
+      "version": "2.2.8",
       "manifest": "manifests/cherry-studio.json",
       "download": {
         "format": "dmg"
@@ -4020,7 +4020,7 @@
     {
       "id": "clamshell",
       "name": "Clamshell",
-      "version": "2.2.1",
+      "version": "2.2.2",
       "manifest": "manifests/clamshell.json",
       "download": {
         "format": "dmg"
@@ -4092,7 +4092,7 @@
     {
       "id": "claude",
       "name": "Claude",
-      "version": "18.57950.1",
+      "version": "18.57950.2",
       "manifest": "manifests/claude.json",
       "download": {
         "format": "zip"
@@ -4119,7 +4119,7 @@
     {
       "id": "claudebar",
       "name": "ClaudeBar",
-      "version": "0.5.35",
+      "version": "0.5.36",
       "manifest": "manifests/claudebar.json",
       "download": {
         "format": "dmg"
@@ -4380,7 +4380,7 @@
     {
       "id": "clock-signal",
       "name": "Clock Signal",
-      "version": "2026-12-07",
+      "version": "2026-12-10",
       "manifest": "manifests/clock-signal.json",
       "download": {
         "format": "zip"
@@ -4416,7 +4416,7 @@
     {
       "id": "clop",
       "name": "Clop",
-      "version": "3.8.5",
+      "version": "3.8.6",
       "manifest": "manifests/clop.json",
       "download": {
         "format": "dmg"
@@ -4668,7 +4668,7 @@
     {
       "id": "cog-app",
       "name": "Cog",
-      "version": "4047",
+      "version": "4049",
       "manifest": "manifests/cog-app.json",
       "download": {
         "format": "zip"
@@ -4938,7 +4938,7 @@
     {
       "id": "copilot-money",
       "name": "Copilot",
-      "version": "7.0.1",
+      "version": "7.0.2",
       "manifest": "manifests/copilot-money.json",
       "download": {
         "format": "dmg"
@@ -5397,7 +5397,7 @@
     {
       "id": "dangerzone",
       "name": "Dangerzone",
-      "version": "0.11.1",
+      "version": "0.11.2",
       "manifest": "manifests/dangerzone.json",
       "download": {
         "format": "dmg"
@@ -5433,7 +5433,7 @@
     {
       "id": "dash-dash",
       "name": "Dash",
-      "version": "24.0.5",
+      "version": "24.0.6",
       "manifest": "manifests/dash-dash.json",
       "download": {
         "format": "zip"
@@ -5541,7 +5541,7 @@
     {
       "id": "db-browser-for-sqlcipher",
       "name": "DB Browser for SQLCipher Nightly",
-      "version": "20261209",
+      "version": "20261210",
       "manifest": "manifests/db-browser-for-sqlcipher.json",
       "download": {
         "format": "dmg"
@@ -5649,7 +5649,7 @@
     {
       "id": "dbx",
       "name": "DBX",
-      "version": "0.6.78",
+      "version": "0.6.79",
       "manifest": "manifests/dbx.json",
       "download": {
         "format": "dmg"
@@ -5901,7 +5901,7 @@
     {
       "id": "deutschlandgpt",
       "name": "DeutschlandGPT",
-      "version": "0.16.14",
+      "version": "0.17.0",
       "manifest": "manifests/deutschlandgpt.json",
       "download": {
         "format": "dmg"
@@ -6108,7 +6108,7 @@
     {
       "id": "discord",
       "name": "Discord",
-      "version": "0.0.426",
+      "version": "0.0.427",
       "manifest": "manifests/discord.json",
       "download": {
         "format": "dmg"
@@ -6225,7 +6225,7 @@
     {
       "id": "diversion-app",
       "name": "Diversion Desktop",
-      "version": "0.11.0",
+      "version": "0.12.0",
       "manifest": "manifests/diversion-app.json",
       "download": {
         "format": "dmg"
@@ -6306,7 +6306,7 @@
     {
       "id": "dockdoor-pro",
       "name": "DockDoor Pro",
-      "version": "1.9.4",
+      "version": "1.9.5",
       "manifest": "manifests/dockdoor-pro.json",
       "download": {
         "format": "dmg"
@@ -6360,7 +6360,7 @@
     {
       "id": "dockside",
       "name": "Dockside",
-      "version": "2.9.44",
+      "version": "2.9.45",
       "manifest": "manifests/dockside.json",
       "download": {
         "format": "dmg"
@@ -6468,7 +6468,7 @@
     {
       "id": "doubao",
       "name": "doubao",
-      "version": "2.38.20",
+      "version": "2.39.20",
       "manifest": "manifests/doubao.json",
       "download": {
         "format": "dmg"
@@ -6880,18 +6880,9 @@
       }
     },
     {
-      "id": "eclipse-cpp",
-      "name": "Eclipse IDE for C/C++ Developers",
-      "version": "4.41",
-      "manifest": "manifests/eclipse-cpp.json",
-      "download": {
-        "format": "dmg"
-      }
-    },
-    {
       "id": "eclipse-ide",
       "name": "Eclipse IDE for Eclipse Committers",
-      "version": "4.41",
+      "version": "4.42",
       "manifest": "manifests/eclipse-ide.json",
       "download": {
         "format": "dmg"
@@ -6900,7 +6891,7 @@
     {
       "id": "eclipse-jee",
       "name": "Eclipse IDE for Java EE Developers",
-      "version": "4.41",
+      "version": "4.42",
       "manifest": "manifests/eclipse-jee.json",
       "download": {
         "format": "dmg"
@@ -6909,17 +6900,8 @@
     {
       "id": "eclipse-modeling",
       "name": "Eclipse Modeling Tools",
-      "version": "4.41",
+      "version": "4.42",
       "manifest": "manifests/eclipse-modeling.json",
-      "download": {
-        "format": "dmg"
-      }
-    },
-    {
-      "id": "eclipse-php",
-      "name": "Eclipse IDE for PHP Developers",
-      "version": "4.41",
-      "manifest": "manifests/eclipse-php.json",
       "download": {
         "format": "dmg"
       }
@@ -6929,15 +6911,6 @@
       "name": "Eclipse SDK",
       "version": "4.42",
       "manifest": "manifests/eclipse-platform.json",
-      "download": {
-        "format": "dmg"
-      }
-    },
-    {
-      "id": "eclipse-rcp",
-      "name": "Eclipse for RCP and RAP Developers",
-      "version": "4.41",
-      "manifest": "manifests/eclipse-rcp.json",
       "download": {
         "format": "dmg"
       }
@@ -7242,7 +7215,7 @@
     {
       "id": "emdash",
       "name": "Emdash",
-      "version": "1.2.17",
+      "version": "1.2.19",
       "manifest": "manifests/emdash.json",
       "download": {
         "format": "dmg"
@@ -7404,7 +7377,7 @@
     {
       "id": "espresso",
       "name": "Espresso",
-      "version": "27",
+      "version": "27.1",
       "manifest": "manifests/espresso.json",
       "download": {
         "format": "zip"
@@ -7611,7 +7584,7 @@
     {
       "id": "factory",
       "name": "Factory",
-      "version": "1.30.0",
+      "version": "1.31.0",
       "manifest": "manifests/factory.json",
       "download": {
         "format": "dmg"
@@ -7899,7 +7872,7 @@
     {
       "id": "filo",
       "name": "FiloMail",
-      "version": "2.5.2",
+      "version": "2.5.3",
       "manifest": "manifests/filo.json",
       "download": {
         "format": "dmg"
@@ -8178,7 +8151,7 @@
     {
       "id": "floodtide",
       "name": "Floodtide",
-      "version": "1.6.8",
+      "version": "1.7.0",
       "manifest": "manifests/floodtide.json",
       "download": {
         "format": "dmg"
@@ -8277,7 +8250,7 @@
     {
       "id": "fluxdown",
       "name": "FluxDown",
-      "version": "0.6.11",
+      "version": "0.6.12",
       "manifest": "manifests/fluxdown.json",
       "download": {
         "format": "dmg"
@@ -8673,7 +8646,7 @@
     {
       "id": "free42-binary",
       "name": "Free42 Binary",
-      "version": "3.5.5",
+      "version": "3.5.5a",
       "manifest": "manifests/free42-binary.json",
       "download": {
         "format": "zip"
@@ -8682,7 +8655,7 @@
     {
       "id": "free42-decimal",
       "name": "Free42 Decimal",
-      "version": "3.5.5",
+      "version": "3.5.5a",
       "manifest": "manifests/free42-decimal.json",
       "download": {
         "format": "zip"
@@ -9114,7 +9087,7 @@
     {
       "id": "genoffice",
       "name": "GenOffice",
-      "version": "0.14.559",
+      "version": "0.14.625",
       "manifest": "manifests/genoffice.json",
       "download": {
         "format": "dmg"
@@ -9366,7 +9339,7 @@
     {
       "id": "github",
       "name": "GitHub Desktop",
-      "version": "3.7.2-c8f8c5f2",
+      "version": "4.0.0-0f104a18",
       "manifest": "manifests/github.json",
       "download": {
         "format": "zip"
@@ -9375,7 +9348,7 @@
     {
       "id": "github-copilot-app",
       "name": "GitHub Copilot",
-      "version": "1.6.2",
+      "version": "1.7.0",
       "manifest": "manifests/github-copilot-app.json",
       "download": {
         "format": "dmg"
@@ -9465,7 +9438,7 @@
     {
       "id": "glide",
       "name": "Glide",
-      "version": "0.2.18",
+      "version": "0.2.19",
       "manifest": "manifests/glide.json",
       "download": {
         "format": "dmg"
@@ -9888,7 +9861,7 @@
     {
       "id": "grok-bot",
       "name": "Grok Bot",
-      "version": "1.10.0",
+      "version": "1.10.2",
       "manifest": "manifests/grok-bot.json",
       "download": {
         "format": "dmg"
@@ -9897,7 +9870,7 @@
     {
       "id": "grok-build-app",
       "name": "Grok Build",
-      "version": "3.33.38",
+      "version": "3.34.7",
       "manifest": "manifests/grok-build-app.json",
       "download": {
         "format": "zip"
@@ -10581,7 +10554,7 @@
     {
       "id": "hyperframes",
       "name": "HyperFrames",
-      "version": "1597",
+      "version": "1621",
       "manifest": "manifests/hyperframes.json",
       "download": {
         "format": "zip"
@@ -10851,7 +10824,7 @@
     {
       "id": "imazing",
       "name": "iMazing",
-      "version": "3.6.7",
+      "version": "3.7.0",
       "manifest": "manifests/imazing.json",
       "download": {
         "format": "dmg"
@@ -12372,7 +12345,7 @@
     {
       "id": "kiro",
       "name": "kiro",
-      "version": "1.6.42",
+      "version": "1.7.2",
       "manifest": "manifests/kiro.json",
       "download": {
         "format": "dmg"
@@ -12741,7 +12714,7 @@
     {
       "id": "lark",
       "name": "Lark",
-      "version": "8.9.13",
+      "version": "8.10.11",
       "manifest": "manifests/lark.json",
       "download": {
         "format": "dmg"
@@ -13155,7 +13128,7 @@
     {
       "id": "littlebird",
       "name": "Littlebird",
-      "version": "0.87.279",
+      "version": "0.87.299",
       "manifest": "manifests/littlebird.json",
       "download": {
         "format": "dmg"
@@ -13416,7 +13389,7 @@
     {
       "id": "loom",
       "name": "Loom",
-      "version": "0.390.0",
+      "version": "0.391.0",
       "manifest": "manifests/loom.json",
       "download": {
         "format": "dmg"
@@ -14055,7 +14028,7 @@
     {
       "id": "maestri",
       "name": "Maestri",
-      "version": "0.64.0",
+      "version": "0.64.2",
       "manifest": "manifests/maestri.json",
       "download": {
         "format": "zip"
@@ -14091,7 +14064,7 @@
     {
       "id": "magpie",
       "name": "magpie",
-      "version": "0.1.6025",
+      "version": "0.1.6075",
       "manifest": "manifests/magpie.json",
       "download": {
         "format": "zip"
@@ -14235,7 +14208,7 @@
     {
       "id": "manus",
       "name": "Manus",
-      "version": "2.1.12",
+      "version": "2.1.13",
       "manifest": "manifests/manus.json",
       "download": {
         "format": "dmg"
@@ -14298,7 +14271,7 @@
     {
       "id": "markedit",
       "name": "MarkEdit",
-      "version": "1.37.1",
+      "version": "1.38.0",
       "manifest": "manifests/markedit.json",
       "download": {
         "format": "dmg"
@@ -14325,7 +14298,7 @@
     {
       "id": "markviewer",
       "name": "MarkViewer",
-      "version": "1.8.20",
+      "version": "1.8.21",
       "manifest": "manifests/markviewer.json",
       "download": {
         "format": "dmg"
@@ -14433,7 +14406,7 @@
     {
       "id": "mathcha-notebook",
       "name": "Mathcha Notebook",
-      "version": "1.0.476",
+      "version": "1.0.477",
       "manifest": "manifests/mathcha-notebook.json",
       "download": {
         "format": "zip"
@@ -14685,7 +14658,7 @@
     {
       "id": "melodics",
       "name": "Melodics",
-      "version": "5.0.2083",
+      "version": "5.0.2168",
       "manifest": "manifests/melodics.json",
       "download": {
         "format": "zip"
@@ -14739,7 +14712,7 @@
     {
       "id": "mendeley-reference-manager",
       "name": "Mendeley Reference Manager",
-      "version": "2.153.0",
+      "version": "2.154.0",
       "manifest": "manifests/mendeley-reference-manager.json",
       "download": {
         "format": "dmg"
@@ -15099,7 +15072,7 @@
     {
       "id": "mindroom",
       "name": "MindRoom",
-      "version": "2026.12.320",
+      "version": "2026.12.340",
       "manifest": "manifests/mindroom.json",
       "download": {
         "format": "dmg"
@@ -15252,7 +15225,7 @@
     {
       "id": "mistral-vibe-app",
       "name": "Mistral Vibe",
-      "version": "1.8.0",
+      "version": "1.9.0",
       "manifest": "manifests/mistral-vibe-app.json",
       "download": {
         "format": "dmg"
@@ -15369,7 +15342,7 @@
     {
       "id": "modern-csv",
       "name": "Modern CSV",
-      "version": "3.0.1",
+      "version": "3.0.2",
       "manifest": "manifests/modern-csv.json",
       "download": {
         "format": "dmg"
@@ -15378,7 +15351,7 @@
     {
       "id": "modrinth",
       "name": "Modrinth App",
-      "version": "0.24.0",
+      "version": "0.24.1",
       "manifest": "manifests/modrinth.json",
       "download": {
         "format": "dmg"
@@ -15639,7 +15612,7 @@
     {
       "id": "motty",
       "name": "Motty",
-      "version": "0.4.70",
+      "version": "0.4.72",
       "manifest": "manifests/motty.json",
       "download": {
         "format": "dmg"
@@ -15765,7 +15738,7 @@
     {
       "id": "msgfiler",
       "name": "MsgFiler",
-      "version": "4.3.3.71",
+      "version": "4.3.4.74",
       "manifest": "manifests/msgfiler.json",
       "download": {
         "format": "dmg"
@@ -15909,7 +15882,7 @@
     {
       "id": "mumuplayer",
       "name": "Mumu Player Pro",
-      "version": "1.10.7",
+      "version": "1.10.10",
       "manifest": "manifests/mumuplayer.json",
       "download": {
         "format": "tar"
@@ -16028,6 +16001,15 @@
       "name": "StreamMusic",
       "version": "1.3.9",
       "manifest": "manifests/musiver.json",
+      "download": {
+        "format": "dmg"
+      }
+    },
+    {
+      "id": "muteme",
+      "name": "MuteMe",
+      "version": "0.29.6",
+      "manifest": "manifests/muteme.json",
       "download": {
         "format": "dmg"
       }
@@ -16377,7 +16359,7 @@
     {
       "id": "neon-vision-editor",
       "name": "Neon Vision Editor",
-      "version": "2.3.5",
+      "version": "2.4.0",
       "manifest": "manifests/neon-vision-editor.json",
       "download": {
         "format": "zip"
@@ -16512,7 +16494,7 @@
     {
       "id": "nextpad-plus",
       "name": "Nextpad++",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "manifest": "manifests/nextpad-plus.json",
       "download": {
         "format": "dmg"
@@ -16629,7 +16611,7 @@
     {
       "id": "nod",
       "name": "Nod",
-      "version": "0.10.10",
+      "version": "0.10.11",
       "manifest": "manifests/nod.json",
       "download": {
         "format": "dmg"
@@ -16926,7 +16908,7 @@
     {
       "id": "numara",
       "name": "Numara",
-      "version": "8.2.0",
+      "version": "8.2.1",
       "manifest": "manifests/numara.json",
       "download": {
         "format": "dmg"
@@ -16953,7 +16935,7 @@
     {
       "id": "nvalt",
       "name": "nvALT",
-      "version": "3.0.55",
+      "version": "3.0.57",
       "manifest": "manifests/nvalt.json",
       "download": {
         "format": "zip"
@@ -17016,7 +16998,7 @@
     {
       "id": "obscura-vpn",
       "name": "Obscura VPN",
-      "version": "1.187",
+      "version": "1.188",
       "manifest": "manifests/obscura-vpn.json",
       "download": {
         "format": "dmg"
@@ -17268,7 +17250,7 @@
     {
       "id": "onlook",
       "name": "Onlook",
-      "version": "2.1.4",
+      "version": "2.2.0",
       "manifest": "manifests/onlook.json",
       "download": {
         "format": "dmg"
@@ -17367,7 +17349,7 @@
     {
       "id": "open-science",
       "name": "Open Science",
-      "version": "1.4.2",
+      "version": "1.4.3",
       "manifest": "manifests/open-science.json",
       "download": {
         "format": "dmg"
@@ -17439,7 +17421,7 @@
     {
       "id": "openclaw",
       "name": "OpenClaw",
-      "version": "2026.12.5",
+      "version": "2026.12.7",
       "manifest": "manifests/openclaw.json",
       "download": {
         "format": "dmg"
@@ -17457,7 +17439,7 @@
     {
       "id": "opencode-desktop",
       "name": "OpenCode",
-      "version": "2.5.0",
+      "version": "2.5.1",
       "manifest": "manifests/opencode-desktop.json",
       "download": {
         "format": "dmg"
@@ -17466,7 +17448,7 @@
     {
       "id": "opencodex",
       "name": "OpenCodex",
-      "version": "2.100.18",
+      "version": "2.100.19",
       "manifest": "manifests/opencodex.json",
       "download": {
         "format": "dmg"
@@ -17511,7 +17493,7 @@
     {
       "id": "openframe-console",
       "name": "OpenFrame Console",
-      "version": "1.0.338",
+      "version": "1.0.341",
       "manifest": "manifests/openframe-console.json",
       "download": {
         "format": "dmg"
@@ -17709,7 +17691,7 @@
     {
       "id": "openwork",
       "name": "OpenWork",
-      "version": "0.18.78",
+      "version": "0.18.79",
       "manifest": "manifests/openwork.json",
       "download": {
         "format": "dmg"
@@ -17880,7 +17862,7 @@
     {
       "id": "osmates",
       "name": "OSMates",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "manifest": "manifests/osmates.json",
       "download": {
         "format": "dmg"
@@ -18186,7 +18168,7 @@
     {
       "id": "palmier-pro",
       "name": "Palmier Pro",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "manifest": "manifests/palmier-pro.json",
       "download": {
         "format": "dmg"
@@ -18204,7 +18186,7 @@
     {
       "id": "pangolin",
       "name": "Pangolin",
-      "version": "0.16.0",
+      "version": "0.16.1",
       "manifest": "manifests/pangolin.json",
       "download": {
         "format": "dmg"
@@ -19041,7 +19023,7 @@
     {
       "id": "plamo-translate",
       "name": "PLaMo Translate",
-      "version": "0.10.0",
+      "version": "0.10.2",
       "manifest": "manifests/plamo-translate.json",
       "download": {
         "format": "dmg"
@@ -19194,7 +19176,7 @@
     {
       "id": "plus42-binary",
       "name": "Plus42 Binary",
-      "version": "1.5.5",
+      "version": "1.5.5a",
       "manifest": "manifests/plus42-binary.json",
       "download": {
         "format": "zip"
@@ -19203,7 +19185,7 @@
     {
       "id": "plus42-decimal",
       "name": "Plus42 Decimal",
-      "version": "1.5.5",
+      "version": "1.5.5a",
       "manifest": "manifests/plus42-decimal.json",
       "download": {
         "format": "zip"
@@ -19257,7 +19239,7 @@
     {
       "id": "poe",
       "name": "Poe",
-      "version": "1.1.45",
+      "version": "1.1.46",
       "manifest": "manifests/poe.json",
       "download": {
         "format": "zip"
@@ -19464,7 +19446,7 @@
     {
       "id": "postman",
       "name": "Postman",
-      "version": "12.40.2",
+      "version": "12.40.3",
       "manifest": "manifests/postman.json",
       "download": {
         "format": "zip"
@@ -19473,7 +19455,7 @@
     {
       "id": "postman-agent",
       "name": "Postman Agent",
-      "version": "0.5.4",
+      "version": "0.6.0",
       "manifest": "manifests/postman-agent.json",
       "download": {
         "format": "zip"
@@ -19527,7 +19509,7 @@
     {
       "id": "ppsspp-emulator",
       "name": "PPSSPP",
-      "version": "1.20.4",
+      "version": "2.0",
       "manifest": "manifests/ppsspp-emulator.json",
       "download": {
         "format": "dmg"
@@ -19725,7 +19707,7 @@
     {
       "id": "proclaim",
       "name": "Proclaim",
-      "version": "4.23.0.0138",
+      "version": "4.23.0.0140",
       "manifest": "manifests/proclaim.json",
       "download": {
         "format": "dmg"
@@ -19752,7 +19734,7 @@
     {
       "id": "profit",
       "name": "Profit",
-      "version": "1.0.0.63-stable",
+      "version": "1.0.0.66-stable",
       "manifest": "manifests/profit.json",
       "download": {
         "format": "dmg"
@@ -19761,7 +19743,7 @@
     {
       "id": "programmabletooltip",
       "name": "Programmable Tooltip",
-      "version": "4.1.0",
+      "version": "5.0.0",
       "manifest": "manifests/programmabletooltip.json",
       "download": {
         "format": "dmg"
@@ -20238,7 +20220,7 @@
     {
       "id": "qoder",
       "name": "Qoder",
-      "version": "0.6.6",
+      "version": "0.6.8",
       "manifest": "manifests/qoder.json",
       "download": {
         "format": "zip"
@@ -20247,7 +20229,7 @@
     {
       "id": "qoder-cn",
       "name": "Qoder CN",
-      "version": "0.6.6",
+      "version": "0.6.8",
       "manifest": "manifests/qoder-cn.json",
       "download": {
         "format": "zip"
@@ -20391,7 +20373,7 @@
     {
       "id": "quiet-md",
       "name": "Quiet",
-      "version": "0.2.4",
+      "version": "0.2.6",
       "manifest": "manifests/quiet-md.json",
       "download": {
         "format": "dmg"
@@ -20625,7 +20607,7 @@
     {
       "id": "rcmd",
       "name": "rcmd",
-      "version": "3.8.14",
+      "version": "3.8.15",
       "manifest": "manifests/rcmd.json",
       "download": {
         "format": "dmg"
@@ -20661,7 +20643,7 @@
     {
       "id": "reader",
       "name": "Readwise Reader",
-      "version": "0.1.3715",
+      "version": "0.1.3716",
       "manifest": "manifests/reader.json",
       "download": {
         "format": "dmg"
@@ -20886,7 +20868,7 @@
     {
       "id": "remote-desktop-manager",
       "name": "Remote Desktop Manager",
-      "version": "2026.3.3.1",
+      "version": "2027.1.0.3",
       "manifest": "manifests/remote-desktop-manager.json",
       "download": {
         "format": "dmg"
@@ -21003,7 +20985,7 @@
     {
       "id": "repobar",
       "name": "RepoBar",
-      "version": "0.10.5",
+      "version": "0.11.0",
       "manifest": "manifests/repobar.json",
       "download": {
         "format": "zip"
@@ -21228,7 +21210,7 @@
     {
       "id": "rhino-app",
       "name": "Rhinoceros",
-      "version": "8.38.26342.07002",
+      "version": "8.38.26343.13002",
       "manifest": "manifests/rhino-app.json",
       "download": {
         "format": "dmg"
@@ -21345,7 +21327,7 @@
     {
       "id": "riverside-studio",
       "name": "Riverside Studio",
-      "version": "1.35.2",
+      "version": "1.36.0",
       "manifest": "manifests/riverside-studio.json",
       "download": {
         "format": "dmg"
@@ -21408,7 +21390,7 @@
     {
       "id": "robbietilton-compositor",
       "name": "Compositor",
-      "version": "1.9.2",
+      "version": "1.9.3",
       "manifest": "manifests/robbietilton-compositor.json",
       "download": {
         "format": "dmg"
@@ -21426,7 +21408,7 @@
     {
       "id": "robloxstudio",
       "name": "Roblox Studio",
-      "version": "0.749.0.7491426",
+      "version": "0.750.0.7502041",
       "manifest": "manifests/robloxstudio.json",
       "download": {
         "format": "zip"
@@ -22191,7 +22173,7 @@
     {
       "id": "search-browser",
       "name": "Search",
-      "version": "1.0.26",
+      "version": "1.0.28",
       "manifest": "manifests/search-browser.json",
       "download": {
         "format": "dmg"
@@ -22758,7 +22740,7 @@
     {
       "id": "simple-comic",
       "name": "Simple Comic",
-      "version": "1.12.0",
+      "version": "1.12.1",
       "manifest": "manifests/simple-comic.json",
       "download": {
         "format": "zip"
@@ -22902,7 +22884,7 @@
     {
       "id": "siyuan",
       "name": "SiYuan",
-      "version": "3.8.12",
+      "version": "3.9.0",
       "manifest": "manifests/siyuan.json",
       "download": {
         "format": "dmg"
@@ -23343,7 +23325,7 @@
     {
       "id": "solidcraft",
       "name": "SolidCraft",
-      "version": "0.59.0",
+      "version": "0.60.0",
       "manifest": "manifests/solidcraft.json",
       "download": {
         "format": "dmg"
@@ -23397,7 +23379,7 @@
     {
       "id": "sonic-visualiser",
       "name": "Sonic Visualiser",
-      "version": "5.2.1",
+      "version": "5.2.2",
       "manifest": "manifests/sonic-visualiser.json",
       "download": {
         "format": "dmg"
@@ -23514,7 +23496,7 @@
     {
       "id": "soundsource",
       "name": "SoundSource",
-      "version": "6.2.0",
+      "version": "6.3.0",
       "manifest": "manifests/soundsource.json",
       "download": {
         "format": "zip"
@@ -23550,7 +23532,7 @@
     {
       "id": "sozoro",
       "name": "Sozoro",
-      "version": "1.216.0",
+      "version": "1.217.0",
       "manifest": "manifests/sozoro.json",
       "download": {
         "format": "dmg"
@@ -23784,7 +23766,7 @@
     {
       "id": "spokenly",
       "name": "Spokenly",
-      "version": "2.36.8",
+      "version": "2.36.9",
       "manifest": "manifests/spokenly.json",
       "download": {
         "format": "dmg"
@@ -23811,7 +23793,7 @@
     {
       "id": "springtoolsforeclipse",
       "name": "Spring Tools for Eclipse",
-      "version": "5.4.0",
+      "version": "5.5.0",
       "manifest": "manifests/springtoolsforeclipse.json",
       "download": {
         "format": "dmg"
@@ -24072,7 +24054,7 @@
     {
       "id": "status-trio",
       "name": "Status Trio",
-      "version": "1.11.1",
+      "version": "1.12.0",
       "manifest": "manifests/status-trio.json",
       "download": {
         "format": "dmg"
@@ -24315,7 +24297,7 @@
     {
       "id": "sunsama",
       "name": "Sunsama",
-      "version": "3.5.14",
+      "version": "3.5.18",
       "manifest": "manifests/sunsama.json",
       "download": {
         "format": "zip"
@@ -25017,7 +24999,7 @@
     {
       "id": "tapmap",
       "name": "TapMap",
-      "version": "1.15.0",
+      "version": "1.16.0",
       "manifest": "manifests/tapmap.json",
       "download": {
         "format": "dmg"
@@ -25422,7 +25404,7 @@
     {
       "id": "texturecraft",
       "name": "TextureCraft",
-      "version": "0.7.2",
+      "version": "0.7.3",
       "manifest": "manifests/texturecraft.json",
       "download": {
         "format": "dmg"
@@ -25557,7 +25539,7 @@
     {
       "id": "thelowtechguys-cling",
       "name": "The low-tech guys Cling",
-      "version": "3.7.2",
+      "version": "3.7.3",
       "manifest": "manifests/thelowtechguys-cling.json",
       "download": {
         "format": "dmg"
@@ -26781,7 +26763,7 @@
     {
       "id": "uniclipboard",
       "name": "UniClipboard",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "manifest": "manifests/uniclipboard.json",
       "download": {
         "format": "dmg"
@@ -26835,7 +26817,7 @@
     {
       "id": "unity-hub",
       "name": "Unity Hub",
-      "version": "4.0.2",
+      "version": "4.0.3",
       "manifest": "manifests/unity-hub.json",
       "download": {
         "format": "dmg"
@@ -27087,7 +27069,7 @@
     {
       "id": "vellum",
       "name": "Vellum",
-      "version": "4.2.2",
+      "version": "4.2.3",
       "manifest": "manifests/vellum.json",
       "download": {
         "format": "zip"
@@ -27771,7 +27753,7 @@
     {
       "id": "wailbrew",
       "name": "WailBrew",
-      "version": "0.15.3",
+      "version": "0.15.4",
       "manifest": "manifests/wailbrew.json",
       "download": {
         "format": "zip"
@@ -28320,7 +28302,7 @@
     {
       "id": "wispr-flow",
       "name": "Wispr Flow",
-      "version": "1.6.1757",
+      "version": "1.6.1772",
       "manifest": "manifests/wispr-flow.json",
       "download": {
         "format": "dmg"
@@ -28905,7 +28887,7 @@
     {
       "id": "yandex-music",
       "name": "Yandex Music",
-      "version": "5.130.1",
+      "version": "5.131.0",
       "manifest": "manifests/yandex-music.json",
       "download": {
         "format": "dmg"
@@ -29022,7 +29004,7 @@
     {
       "id": "yoink",
       "name": "Yoink",
-      "version": "3.7.6",
+      "version": "3.7.7",
       "manifest": "manifests/yoink.json",
       "download": {
         "format": "zip"
@@ -29184,7 +29166,7 @@
     {
       "id": "zed",
       "name": "Zed",
-      "version": "1.31.0",
+      "version": "1.32.0",
       "manifest": "manifests/zed.json",
       "download": {
         "format": "dmg"
@@ -29193,7 +29175,7 @@
     {
       "id": "zed-delta",
       "name": "Delta",
-      "version": "0.31.2",
+      "version": "0.32.0",
       "manifest": "manifests/zed-delta.json",
       "download": {
         "format": "zip"
@@ -29283,7 +29265,7 @@
     {
       "id": "znote",
       "name": "Znote",
-      "version": "4.12.0",
+      "version": "4.13.0",
       "manifest": "manifests/znote.json",
       "download": {
         "format": "dmg"
@@ -29373,7 +29355,7 @@
     {
       "id": "zush",
       "name": "Zush",
-      "version": "3.32.0",
+      "version": "3.32.1",
       "manifest": "manifests/zush.json",
       "download": {
         "format": "dmg"

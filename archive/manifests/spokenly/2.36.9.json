@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "spokenly",
+  "name": "Spokenly",
+  "version": "2.36.9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.spokenly.app/releases/macos/Spokenly-2.36.9.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Spokenly.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Spokenly.app"
+      },
+      "sha256": "f637e4b6a24fc90fbf452fb4dce80474dbecb279021deb6a38a6a613ec2d4f33"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "spokenly",
+    "url": "https://formulae.brew.sh/api/cask/spokenly.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Dictation and transcription app with AI-powered editing",
+  "homepage": "https://spokenly.app/",
+  "os": {
+    "min": "13"
+  }
+}

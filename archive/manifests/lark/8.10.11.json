@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "lark",
+  "name": "Lark",
+  "version": "8.10.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://sf16-sg.larksuitecdn.com/obj/lark-version-sg/447312bc/Lark-darwin_x64-8.10.11-signed.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "LarkSuite.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LarkSuite.app"
+      },
+      "sha256": "477e72d2914b75284c97076ab5c75aba12956fdfb62e4b5a123dbc9dc0c50565"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lark",
+    "url": "https://formulae.brew.sh/api/cask/lark.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Project management software",
+  "homepage": "https://www.larksuite.com/",
+  "notes": "build: 447312bc"
+}

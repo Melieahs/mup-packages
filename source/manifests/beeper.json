@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "beeper",
   "name": "Beeper",
-  "version": "4.3.412",
+  "version": "4.3.418",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.412-mac.zip",
+      "url": "https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.418-mac.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Beeper Desktop.app"
       },
-      "sha256": "5380607ab49a49fccdb03462f521e3bba4613e55451c2ec5a9cacd4eced80306"
+      "sha256": "43b522745c8ccbf1145b7d78abf62b8592d5dfed205bb439faaf9d091ad6659a"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "beeper",
     "url": "https://formulae.brew.sh/api/cask/beeper.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Universal chat app powered by Matrix",
   "homepage": "https://www.beeper.com/",

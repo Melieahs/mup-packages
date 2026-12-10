@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "glide",
+  "name": "Glide",
+  "version": "0.2.19",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/glide-wm/glide/releases/download/v0.2.19/Glide_0.2.19_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Glide.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Glide.app"
+      },
+      "sha256": "5349174682c7ed2bdbc6a087075ccb93195c65b031dce7568fcc830d138a84f3"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "glide",
+    "url": "https://formulae.brew.sh/api/cask/glide.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: glide-browser (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Tiling window manager with tree layouts",
+  "homepage": "https://glidewm.org/"
+}

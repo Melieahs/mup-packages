@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "brave-browser",
+  "name": "Brave",
+  "version": "1.101.63.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updates-cdn.bravesoftware.com/sparkle/Brave-Browser/stable/201.63/Brave-Browser-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Brave Browser.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Brave Browser.app"
+      },
+      "sha256": "7c07daf97aea4e0a5afdaba77e98a32d9bdc7c3b18df50db40ea45f669e4cc09"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "brave-browser",
+    "url": "https://formulae.brew.sh/api/cask/brave-browser.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Web browser focusing on privacy",
+  "homepage": "https://brave.com/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 201.63"
+}

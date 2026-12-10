@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "zed-delta",
+  "name": "Delta",
+  "version": "0.32.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://releases.delta.dev/releases/stable/0.32.0/macos/aarch64/Delta.app.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Delta.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Delta.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "zed-delta",
+    "url": "https://formulae.brew.sh/api/cask/zed-delta.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Multiplayer environment for coding with agents",
+  "homepage": "https://delta.dev/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "未校验（上游 no_check）"
+}

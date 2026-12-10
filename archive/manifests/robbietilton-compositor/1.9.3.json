@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "robbietilton-compositor",
+  "name": "Compositor",
+  "version": "1.9.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/robbietilton/Compositor/releases/download/v1.9.3/Compositor.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Compositor.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Compositor.app"
+      },
+      "sha256": "9264fca5dcc2bc1622263f3ee7e114781dd2ab6de299c53dcd10defd757211bb"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "robbietilton-compositor",
+    "url": "https://formulae.brew.sh/api/cask/robbietilton-compositor.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: compositor (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Photoshop alternative",
+  "homepage": "https://robbietilton.com/compositor",
+  "os": {
+    "min": "26"
+  }
+}

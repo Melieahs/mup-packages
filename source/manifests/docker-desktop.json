@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "docker-desktop",
     "url": "https://formulae.brew.sh/api/cask/docker-desktop.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -61,7 +61,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "App to build and share containerised applications and microservices",
   "homepage": "https://www.docker.com/products/docker-desktop",

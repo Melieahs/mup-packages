@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cc-switch",
+  "name": "CC Switch",
+  "version": "4.0.52",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/farion1231/cc-switch/releases/download/v4.0.52/CC-Switch-v4.0.52-macOS.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CC Switch.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CC Switch.app"
+      },
+      "sha256": "fcef38c92c776365b1dfdd84c6ebce0e164f58c00045c963f79935f54041b783"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cc-switch",
+    "url": "https://formulae.brew.sh/api/cask/cc-switch.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Configuration manager for AI coding agents",
+  "homepage": "https://github.com/farion1231/cc-switch",
+  "os": {
+    "min": "12"
+  }
+}

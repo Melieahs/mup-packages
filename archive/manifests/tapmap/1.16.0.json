@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "tapmap",
+  "name": "TapMap",
+  "version": "1.16.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/olalie/tapmap/releases/download/v1.16.0/TapMap-1.16.0-macos-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "TapMap.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TapMap.app"
+      },
+      "sha256": "5b3206348077291449069bf89884d322e79741223c6ef22294f4a07a03b4b007"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tapmap",
+    "url": "https://formulae.brew.sh/api/cask/tapmap.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Visualise network connections on an interactive world map",
+  "homepage": "https://tip.no/tapmap/"
+}

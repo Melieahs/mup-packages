@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "palmier-pro",
   "name": "Palmier Pro",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/palmier-io/palmier-pro/releases/download/v1.0.1/PalmierPro.dmg",
+      "url": "https://github.com/palmier-io/palmier-pro/releases/download/v1.0.2/PalmierPro.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "PalmierPro.app"
       },
-      "sha256": "24ab40e57092873f211dc103319f5dfee5c33307aed9f05d9ec101c052755d44"
+      "sha256": "b2bf977efb5bd5a8b600722ffe17f32099c4d6a722f2cbd73bdaf59103340f6d"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "palmier-pro",
     "url": "https://formulae.brew.sh/api/cask/palmier-pro.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Video Editor built for AI",
   "homepage": "https://www.palmier.io/",

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "nextpad-plus",
   "name": "Nextpad++",
-  "version": "1.1.3",
+  "version": "1.1.4",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/nextpad-plus-plus/nextpad-plus-plus-macos/releases/download/v1.1.3/Nextpad++v1.1.3.dmg",
+      "url": "https://github.com/nextpad-plus-plus/nextpad-plus-plus-macos/releases/download/v1.1.4/Nextpad++v1.1.4.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Nextpad++.app"
       },
-      "sha256": "b291b289f1dc8f625c449151332bd0d088f6f966fbe5144904b14dd8c056e701"
+      "sha256": "ed20c004934326fa821c8e764198959198504051417e8be1ef22e6d0055e6acf"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "nextpad++",
     "url": "https://formulae.brew.sh/api/cask/nextpad%2B%2B.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Unofficial native port of Notepad++",
   "homepage": "https://nextpad.org/",

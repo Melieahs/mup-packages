@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "glide",
   "name": "Glide",
-  "version": "0.2.18",
+  "version": "0.2.19",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/glide-wm/glide/releases/download/v0.2.18/Glide_0.2.18_x64.dmg",
+      "url": "https://github.com/glide-wm/glide/releases/download/v0.2.19/Glide_0.2.19_x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Glide.app"
       },
-      "sha256": "c498f0b9ae40ea63fb1955342374de93ad884e94e53941064faba098aebc2981"
+      "sha256": "5349174682c7ed2bdbc6a087075ccb93195c65b031dce7568fcc830d138a84f3"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "glide",
     "url": "https://formulae.brew.sh/api/cask/glide.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -45,7 +45,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Tiling window manager with tree layouts",
   "homepage": "https://glidewm.org/"

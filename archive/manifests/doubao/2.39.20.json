@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "doubao",
+  "name": "doubao",
+  "version": "2.39.20",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao_pc/2.39.20/Doubao_universal_2.39.20.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Doubao.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Doubao.app"
+      },
+      "sha256": "1b54ac3244c00c232815e0898e7e6858e1118953fd9af5506a772c7cc6e213fc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "doubao",
+    "url": "https://formulae.brew.sh/api/cask/doubao.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "AI chat assistant",
+  "homepage": "https://www.doubao.com/chat/",
+  "os": {
+    "min": "12"
+  }
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "qoder-cn",
   "name": "Qoder CN",
-  "version": "0.6.6",
+  "version": "0.6.8",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://static.qoder.com.cn/qoder-app/releases/0.6.6/Qoder-CN-mac-x64.zip",
+      "url": "https://static.qoder.com.cn/qoder-app/releases/0.6.8/Qoder-CN-mac-x64.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Qoder CN.app"
       },
-      "sha256": "16e3c3f3bc57171ac57e9c7efb1f3fea0e9b60db2fdc87390d9edf9d75db6cd1"
+      "sha256": "d669477e80c641789452091e6b59cab82b5f4d00228c82b995a44563b2451980"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "qoder-cn",
     "url": "https://formulae.brew.sh/api/cask/qoder-cn.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Agentic coding platform (China edition)",
   "homepage": "https://qoder.cn/",

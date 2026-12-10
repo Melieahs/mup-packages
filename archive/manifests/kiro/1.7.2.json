@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "kiro",
+  "name": "kiro",
+  "version": "1.7.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://prod.download.desktop.kiro.dev/releases/stable/darwin-x64/signed/1.7.2/kiro-ide-1.7.2-stable-darwin-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Kiro.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Kiro.app"
+      },
+      "sha256": "b3769e1c63ed00a0f42451c3c653e86c9be746e480423bea6bc83502829fe514"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "kiro",
+    "url": "https://formulae.brew.sh/api/cask/kiro.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Agent-centric IDE with spec-driven development",
+  "homepage": "https://kiro.dev/",
+  "os": {
+    "min": "13"
+  }
+}

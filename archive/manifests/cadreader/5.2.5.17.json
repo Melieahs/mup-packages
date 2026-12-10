@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "cadreader",
+  "name": "CADReader",
+  "version": "5.2.5.17",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://yuntu-f.kuaicad.com/app/CADReaderMac_5.2.5.17.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CAD快速看图.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CAD快速看图.app"
+      },
+      "sha256": "394370eccea5b90c485a1e389ebdf1027248ce976aa1f76a5bd5d00a7432312f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cadreader",
+    "url": "https://formulae.brew.sh/api/cask/cadreader.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "CAD drawing viewer",
+  "homepage": "https://cad.everdrawing.com/",
+  "notes": "aliases: CAD快速看图"
+}

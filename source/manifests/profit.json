@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "profit",
   "name": "Profit",
-  "version": "1.0.0.63-stable",
+  "version": "1.0.0.66-stable",
   "artifacts": [
     {
       "type": "app",
@@ -26,7 +26,7 @@
     "source": "homebrew-cask",
     "ref": "profit",
     "url": "https://formulae.brew.sh/api/cask/profit.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -38,12 +38,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Financial trading software from Nelogica",
   "homepage": "https://www.nelogica.com.br/",
   "os": {
-    "min": "12"
+    "min": "13"
   },
   "notes": "未校验（上游 no_check）"
 }

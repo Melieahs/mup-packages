@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "siyuan",
+  "name": "SiYuan",
+  "version": "3.9.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/siyuan-note/siyuan/releases/download/v3.9.0/siyuan-3.9.0-mac.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "SiYuan.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SiYuan.app"
+      },
+      "sha256": "86170dfa4d8b7f6d211613a3a2995383d9eb02cdd63fd6fa0e83fffd5303a918"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "siyuan",
+    "url": "https://formulae.brew.sh/api/cask/siyuan.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Local-first personal knowledge management system",
+  "homepage": "https://github.com/siyuan-note/siyuan",
+  "os": {
+    "min": "12"
+  }
+}

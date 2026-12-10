@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "reader",
   "name": "Readwise Reader",
-  "version": "0.1.3715",
+  "version": "0.1.3716",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/readwiseio/reader-desktop-releases/releases/download/reader-desktop-v0.1.3715/Reader_0.1.3715_universal.dmg",
+      "url": "https://github.com/readwiseio/reader-desktop-releases/releases/download/reader-desktop-v0.1.3716/Reader_0.1.3716_universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Reader.app"
       },
-      "sha256": "a6d2e0d9de65ec44f48b9161d6b2e580e2275b5dc534d0fee6c5c0ac28aa6229"
+      "sha256": "783b2125f73c40849a1949e42297e00a44d15c14623d5fe15aecd43edbb1a6fe"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "reader",
     "url": "https://formulae.brew.sh/api/cask/reader.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Save articles to read, highlight key content, and organise notes for review",
   "homepage": "https://readwise.io/read/"

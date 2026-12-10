@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "archivewebpage",
     "url": "https://formulae.brew.sh/api/cask/archivewebpage.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Archive webpages manually to WARC or WACZ files as you browse the web",
   "homepage": "https://archiveweb.page/",

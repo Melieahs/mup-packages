@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "rcmd",
   "name": "rcmd",
-  "version": "3.8.14",
+  "version": "3.8.15",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://files.lowtechguys.com/releases/rcmd-3.8.14.dmg",
+      "url": "https://files.lowtechguys.com/releases/rcmd-3.8.15.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "rcmd.app"
       },
-      "sha256": "99dfb124a97c007c579f52549820a03eab8dc7e5af962ba21952e13eed6f939e"
+      "sha256": "c303f019ca03309d7701ccce011380b07cbba659c9a0b9c92634939350d5eafc"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "rcmd",
     "url": "https://formulae.brew.sh/api/cask/rcmd.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "App switcher driven by the Right Command key",
   "homepage": "https://lowtechguys.com/rcmd/",

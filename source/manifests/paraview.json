@@ -27,7 +27,7 @@
     "source": "homebrew-cask",
     "ref": "paraview",
     "url": "https://formulae.brew.sh/api/cask/paraview.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -44,7 +44,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Data analysis and visualization application",
   "homepage": "https://www.paraview.org/",

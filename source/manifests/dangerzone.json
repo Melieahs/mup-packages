@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "dangerzone",
   "name": "Dangerzone",
-  "version": "0.11.1",
+  "version": "0.11.2",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/freedomofpress/dangerzone/releases/download/v0.11.1/Dangerzone-0.11.1-i686.dmg",
+      "url": "https://github.com/freedomofpress/dangerzone/releases/download/v0.11.2/Dangerzone-0.11.2-i686.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Dangerzone.app"
       },
-      "sha256": "d20c462a092398f14284d62803169c04bb626304f91623341ff39a782eab35e1"
+      "sha256": "f74b45379d14a2289d23abd4508282f4a375295bab7b9466489fb4017bc3c454"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "dangerzone",
     "url": "https://formulae.brew.sh/api/cask/dangerzone.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Convert potentially dangerous PDFs or Office documents into safe PDFs",
   "homepage": "https://dangerzone.rocks/"

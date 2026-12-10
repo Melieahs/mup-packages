@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "db-browser-for-sqlcipher",
+  "name": "DB Browser for SQLCipher Nightly",
+  "version": "20261210",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/sqlitebrowser/sqlitebrowser/releases/download/nightly/DB.Browser.for.SQLCipher-universal_20261210.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "DB Browser for SQLCipher Nightly.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "DB Browser for SQLCipher Nightly.app"
+      },
+      "sha256": "f3450f5a6902c179d509acd9940d527c17b4ee4a5e9e6667f4e3611673f9dcf4"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "db-browser-for-sqlcipher@nightly",
+    "url": "https://formulae.brew.sh/api/cask/db-browser-for-sqlcipher%40nightly.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Database browser for SQLCipher",
+  "homepage": "https://sqlitebrowser.org/",
+  "notes": "token: db-browser-for-sqlcipher@nightly"
+}

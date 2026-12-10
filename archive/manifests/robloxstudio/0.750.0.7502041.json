@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "robloxstudio",
+  "name": "Roblox Studio",
+  "version": "0.750.0.7502041",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://setup.rbxcdn.com/mac/version-ed98e7d3e6014219-RobloxStudioApp.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "RobloxStudio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "RobloxStudio.app"
+      },
+      "sha256": "f2a5e573eedc88b383984461948a4b944d485f882d21184eb64056cb1d0d8b03"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "robloxstudio",
+    "url": "https://formulae.brew.sh/api/cask/robloxstudio.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Roblox IDE to build your experiences",
+  "homepage": "https://create.roblox.com/",
+  "notes": "build: ed98e7d3e6014219"
+}

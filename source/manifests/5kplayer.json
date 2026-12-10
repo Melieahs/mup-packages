@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "5kplayer",
     "url": "https://formulae.brew.sh/api/cask/5kplayer.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -35,7 +35,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Play 4K/1080p/360-degree video, MP3/AAC/APE/FLAC music without quality loss",
   "homepage": "https://www.5kplayer.com/",

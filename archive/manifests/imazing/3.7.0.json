@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "imazing",
+  "name": "iMazing",
+  "version": "3.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.imazing.com/mac/iMazing/3.7.0.25729/iMazing_3.7.0.25729.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "iMazing.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "iMazing.app"
+      },
+      "sha256": "c5cbfca9e77c6b639468210cbaa2382bf1c030f15208f92f6fa8cb0e531642e0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "imazing",
+    "url": "https://formulae.brew.sh/api/cask/imazing.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "iPhone management application",
+  "homepage": "https://imazing.com/",
+  "notes": "build: 25729"
+}

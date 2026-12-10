@@ -26,7 +26,7 @@
     "source": "homebrew-cask",
     "ref": "cinebench",
     "url": "https://formulae.brew.sh/api/cask/cinebench.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -38,7 +38,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Hardware benchmarking utility",
   "homepage": "https://www.maxon.net/products/cinebench/",

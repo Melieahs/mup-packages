@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "msgfiler",
+  "name": "MsgFiler",
+  "version": "4.3.4.74",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://files.msgfiler.com/MsgFiler_4.3.4.74_20261209_091855.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MsgFiler 4.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MsgFiler 4.app"
+      },
+      "sha256": "ce58c2d0bea1c24e8d1594bfbdc30389d58b871bfbf848d37dd6f207fb39e224"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "msgfiler",
+    "url": "https://formulae.brew.sh/api/cask/msgfiler.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Keyboard-based email filing application for Apple Mail",
+  "homepage": "https://msgfiler.com/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 20261209,091855"
+}

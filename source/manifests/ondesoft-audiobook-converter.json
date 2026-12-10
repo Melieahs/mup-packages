@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "ondesoft-audiobook-converter",
     "url": "https://formulae.brew.sh/api/cask/ondesoft-audiobook-converter.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -35,7 +35,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Audiobook converter",
   "homepage": "https://www.ondesoft.com/audible-audiobook-converter.html",

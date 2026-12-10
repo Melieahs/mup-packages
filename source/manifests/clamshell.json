@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "clamshell",
   "name": "Clamshell",
-  "version": "2.2.1",
+  "version": "2.2.2",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://clamshell.dev/Clamshell-2.2.1-254.dmg",
+      "url": "https://clamshell.dev/Clamshell-2.2.2-255.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Clamshell.app"
       },
-      "sha256": "d694af503fb28fb01b038cbea462a78605d3a1de79e343108648b33529552899"
+      "sha256": "ac8912c69fcbe1d33e7630c75f7869c07fe6851f4a0309dfedc0370154337552"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "clamshell",
     "url": "https://formulae.brew.sh/api/cask/clamshell.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,12 +41,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Keep the computer awake with the lid closed and the built-in display dark",
   "homepage": "https://clamshell.dev/",
   "os": {
     "min": "14"
   },
-  "notes": "build: 254"
+  "notes": "build: 255"
 }

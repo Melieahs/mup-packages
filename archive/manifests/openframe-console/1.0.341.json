@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "openframe-console",
+  "name": "OpenFrame Console",
+  "version": "1.0.341",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/flamingo-stack/openframe-oss-frontend/releases/download/1.0.341/OpenFrame-Console_1.0.341_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OpenFrame Console.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenFrame Console.app"
+      },
+      "sha256": "86f55dcadd02bca89f7d4ac4c1defa45e06505acdcd241468d0b97de7b220771"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "openframe-console",
+    "url": "https://formulae.brew.sh/api/cask/openframe-console.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Desktop client for IT management notifications and sessions",
+  "homepage": "https://openframe.ai/"
+}

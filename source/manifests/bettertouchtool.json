@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "bettertouchtool",
   "name": "BetterTouchTool",
-  "version": "6.1225",
+  "version": "6.1230",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://folivora.ai/releases/btt6.1225-2026120805.zip",
+      "url": "https://folivora.ai/releases/btt6.1230-2026120904.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "BetterTouchTool.app"
       },
-      "sha256": "5119e2cdb34fb64767a9e1af35195cfd4b564fed2a31fbbc9deb14ed8a94b3d9"
+      "sha256": "bc74ebfd92de70c2558db0475aa9047e50202057b6fbd9731af35276e2256931"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "bettertouchtool",
     "url": "https://formulae.brew.sh/api/cask/bettertouchtool.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,12 +41,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Tool to customise input devices and automate computer systems",
   "homepage": "https://folivora.ai/",
   "os": {
     "min": "12"
   },
-  "notes": "build: 2026120805"
+  "notes": "build: 2026120904"
 }

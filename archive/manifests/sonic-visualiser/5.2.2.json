@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "sonic-visualiser",
+  "name": "Sonic Visualiser",
+  "version": "5.2.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/sonic-visualiser/sonic-visualiser/releases/download/sv_v5.2.2/Sonic.Visualiser.5.2.2.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Sonic Visualiser.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Sonic Visualiser.app"
+      },
+      "sha256": "e505b1044444a3b763424e31a9b205ce9dbf26f535a6a1bca73008be34afd34d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "sonic-visualiser",
+    "url": "https://formulae.brew.sh/api/cask/sonic-visualiser.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Visualisation, analysis, and annotation of music audio recordings",
+  "homepage": "https://www.sonicvisualiser.org/"
+}

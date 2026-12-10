@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "osmates",
+  "name": "OSMates",
+  "version": "0.5.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/osmates/osmates/releases/download/v0.5.0-beta.1/OSMates-0.5.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OSMates.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OSMates.app"
+      },
+      "sha256": "1d40f0d3976156b75827a9ed00cb7b24f448d3edffeef0e450600138a53a1459"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "osmates",
+    "url": "https://formulae.brew.sh/api/cask/osmates.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Virtual machine manager that AI agents can control",
+  "homepage": "https://osmates.com/",
+  "os": {
+    "min": "26"
+  }
+}

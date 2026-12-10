@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "touchosc-editor",
     "url": "https://formulae.brew.sh/api/cask/touchosc-editor.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Modular touch control surface editor for OSC & MIDI",
   "homepage": "https://hexler.net/touchosc-mk1"

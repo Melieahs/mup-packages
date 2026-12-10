@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "open-science",
   "name": "Open Science",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/aipoch/open-science/releases/download/v1.4.2/aipoch-open-science-1.4.2-mac-x64.dmg",
+      "url": "https://github.com/aipoch/open-science/releases/download/v1.4.3/aipoch-open-science-1.4.3-mac-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Open-Science.app"
       },
-      "sha256": "922d3b2215a1a23768ad53d466bff9e3696aaafca79909ada80234b284d14c82"
+      "sha256": "eed57244c7b0e33fc374ffbd00f06c1d6099c29a62f4d3e337ab39235d6b6127"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "open-science",
     "url": "https://formulae.brew.sh/api/cask/open-science.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "AI research workbench with scientific agents and notebooks",
   "homepage": "https://aipoch.com/open-science",

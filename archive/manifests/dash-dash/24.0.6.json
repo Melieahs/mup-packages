@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "dash-dash",
+  "name": "Dash",
+  "version": "24.0.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/dashpay/dash/releases/download/v24.0.6/dashcore-24.0.6-x86_64-apple-darwin.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Dash-Qt.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dash-Qt.app"
+      },
+      "sha256": "09913164eb43bf7123c175b860a4867cd5dca8b05338a5d0b04da1cde0e8df92"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dash-dash",
+    "url": "https://formulae.brew.sh/api/cask/dash-dash.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:preflight_steps",
+      "reason": "P0 不执行安装前步骤"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Dash - Reinventing Cryptocurrency",
+  "homepage": "https://www.dash.org/",
+  "os": {
+    "min": "14"
+  }
+}

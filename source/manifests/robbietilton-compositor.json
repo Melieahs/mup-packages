@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "robbietilton-compositor",
   "name": "Compositor",
-  "version": "1.9.2",
+  "version": "1.9.3",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/robbietilton/Compositor/releases/download/v1.9.2/Compositor.dmg",
+      "url": "https://github.com/robbietilton/Compositor/releases/download/v1.9.3/Compositor.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Compositor.app"
       },
-      "sha256": "c4d0ea35215347076d9d5b6b5293e4e88d3855550b2067d1830929b8712d96f6"
+      "sha256": "9264fca5dcc2bc1622263f3ee7e114781dd2ab6de299c53dcd10defd757211bb"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "robbietilton-compositor",
     "url": "https://formulae.brew.sh/api/cask/robbietilton-compositor.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Photoshop alternative",
   "homepage": "https://robbietilton.com/compositor",

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "nod",
+  "name": "Nod",
+  "version": "0.10.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.11/nod-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Nod.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Nod.app"
+      },
+      "sha256": "b998736064e06af1e82d56984c58ff7d533ec1fa69c47c81c537b187d0247d0a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nod",
+    "url": "https://formulae.brew.sh/api/cask/nod.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Personal AI agent",
+  "homepage": "https://nod.n8n.io/",
+  "os": {
+    "min": "14"
+  }
+}

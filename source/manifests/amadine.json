@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "amadine",
   "name": "Amadine",
-  "version": "1.8.5",
+  "version": "1.8.6",
   "artifacts": [
     {
       "type": "app",
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "amadine",
     "url": "https://formulae.brew.sh/api/cask/amadine.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -35,7 +35,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Vector graphic and illustration software",
   "homepage": "https://amadine.com/",

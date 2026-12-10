@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "wailbrew",
   "name": "WailBrew",
-  "version": "0.15.3",
+  "version": "0.15.4",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://github.com/wickenico/WailBrew/releases/download/v0.15.3/wailbrew-v0.15.3.zip",
+      "url": "https://github.com/wickenico/WailBrew/releases/download/v0.15.4/wailbrew-v0.15.4.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "WailBrew.app"
       },
-      "sha256": "f4a29a8e2b4963ed0f780caa0134a5429310e0dffc20150e6d2076d6e006751e"
+      "sha256": "96dc20baa71f38564d6b2959a5240327b872c72aaabb64c7bc0a17ae5a93135c"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "wailbrew",
     "url": "https://formulae.brew.sh/api/cask/wailbrew.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Manage Homebrew packages with a UI",
   "homepage": "https://github.com/wickenico/WailBrew",

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "yandex-music",
   "name": "Yandex Music",
-  "version": "5.130.1",
+  "version": "5.131.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://desktop.app.music.yandex.net/stable/Yandex_Music_universal_5.130.1.dmg",
+      "url": "https://desktop.app.music.yandex.net/stable/Yandex_Music_universal_5.131.0.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Яндекс Музыка.app"
       },
-      "sha256": "8380ee2a8d4837b6f82d3325c41553fa3e8903be157fdaac87283275b090867b"
+      "sha256": "73ab027caf038f8d263c209a9f86c5763230df9bd861f3d5c096e699947f6b67"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "yandex-music",
     "url": "https://formulae.brew.sh/api/cask/yandex-music.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Tune in to Yandex Music and get personal recommendations",
   "homepage": "https://music.yandex.ru/",

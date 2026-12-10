@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "bloom",
+  "name": "Bloom",
+  "version": "1.6.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://bloomapp.club/downloads/bloom/Bloom-v1.6.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Bloom.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Bloom.app"
+      },
+      "sha256": "7f663725279451717c1f091730e84640c5688304411fa336b869c59da3e08a3d",
+      "headers": {
+        "referer": "https://bloomapp.club"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "bloom",
+    "url": "https://formulae.brew.sh/api/cask/bloom.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "File manager",
+  "homepage": "https://bloomapp.club/",
+  "os": {
+    "min": "14"
+  }
+}

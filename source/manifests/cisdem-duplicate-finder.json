@@ -26,7 +26,7 @@
     "source": "homebrew-cask",
     "ref": "cisdem-duplicate-finder",
     "url": "https://formulae.brew.sh/api/cask/cisdem-duplicate-finder.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -38,7 +38,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Duplicate Finder",
   "homepage": "https://www.cisdem.com/duplicate-finder.html",

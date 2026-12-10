@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "rhino-app",
   "name": "Rhinoceros",
-  "version": "8.38.26342.07002",
+  "version": "8.38.26343.13002",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://files.mcneel.com/rhino/8/mac/releases/rhino_8.38.26342.07002.dmg",
+      "url": "https://files.mcneel.com/rhino/8/mac/releases/rhino_8.38.26343.13002.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Rhino 8.app"
       },
-      "sha256": "e3134291dbd0aeae3af10f1dc60baa5a788208c9d5c81e261a270366eed04049"
+      "sha256": "72e1556822cf93c75519ea67ba523d83f56c6544b267b565e1ed1040f477025d"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "rhino-app",
     "url": "https://formulae.brew.sh/api/cask/rhino-app.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "3D model creator",
   "homepage": "https://www.rhino3d.com/",

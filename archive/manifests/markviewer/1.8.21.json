@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "markviewer",
+  "name": "MarkViewer",
+  "version": "1.8.21",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/SeungbinBaik/markviewer-releases/releases/download/v1.8.21/MarkViewer.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "MarkViewer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "MarkViewer.app"
+      },
+      "sha256": "4eaec81f875778f4004f469dff53ea6436fd5f4275679175db9564c97c09e5d0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "markviewer",
+    "url": "https://formulae.brew.sh/api/cask/markviewer.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Minimal markdown editor",
+  "homepage": "https://markviewer.com/"
+}

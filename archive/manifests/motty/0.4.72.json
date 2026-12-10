@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "motty",
+  "name": "Motty",
+  "version": "0.4.72",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/t8y2/motty/releases/download/v0.4.72/motty-0.4.72-darwin-amd64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Motty.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Motty.app"
+      },
+      "sha256": "7af5f12d4df363972b5c06f4c5a4396486f0bbcc2c5672ee4d01f6c49d9e6dd6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "motty",
+    "url": "https://formulae.brew.sh/api/cask/motty.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "SSH and SFTP client",
+  "homepage": "https://motty.page/",
+  "os": {
+    "min": "12"
+  }
+}

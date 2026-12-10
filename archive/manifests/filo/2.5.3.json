@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "filo",
+  "name": "FiloMail",
+  "version": "2.5.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.filomail.com/mac_upgrade/versions/latest/prod/x64/Filo-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Filo.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Filo.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "filo",
+    "url": "https://formulae.brew.sh/api/cask/filo.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "AI-powered email client designed for Gmail",
+  "homepage": "https://www.filomail.com/",
+  "notes": "未校验（上游 no_check）"
+}

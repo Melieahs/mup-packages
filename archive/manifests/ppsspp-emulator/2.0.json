@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ppsspp-emulator",
+  "name": "PPSSPP",
+  "version": "2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.ppsspp.org/files/2_0/PPSSPP_macOS.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "PPSSPPSDL.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PPSSPPSDL.app"
+      },
+      "sha256": "480a0d02acbf41cee200bc7ec8db0c51a8013625140adfc406c5ec9a08ebe286"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ppsspp-emulator",
+    "url": "https://formulae.brew.sh/api/cask/ppsspp-emulator.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "PSP emulator",
+  "homepage": "https://www.ppsspp.org/",
+  "os": {
+    "min": "12"
+  }
+}

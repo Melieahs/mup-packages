@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "eclipse-jee",
   "name": "Eclipse IDE for Java EE Developers",
-  "version": "4.41",
+  "version": "4.42",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2026-09/R/eclipse-jee-2026-09-R-macosx-cocoa-x86_64.dmg&mirror_id=1",
+      "url": "https://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/2026-12/R/eclipse-jee-2026-12-R-macosx-cocoa-x86_64.dmg&mirror_id=1",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Eclipse.app"
       },
-      "sha256": "b0a68fea4bd0d5070aa2632ada5d91c3ba01722ade7a15ec26676e1c35815aaa"
+      "sha256": "255ffb1ab025848a75af466a1833059bc3a12c82c538cda256e10a85e3172e9e"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "eclipse-jee",
     "url": "https://formulae.brew.sh/api/cask/eclipse-jee.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -41,9 +41,9 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Eclipse IDE for Java EE developers",
   "homepage": "https://eclipse.org/",
-  "notes": "build: 2026-09; eclipse-jee requires Java. You can install the latest version with:\n  brew install --cask temurin"
+  "notes": "build: 2026-12; eclipse-jee requires Java. You can install the latest version with:\n  brew install --cask temurin"
 }

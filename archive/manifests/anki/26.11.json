@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "anki",
+  "name": "Anki",
+  "version": "26.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/ankitects/anki/releases/download/26.11/anki-26.11-mac-intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Anki.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Anki.app"
+      },
+      "sha256": "eea84c40d4c6067fcec29830d45f2c9524b2214e520c982994c5e1e79b08e553"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "anki",
+    "url": "https://formulae.brew.sh/api/cask/anki.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Memory training application",
+  "homepage": "https://apps.ankiweb.net/"
+}

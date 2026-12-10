@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "kiro",
   "name": "kiro",
-  "version": "1.6.42",
+  "version": "1.7.2",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://prod.download.desktop.kiro.dev/releases/stable/darwin-x64/signed/1.6.42/kiro-ide-1.6.42-stable-darwin-x64.dmg",
+      "url": "https://prod.download.desktop.kiro.dev/releases/stable/darwin-x64/signed/1.7.2/kiro-ide-1.7.2-stable-darwin-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Kiro.app"
       },
-      "sha256": "d82ef27916a52056033e1d3adfe4ae8d8d98a1d08a2b92503c0e2fb8774f9591"
+      "sha256": "b3769e1c63ed00a0f42451c3c653e86c9be746e480423bea6bc83502829fe514"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "kiro",
     "url": "https://formulae.brew.sh/api/cask/kiro.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Agent-centric IDE with spec-driven development",
   "homepage": "https://kiro.dev/",

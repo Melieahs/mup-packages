@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "mumuplayer",
   "name": "Mumu Player Pro",
-  "version": "1.10.7",
+  "version": "1.10.10",
   "artifacts": [
     {
       "type": "app",
       "format": "tar",
-      "url": "https://a11.gdl.netease.com/MuMuPlayer_1.10.7_default.tar.gz",
+      "url": "https://a11.gdl.netease.com/MuMuPlayer_1.10.10_default.tar.gz",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "MuMuPlayer.app"
       },
-      "sha256": "158dfc8c8d2fb8d795779a2203a17f791d6356a2a8940bb374c2e3c9c6d59555"
+      "sha256": "f0d4bd0d11ac3cfbec1f0b31b51b28a91ca220f212b4dd604e780682b33a8a0a"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "mumuplayer",
     "url": "https://formulae.brew.sh/api/cask/mumuplayer.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Android emulator",
   "homepage": "https://mumu.163.com/mac/",

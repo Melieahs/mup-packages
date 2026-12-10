@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "zed",
   "name": "Zed",
-  "version": "1.31.0",
+  "version": "1.32.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/zed-industries/zed/releases/download/v1.31.0/Zed-x86_64.dmg",
+      "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0/Zed-x86_64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Zed.app"
       },
-      "sha256": "98abce659bd96daaa19ede1861fb99db3e6bf6c21dcb7987558375310e846350"
+      "sha256": "5cd5b054c87d5610102c1a2c62e509c6314a590feb9a3c4b660dd33c132d3f8a"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "zed",
     "url": "https://formulae.brew.sh/api/cask/zed.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -45,7 +45,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Multiplayer code editor",
   "homepage": "https://zed.dev/",

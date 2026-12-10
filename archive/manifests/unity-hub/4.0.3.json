@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "unity-hub",
+  "name": "Unity Hub",
+  "version": "4.0.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://public-cdn.cloud.unity3d.com/hub/prod/4.0.3/UnityHubSetup-4.0.3-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Unity Hub.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Unity Hub.app"
+      },
+      "sha256": "3b44a0f31403e7d608b267b5cd5b16efed970a08a89cf99ae185a110df381efe"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "unity-hub",
+    "url": "https://formulae.brew.sh/api/cask/unity-hub.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: unity-hub@beta (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Management tool for Unity",
+  "homepage": "https://docs.unity.com/en-us/hub",
+  "os": {
+    "min": "13"
+  }
+}

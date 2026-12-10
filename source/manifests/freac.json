@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "freac",
     "url": "https://formulae.brew.sh/api/cask/freac.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Audio converter and CD ripper",
   "homepage": "https://www.freac.org/"

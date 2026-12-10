@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "grok-build-app",
+  "name": "Grok Build",
+  "version": "3.34.7",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://downloads.cursor.com/production/10b615d7de9ede7eac520f24017dcc3f9ac8cdbc/darwin/x64/Cursor-darwin-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Grok Build.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Grok Build.app"
+      },
+      "sha256": "1f5afb6a2af53a176969a9bd3e895ad8fd9c49c38b1be6229dc93ef7b9d02487"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "grok-build-app",
+    "url": "https://formulae.brew.sh/api/cask/grok-build-app.json",
+    "syncedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-10T11:56:31.000Z"
+  },
+  "description": "Write, edit, and chat about your code with AI",
+  "homepage": "https://www.cursor.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 10b615d7de9ede7eac520f24017dcc3f9ac8cdbc; aliases: Cursor"
+}

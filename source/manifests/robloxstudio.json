@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "robloxstudio",
   "name": "Roblox Studio",
-  "version": "0.749.0.7491426",
+  "version": "0.750.0.7502041",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://setup.rbxcdn.com/mac/version-988433bc75bf4bec-RobloxStudioApp.zip",
+      "url": "https://setup.rbxcdn.com/mac/version-ed98e7d3e6014219-RobloxStudioApp.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "RobloxStudio.app"
       },
-      "sha256": "a59c6b943f060038b973803e810c5804cbd97839209550b5af1f297b3c4387ab"
+      "sha256": "f2a5e573eedc88b383984461948a4b944d485f882d21184eb64056cb1d0d8b03"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "robloxstudio",
     "url": "https://formulae.brew.sh/api/cask/robloxstudio.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,9 +36,9 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Roblox IDE to build your experiences",
   "homepage": "https://create.roblox.com/",
-  "notes": "build: 988433bc75bf4bec"
+  "notes": "build: ed98e7d3e6014219"
 }

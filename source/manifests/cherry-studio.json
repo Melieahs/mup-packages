@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "cherry-studio",
   "name": "Cherry Studio",
-  "version": "2.2.7",
+  "version": "2.2.8",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.7/Cherry-Studio-2.2.7-mac-x64.dmg",
+      "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.8/Cherry-Studio-2.2.8-mac-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Cherry Studio.app"
       },
-      "sha256": "ecc2e1b28e9b6aeea9b2fafaf7e56f1fc1f746718d4f466c9d3c35219f97da75"
+      "sha256": "df732242f00f5e37eee74c007d40aa397f61cb55a149b978a51f799f545bbc55"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "cherry-studio",
     "url": "https://formulae.brew.sh/api/cask/cherry-studio.json",
-    "syncedAt": "2026-12-09T16:07:20.000Z"
+    "syncedAt": "2026-12-10T11:56:31.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-09T16:07:20.000Z"
+    "convertedAt": "2026-12-10T11:56:31.000Z"
   },
   "description": "Desktop client that supports multiple LLM providers",
   "homepage": "https://www.cherry-ai.com/",
