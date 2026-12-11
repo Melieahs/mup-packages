@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "another-redis-desktop-manager",
   "name": "Another Redis Desktop Manager",
-  "version": "1.7.4",
+  "version": "1.7.6",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/qishibo/AnotherRedisDesktopManager/releases/download/v1.7.4/Another-Redis-Desktop-Manager-mac-1.7.4-x64.dmg",
+      "url": "https://github.com/qishibo/AnotherRedisDesktopManager/releases/download/v1.7.6/Another-Redis-Desktop-Manager-mac-1.7.6-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Another Redis Desktop Manager.app"
       },
-      "sha256": "da9d453274efda8a764bb9d0ac511004175e23f8ac705920381226f1f3c29ff6"
+      "sha256": "ebec845bd1f19a9aad78705b351a51b27d7df9d76f612e94cbe112af945e2b5d"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "another-redis-desktop-manager",
     "url": "https://formulae.brew.sh/api/cask/another-redis-desktop-manager.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Redis desktop manager",
   "homepage": "https://github.com/qishibo/AnotherRedisDesktopManager/"

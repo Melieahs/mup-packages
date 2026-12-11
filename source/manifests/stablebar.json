@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "stablebar",
   "name": "StableBar",
-  "version": "0.21.0",
+  "version": "0.22.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/stablebox/StableBar/releases/download/v0.21.0/StableBar.dmg",
+      "url": "https://github.com/stablebox/StableBar/releases/download/v0.22.0/StableBar.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "StableBar.app"
       },
-      "sha256": "d80da05f0152ac310dd8bdd603ee3a187cb35154d17eb702d307fe2202c96e2d"
+      "sha256": "cd65c7fb2b0b11f94f23f32a979ba8d1643483186819adad9a819d04e1ab355c"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "stablebar",
     "url": "https://formulae.brew.sh/api/cask/stablebar.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Configurable menu bar",
   "homepage": "https://stablebar.app/",

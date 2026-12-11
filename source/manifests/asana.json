@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "asana",
   "name": "Asana",
-  "version": "2.12.0",
+  "version": "2.12.1",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://desktop-downloads.asana.com/darwin_x64/prod/v2.12.0/Asana-darwin-x64-2.12.0.zip",
+      "url": "https://desktop-downloads.asana.com/darwin_x64/prod/v2.12.1/Asana-darwin-x64-2.12.1.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Asana.app"
       },
-      "sha256": "384046b555c6b5c32e0be8e0125a1934d40d19b058997b9a08cd0243c9a47906"
+      "sha256": "f030f4a38628ebc496b2c9575d401bc401c2dd0810f2a3d1c1d110dbb2ab58f9"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "asana",
     "url": "https://formulae.brew.sh/api/cask/asana.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Manage team projects and tasks",
   "homepage": "https://asana.com/",

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "wechatwebdevtools",
+  "name": "Wechat DevTools",
+  "version": "2.02.2612010",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dldir1.qq.com/WechatWebDev/release/be1ec64cf6184b0fa64091919793f068/wechat_devtools_2.02.2612010_darwin_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "wechatwebdevtools.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "wechatwebdevtools.app"
+      },
+      "sha256": "f608b93250e961ac1d63895a0927086dd612386e86278eb4d6b74bb75bec6d6e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wechatwebdevtools",
+    "url": "https://formulae.brew.sh/api/cask/wechatwebdevtools.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Wechat DevTools for Official Account and Mini Program development",
+  "homepage": "https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html",
+  "notes": "aliases: 微信开发者工具"
+}

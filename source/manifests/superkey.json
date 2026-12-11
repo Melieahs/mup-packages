@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "superkey",
   "name": "Superkey",
-  "version": "1.69",
+  "version": "1.70",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://superkey.app/downloads/Superkey1.69.dmg",
+      "url": "https://superkey.app/downloads/Superkey1.70.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Superkey.app"
       },
-      "sha256": "33c94a8c43b9eeedea8fddfca44b67eb0f5f6ce7893ab5d2a18f9a2ce8d322c1"
+      "sha256": "e488ba92fa5fc02e2ac973c64cb0a1e33bf4510f83df7fe93c9fc5676361385c"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "superkey",
     "url": "https://formulae.brew.sh/api/cask/superkey.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Search and click text anywhere on screen",
   "homepage": "https://superkey.app/",

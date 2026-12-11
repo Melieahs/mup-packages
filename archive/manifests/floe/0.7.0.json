@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "floe",
+  "name": "Floe",
+  "version": "0.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/thaw-app/floe-updates/releases/download/0.7.0/Floe_0.7.0.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Floe.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Floe.app"
+      },
+      "sha256": "350fa057ca8f1040ff36abbd1db58a9263704e381b3183640ecb4fb6339ed23d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "floe",
+    "url": "https://formulae.brew.sh/api/cask/floe.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Application launcher and command palette",
+  "homepage": "https://www.getthaw.app/floe",
+  "os": {
+    "min": "26"
+  }
+}

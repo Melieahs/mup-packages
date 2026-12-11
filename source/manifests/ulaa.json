@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "ulaa",
   "name": "Ulaa Browser",
-  "version": "2.53.2",
+  "version": "2.54.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://downloads.zohocdn.com/ulaa-browser/release/mac/stable/x64/Ulaa-Browser-v2.53.2-x64.dmg",
+      "url": "https://downloads.zohocdn.com/ulaa-browser/release/mac/stable/x64/Ulaa-Browser-v2.54.0-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Ulaa.app"
       },
-      "sha256": "d394198dd69c440302231bca7eb729d0a5752c91806738286b6646ee37bc09b4"
+      "sha256": "a669820b6470857bb224fafacfbe9dcbcfb01dfbdfb574713cfcff5e66e16f5d"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "ulaa",
     "url": "https://formulae.brew.sh/api/cask/ulaa.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Privacy-centric browser with advanced tracking protection",
   "homepage": "https://ulaa.com/",

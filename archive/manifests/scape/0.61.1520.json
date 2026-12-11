@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "scape",
+  "name": "Scape",
+  "version": "0.61.1520",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://api.v2.scape.app/desktop/download?arch=x64&platform=darwin",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Scape.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Scape.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "scape",
+    "url": "https://formulae.brew.sh/api/cask/scape.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Email client with an AI assistant",
+  "homepage": "https://scape.app/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

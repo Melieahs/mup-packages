@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "thebrowsercompany-dia",
   "name": "Dia",
-  "version": "1.60.1",
+  "version": "1.61.0",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://releases.diabrowser.com/release/Dia-1.60.1-92169.zip",
+      "url": "https://releases.diabrowser.com/release/Dia-1.61.0-93049.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Dia.app"
       },
-      "sha256": "7c185419f0d7e15d0998632ae482b4a27abda21350d901e867e1971b085e800c"
+      "sha256": "540942432d33fb4702b8eea47a9b2f2ae455c9e52be1d932e00cd2fbec12a93c"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "thebrowsercompany-dia",
     "url": "https://formulae.brew.sh/api/cask/thebrowsercompany-dia.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,12 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Web browser",
   "homepage": "https://www.diabrowser.com/",
   "os": {
     "min": "14"
   },
-  "notes": "build: 92169"
+  "notes": "build: 93049"
 }

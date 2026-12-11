@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "oxideterm",
   "name": "OxideTerm",
-  "version": "2.5.1",
+  "version": "2.5.2",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.1/OxideTerm_2.5.1_macos_x64.dmg",
+      "url": "https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.5.2/OxideTerm_2.5.2_macos_x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "OxideTerm.app"
       },
-      "sha256": "38fa03ba4df03fd1d476d9b8277e368289c2c79edf86db65dff5cefa36345abd"
+      "sha256": "3dbf32dc33299fa47e312c5ebe62f52df2be3219c792652e7d137148e1e2fa9f"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "oxideterm",
     "url": "https://formulae.brew.sh/api/cask/oxideterm.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "SSH client and terminal emulator",
   "homepage": "https://oxideterm.app/",

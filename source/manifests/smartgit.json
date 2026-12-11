@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "smartgit",
   "name": "SmartGit",
-  "version": "26.2.029",
+  "version": "26.2.030",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download.smartgit.dev/smartgit/smartgit-26_2_029-macos-x86_64.dmg",
+      "url": "https://download.smartgit.dev/smartgit/smartgit-26_2_030-macos-x86_64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "SmartGit.app"
       },
-      "sha256": "36849444f4d552cfb9f7ec713ceb10c010333e3d2267ec2a4521af4b2553ef19"
+      "sha256": "570f9f13204614b9dcd449e1995357fc581f2655afa662ae6b29c529cb6b38b9"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "smartgit",
     "url": "https://formulae.brew.sh/api/cask/smartgit.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Git client",
   "homepage": "https://www.smartgit.dev/",

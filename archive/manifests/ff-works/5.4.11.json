@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "ff-works",
+  "name": "ff·Works",
+  "version": "5.4.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://www.ffworks.net/ffWorks.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "ff·Works.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ff·Works.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ff-works",
+    "url": "https://formulae.brew.sh/api/cask/ff-works.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Video-encoding and transcoding app",
+  "homepage": "https://www.ffworks.net/",
+  "notes": "未校验（上游 no_check）"
+}

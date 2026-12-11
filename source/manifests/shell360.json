@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "shell360",
   "name": "Shell360",
-  "version": "0.2.9",
+  "version": "0.2.10",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/nashaofu/shell360/releases/download/v0.2.9/Shell360_0.2.9_x64.dmg",
+      "url": "https://github.com/nashaofu/shell360/releases/download/v0.2.10/Shell360_0.2.10_x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Shell360.app"
       },
-      "sha256": "c5cf087d7ae57252d1b6f32fc0652dc1778ff94d07f9ad6d6cea1b66628033f7"
+      "sha256": "1aeba0be33fea8e3b5142a7a85c8f776a3efc84e3a7c98c94c28f07eee678e00"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "shell360",
     "url": "https://formulae.brew.sh/api/cask/shell360.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Cross-platform SSH & SFTP client",
   "homepage": "https://github.com/nashaofu/shell360"

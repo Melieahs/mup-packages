@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "another-redis-desktop-manager",
+  "name": "Another Redis Desktop Manager",
+  "version": "1.7.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/qishibo/AnotherRedisDesktopManager/releases/download/v1.7.6/Another-Redis-Desktop-Manager-mac-1.7.6-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Another Redis Desktop Manager.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Another Redis Desktop Manager.app"
+      },
+      "sha256": "ebec845bd1f19a9aad78705b351a51b27d7df9d76f612e94cbe112af945e2b5d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "another-redis-desktop-manager",
+    "url": "https://formulae.brew.sh/api/cask/another-redis-desktop-manager.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Redis desktop manager",
+  "homepage": "https://github.com/qishibo/AnotherRedisDesktopManager/"
+}

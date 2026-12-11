@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "data-science-studio",
     "url": "https://formulae.brew.sh/api/cask/data-science-studio.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Quick experimentation and operationalization for machine learning at scale",
   "homepage": "https://www.dataiku.com/"

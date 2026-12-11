@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "id": "futubull",
+  "name": "Futubull",
+  "version": "16.43.27908",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://softwaredownload.futunn.com/FTNN_desktop_16.43.27908_Website.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "富途牛牛.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "富途牛牛.app"
+      },
+      "sha256": "5497b1db0b416fe821ebc6072288e1ae081dadad6fa9124402ef962d34e5656a",
+      "headers": {
+        "referer": "https://www.futunn.com/",
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "futubull",
+    "url": "https://formulae.brew.sh/api/cask/futubull.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:app",
+      "reason": "附加应用 Futubull.app，P0 只安装主应用"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Trading application",
+  "homepage": "https://www.futunn.com/",
+  "notes": "aliases: FutuNiuniu"
+}

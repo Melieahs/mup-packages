@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "nitro-pdf-pro",
   "name": "Nitro PDF Pro",
-  "version": "26.4",
+  "version": "26.5",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://downloads.gonitro.com/macos/Nitro%20PDF%20Pro_26.4.dmg",
+      "url": "https://downloads.gonitro.com/macos/Nitro%20PDF%20Pro_26.5.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Nitro PDF Pro.app"
       },
-      "sha256": "e5872a524a90d49bb520165aa1d54dffcada7a488d96699b94e701542752fe2e"
+      "sha256": "30163c747a5ae1305f3df2bb8ade1750bc19ff5ef6d67d4115ef9b84a059d2fb"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "nitro-pdf-pro",
     "url": "https://formulae.brew.sh/api/cask/nitro-pdf-pro.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "PDF editing software",
   "homepage": "https://www.gonitro.com/pdf",

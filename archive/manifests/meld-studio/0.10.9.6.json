@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "meld-studio",
+  "name": "Meld Studio",
+  "version": "0.10.9.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://packages.streamwithmeld.com/MeldStudioInstaller.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Meld Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Meld Studio.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "meld-studio",
+    "url": "https://formulae.brew.sh/api/cask/meld-studio.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Live streaming and recording software",
+  "homepage": "https://www.meldstudio.co/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

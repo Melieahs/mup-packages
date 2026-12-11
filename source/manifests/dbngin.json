@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "dbngin",
   "name": "DBngin",
-  "version": "27.2.0",
+  "version": "27.3.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://files.dbngin.com/macos/105/DBngin.dmg",
+      "url": "https://files.dbngin.com/macos/106/DBngin.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "DBngin.app"
       },
-      "sha256": "bb23ff84a241578a99cfed54dbb7e6807cf364fc849287daa7727574eaeb9f63"
+      "sha256": "fd8c955b079bfc2c482e90dfb16f068a5e1322ea8c224d41d36cd6a31cf2027e"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "dbngin",
     "url": "https://formulae.brew.sh/api/cask/dbngin.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,12 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Database version management tool",
   "homepage": "https://dbngin.com/",
   "os": {
     "min": "12"
   },
-  "notes": "build: 105"
+  "notes": "build: 106"
 }

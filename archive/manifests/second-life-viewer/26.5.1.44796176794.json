@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "second-life-viewer",
+  "name": "Linden Lab Second Life Viewer",
+  "version": "26.5.1.44796176794",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://viewer-download.secondlife.com/Viewer_26/Second_Life_26_5_1_44796176794_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Second Life Viewer.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Second Life Viewer.app"
+      },
+      "sha256": "0afff49381ec32ad66fbb1be3cd5dbe1839f3546a5bdbe4b813f2568303d393f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "second-life-viewer",
+    "url": "https://formulae.brew.sh/api/cask/second-life-viewer.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "3D browsing software for Second Life online virtual world",
+  "homepage": "https://secondlife.com/"
+}

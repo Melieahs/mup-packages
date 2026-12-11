@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "zush",
   "name": "Zush",
-  "version": "3.32.1",
+  "version": "3.32.2",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://zushapp.com/releases/Zush-3.32.1.dmg",
+      "url": "https://zushapp.com/releases/Zush-3.32.2.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Zush.app"
       },
-      "sha256": "0f49e8ca02d846b4faf909fd2d5f7a5a8751a23da21b77f987bbe0be9c86a869"
+      "sha256": "a285dce51a6642f7dbfc537a054abd85b5d311e43f99685d25926b2b15aa334c"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "zush",
     "url": "https://formulae.brew.sh/api/cask/zush.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "AI-powered file renamer and organiser",
   "homepage": "https://zushapp.com/",

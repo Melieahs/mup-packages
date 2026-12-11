@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "vimr",
+  "name": "VimR",
+  "version": "0.69.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "tar",
+      "url": "https://github.com/qvacua/vimr/releases/download/v0.69.0-20261210.210219/VimR-v0.69.0.tar.bz2",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "VimR.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "VimR.app"
+      },
+      "sha256": "60e8ef390e746db0575429f67f85d7228122c81750d43b2c4555b113e8b14fa0"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "vimr",
+    "url": "https://formulae.brew.sh/api/cask/vimr.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "GUI for the Neovim text editor",
+  "homepage": "https://github.com/qvacua/vimr",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 20261210.210219"
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "only-switch",
   "name": "OnlySwitch",
-  "version": "3.8.1",
+  "version": "3.9.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/jacklandrin/OnlySwitch/releases/download/release_3.8.1/OnlySwitch.dmg",
+      "url": "https://github.com/jacklandrin/OnlySwitch/releases/download/release_3.9.0/OnlySwitch.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Only Switch.app"
       },
-      "sha256": "f0a6e827d5f18b83f16e4f35d48bf46c99f2684695020f22261f10366ae15d05"
+      "sha256": "2c647d3108b8cc6a49bd06375080f1f6659d0814559841aa549642e86fb7cf45"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "only-switch",
     "url": "https://formulae.brew.sh/api/cask/only-switch.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "System and utility switches",
   "homepage": "https://github.com/jacklandrin/OnlySwitch",

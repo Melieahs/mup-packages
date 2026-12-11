@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "scape",
   "name": "Scape",
-  "version": "0.61.1427",
+  "version": "0.61.1520",
   "artifacts": [
     {
       "type": "app",
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "scape",
     "url": "https://formulae.brew.sh/api/cask/scape.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -35,7 +35,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Email client with an AI assistant",
   "homepage": "https://scape.app/",

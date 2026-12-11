@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "unsloth",
   "name": "Unsloth Desktop",
-  "version": "0.1.931-beta",
+  "version": "0.1.932-beta",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/unslothai/unsloth/releases/download/v0.1.931-beta/Unsloth-Desktop-MacOS.dmg",
+      "url": "https://github.com/unslothai/unsloth/releases/download/v0.1.932-beta/Unsloth-Desktop-MacOS.dmg",
       "arch": [
         "x86_64"
       ],
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "unsloth",
     "url": "https://formulae.brew.sh/api/cask/unsloth.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -35,7 +35,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Desktop application for Unsloth Studio",
   "homepage": "https://unsloth.ai/",

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "hapigo",
   "name": "HapiGo",
-  "version": "2.23.1",
+  "version": "2.24.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://dl.hapigo.com/HapiGo_2.23.1.dmg",
+      "url": "https://dl.hapigo.com/HapiGo_2.24.0.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "HapiGo.app"
       },
-      "sha256": "f351c119bc0c503f8632bfc60a6df409bf4871e1dfccf04d110949585de67ac3"
+      "sha256": "c8bc884d1c4e3b89e53ef36d9f086626d4fb3fa3bf28d5e68766d116dcefc1bf"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "hapigo",
     "url": "https://formulae.brew.sh/api/cask/hapigo.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Application launcher and productivity software",
   "homepage": "https://www.hapigo.com/",

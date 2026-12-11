@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "programmabletooltip",
   "name": "Programmable Tooltip",
-  "version": "5.0.0",
+  "version": "5.1.1",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/tanin47/programmable-tooltip/releases/download/v5.0.0/ProgrammableTooltip-5.0.0-x64.dmg",
+      "url": "https://github.com/tanin47/programmable-tooltip/releases/download/v5.1.1/ProgrammableTooltip-5.1.1-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "ProgrammableTooltip.app"
       },
-      "sha256": "6f34a68ebe161afad8b01cd64681f1da1f4dccd31ad1784cd302e28fca79dc31"
+      "sha256": "00122898fa4183fa93925661cbf58d797b12592e6fd7b737338dba476fcb6b4e"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "programmabletooltip",
     "url": "https://formulae.brew.sh/api/cask/programmabletooltip.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Tooltip with user-defined actions for text selected in any app",
   "homepage": "https://programmabletooltip.com/",

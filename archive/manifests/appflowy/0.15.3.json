@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "appflowy",
+  "name": "AppFlowy",
+  "version": "0.15.3",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.15.3/AppFlowy-0.15.3-macos-universal.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "AppFlowy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "AppFlowy.app"
+      },
+      "sha256": "e32e9feba36996154f5fe257b7b699e32636a0a914d872a95ae5c7f3c8e8a439"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "appflowy",
+    "url": "https://formulae.brew.sh/api/cask/appflowy.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Open-source project and knowledge management tool",
+  "homepage": "https://www.appflowy.io/",
+  "os": {
+    "min": "12"
+  }
+}

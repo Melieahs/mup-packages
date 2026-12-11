@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "pixcake",
+  "name": "像素蛋糕",
+  "version": "10.2.0-218",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.pixcakeai.com/package/10.2.0-218/%E5%83%8F%E7%B4%A0%E8%9B%8B%E7%B3%95-10.2.0-218.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "pixcake.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "pixcake.app"
+      },
+      "sha256": "53e6d2edeb111d976fe713940f4c85674a5000cad583a04456c180a6b674929d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pixcake",
+    "url": "https://formulae.brew.sh/api/cask/pixcake.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "AI photo editing software for commercial photography",
+  "homepage": "https://www.pixcakeai.com/",
+  "notes": "aliases: PixCake"
+}

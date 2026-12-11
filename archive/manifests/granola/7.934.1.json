@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "granola",
+  "name": "Granola",
+  "version": "7.934.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dr2v7l5emb758.cloudfront.net/7.934.1/Granola-7.934.1-mac-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Granola.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Granola.app"
+      },
+      "sha256": "42cef608587cf0040e8f2a7ae76e6af63f502dc69361c05ba8c84649c9585c98"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "granola",
+    "url": "https://formulae.brew.sh/api/cask/granola.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "AI-powered notepad for meetings",
+  "homepage": "https://www.granola.ai/",
+  "os": {
+    "min": "13"
+  }
+}

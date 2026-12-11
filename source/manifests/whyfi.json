@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "whyfi",
   "name": "WhyFi",
-  "version": "1.4.4",
+  "version": "1.4.5",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://cdn.amore.computer/releases/com.whyfi.app/1.4.4-24/WhyFi.dmg",
+      "url": "https://cdn.amore.computer/releases/com.whyfi.app/1.4.5-25/WhyFi.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "WhyFi.app"
       },
-      "sha256": "cc38a85663921864f18c0156f66c17cd5585450e011e86c6c5aa61e43679da2e"
+      "sha256": "557b71446a0fc913e645009a9f0f15eccafe491f492c9f97bc0eb1f6cf88a42a"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "whyfi",
     "url": "https://formulae.brew.sh/api/cask/whyfi.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,12 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Menu bar Wi-Fi monitor and diagnostics app",
   "homepage": "https://whyfi.network/",
   "os": {
     "min": "13"
   },
-  "notes": "build: 24"
+  "notes": "build: 25"
 }

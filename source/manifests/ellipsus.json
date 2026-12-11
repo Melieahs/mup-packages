@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ellipsus",
+  "name": "Ellipsus",
+  "version": "0.1.16",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://desktop-releases.ellipsus.com/production/darwin/x64/squirrel/Ellipsus-0.1.16-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Ellipsus.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ellipsus.app"
+      },
+      "sha256": "f6c94808b1ea6c4aa4d54728c6c450345de31fcafe6b6b913ae8c7b36813fd1a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ellipsus",
+    "url": "https://formulae.brew.sh/api/cask/ellipsus.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Collaborative writing tool",
+  "homepage": "https://ellipsus.com/",
+  "os": {
+    "min": "13"
+  }
+}

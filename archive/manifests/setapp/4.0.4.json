@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "setapp",
+  "name": "Setapp",
+  "version": "4.0.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dl.devmate.com/com.setapp.DesktopClient/169/1796933560/Setapp-169.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Setapp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Setapp.app"
+      },
+      "sha256": "4deaaf3200c3e821a2f9479c665bd648c9a8e4ec04e7374e63b1331a317d51e2"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "setapp",
+    "url": "https://formulae.brew.sh/api/cask/setapp.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Collection of apps available by subscription",
+  "homepage": "https://setapp.com/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 169,1796933560"
+}

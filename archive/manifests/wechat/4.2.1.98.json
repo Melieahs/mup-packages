@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "wechat",
+  "name": "WeChat for Mac",
+  "version": "4.2.1.98",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://dldir1.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.98_270690.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "WeChat.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "WeChat.app"
+      },
+      "sha256": "fff298c92a460bb3cdc2a2695f04b1aeab7228167f51f47a3333c226252de92a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "wechat",
+    "url": "https://formulae.brew.sh/api/cask/wechat.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Free messaging and calling application",
+  "homepage": "https://mac.weixin.qq.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 270690; aliases: 微信 Mac 版"
+}

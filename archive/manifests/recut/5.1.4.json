@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "recut",
+  "name": "Recut",
+  "version": "5.1.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updates.getrecut.com/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6MzE3LCJwdXIiOiJibG9iX2lkIn19--0bb71e38f716149a8207a72d7fd36fbb2d67eafe/Recut_5.1.4_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Recut.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Recut.app"
+      },
+      "sha256": "a4698d8fcd811acca3589d7f3ff023883b013826fc7676578fda32efea9041a8"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "recut",
+    "url": "https://formulae.brew.sh/api/cask/recut.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Remove silence from videos and automatically generate a cut list",
+  "homepage": "https://getrecut.com/",
+  "notes": "build: eyJfcmFpbHMiOnsiZGF0YSI6MzE3LCJwdXIiOiJibG9iX2lkIn19--0bb71e38f716149a8207a72d7fd36fbb2d67eafe"
+}

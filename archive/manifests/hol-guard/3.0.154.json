@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "id": "hol-guard",
+  "name": "HOL Guard",
+  "version": "3.0.154",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://hol.org/api/guard/desktop/download?platform=macos&version=3.0.154",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "HOL Guard.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "HOL Guard.app"
+      },
+      "sha256": "9e434db97871a61a7262c8a6ff553d89e1276d0149ce4962b680a83192fa93cf",
+      "headers": {
+        "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hol-guard",
+    "url": "https://formulae.brew.sh/api/cask/hol-guard.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Local-first runtime firewall for AI coding agents",
+  "homepage": "https://hol.org/guard",
+  "os": {
+    "min": "12"
+  }
+}

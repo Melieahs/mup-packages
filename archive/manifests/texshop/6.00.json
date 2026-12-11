@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "texshop",
+  "name": "TeXShop",
+  "version": "6.00",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/TeXShopProject/TeXShop/releases/download/v.6.00/TeXShop-6.00.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "TeXShop.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "TeXShop.app"
+      },
+      "sha256": "896a5b80b7a409151d498bd343266992e5fc31f3f2f8e97707d6bbbd8a9162e5"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "texshop",
+    "url": "https://formulae.brew.sh/api/cask/texshop.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "LaTeX and TeX editor and previewer",
+  "homepage": "https://texshop.app/",
+  "os": {
+    "min": "14"
+  }
+}

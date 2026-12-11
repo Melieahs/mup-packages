@@ -26,7 +26,7 @@
     "source": "homebrew-cask",
     "ref": "dehelper",
     "url": "https://formulae.brew.sh/api/cask/dehelper.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -38,7 +38,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Chinese-German dictionary",
   "homepage": "https://www.eudic.net/v4/de/app/dehelper",

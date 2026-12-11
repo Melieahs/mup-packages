@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "cleanshot",
+  "name": "CleanShot",
+  "version": "5.0.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://updates.getcleanshot.com/v3/CleanShot-X-5.0.5.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "CleanShot X.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "CleanShot X.app"
+      },
+      "sha256": "81f85cd85f4deccc1edf2f9172a85b31f9c62e69811887139cf84cbdb41544ad"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "cleanshot",
+    "url": "https://formulae.brew.sh/api/cask/cleanshot.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Screen capturing tool",
+  "homepage": "https://cleanshot.com/",
+  "os": {
+    "min": "13"
+  }
+}

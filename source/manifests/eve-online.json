@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "eve-online",
   "name": "EVE Online",
-  "version": "1.17.10",
+  "version": "1.17.11",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://launcher.ccpgames.com/eve-online/release/darwin/universal/eve-online-darwin-universal-1.17.10.zip",
+      "url": "https://launcher.ccpgames.com/eve-online/release/darwin/universal/eve-online-darwin-universal-1.17.11.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "eve-online.app"
       },
-      "sha256": "deb2ab9816e1a66c28264f36ff4d81028f4d2e61c97672a9b031fdb4807953b0"
+      "sha256": "621dcb974cb80b39773c3e0d2f081ebc63cdd037c093d54a1a7f205797e4a8a3"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "eve-online",
     "url": "https://formulae.brew.sh/api/cask/eve-online.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Launcher for the space MMO game EVE Online",
   "homepage": "https://www.eveonline.com/",

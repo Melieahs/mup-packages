@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "pgadmin4",
   "name": "pgAdmin4",
-  "version": "9.19",
+  "version": "9.20",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://ftp.postgresql.org/pub/pgadmin/pgadmin4/v9.19/macos/pgadmin4-9.19-x64.dmg",
+      "url": "https://ftp.postgresql.org/pub/pgadmin/pgadmin4/v9.20/macos/pgadmin4-9.20-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "pgAdmin 4.app"
       },
-      "sha256": "a3ef8cce61a1d00a3de5ea00fa75507832ccfebbaa4f5f5685355de0347a51d8"
+      "sha256": "5ad1bbfa180b7217c679d13991fb0747504cc79d5439d4136f4c2bd20a78917e"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "pgadmin4",
     "url": "https://formulae.brew.sh/api/cask/pgadmin4.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Administration and development platform for PostgreSQL",
   "homepage": "https://www.pgadmin.org/"

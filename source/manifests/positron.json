@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "positron",
   "name": "Positron",
-  "version": "2026.11.1-4",
+  "version": "2026.12.0-353",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://cdn.posit.co/positron/releases/mac/x64/Positron-darwin-2026.11.1-4-x64.zip",
+      "url": "https://cdn.posit.co/positron/releases/mac/x64/Positron-darwin-2026.12.0-353-x64.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Positron.app"
       },
-      "sha256": "b512a6ef5809a91226227d59636479e1b306bd33fe20b17ffc30bffa77332e4e"
+      "sha256": "3ab5d16eac5086e93ff36b80ccd4d1167741d443974f0eea62421d04db7c687b"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "positron",
     "url": "https://formulae.brew.sh/api/cask/positron.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Data science IDE",
   "homepage": "https://positron.posit.co/",

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "openframe-console",
   "name": "OpenFrame Console",
-  "version": "1.0.341",
+  "version": "1.0.348",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/flamingo-stack/openframe-oss-frontend/releases/download/1.0.341/OpenFrame-Console_1.0.341_universal.dmg",
+      "url": "https://github.com/flamingo-stack/openframe-oss-frontend/releases/download/1.0.348/OpenFrame-Console_1.0.348_universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "OpenFrame Console.app"
       },
-      "sha256": "86f55dcadd02bca89f7d4ac4c1defa45e06505acdcd241468d0b97de7b220771"
+      "sha256": "4289eaaff3a53ea0fa8a047482a2aabc09ad05c6d2769b87d1bbc70857bd662c"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "openframe-console",
     "url": "https://formulae.brew.sh/api/cask/openframe-console.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Desktop client for IT management notifications and sessions",
   "homepage": "https://openframe.ai/"

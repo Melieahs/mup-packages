@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "dropbox-dash",
+  "name": "Dropbox Dash",
+  "version": "3.193.4",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://edge.dropboxstatic.com/dbx-releng/products/dash-tesla/3.193.4/mac.x86_64/Dropbox%20Dash-3.193.4.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Dropbox Dash.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Dropbox Dash.app"
+      },
+      "sha256": "b24b11ce63dbe6a00cbf9ac4654a9e7ff0cfec5dec57c0a31151acf133d4f0af"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "dropbox-dash",
+    "url": "https://formulae.brew.sh/api/cask/dropbox-dash.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Universal search tool",
+  "homepage": "https://www.dropbox.com/dash"
+}

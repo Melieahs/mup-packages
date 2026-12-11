@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "spline",
   "name": "Spline",
-  "version": "0.20.52",
+  "version": "0.20.53",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://ejtmihpcmqboccdhutyk.supabase.co/storage/v1/object/public/desktop-releases/Spline-0.20.52-x64.mac.zip",
+      "url": "https://ejtmihpcmqboccdhutyk.supabase.co/storage/v1/object/public/desktop-releases/Spline-0.20.53-x64.mac.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Spline.app"
       },
-      "sha256": "86e88ea50779cc510a5f46f96825718d56a471f144f17978e082b1e34aeee2e3"
+      "sha256": "36f1abcad0a9c4a45b7f07550404877f112edbe50774ccbcf8fa631c931d5047"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "spline",
     "url": "https://formulae.brew.sh/api/cask/spline.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Design and collaborate in 3D",
   "homepage": "https://spline.design/",

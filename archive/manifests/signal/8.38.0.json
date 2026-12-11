@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "signal",
+  "name": "Signal",
+  "version": "8.38.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://updates.signal.org/desktop/signal-desktop-mac-x64-8.38.0.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Signal.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Signal.app"
+      },
+      "sha256": "d305625a9fff3dc89a7e84142d7e7383e2e6917cc565809b98c1fc4e775844f9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "signal",
+    "url": "https://formulae.brew.sh/api/cask/signal.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Instant messaging application focusing on security",
+  "homepage": "https://signal.org/",
+  "os": {
+    "min": "13"
+  }
+}

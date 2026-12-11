@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "replaywebpage",
   "name": "ReplayWeb.page",
-  "version": "2.5.6",
+  "version": "2.5.7",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/webrecorder/replayweb.page/releases/download/v2.5.6/ReplayWeb.page-2.5.6.dmg",
+      "url": "https://github.com/webrecorder/replayweb.page/releases/download/v2.5.7/ReplayWeb.page-2.5.7.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "ReplayWeb.page.app"
       },
-      "sha256": "2f7b3e94aad204c73f55e526c16b276a176d945061ed05c37bd9ae6aed27164b"
+      "sha256": "24b8928756571c0192889ed45761ed607e02c2e539827f2bebbb249a552acd25"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "replaywebpage",
     "url": "https://formulae.brew.sh/api/cask/replaywebpage.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Web archive viewer for WARC and WACZ files",
   "homepage": "https://replayweb.page/",

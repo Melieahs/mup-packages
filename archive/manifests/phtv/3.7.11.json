@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "phtv",
+  "name": "PHTV",
+  "version": "3.7.11",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/PhamHungTien/PHTV/releases/download/v3.7.11/PHTV-3.7.11-intel.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "PHTV.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "PHTV.app"
+      },
+      "sha256": "fc3b0a8f7271cddc8b6adf7983a7661940855c26e830345eda2e32b65d3ee0d7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "phtv",
+    "url": "https://formulae.brew.sh/api/cask/phtv.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Vietnamese input method",
+  "homepage": "https://phamhungtien.com/PHTV/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "aliases: Precision Hybrid Typing Vietnamese"
+}

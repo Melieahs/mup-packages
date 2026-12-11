@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "postman-agent",
   "name": "Postman Agent",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://dl-agent.pstmn.io/download/version/0.6.0/osx_64",
+      "url": "https://dl-agent.pstmn.io/download/version/0.7.0/osx_64",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Postman Agent.app"
       },
-      "sha256": "5692169c5e54557a349738d1dc27741bb8ba27a5034dab0288fb64b75049b951"
+      "sha256": "2afcc40682f585f4a89d1d9014d7b8d161efc497b5ad4c45969e7ba4a6d64b56"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "postman-agent",
     "url": "https://formulae.brew.sh/api/cask/postman-agent.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Desktop agent for Postman on the Web",
   "homepage": "https://www.postman.com/downloads/postman-agent/",

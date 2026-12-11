@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "vivaldi",
   "name": "Vivaldi",
-  "version": "8.3.4191.55",
+  "version": "8.3.4191.57",
   "artifacts": [
     {
       "type": "app",
       "format": "tar",
-      "url": "https://downloads.vivaldi.com/stable-auto/Vivaldi.8.3.4191.55.universal.tar.xz",
+      "url": "https://downloads.vivaldi.com/stable-auto/Vivaldi.8.3.4191.57.universal.tar.xz",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Vivaldi.app"
       },
-      "sha256": "5378df4d897546015ed6911c27676df701f3ef1130385128c81f0e71e458cadc"
+      "sha256": "9d4939434d373db11c18fd0f134af2a46a9c7648d23c4ff7c565f4e85594f1a6"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "vivaldi",
     "url": "https://formulae.brew.sh/api/cask/vivaldi.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Web browser with built-in email client focusing on customization and control",
   "homepage": "https://vivaldi.com/",

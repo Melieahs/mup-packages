@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "tageditor",
   "name": "Tag Editor",
-  "version": "2.0.5",
+  "version": "2.0.6",
   "artifacts": [
     {
       "type": "app",
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "tageditor",
     "url": "https://formulae.brew.sh/api/cask/tageditor.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -40,9 +40,9 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Spreadsheet style tag editor for audio files",
   "homepage": "https://amvidia.com/tag-editor",
-  "notes": "build: 1375; 未校验（上游 no_check）"
+  "notes": "build: 1378; 未校验（上游 no_check）"
 }

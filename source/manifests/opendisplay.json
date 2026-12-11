@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "opendisplay",
   "name": "OpenDisplay",
-  "version": "1.32.0",
+  "version": "1.33.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/peetzweg/opendisplay/releases/download/v1.32.0/OpenDisplay.dmg",
+      "url": "https://github.com/peetzweg/opendisplay/releases/download/v1.33.0/OpenDisplay.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "OpenDisplay.app"
       },
-      "sha256": "518f8bc69fb3e29a07127c573c99623e6b962bc9210c78759fd5acfa073dce32"
+      "sha256": "b30d1c9dc99fe44a587c8e4e5d1803b81eb726563883944e8bc77b022094137b"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "opendisplay",
     "url": "https://formulae.brew.sh/api/cask/opendisplay.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Second-display utility for iPhone and iPad over USB and Wi-Fi",
   "homepage": "https://opendisplay.app/",

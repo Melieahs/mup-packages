@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "xnapper",
+  "name": "Xnapper",
+  "version": "1.18.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://xnapper.com/dmg/Xnapper-1.18.2-73.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Xnapper.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Xnapper.app"
+      },
+      "sha256": "7717aa0095d67615b2c92915de9916a9a89191f06bb02410b14d20380ec45437"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "xnapper",
+    "url": "https://formulae.brew.sh/api/cask/xnapper.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Screenshot tool",
+  "homepage": "https://xnapper.com/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 73"
+}

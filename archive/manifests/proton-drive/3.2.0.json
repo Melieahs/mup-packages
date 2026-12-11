@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "proton-drive",
+  "name": "Proton Drive",
+  "version": "3.2.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://proton.me/download/drive/macos/3.2.0/ProtonDrive-3.2.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Proton Drive.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Proton Drive.app"
+      },
+      "sha256": "aa8b13c9b4085e90106017b55dd0195073961fc01b2ffe58b308820327a9818c"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "proton-drive",
+    "url": "https://formulae.brew.sh/api/cask/proton-drive.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Client for Proton Drive",
+  "homepage": "https://proton.me/drive",
+  "os": {
+    "min": "13"
+  }
+}

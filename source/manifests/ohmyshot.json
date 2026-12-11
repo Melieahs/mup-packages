@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "ohmyshot",
   "name": "OhMyShot",
-  "version": "0.9.0",
+  "version": "0.10.1",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/MMFoundation/OhMyShot/releases/download/v0.9.0/OhMyShot-0.9.0.dmg",
+      "url": "https://github.com/MMFoundation/OhMyShot/releases/download/v0.10.1/OhMyShot-0.10.1.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "OhMyShot.app"
       },
-      "sha256": "63a39ae4797ebc120e2f63ede33258c380ad530a4ef055fdbb123bf172d6b8d9"
+      "sha256": "6fad51c85be41dcb9f1b9f936068b5fa44d3003638b0e8d3fa12a3240c19b283"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "ohmyshot",
     "url": "https://formulae.brew.sh/api/cask/ohmyshot.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Screen capture and recording tool",
   "homepage": "https://www.ohmyshot.org/",

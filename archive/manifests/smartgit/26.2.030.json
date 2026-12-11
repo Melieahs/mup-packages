@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "smartgit",
+  "name": "SmartGit",
+  "version": "26.2.030",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.smartgit.dev/smartgit/smartgit-26_2_030-macos-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "SmartGit.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "SmartGit.app"
+      },
+      "sha256": "570f9f13204614b9dcd449e1995357fc581f2655afa662ae6b29c529cb6b38b9"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "smartgit",
+    "url": "https://formulae.brew.sh/api/cask/smartgit.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Git client",
+  "homepage": "https://www.smartgit.dev/",
+  "os": {
+    "min": "14"
+  }
+}

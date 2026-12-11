@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "proxyman",
   "name": "Proxyman",
-  "version": "26.6.1",
+  "version": "26.7.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download.proxyman.com/260601/Proxyman_26.6.1.dmg",
+      "url": "https://download.proxyman.com/260700/Proxyman_26.7.0.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Proxyman.app"
       },
-      "sha256": "9c1f7b63f8cc7f1dc691fc8918f850c7d920ad6b75fe7b2801f0c41b5d8dc03c"
+      "sha256": "d1b2aa2813db5f204787c37cf563b08ad86bfe670f6993f6659edf341a21154d"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "proxyman",
     "url": "https://formulae.brew.sh/api/cask/proxyman.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -49,12 +49,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "HTTP debugging proxy",
   "homepage": "https://proxyman.com/",
   "os": {
     "min": "14"
   },
-  "notes": "build: 260601"
+  "notes": "build: 260700"
 }

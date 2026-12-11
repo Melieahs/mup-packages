@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "defold",
   "name": "Defold",
-  "version": "1.14.1",
+  "version": "1.14.2",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/defold/defold/releases/download/1.14.1/Defold-x86_64-macos.dmg",
+      "url": "https://github.com/defold/defold/releases/download/1.14.2/Defold-x86_64-macos.dmg",
       "arch": [
         "x86_64"
       ],
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "defold",
     "url": "https://formulae.brew.sh/api/cask/defold.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -40,7 +40,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Game engine for development of desktop, mobile and web games",
   "homepage": "https://defold.com/",

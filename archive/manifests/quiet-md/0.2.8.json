@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "quiet-md",
+  "name": "Quiet",
+  "version": "0.2.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/s1dashu/quiet-md/releases/download/v0.2.8/quiet-md-0.2.8-macos-x86_64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Quiet.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Quiet.app"
+      },
+      "sha256": "f82b8c6c0735b2509dd87c343a05cab4ffc3075c859e07c9a6ccf663c67678c7"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "quiet-md",
+    "url": "https://formulae.brew.sh/api/cask/quiet-md.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: quiet (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Markdown editor",
+  "homepage": "https://quiet.md/",
+  "os": {
+    "min": "13"
+  }
+}

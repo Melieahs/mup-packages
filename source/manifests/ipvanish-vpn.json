@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "ipvanish-vpn",
   "name": "IPVanish",
-  "version": "5.5.1",
+  "version": "5.5.2",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://www.ipvanish.com/software/osx/IPVanish_v5.5.1_174850.zip",
+      "url": "https://www.ipvanish.com/software/osx/IPVanish_v5.5.2_179057.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "IPVanish VPN.app"
       },
-      "sha256": "cbeb0bccdd299d220f8136d0dd1370ab1e43cd3b6c7a3cb098b2326434298bad"
+      "sha256": "fdf78146001177f5e39505ed721b135b375abf93d75f82344467f1a8f15bfdeb"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "ipvanish-vpn",
     "url": "https://formulae.brew.sh/api/cask/ipvanish-vpn.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,12 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "VPN client",
   "homepage": "https://www.ipvanish.com/",
   "os": {
-    "min": "14"
+    "min": "15"
   },
-  "notes": "build: 174850"
+  "notes": "build: 179057"
 }

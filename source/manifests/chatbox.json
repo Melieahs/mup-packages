@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "chatbox",
   "name": "Chatbox",
-  "version": "1.24.8",
+  "version": "1.25.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download.chatboxai.app/releases/Chatbox-1.24.8.dmg",
+      "url": "https://download.chatboxai.app/releases/Chatbox-1.25.0.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Chatbox.app"
       },
-      "sha256": "77f01117c34348faaec8e01c38e5b9ee4920af5b7afa22a4db0ad0d8efbada10"
+      "sha256": "af71e7fa0e5dfd3154ae8dc664a8770d1630ca137c61ea71e40f9d7d861cfb63"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "chatbox",
     "url": "https://formulae.brew.sh/api/cask/chatbox.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Desktop client for AI models",
   "homepage": "https://chatboxai.app/en"

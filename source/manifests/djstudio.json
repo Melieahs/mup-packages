@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "djstudio",
   "name": "DJ.Studio",
-  "version": "5.0.13",
+  "version": "5.0.14",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://download.dj.studio/DJ.Studio-5.0.13.dmg",
+      "url": "https://download.dj.studio/DJ.Studio-5.0.14.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "DJ.Studio.app"
       },
-      "sha256": "47d7ce78f7e71a23b8fd25a7f8be85df55ad8c51d2eb4aee60eccddb6cd4f3c4"
+      "sha256": "e3c35550fd4449c44fd09baef354b1b2181b9700399b94430cd2d453189b7ebd"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "djstudio",
     "url": "https://formulae.brew.sh/api/cask/djstudio.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "DAW for DJs",
   "homepage": "https://dj.studio/",

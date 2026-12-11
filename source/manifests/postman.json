@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "postman",
   "name": "Postman",
-  "version": "12.40.3",
+  "version": "12.40.4",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://dl.pstmn.io/download/version/12.40.3/osx64",
+      "url": "https://dl.pstmn.io/download/version/12.40.4/osx64",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Postman.app"
       },
-      "sha256": "43f7cc2bcd36f783ed51a208c00223f351ef91d0c58a99f0fd0f125b304431d7"
+      "sha256": "4869fbce02d2a8b8e37de1f4ed93b3e3dfa40ebff5eeed6912f6466e53dbd602"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "postman",
     "url": "https://formulae.brew.sh/api/cask/postman.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Collaboration platform for API development",
   "homepage": "https://www.postman.com/",

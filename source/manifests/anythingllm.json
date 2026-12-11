@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "anythingllm",
   "name": "AnythingLLM",
-  "version": "1.20.0",
+  "version": "1.21.0",
   "artifacts": [
     {
       "type": "app",
@@ -26,7 +26,7 @@
     "source": "homebrew-cask",
     "ref": "anythingllm",
     "url": "https://formulae.brew.sh/api/cask/anythingllm.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -38,9 +38,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Private desktop AI chat application",
   "homepage": "https://anythingllm.com/",
+  "os": {
+    "min": "13"
+  },
   "notes": "未校验（上游 no_check）"
 }

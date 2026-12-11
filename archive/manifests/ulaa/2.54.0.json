@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "ulaa",
+  "name": "Ulaa Browser",
+  "version": "2.54.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.zohocdn.com/ulaa-browser/release/mac/stable/x64/Ulaa-Browser-v2.54.0-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Ulaa.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Ulaa.app"
+      },
+      "sha256": "a669820b6470857bb224fafacfbe9dcbcfb01dfbdfb574713cfcff5e66e16f5d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "ulaa",
+    "url": "https://formulae.brew.sh/api/cask/ulaa.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Privacy-centric browser with advanced tracking protection",
+  "homepage": "https://ulaa.com/",
+  "os": {
+    "min": "13"
+  }
+}

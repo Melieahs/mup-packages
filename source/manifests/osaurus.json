@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "osaurus",
   "name": "Osaurus",
-  "version": "1.0.19",
+  "version": "1.0.20",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/osaurus-ai/osaurus/releases/download/1.0.19/Osaurus-1.0.19.dmg",
+      "url": "https://github.com/osaurus-ai/osaurus/releases/download/1.0.20/Osaurus-1.0.20.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Osaurus.app"
       },
-      "sha256": "8324f11e4f21bd9127db2b66f11a2403713ac6cb9adb34d9d2ff8b7e5567c0ba"
+      "sha256": "488d4b2d7dd4c2b2a110f5cb2001bbaf49282d56069cccc7612beac57b9b44cc"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "osaurus",
     "url": "https://formulae.brew.sh/api/cask/osaurus.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "LLM server built on MLX",
   "homepage": "https://osaurus.ai/",

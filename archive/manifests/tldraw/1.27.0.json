@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "tldraw",
+  "name": "tldraw office",
+  "version": "1.27.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/tldraw/tldraw-office/releases/download/v1.27.0/tldraw-office-mac-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "tldraw office.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "tldraw office.app"
+      },
+      "sha256": "813e0a5c0de710552b8d4a18c20537f21257e22ef09db96fe6f3dcbfd8f210d1"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "tldraw",
+    "url": "https://formulae.brew.sh/api/cask/tldraw.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Editor for .tldr files",
+  "homepage": "https://github.com/tldraw/tldraw-office",
+  "os": {
+    "min": "12"
+  }
+}

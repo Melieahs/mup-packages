@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "proxyman",
+  "name": "Proxyman",
+  "version": "26.7.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://download.proxyman.com/260700/Proxyman_26.7.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Proxyman.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Proxyman.app"
+      },
+      "sha256": "d1b2aa2813db5f204787c37cf563b08ad86bfe670f6993f6659edf341a21154d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "proxyman",
+    "url": "https://formulae.brew.sh/api/cask/proxyman.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    },
+    {
+      "feature": "artifact:generate_completions_from_executable",
+      "reason": "P0 不运行程序生成补全"
+    },
+    {
+      "feature": "artifact:uninstall_postflight_steps",
+      "reason": "P0 不执行卸载后步骤"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "HTTP debugging proxy",
+  "homepage": "https://proxyman.com/",
+  "os": {
+    "min": "14"
+  },
+  "notes": "build: 260700"
+}

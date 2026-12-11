@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "trae-cn",
   "name": "Trae CN",
-  "version": "2.3.113839",
+  "version": "2.3.115364",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.113839/darwin/TRAE_CN-darwin-x64.dmg",
+      "url": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.115364/darwin/TRAE_CN-darwin-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Trae CN.app"
       },
-      "sha256": "64bb3d1c14dc6e39519f18798514e05fc891ecc3d78ffc6afd3c4de6a6a342fe"
+      "sha256": "ed7340792bd3ab19ae908b17cd031c9a449be9eb4be486bf9cf18ac0ead67b85"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "trae-cn",
     "url": "https://formulae.brew.sh/api/cask/trae-cn.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Adaptive AI IDE",
   "homepage": "https://www.trae.com.cn/",

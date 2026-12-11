@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "macwhisper",
   "name": "MacWhisper",
-  "version": "16.2",
+  "version": "16.3",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://cdn.macwhisper.com/macwhisper/MacWhisper-1621.zip",
+      "url": "https://cdn.macwhisper.com/macwhisper/MacWhisper-1630.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "MacWhisper.app"
       },
-      "sha256": "921a20a78e96f9689ff2abccc68c224518b59722f62636788de650f5e2d87774"
+      "sha256": "944322dbd403a579015d5a4b2367420445e9389ee1ca100f513f0b34ec98d0db"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "macwhisper",
     "url": "https://formulae.brew.sh/api/cask/macwhisper.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,12 +41,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Speech recognition tool",
   "homepage": "https://goodsnooze.gumroad.com/l/macwhisper",
   "os": {
     "min": "15"
   },
-  "notes": "build: 1621"
+  "notes": "build: 1630"
 }

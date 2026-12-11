@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "godot",
     "url": "https://formulae.brew.sh/api/cask/godot.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -45,7 +45,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "2D and 3D game engine",
   "homepage": "https://godotengine.org/"

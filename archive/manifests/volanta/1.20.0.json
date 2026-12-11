@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "volanta",
+  "name": "Volanta",
+  "version": "1.20.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.volanta.app/software/volanta-app/1.20.0-4255b6dd/volanta-1.20.0.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Volanta.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Volanta.app"
+      },
+      "sha256": "5694d3d6d1d3c5ba072b0cccaa8d9fda3026e2a5ad8b49e343b279a6ec3a6666"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "volanta",
+    "url": "https://formulae.brew.sh/api/cask/volanta.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Personal flight tracker",
+  "homepage": "https://volanta.app/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 4255b6dd"
+}

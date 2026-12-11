@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "bloopemail",
   "name": "Bloop.email",
-  "version": "1.7.87",
+  "version": "1.7.91",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://25aickwyk13jptn2.public.blob.vercel-storage.com/releases/Bloop.email-1.7.87.zip",
+      "url": "https://25aickwyk13jptn2.public.blob.vercel-storage.com/releases/Bloop.email-1.7.91.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Bloop.email.app"
       },
-      "sha256": "090d65e764bd5de427e43bafb81df40e517969a61edea42d60db57ede4bca61f"
+      "sha256": "773f3cb724c21423b99a9360b6297ecc0bf9d4ce7ee8b66e63297692201e6dae"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "bloopemail",
     "url": "https://formulae.brew.sh/api/cask/bloopemail.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Email client",
   "homepage": "https://bloop.email/",

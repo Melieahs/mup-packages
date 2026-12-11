@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "trickster",
   "name": "Trickster",
-  "version": "4.1",
+  "version": "4.2",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://dl.apparentsoft.com/TricksterUpdates/Trickster_4.1.zip",
+      "url": "https://dl.apparentsoft.com/TricksterUpdates/Trickster_4.2.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Trickster.app"
       },
-      "sha256": "cdd14ef86b1cfcb56453849698bf7225b781ef2260c7c502ef208b193b54daf2"
+      "sha256": "c973762fd071631ae2aefe60425f69868eea6394deee6c9ffcadf3ab3906e0ab"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "trickster",
     "url": "https://formulae.brew.sh/api/cask/trickster.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Quickly access recently changed or modified files with a keyboard shortcut",
   "homepage": "https://www.apparentsoft.com/trickster",

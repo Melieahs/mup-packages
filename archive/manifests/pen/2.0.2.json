@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "pen",
+  "name": "Pen",
+  "version": "2.0.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/highagency/pen-desktop-releases/releases/download/v2.0.2/Pen-2.0.2-mac-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Pen.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Pen.app"
+      },
+      "sha256": "0960497472263845937d3a6017ba73715e328c2b424ae345c701be52158573a6"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "pen",
+    "url": "https://formulae.brew.sh/api/cask/pen.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Agentic design canvas",
+  "homepage": "https://pen.dev/",
+  "os": {
+    "min": "13"
+  }
+}

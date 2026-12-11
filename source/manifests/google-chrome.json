@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "google-chrome",
     "url": "https://formulae.brew.sh/api/cask/google-chrome.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -35,12 +35,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Web browser",
   "homepage": "https://www.google.com/chrome/",
   "os": {
     "min": "13"
   },
-  "notes": "bundle_version: 8127.89; bundle_short_version: 158.0.8127.89; 未校验（上游 no_check）"
+  "notes": "bundle_version: 8127.108; bundle_short_version: 158.0.8127.108; 未校验（上游 no_check）"
 }

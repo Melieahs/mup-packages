@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "gdevelop",
+  "name": "GDevelop",
+  "version": "5.6.289",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/4ian/GDevelop/releases/download/v5.6.289/GDevelop-5-5.6.289-universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "GDevelop 5.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "GDevelop 5.app"
+      },
+      "sha256": "7e31f49c5e27f8b3aa578594ec80b32bc66b7a9eb4d7aeb2a55eb925feaba98b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "gdevelop",
+    "url": "https://formulae.brew.sh/api/cask/gdevelop.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Open-source, cross-platform game engine designed to be used by everyone",
+  "homepage": "https://gdevelop.io/",
+  "os": {
+    "min": "13"
+  }
+}

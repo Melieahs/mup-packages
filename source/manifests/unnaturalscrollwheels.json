@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "unnaturalscrollwheels",
     "url": "https://formulae.brew.sh/api/cask/unnaturalscrollwheels.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Tool to invert scroll direction for physical scroll wheels",
   "homepage": "https://github.com/ther0n/UnnaturalScrollWheels"

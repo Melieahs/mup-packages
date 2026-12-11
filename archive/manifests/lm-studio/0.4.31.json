@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "lm-studio",
+  "name": "LM Studio",
+  "version": "0.4.31",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://installers.lmstudio.ai/darwin/x64/0.4.31-1/LM-Studio-0.4.31-1-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "LM Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "LM Studio.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "lm-studio",
+    "url": "https://formulae.brew.sh/api/cask/lm-studio.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Discover, download, and run local LLMs",
+  "homepage": "https://lmstudio.ai/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 1; 未校验（上游 no_check）"
+}

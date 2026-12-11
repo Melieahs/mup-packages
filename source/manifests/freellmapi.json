@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "freellmapi",
   "name": "FreeLLMAPI",
-  "version": "0.16.70",
+  "version": "0.16.71",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.70/FreeLLMAPI-0.16.70-macos-x64.dmg",
+      "url": "https://github.com/tashfeenahmed/freellmapi/releases/download/v0.16.71/FreeLLMAPI-0.16.71-macos-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "FreeLLMAPI.app"
       },
-      "sha256": "0a91901adb59ed01fc35dff93928510f5ac0cb861bfd6f7201fb622f23e785b2"
+      "sha256": "9be3622341ceeba7643fc305971e59bcc0baea5c74f7913c4439fdbc8a426722"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "freellmapi",
     "url": "https://formulae.brew.sh/api/cask/freellmapi.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Local OpenAI-compatible LLM router",
   "homepage": "https://freellmapi.co/",

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "punkto",
+  "name": "Punkto",
+  "version": "0.1.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/thaw-app/Thaw/releases/download/punkto-0.1.1/Punkto.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Punkto.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Punkto.app"
+      },
+      "sha256": "ae205be572aaf0d08f4650dbfeede4e10d6bee4802b623c94ddfb7281dd7f041"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "punkto",
+    "url": "https://formulae.brew.sh/api/cask/punkto.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Menu bar item hider",
+  "homepage": "https://www.getthaw.app/punkto",
+  "os": {
+    "min": "27"
+  }
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "saleae-logic",
   "name": "Saleae Logic2",
-  "version": "2.4.50",
+  "version": "2.4.51",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://downloads2.saleae.com/logic2/Logic-2.4.50-macos-x64.zip",
+      "url": "https://downloads2.saleae.com/logic2/Logic-2.4.51-macos-x64.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Saleae Logic.app"
       },
-      "sha256": "887421beb7d4a46f06137280c04f5691f7f17ecf83cf87c9d6efc531ecbc86e6"
+      "sha256": "c93a77490a4b7c15d94a094f9d0a4fc8a8f88a201faffcfb18df2c36fd09d528"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "saleae-logic",
     "url": "https://formulae.brew.sh/api/cask/saleae-logic.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Signal analysis for Saleae's devices",
   "homepage": "https://www.saleae.com/",

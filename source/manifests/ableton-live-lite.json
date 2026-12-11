@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "ableton-live-lite",
   "name": "Ableton Live Lite",
-  "version": "12.4.16",
+  "version": "12.4.17",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://cdn-downloads.ableton.com/channels/12.4.16/ableton_live_lite_12.4.16_universal.dmg",
+      "url": "https://cdn-downloads.ableton.com/channels/12.4.17/ableton_live_lite_12.4.17_universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Ableton Live 12 Lite.app"
       },
-      "sha256": "cb1defb32b8c8cff28e7c56cc15b675fb7b033fe43270f6776d5ea311902ee27"
+      "sha256": "a1c65a8bb710840150dec168e97eab8c78d4367a49138fa10f80bc36700f4fba"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "ableton-live-lite",
     "url": "https://formulae.brew.sh/api/cask/ableton-live-lite.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Sound and music editor",
   "homepage": "https://www.ableton.com/en/products/live-lite/"

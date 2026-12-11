@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "openclaw",
   "name": "OpenClaw",
-  "version": "2026.12.7",
+  "version": "2026.12.8",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/openclaw/openclaw/releases/download/v2026.12.7/OpenClaw-2026.12.7.dmg",
+      "url": "https://github.com/openclaw/openclaw/releases/download/v2026.12.8/OpenClaw-2026.12.8.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "OpenClaw.app"
       },
-      "sha256": "c9f0209e409ed017831c96effbbb1c2ef6e03187b515db051a44fd86c21e01e9"
+      "sha256": "7e311cb20da8c741decfe2e04b2e9b4fea101e96e37eaed276b3e22737bd88ea"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "openclaw",
     "url": "https://formulae.brew.sh/api/cask/openclaw.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Personal AI assistant",
   "homepage": "https://openclaw.ai/",

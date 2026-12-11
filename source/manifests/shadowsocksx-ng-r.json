@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "shadowsocksx-ng-r",
     "url": "https://formulae.brew.sh/api/cask/shadowsocksx-ng-r.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -45,7 +45,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Next Generation of ShadowsocksX",
   "homepage": "https://github.com/qinyuhang/ShadowsocksX-NG-R/"

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "claude",
+  "name": "Claude",
+  "version": "19.9903.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://downloads.claude.ai/releases/darwin/universal/19.9903.1/Claude-f254c3e77c997354f53c20415f7be138de1bcb8e.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Claude.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Claude.app"
+      },
+      "sha256": "169aa653f368f3f78ca702d4d77f421a368f614d5b2c6caaeecfa2651c66f46e"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "claude",
+    "url": "https://formulae.brew.sh/api/cask/claude.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Anthropic's official Claude AI desktop app",
+  "homepage": "https://claude.com/download",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: f254c3e77c997354f53c20415f7be138de1bcb8e"
+}

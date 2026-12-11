@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "nvidia-sync",
+  "name": "NVIDIA Sync",
+  "version": "0.162.0-9",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://workbench.download.nvidia.com/stable/nvidia-sync/0.162.0-9/nvidia-sync.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "NVIDIA Sync.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "NVIDIA Sync.app"
+      },
+      "sha256": "86d33cfcceb8d4d21559348035f81e85ec7e13359a202b111a32bdd6a9a0ca8d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "nvidia-sync",
+    "url": "https://formulae.brew.sh/api/cask/nvidia-sync.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "managed"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Utility for launching applications and containers on remote Linux systems",
+  "homepage": "https://docs.nvidia.com/dgx/dgx-spark/nvidia-sync.html",
+  "os": {
+    "min": "13"
+  }
+}

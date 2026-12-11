@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "opencodex",
+  "name": "OpenCodex",
+  "version": "2.100.21",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/lidge-jun/opencodex/releases/download/v2.100.21/OpenCodex-2.100.21-macos.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OpenCodex.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OpenCodex.app"
+      },
+      "sha256": "6a283497979c704338f8718f1537a0b6f9aad9006651c5c5e0dea3fec4f5eacc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "opencodex",
+    "url": "https://formulae.brew.sh/api/cask/opencodex.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Proxy that connects AI coding agents to other LLM providers",
+  "homepage": "https://opencodex.me/",
+  "os": {
+    "min": "13"
+  }
+}

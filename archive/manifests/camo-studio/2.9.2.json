@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "camo-studio",
+  "name": "Camo Studio",
+  "version": "2.9.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://releases.reincubate.com/camo/camo-macos-30090.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Camo Studio.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Camo Studio.app"
+      },
+      "sha256": "61bd08793b20093b50902aabcbc1070c8fd5c48bce33ce28c8156f8ce1981a69"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "camo-studio",
+    "url": "https://formulae.brew.sh/api/cask/camo-studio.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Use your phone as a high-quality webcam with image tuning controls",
+  "homepage": "https://reincubate.com/camo/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "build: 30090"
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "folo",
   "name": "Folo",
-  "version": "1.18.0",
+  "version": "1.19.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/RSSNext/Folo/releases/download/desktop%2Fv1.18.0/Folo-1.18.0-macos-x64.dmg",
+      "url": "https://github.com/RSSNext/Folo/releases/download/desktop%2Fv1.19.0/Folo-1.19.0-macos-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Folo.app"
       },
-      "sha256": "cfab1478d25836d04cc683c24fc957e11c27b8067552a79dab370882394ada17"
+      "sha256": "621bee5a382e3b26541b23bea0e762dd1f7f40cd06db22cad4969b78b24ced5d"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "folo",
     "url": "https://formulae.brew.sh/api/cask/folo.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Information browser",
   "homepage": "https://folo.is/",

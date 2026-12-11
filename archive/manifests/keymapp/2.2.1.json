@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "keymapp",
+  "name": "Keymapp",
+  "version": "2.2.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://downloads.zsa.io/files/keymapp/2.2.1/Keymapp_2.2.1_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Keymapp.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Keymapp.app"
+      },
+      "sha256": "8ce851299025a330f255222ee8b70ecbebb2282a1378a7add389878c01ae9a0d"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "keymapp",
+    "url": "https://formulae.brew.sh/api/cask/keymapp.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "ZSA keyboard firmware flasher",
+  "homepage": "https://www.zsa.io/flash"
+}

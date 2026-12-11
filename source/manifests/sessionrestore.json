@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "sessionrestore",
     "url": "https://formulae.brew.sh/api/cask/sessionrestore.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -35,7 +35,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Helps to keep numerous Safari tabs open for reading them later",
   "homepage": "https://sessionrestore.sweetpproductions.com/",

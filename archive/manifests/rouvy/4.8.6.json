@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "rouvy",
+  "name": "ROUVY",
+  "version": "4.8.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://cdn.rouvy.com/update/Rouvy_Installer.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Rouvy.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Rouvy.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rouvy",
+    "url": "https://formulae.brew.sh/api/cask/rouvy.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Indoor cycling and workout app",
+  "homepage": "https://rouvy.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "finbar",
   "name": "Finbar",
-  "version": "1.22",
+  "version": "1.23",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://roeybiran.com/apps/finbar/Finbar%201.22.dmg",
+      "url": "https://roeybiran.com/apps/finbar/Finbar%201.23.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Finbar.app"
       },
-      "sha256": "d5cad0638817288b363158d174b3158f6d6e64b94640fc0af08cb2bf2a687cbf"
+      "sha256": "fd190a2bc66d1fb268ef0643e1a2661128c0923d0f7a2eee04723c90efe0296c"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "finbar",
     "url": "https://formulae.brew.sh/api/cask/finbar.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,11 +36,11 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Menu bar searching utility",
   "homepage": "https://roeybiran.com/apps/finbar/",
   "os": {
-    "min": "14"
+    "min": "15"
   }
 }

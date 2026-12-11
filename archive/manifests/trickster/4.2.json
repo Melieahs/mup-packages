@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "trickster",
+  "name": "Trickster",
+  "version": "4.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://dl.apparentsoft.com/TricksterUpdates/Trickster_4.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Trickster.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Trickster.app"
+      },
+      "sha256": "c973762fd071631ae2aefe60425f69868eea6394deee6c9ffcadf3ab3906e0ab"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "trickster",
+    "url": "https://formulae.brew.sh/api/cask/trickster.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Quickly access recently changed or modified files with a keyboard shortcut",
+  "homepage": "https://www.apparentsoft.com/trickster",
+  "os": {
+    "min": "26"
+  }
+}

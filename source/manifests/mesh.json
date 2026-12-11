@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "mesh",
   "name": "Mesh",
-  "version": "3.0.22",
+  "version": "3.0.23",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://assets.me.sh/mesh-desktop/mac/Mesh-3.0.22-universal.dmg",
+      "url": "https://assets.me.sh/mesh-desktop/mac/Mesh-3.0.23-universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Mesh.app"
       },
-      "sha256": "93d2a64d072525c6c56e3d14862f3df026fa1f114909500b39697d90e8134077"
+      "sha256": "31a91f1c4b2af518339d0dbd17cc7e7d68d2c4f49f955bd30e0355ede74557f8"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "mesh",
     "url": "https://formulae.brew.sh/api/cask/mesh.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,11 +36,11 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Private rolodex to remember people better",
   "homepage": "https://me.sh/",
   "os": {
-    "min": "12"
+    "min": "13"
   }
 }

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "rippling",
   "name": "Rippling",
-  "version": "3.6.62",
+  "version": "3.6.66",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://public-assets.ripplingcdn.com/global/hardware-public/device_release/electron-installer/3.6.62/macos/Rippling.dmg",
+      "url": "https://public-assets.ripplingcdn.com/global/hardware-public/device_release/electron-installer/3.6.66/macos/Rippling.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Rippling.app"
       },
-      "sha256": "35b6e81dc4696ff4a26c873c78c387b8bfe25f240c94bd3787060c976e03d04c"
+      "sha256": "2165e4dc2d785c521733bf2b7109095679d1e6ab12739a3538d50ad5eae769d4"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "rippling",
     "url": "https://formulae.brew.sh/api/cask/rippling.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "MDM for Rippling",
   "homepage": "https://www.rippling.com/device-management",

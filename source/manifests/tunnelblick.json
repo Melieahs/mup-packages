@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "tunnelblick",
     "url": "https://formulae.brew.sh/api/cask/tunnelblick.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -45,7 +45,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Free and open-source OpenVPN client",
   "homepage": "https://www.tunnelblick.net/",

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "channel-works",
   "name": "Channel Works",
-  "version": "12.2.6",
+  "version": "13.0.0",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://github.com/channel-io/channel-works-macos/releases/download/v12.2.6/Channel.Works-darwin-universal-12.2.6.zip",
+      "url": "https://github.com/channel-io/channel-works-macos/releases/download/v13.0.0/Channel.Works-darwin-universal-13.0.0.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Channel Works.app"
       },
-      "sha256": "d22d0fb70649654175a1e32b0a3aefb9221f6929edfab06110c277e5865e4ebb"
+      "sha256": "211020eb28f9e9caa6180350d97d2969dea279f8d1b602122d2ea1c06006714e"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "channel-works",
     "url": "https://formulae.brew.sh/api/cask/channel-works.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,11 +36,11 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "AI Business OS for customer support, analytics, collaboration, and marketing",
   "homepage": "https://channel.io/",
   "os": {
-    "min": "12"
+    "min": "13"
   }
 }

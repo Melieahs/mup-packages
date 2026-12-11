@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "clarify",
   "name": "Clarify",
-  "version": "1.7.28",
+  "version": "1.8.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/clarifyhq/desktop-app-releases/releases/download/v1.7.28/Clarify.dmg",
+      "url": "https://github.com/clarifyhq/desktop-app-releases/releases/download/v1.8.0/Clarify.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Clarify.app"
       },
-      "sha256": "74fc27fadeca55fdf693484885fdc8a76485df67c827e7508b3627c9b834f48f"
+      "sha256": "d0efa2fc60f07be4e9004f60eed8425534ff79ad274a49395abcb67790ba04fd"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "clarify",
     "url": "https://formulae.brew.sh/api/cask/clarify.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Autonomous CRM",
   "homepage": "https://clarify.ai/",

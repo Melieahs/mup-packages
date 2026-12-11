@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "live-home-3d",
   "name": "Live Home 3D",
-  "version": "5.1.2",
+  "version": "5.2",
   "artifacts": [
     {
       "type": "app",
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "live-home-3d",
     "url": "https://formulae.brew.sh/api/cask/live-home-3d.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -35,7 +35,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Home & floorplan designer & renderer",
   "homepage": "https://www.livehome3d.com/mac/live-home-3d",

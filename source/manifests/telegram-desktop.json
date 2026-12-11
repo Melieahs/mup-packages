@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "telegram-desktop",
   "name": "Telegram Desktop",
-  "version": "7.5.2",
+  "version": "7.5.3",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://td.telegram.org/mac/td-setup-mac-7.5.2.dmg",
+      "url": "https://td.telegram.org/mac/td-setup-mac-7.5.3.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Telegram.app"
       },
-      "sha256": "aeecdbbe2e2a3be1b2c7099d2ba368a5e39160951b5641560a73908408d6a6ed"
+      "sha256": "b8a20a21bb48ec9d67aada4435dbe420e540dcbfd5745dae6987ba61cee8fc65"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "telegram-desktop",
     "url": "https://formulae.brew.sh/api/cask/telegram-desktop.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -45,7 +45,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Desktop client for Telegram messenger",
   "homepage": "https://desktop.telegram.org/"

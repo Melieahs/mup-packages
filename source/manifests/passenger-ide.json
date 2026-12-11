@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "passenger-ide",
   "name": "Passenger",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.2/Passenger-macos-x64.dmg",
+      "url": "https://github.com/Zaneris/passenger/releases/download/v0.5.3/Passenger-macos-x64.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Passenger.app"
       },
-      "sha256": "82c6e48afb41c26b141afac36d5e2e688ff355bbfdd2f0c0fbe7892fafdd1e13"
+      "sha256": "e82ed7f5bce2703cea7746c4cfc62850c7bf118bef6d33943a4e2fcb79f7604e"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "passenger-ide",
     "url": "https://formulae.brew.sh/api/cask/passenger-ide.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -41,7 +41,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "IDE for C# and .NET",
   "homepage": "https://passenger-ide.net/",

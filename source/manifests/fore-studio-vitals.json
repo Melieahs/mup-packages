@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "fore-studio-vitals",
   "name": "Vitals",
-  "version": "1.15.4",
+  "version": "1.16.4",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://statics.fore.studio/vitals/downloads/Vitals-1.15.4.dmg",
+      "url": "https://statics.fore.studio/vitals/downloads/Vitals-1.16.4.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Vitals.app"
       },
-      "sha256": "09c03555d6af11d77a38507a0a09df7a18d39039b061f6b6a6d7cecddcdd74e4"
+      "sha256": "b1b03e952f98dbdf72659c0c55996a61e54c0ff9dda1f6fdabfdcd36653f9366"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "fore-studio-vitals",
     "url": "https://formulae.brew.sh/api/cask/fore-studio-vitals.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -61,7 +61,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "System monitor with per-app metrics and history",
   "homepage": "https://vitalsmac.com/",

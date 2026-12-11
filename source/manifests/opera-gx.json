@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "opera-gx",
   "name": "Opera GX",
-  "version": "141.0.6089.56",
+  "version": "142.0.6098.35",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://get.geo.opera.com/pub/opera_gx/141.0.6089.56/mac/Opera_GX_141.0.6089.56_Setup.dmg",
+      "url": "https://get.geo.opera.com/pub/opera_gx/142.0.6098.35/mac/Opera_GX_142.0.6098.35_Setup.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Opera GX.app"
       },
-      "sha256": "e7a328b4032c7b5be934bfd2e7320e5cad8aea61b8b4a46afe81828fc6fdc494"
+      "sha256": "31a539ddf5826840f22b0a03a5a6e1cbc11f1a5814d3107a2d1bf32bbd801f02"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "opera-gx",
     "url": "https://formulae.brew.sh/api/cask/opera-gx.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Alternate version of the Opera web browser to complement gaming",
   "homepage": "https://www.opera.com/gx",

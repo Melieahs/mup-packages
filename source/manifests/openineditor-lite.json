@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "openineditor-lite",
     "url": "https://formulae.brew.sh/api/cask/openineditor-lite.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Finder Toolbar app to open the current directory in Editor",
   "homepage": "https://github.com/Ji4n1ng/OpenInTerminal"

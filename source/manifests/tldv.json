@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "tldv",
   "name": "tl;dv",
-  "version": "3.0.478",
+  "version": "3.0.488",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://releases.tldv.io/tldv-3.0.478.dmg",
+      "url": "https://releases.tldv.io/tldv-3.0.488.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "tldv.app"
       },
-      "sha256": "cee11ec11488ffbddfb98c3d96bcaaab56341154a88744c1b3c4940235c91222"
+      "sha256": "2e7dcac041741c070713bb730d04efa8fb6daa685e09fa51e520029e418671c4"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "tldv",
     "url": "https://formulae.brew.sh/api/cask/tldv.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "AI meeting recorder and note taker",
   "homepage": "https://tldv.io/",

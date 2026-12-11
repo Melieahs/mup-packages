@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "betterzip",
+  "name": "BetterZip",
+  "version": "6.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://macitbetter.com/dl/BetterZip-6.2.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "BetterZip.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "BetterZip.app"
+      },
+      "sha256": "91bbb716426359d2561b87ff9d1606befc52d28f555b4a6464e37da119cd6b8a"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "betterzip",
+    "url": "https://formulae.brew.sh/api/cask/betterzip.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Utility to create and modify archives",
+  "homepage": "https://macitbetter.com/",
+  "os": {
+    "min": "13"
+  }
+}

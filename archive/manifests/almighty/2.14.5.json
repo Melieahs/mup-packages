@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "almighty",
+  "name": "Almighty",
+  "version": "2.14.5",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://almighty-app.s3.amazonaws.com/Almighty.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Almighty.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Almighty.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "almighty",
+    "url": "https://formulae.brew.sh/api/cask/almighty.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Settings and tweaks configurator",
+  "homepage": "https://indiegoodies.com/almighty",
+  "os": {
+    "min": "14"
+  },
+  "notes": "未校验（上游 no_check）"
+}

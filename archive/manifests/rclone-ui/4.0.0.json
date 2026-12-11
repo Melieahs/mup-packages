@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "rclone-ui",
+  "name": "Rclone UI",
+  "version": "4.0.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/rclone/rclone-ui/releases/download/v4.0.0/Rclone-UI-macos-x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Rclone UI.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Rclone UI.app"
+      },
+      "sha256": "47a0daace7d744ed58ff68ff5cee4e376924887c9d6e2731af476b29abfc8ffe"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "rclone-ui",
+    "url": "https://formulae.brew.sh/api/cask/rclone-ui.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "GUI for Rclone",
+  "homepage": "https://github.com/rclone/rclone-ui",
+  "os": {
+    "min": "12"
+  }
+}

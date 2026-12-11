@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "mia-for-gmail",
+  "name": "Mia for Gmail",
+  "version": "3.0.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://www.sovapps.com/application/notifier-pro-for-gmail/mia.3.0.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Mia for Gmail.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Mia for Gmail.app"
+      },
+      "sha256": "ea5e52558096c6c0b4fe2efeb629297baf726a3e5301552d28b67ad44950860f"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "mia-for-gmail",
+    "url": "https://formulae.brew.sh/api/cask/mia-for-gmail.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Desktop email client for Gmail",
+  "homepage": "https://www.miaforgmail.com/",
+  "os": {
+    "min": "12"
+  }
+}

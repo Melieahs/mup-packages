@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "freeshow",
+  "name": "FreeShow",
+  "version": "1.6.8",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://github.com/ChurchApps/FreeShow/releases/download/v1.6.8/FreeShow-1.6.8-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "FreeShow.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "FreeShow.app"
+      },
+      "sha256": "542dbe3e152fc1922097cdc6daa17a357865ca9caa5ae7bd20207981b7ffa602"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "freeshow",
+    "url": "https://formulae.brew.sh/api/cask/freeshow.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: freeshow@beta (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Presentation software",
+  "homepage": "https://freeshow.app/",
+  "os": {
+    "min": "13"
+  }
+}

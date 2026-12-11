@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "heptabase",
   "name": "Hepta",
-  "version": "1.119.2",
+  "version": "1.119.3",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://github.com/heptameta/project-meta/releases/download/v1.119.2/Heptabase-1.119.2-mac.zip",
+      "url": "https://github.com/heptameta/project-meta/releases/download/v1.119.3/Heptabase-1.119.3-mac.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Heptabase.app"
       },
-      "sha256": "5f2a43985de2aa0aecb8e6122b73a1d5f411488cc2a69a1b87957eaa9ecbd1aa"
+      "sha256": "06571c1c26d7766a396bb1e41c3bd4c059af84cd8ef2f22e870ecc83e15c8db0"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "heptabase",
     "url": "https://formulae.brew.sh/api/cask/heptabase.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Note-taking tool for visual learning",
   "homepage": "https://heptabase.com/"

@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "sozoro",
   "name": "Sozoro",
-  "version": "1.217.0",
+  "version": "1.218.2",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/K9i-0/sozoro/releases/download/macos/v1.217.0%2B391/Sozoro-macos-v1.217.0.dmg",
+      "url": "https://github.com/K9i-0/sozoro/releases/download/macos/v1.218.2%2B394/Sozoro-macos-v1.218.2.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Sozoro.app"
       },
-      "sha256": "91d58236ce4b81c52733947953adbe85a50fa9ac307341b40cbf10f244a5264a"
+      "sha256": "73ab85326638128bf61a686acf03da4e6345e6dc59da4c4eec37b4719bb943a7"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "sozoro",
     "url": "https://formulae.brew.sh/api/cask/sozoro.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,12 +36,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Remote client for Codex and Claude coding agents",
   "homepage": "https://sozoro.k9i.app/",
   "os": {
     "min": "12"
   },
-  "notes": "build: 391"
+  "notes": "build: 394"
 }

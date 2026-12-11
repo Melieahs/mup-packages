@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "esphome-device-builder",
+  "name": "ESPHome Device Builder",
+  "version": "1.4.0",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/esphome/esphome-desktop/releases/download/v1.4.0/ESPHome.Device.Builder_1.4.0_x64.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "ESPHome Device Builder.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "ESPHome Device Builder.app"
+      },
+      "sha256": "19bb8b7ef27f31e64c07c40de3ba3c074079d7ed8e9fa903b7f0265b7de1b950"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "esphome-device-builder",
+    "url": "https://formulae.brew.sh/api/cask/esphome-device-builder.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "artifact:binary",
+      "reason": "P0 不安装 binary（CLI 可执行文件）"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Desktop app to create, edit and install your ESPHome device configurations",
+  "homepage": "https://desktop.esphome.io/"
+}

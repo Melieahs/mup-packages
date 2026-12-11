@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "onecast",
+  "name": "OneCast",
+  "version": "3.6",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://onecast.me/updates/release/OneCast-3.6.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "OneCast.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "OneCast.app"
+      },
+      "sha256": "c6697c8c41df4bc7d83207403a50daaeaff2b0a277fa4f4bb6cdb4c7e6038645"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "onecast",
+    "url": "https://formulae.brew.sh/api/cask/onecast.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Xbox remote play",
+  "homepage": "https://www.onecast.me/",
+  "os": {
+    "min": "13"
+  }
+}

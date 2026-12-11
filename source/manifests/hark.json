@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "hark",
+  "name": "Hark",
+  "version": "0.1.28",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://assets.hark.com/desktop/stable/0.1.28/Hark_0.1.28_universal.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Hark.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Hark.app"
+      },
+      "sha256": "3187954b784bfaf5e1ebad94ed64ac2415dc0fbc4ca593bad64c0996ce0be00b"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hark",
+    "url": "https://formulae.brew.sh/api/cask/hark.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "AI assistant",
+  "homepage": "https://hark.com/mac",
+  "os": {
+    "min": "14"
+  }
+}

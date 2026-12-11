@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "clarc",
   "name": "Clarc",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://github.com/ttnear/Clarc/releases/download/v2.1.0/Clarc-2.1.0.zip",
+      "url": "https://github.com/ttnear/Clarc/releases/download/v2.1.1/Clarc-2.1.1.zip",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Clarc.app"
       },
-      "sha256": "8dfcc3bc04807ad421a79387bf75835b03a89b2e627f54fd3342f9212625ecab"
+      "sha256": "bd0ef891f87b80120024284a6c37fb076482615e364449647f4a7a65abec7533"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "clarc",
     "url": "https://formulae.brew.sh/api/cask/clarc.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Desktop client for Claude Code",
   "homepage": "https://github.com/ttnear/Clarc",

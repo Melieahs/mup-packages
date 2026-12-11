@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "id": "hyperframes",
+  "name": "HyperFrames",
+  "version": "1629",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://static.heygen.ai/hyperframes-oss/desktop/HyperFrames-b1629-382aa8d77-x64.zip",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "HyperFrames.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "HyperFrames.app"
+      },
+      "sha256": "e34edacee2570891d815ffb54cec8c58d991f82412fd746a8ceb6f87c3764d65"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "hyperframes",
+    "url": "https://formulae.brew.sh/api/cask/hyperframes.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Video editor for HTML-based compositions",
+  "homepage": "https://hyperframes.heygen.com/",
+  "os": {
+    "min": "13"
+  },
+  "notes": "build: 382aa8d77"
+}

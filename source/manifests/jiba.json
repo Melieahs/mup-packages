@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "jiba",
   "name": "JiBA",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://hee.ink/updates/stable/JiBA-2.0.2.dmg",
+      "url": "https://hee.ink/updates/stable/JiBA-2.0.3.dmg",
       "arch": [
         "universal"
       ],
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "jiba",
     "url": "https://formulae.brew.sh/api/cask/jiba.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -35,12 +35,12 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Apple Music metadata localisation tool",
   "homepage": "https://jiba.hee.ink/",
   "os": {
     "min": "14"
   },
-  "notes": "build: 79; 未校验（上游 no_check）"
+  "notes": "build: 80; 未校验（上游 no_check）"
 }

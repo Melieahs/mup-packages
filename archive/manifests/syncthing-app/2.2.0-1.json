@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "syncthing-app",
+  "name": "Syncthing",
+  "version": "2.2.0-1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/syncthing/syncthing-macos/releases/download/v2.2.0-1/Syncthing-2.2.0-1.dmg",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Syncthing.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Syncthing.app"
+      },
+      "sha256": "a67d6e753a40476c6aa8a3a2c95102082ff11e393a889a303c885d19b17d80fc"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "syncthing-app",
+    "url": "https://formulae.brew.sh/api/cask/syncthing-app.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Real time file synchronisation software",
+  "homepage": "https://syncthing.net/",
+  "os": {
+    "min": "12"
+  }
+}

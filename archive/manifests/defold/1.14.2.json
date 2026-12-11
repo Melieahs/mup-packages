@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "defold",
+  "name": "Defold",
+  "version": "1.14.2",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "dmg",
+      "url": "https://github.com/defold/defold/releases/download/1.14.2/Defold-x86_64-macos.dmg",
+      "arch": [
+        "x86_64"
+      ],
+      "bundleName": "Defold.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Defold.app"
+      }
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "defold",
+    "url": "https://formulae.brew.sh/api/cask/defold.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [
+    {
+      "feature": "conflicts_with",
+      "reason": "declares upstream conflicts: cask: defold@alpha, defold@beta (not enforced by mup)"
+    }
+  ],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Game engine for development of desktop, mobile and web games",
+  "homepage": "https://defold.com/",
+  "os": {
+    "min": "12"
+  },
+  "notes": "未校验（上游 no_check）"
+}

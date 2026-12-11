@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "texpile",
   "name": "Texpile",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://dl.texpile.com/v2.1.0/Texpile-2.1.0.dmg",
+      "url": "https://dl.texpile.com/v2.2.0/Texpile-2.2.0.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Texpile.app"
       },
-      "sha256": "a8695820d0fe9ea1ae550ce7f9d5b0335cce6a28c81b6b2b6be8b9c61e38bc7d"
+      "sha256": "c0fff3a867f9625d52593296e3630af1c8f0e746bc461be89c400ef820894acf"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "texpile",
     "url": "https://formulae.brew.sh/api/cask/texpile.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Desktop editor for LaTeX, Typst, and Markdown",
   "homepage": "https://texpile.com/",

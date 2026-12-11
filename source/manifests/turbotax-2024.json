@@ -24,7 +24,7 @@
     "source": "homebrew-cask",
     "ref": "turbotax-2024",
     "url": "https://formulae.brew.sh/api/cask/turbotax-2024.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Tax declaration for the fiscal year 2024",
   "homepage": "https://turbotax.intuit.com/personal-taxes/cd-download/",

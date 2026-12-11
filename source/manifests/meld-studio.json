@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "meld-studio",
   "name": "Meld Studio",
-  "version": "0.10.9.0",
+  "version": "0.10.9.6",
   "artifacts": [
     {
       "type": "app",
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "meld-studio",
     "url": "https://formulae.brew.sh/api/cask/meld-studio.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -35,7 +35,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Live streaming and recording software",
   "homepage": "https://www.meldstudio.co/",

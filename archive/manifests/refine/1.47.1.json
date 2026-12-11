@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "id": "refine",
+  "name": "Refine",
+  "version": "1.47.1",
+  "artifacts": [
+    {
+      "type": "app",
+      "format": "zip",
+      "url": "https://refine.sh/release/stable/Refine_1.47.1.zip",
+      "arch": [
+        "universal"
+      ],
+      "bundleName": "Refine.app",
+      "install": {
+        "scope": "user",
+        "dir": "~/Applications",
+        "target": "Refine.app"
+      },
+      "sha256": "7ea39c105660ffeef6e950e3da07c8a9e12451c965821465b617db311096cd24"
+    }
+  ],
+  "upstream": {
+    "source": "homebrew-cask",
+    "ref": "refine",
+    "url": "https://formulae.brew.sh/api/cask/refine.json",
+    "syncedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "update": {
+    "strategy": "self"
+  },
+  "unsupported": [],
+  "provenance": {
+    "converter": {
+      "name": "mup-cask-convert",
+      "version": "1.0.0",
+      "protocol": 2
+    },
+    "convertedAt": "2026-12-11T19:53:41.000Z"
+  },
+  "description": "Grammar checker",
+  "homepage": "https://refine.sh/",
+  "os": {
+    "min": "14"
+  }
+}

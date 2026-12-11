@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "block-goose",
   "name": "Goose",
-  "version": "1.62.0",
+  "version": "1.63.0",
   "artifacts": [
     {
       "type": "app",
       "format": "zip",
-      "url": "https://github.com/block/goose/releases/download/v1.62.0/Goose_intel_mac.zip",
+      "url": "https://github.com/block/goose/releases/download/v1.63.0/Goose_intel_mac.zip",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Goose.app"
       },
-      "sha256": "af0b8019399bee69a6cca2598525d9e6743e090ec7b6a879506aafbd6b6f224e"
+      "sha256": "c1f0b1b8e48a6d9e3dff251b4a7e9e4f5e7a01977dbc76bfb196a160fa4fd7e5"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "block-goose",
     "url": "https://formulae.brew.sh/api/cask/block-goose.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "managed"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Open source, extensible AI agent that goes beyond code suggestions",
   "homepage": "https://block.github.io/goose/",

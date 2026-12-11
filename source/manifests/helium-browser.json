@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "helium-browser",
   "name": "Helium",
-  "version": "0.22.7.1",
+  "version": "0.23.1.1",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/imputnet/helium-macos/releases/download/0.22.7.1/helium_0.22.7.1_x86_64-macos.dmg",
+      "url": "https://github.com/imputnet/helium-macos/releases/download/0.23.1.1/helium_0.23.1.1_x86_64-macos.dmg",
       "arch": [
         "x86_64"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Helium.app"
       },
-      "sha256": "9503476748341b336fe96be89e02cbc9e3efc18cb3f54d2c47b1bdd2c3c16194"
+      "sha256": "8972af9c40f079cc9616a9ec8f8900df05da0457436d3fd270ee032d71a803aa"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "helium-browser",
     "url": "https://formulae.brew.sh/api/cask/helium-browser.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -36,7 +36,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Chromium-based web browser",
   "homepage": "https://helium.computer/",

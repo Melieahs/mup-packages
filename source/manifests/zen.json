@@ -2,12 +2,12 @@
   "schemaVersion": 1,
   "id": "zen",
   "name": "Zen Browser",
-  "version": "1.25.1b",
+  "version": "1.26b",
   "artifacts": [
     {
       "type": "app",
       "format": "dmg",
-      "url": "https://github.com/zen-browser/desktop/releases/download/1.25.1b/zen.macos-universal.dmg",
+      "url": "https://github.com/zen-browser/desktop/releases/download/1.26b/zen.macos-universal.dmg",
       "arch": [
         "universal"
       ],
@@ -17,14 +17,14 @@
         "dir": "~/Applications",
         "target": "Zen.app"
       },
-      "sha256": "6b609c0da6f2cc92e3fc6d3345466601c18a7ace46ad6dbaaff96e0ab2ccd471"
+      "sha256": "dabc7ceb98ad232485b9924512d90db8d83612dcdbbcc3395ae5431dda50b98f"
     }
   ],
   "upstream": {
     "source": "homebrew-cask",
     "ref": "zen",
     "url": "https://formulae.brew.sh/api/cask/zen.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "self"
@@ -45,7 +45,7 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Gecko based web browser",
   "homepage": "https://zen-browser.app/"

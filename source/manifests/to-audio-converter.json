@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "to-audio-converter",
   "name": "To Audio Converter",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "artifacts": [
     {
       "type": "app",
@@ -23,7 +23,7 @@
     "source": "homebrew-cask",
     "ref": "to-audio-converter",
     "url": "https://formulae.brew.sh/api/cask/to-audio-converter.json",
-    "syncedAt": "2026-12-10T11:56:31.000Z"
+    "syncedAt": "2026-12-11T19:53:41.000Z"
   },
   "update": {
     "strategy": "manual"
@@ -40,9 +40,9 @@
       "version": "1.0.0",
       "protocol": 2
     },
-    "convertedAt": "2026-12-10T11:56:31.000Z"
+    "convertedAt": "2026-12-11T19:53:41.000Z"
   },
   "description": "Audio converter",
   "homepage": "https://amvidia.com/to-audio-converter",
-  "notes": "build: 1375; 未校验（上游 no_check）"
+  "notes": "build: 1378; 未校验（上游 no_check）"
 }
